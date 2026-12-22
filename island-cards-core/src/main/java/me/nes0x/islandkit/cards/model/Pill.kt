@@ -17,14 +17,14 @@ import me.nes0x.islandkit.cards.configuration.parseColorValue
 import me.nes0x.islandkit.cards.configuration.stringValue
 
 /** Immutable display values. Tasker variables and partial updates are resolved before publication. */
-internal data class EntryIcon(val emoji: String, val image: String) {
+data class EntryIcon(val emoji: String, val image: String) {
     companion object {
         fun from(fields: IslandConfiguration, prefix: String = "") =
             EntryIcon(fields.stringValue("${prefix}emoji"), fields.stringValue("${prefix}icon_b64"))
     }
 }
 
-internal enum class Tone {
+enum class Tone {
     ACCENT, ALERT, NONE;
 
     companion object {
@@ -36,7 +36,7 @@ internal enum class Tone {
     }
 }
 
-internal data class PillCell(
+data class PillCell(
     val key: String,
     val text: String?,
     val icon: EntryIcon?,
@@ -44,10 +44,10 @@ internal data class PillCell(
     val soloOnly: Boolean,
 )
 
-internal data class PillLine(val start: String, val end: String, val icon: EntryIcon, val tone: Tone)
-internal data class ExpandedView(val heightDp: Int, val scrollable: Boolean)
+data class PillLine(val start: String, val end: String, val icon: EntryIcon, val tone: Tone)
+data class ExpandedView(val heightDp: Int, val scrollable: Boolean)
 
-internal class Pill private constructor(
+class Pill private constructor(
     val key: String,
     val compactVisible: Boolean,
     val cells: List<PillCell>,

@@ -17,10 +17,10 @@ private val materialIconChunk = run {
 }
 private val taggedPrefixChars = ((AFTER_PNG_HEADER + materialIconChunk.size + 2) / 3) * 4
 
-internal fun markMaterialIcon(png: ByteArray): ByteArray =
+fun markMaterialIcon(png: ByteArray): ByteArray =
     png.copyOfRange(0, AFTER_PNG_HEADER) + materialIconChunk + png.copyOfRange(AFTER_PNG_HEADER, png.size)
 
-internal fun String.isMaterialIcon(): Boolean {
+fun String.isMaterialIcon(): Boolean {
     if (length < taggedPrefixChars || !startsWith("iVBORw0KGgo")) return false
     val prefix = try {
         Base64.decode(substring(0, taggedPrefixChars), Base64.DEFAULT)
@@ -31,4 +31,4 @@ internal fun String.isMaterialIcon(): Boolean {
         materialIconChunk.indices.all { prefix[AFTER_PNG_HEADER + it] == materialIconChunk[it] }
 }
 
-internal fun defaultPillIconTone(image: String): String = if (image.isMaterialIcon()) "accent" else "none"
+fun defaultPillIconTone(image: String): String = if (image.isMaterialIcon()) "accent" else "none"

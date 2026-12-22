@@ -21,18 +21,18 @@ import me.nes0x.islandkit.cards.configuration.isDisabled
 import me.nes0x.islandkit.cards.configuration.normalizedChoice
 import me.nes0x.islandkit.cards.configuration.stringValue
 
-internal class BuilderRules(val mode: String, private val raw: IslandConfiguration) {
+class BuilderRules(val mode: String, private val raw: IslandConfiguration) {
     val schema = modeSchema(mode)
     val fields = schema.fields
     val partialUpdate = raw.canBeEnabled("merge")
-    internal val line = !raw.isDisabled("line_visible")
-    internal val icon = raw.hasValue("emoji") || raw.hasValue("icon_b64")
-    internal val standard = !raw.isDisabled("compact_visible") &&
+    val line = !raw.isDisabled("line_visible")
+    val icon = raw.hasValue("emoji") || raw.hasValue("icon_b64")
+    val standard = !raw.isDisabled("compact_visible") &&
         (!raw.hasValue("compact_cells") || ConfigurationJson.isVariable(raw.stringValue("compact_cells")))
-    internal val buttons by lazy(LazyThreadSafetyMode.NONE) { SurfaceButton.parse(raw.stringValue("exp_buttons")) }
+    val buttons by lazy(LazyThreadSafetyMode.NONE) { SurfaceButton.parse(raw.stringValue("exp_buttons")) }
     val hasButtons get() = ConfigurationJson.isVariable(raw.stringValue("exp_buttons")) || buttons.isNotEmpty()
-    internal val cells by lazy(LazyThreadSafetyMode.NONE) { raw.compactCellConfigurations() }
-    internal val pages by lazy(LazyThreadSafetyMode.NONE) { raw.expandedPages() }
+    val cells by lazy(LazyThreadSafetyMode.NONE) { raw.compactCellConfigurations() }
+    val pages by lazy(LazyThreadSafetyMode.NONE) { raw.expandedPages() }
     val surface = when (mode) {
         "brief" -> raw.hasBriefPage()
         "attach" -> true
@@ -118,7 +118,7 @@ internal class BuilderRules(val mode: String, private val raw: IslandConfigurati
         return result
     }
 
-    internal val batch by lazy(LazyThreadSafetyMode.NONE) { BatchValidator(raw.stringValue("entries")) }
+    val batch by lazy(LazyThreadSafetyMode.NONE) { BatchValidator(raw.stringValue("entries")) }
 
     fun errors(context: Context, runtime: Boolean = false): List<String> =
         ConfigurationValidator(this, context, runtime).errors()

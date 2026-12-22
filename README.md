@@ -29,4 +29,4 @@ Run once at the end of a phase: `.\gradlew.bat testDebugUnitTest assembleDebug`.
 
 ## License
 
-See [`LICENSE`](LICENSE) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+See [`LICENSE`](LICENSE), [`LICENSING.md`](LICENSING.md) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).

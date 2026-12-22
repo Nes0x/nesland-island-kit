@@ -11,10 +11,10 @@ import me.nes0x.islandkit.cards.configuration.normalizeBriefTap
 import me.nes0x.islandkit.cards.configuration.normalizedKind
 import me.nes0x.islandkit.cards.configuration.stringValue
 
-internal fun configurationMode(context: Context, configuration: IslandConfiguration) =
+fun configurationMode(context: Context, configuration: IslandConfiguration) =
     if (configuration.stringValue("action").isNotBlank()) "action" else targetKind(context, configuration)
 
-internal fun validateInput(context: Context, raw: IslandConfiguration): IslandConfiguration {
+fun validateInput(context: Context, raw: IslandConfiguration): IslandConfiguration {
     require(raw.size <= MAX_REQUEST_FIELDS) { context.getString(R.string.inline_too_many_input_fields_3ec04918) }
     require(raw.entries.sumOf { it.key.length.toLong() + it.value.length } <= MAX_REQUEST_CHARS) {
         context.getString(R.string.inline_payload_too_large_for_ipc_19cbeff0)
@@ -38,11 +38,11 @@ internal fun validateInput(context: Context, raw: IslandConfiguration): IslandCo
     return normalized
 }
 
-internal fun targetKind(context: Context, raw: IslandConfiguration): String = raw.normalizedKind().also {
+fun targetKind(context: Context, raw: IslandConfiguration): String = raw.normalizedKind().also {
     require(it in entryLimits) { context.getString(R.string.inline_unknown_type_1_s_3e255b07, it) }
 }
 
-internal fun validateKey(context: Context, kind: String, key: String) {
+fun validateKey(context: Context, kind: String, key: String) {
     require(kind != "item" || (!IslandSurfaceKey.isBrief(key) && !IslandSurfaceKey.isAttachment(key))) {
         context.getString(R.string.inline_pill_keys_cannot_start_with_73925d19)
     }

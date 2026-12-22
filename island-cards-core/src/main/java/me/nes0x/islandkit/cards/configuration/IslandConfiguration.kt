@@ -7,39 +7,39 @@ import org.json.JSONArray
 typealias IslandConfiguration = Map<String, String>
 
 fun IslandConfiguration.stringValue(fieldName: String): String = this[fieldName] ?: ""
-internal fun String.flagValue(): Boolean? = when (trim().lowercase()) {
+fun String.flagValue(): Boolean? = when (trim().lowercase()) {
     "true", "1", "yes", "tak" -> true
     "false", "0", "no", "nie" -> false
     else -> null
 }
 
 fun IslandConfiguration.booleanValue(fieldName: String): Boolean = this[fieldName]?.flagValue() == true
-internal fun IslandConfiguration.isDisabled(fieldName: String) = this[fieldName]?.flagValue() == false
+fun IslandConfiguration.isDisabled(fieldName: String) = this[fieldName]?.flagValue() == false
 fun IslandConfiguration.integerOrNull(fieldName: String): Int? = this[fieldName]?.trim()?.toIntOrNull()
 
 fun IslandConfiguration.hasExpanded(): Boolean = booleanValue("expanded") || keys.any { it.startsWith("exp_") && it != "exp_scrollable" }
 
-internal fun String.normalizedChoice() = trim().let { if (it.dynamic()) it else it.lowercase() }
+fun String.normalizedChoice() = trim().let { if (it.dynamic()) it else it.lowercase() }
 
-internal fun IslandConfiguration.normalizedKind() = stringValue("kind").normalizedChoice().ifEmpty { "item" }
+fun IslandConfiguration.normalizedKind() = stringValue("kind").normalizedChoice().ifEmpty { "item" }
 
 private val surfaceFields = setOf("expanded_tap", "input_action", "input_clear", "on_shown", "on_hidden",
     "on_page", "expanded_timeout_s", "on_timeout", "expand", "page_header", "page_height", "brief_tap")
-internal val cardContentFields = setOf(
+val cardContentFields = setOf(
     "exp_emoji", "exp_icon_b64", "exp_title", "exp_body", "exp_image_b64", "exp_progress", "exp_progress_label",
     "exp_bg", "exp_text_color",
 )
-internal fun surfaceField(key: String) = key.startsWith("exp_") || key in surfaceFields
+fun surfaceField(key: String) = key.startsWith("exp_") || key in surfaceFields
 
-internal val pageFields = setOf("exp_emoji", "exp_icon_b64", "exp_title", "exp_body", "exp_progress", "exp_progress_label", "exp_rows", "exp_image_b64")
+val pageFields = setOf("exp_emoji", "exp_icon_b64", "exp_title", "exp_body", "exp_progress", "exp_progress_label", "exp_rows", "exp_image_b64")
 
-internal fun IslandConfiguration.withPageDetails(page: IslandConfiguration): IslandConfiguration {
+fun IslandConfiguration.withPageDetails(page: IslandConfiguration): IslandConfiguration {
     val inherited = if ("exp_emoji" in page || "exp_icon_b64" in page) this - setOf("exp_emoji", "exp_icon_b64") else this
     return inherited + page
 }
 
 /** Content overrides for tap-based pages in an expanded remote surface. */
-internal fun IslandConfiguration.expandedPages(): List<IslandConfiguration>? = parseArray("exp_pages") { array ->
+fun IslandConfiguration.expandedPages(): List<IslandConfiguration>? = parseArray("exp_pages") { array ->
     require(array.length() in 1..ConfigurationJson.PAGE_LIMIT)
     (0 until array.length()).map { index ->
         parseConfiguration(array.getJSONObject(index)).also { page ->
@@ -72,7 +72,7 @@ fun IslandConfiguration.compactCellConfigurations(): List<IslandConfiguration>? 
 
 fun IslandConfiguration.hasBriefPage(): Boolean = !isDisabled("page")
 
-internal fun MutableMap<String, String>.normalizeBriefTap() {
+fun MutableMap<String, String>.normalizeBriefTap() {
     remove("tap")?.let { putIfAbsent("brief_tap", it) }
 }
 
@@ -102,4 +102,4 @@ fun pairs(raw: String, firstField: String, secondField: String): List<Pair<Strin
     }.toList()
 }
 
-internal fun shorthandEntries(text: String) = text.splitToSequence(';').map { it.trim() }.filter { it.isNotEmpty() }
+fun shorthandEntries(text: String) = text.splitToSequence(';').map { it.trim() }.filter { it.isNotEmpty() }

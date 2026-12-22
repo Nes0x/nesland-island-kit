@@ -8,7 +8,7 @@ import org.json.JSONArray
 import org.json.JSONObject
 import me.nes0x.islandkit.cards.core.R
 
-internal object ConfigurationJson {
+object ConfigurationJson {
     const val ROWS_LIMIT = 64
     const val MAX_DOCUMENT_CHARS = 1_000_000
     private val wholeVariable = Regex("%[A-Za-z][A-Za-z0-9_]*%?")
@@ -123,7 +123,7 @@ internal object ConfigurationJson {
     }
 }
 
-internal fun requestDocument(context: Context, text: String): JSONObject {
+fun requestDocument(context: Context, text: String): JSONObject {
     require(text.length <= MAX_REQUEST_CHARS) { context.getString(R.string.inline_payload_too_large_for_ipc_19cbeff0) }
     return ConfigurationJson.parse(text)
 }
@@ -131,4 +131,4 @@ internal fun requestDocument(context: Context, text: String): JSONObject {
 fun parseConfiguration(context: Context, text: String): IslandConfiguration =
     ConfigurationJson.fields(requestDocument(context, text))
 
-internal fun parseConfiguration(jsonObject: JSONObject) = ConfigurationJson.fields(jsonObject)
+fun parseConfiguration(jsonObject: JSONObject) = ConfigurationJson.fields(jsonObject)

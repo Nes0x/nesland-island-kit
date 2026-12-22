@@ -12,7 +12,7 @@ import me.nes0x.islandkit.cards.configuration.parseConfiguration
 import me.nes0x.islandkit.cards.configuration.stringValue
 
 /** Validate all entries before applying any of them. A variable kind can only wait in a draft. */
-internal class BatchValidator(value: String) {
+class BatchValidator(value: String) {
     val normalized: JSONArray? by lazy(LazyThreadSafetyMode.NONE) {
         runCatching { normalizeBatch(value) }.getOrNull()
     }

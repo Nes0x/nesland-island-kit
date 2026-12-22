@@ -10,7 +10,7 @@ import me.nes0x.islandkit.cards.configuration.isDisabled
 import me.nes0x.islandkit.cards.configuration.stringValue
 
 /** Shared content for expanded pills, Brief pages, custom cards and media attachments. */
-internal class SurfaceContent(fields: IslandConfiguration, showHeader: Boolean) {
+class SurfaceContent(fields: IslandConfiguration, showHeader: Boolean) {
     val title = fields.stringValue("exp_title").ifBlank {
         if (showHeader) fields.fieldValueOrAlias("brief", "title") else ""
     }
@@ -23,7 +23,7 @@ internal class SurfaceContent(fields: IslandConfiguration, showHeader: Boolean) 
 }
 
 /** Resolve remote controls only when the surface is requested, outside the compact publication path. */
-internal class SurfaceControls(fields: IslandConfiguration, brief: Boolean) {
+class SurfaceControls(fields: IslandConfiguration, brief: Boolean) {
     val key = fields.stringValue("key")
     val data = fields.stringValue("data")
     val inputHint = fields["exp_input"]

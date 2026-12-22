@@ -4,17 +4,17 @@ import org.json.JSONArray
 import org.json.JSONException
 
 // Base64 travels as text in Binder, with other fields and Tasker metadata.
-internal const val MAX_EMBEDDED_IMAGE_CHARS = 180_000
-internal const val MAX_TASKER_RESULT_BYTES = 512 * 1024
-internal val embeddedImageFields = setOf("icon_b64", "line_icon_b64", "trailing_icon_b64", "exp_icon_b64", "exp_image_b64")
-internal val imageContainers = setOf("entries", "compact_cells", "exp_pages")
+const val MAX_EMBEDDED_IMAGE_CHARS = 180_000
+const val MAX_TASKER_RESULT_BYTES = 512 * 1024
+val embeddedImageFields = setOf("icon_b64", "line_icon_b64", "trailing_icon_b64", "exp_icon_b64", "exp_image_b64")
+val imageContainers = setOf("entries", "compact_cells", "exp_pages")
 
-internal fun String.exceedsEmbeddedImageLimit() = length > MAX_EMBEDDED_IMAGE_CHARS
+fun String.exceedsEmbeddedImageLimit() = length > MAX_EMBEDDED_IMAGE_CHARS
 
-internal data class CheckedImages(val configuration: IslandConfiguration, val omitted: Boolean)
+data class CheckedImages(val configuration: IslandConfiguration, val omitted: Boolean)
 
 /** Only recognized image slots are changed. An empty value also clears the old image on merge. */
-internal fun checkEmbeddedImages(configuration: IslandConfiguration, depth: Int = 0): CheckedImages {
+fun checkEmbeddedImages(configuration: IslandConfiguration, depth: Int = 0): CheckedImages {
     if (depth > 3 || configuration.values.none { it.exceedsEmbeddedImageLimit() }) return CheckedImages(configuration, false)
     var omitted = false
     val checked = configuration.mapValues { (key, value) ->

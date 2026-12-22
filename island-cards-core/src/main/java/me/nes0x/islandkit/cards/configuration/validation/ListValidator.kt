@@ -10,7 +10,7 @@ import me.nes0x.islandkit.cards.configuration.shorthandEntries
 import me.nes0x.islandkit.cards.configuration.stringValue
 
 /** Validate nested shapes independently of serialization and field visibility. */
-internal object ListValidator {
+object ListValidator {
     private val members = mapOf(
         "exp_buttons" to setOf("label", "id", "value", "actions"),
         "exp_rows" to setOf("label", "value"),

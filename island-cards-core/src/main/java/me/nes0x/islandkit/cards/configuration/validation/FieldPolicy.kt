@@ -13,11 +13,11 @@ import me.nes0x.islandkit.cards.configuration.stringValue
 import me.nes0x.islandkit.cards.configuration.surfaceField
 
 /** A command carries arguments. A content edit carries settings and conditional surface fields. */
-internal fun interface FieldPolicy {
+fun interface FieldPolicy {
     fun active(key: String): Boolean
 }
 
-internal class CommandFields(private val action: String) : FieldPolicy {
+class CommandFields(private val action: String) : FieldPolicy {
     override fun active(key: String): Boolean {
         // Keep the supplied arguments until Tasker resolves a variable command.
         if (action.dynamic()) return true
@@ -32,7 +32,7 @@ internal class CommandFields(private val action: String) : FieldPolicy {
     }
 }
 
-internal class EntryFields(private val rules: BuilderRules, private val raw: IslandConfiguration) : FieldPolicy {
+class EntryFields(private val rules: BuilderRules, private val raw: IslandConfiguration) : FieldPolicy {
     private val mode = rules.mode
     private val patch = rules.partialUpdate
     private val surface = rules.surface

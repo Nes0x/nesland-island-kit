@@ -9,9 +9,9 @@ import me.nes0x.islandkit.cards.configuration.entryLimits
  * w Tasker → System → Send Intent → Extra.
  */
 
-internal enum class BuilderFieldType { TEXT, MULTI, INT, DECIMAL, COLOR, BOOL, CHOICE, GESTURE, BUTTONS, ROWS }
+enum class BuilderFieldType { TEXT, MULTI, INT, DECIMAL, COLOR, BOOL, CHOICE, GESTURE, BUTTONS, ROWS }
 
-internal class BuilderField(
+class BuilderField(
     val key: String,
     val label: Int,
     val type: BuilderFieldType,
@@ -19,10 +19,10 @@ internal class BuilderField(
     val options: List<String> = emptyList(),
 )
 
-internal class BuilderGroup(val title: Int, val kinds: Set<String>, val startOpen: Boolean, val fields: List<BuilderField>)
+class BuilderGroup(val title: Int, val kinds: Set<String>, val startOpen: Boolean, val fields: List<BuilderField>)
 
-internal val TONES = listOf("accent", "alert", "none")
-internal val ACTION_HELP = linkedMapOf(
+val TONES = listOf("accent", "alert", "none")
+val ACTION_HELP = linkedMapOf(
     "callback" to R.string.inline_send_the_gesture_name_item_t_9d03939c,
     "collapse" to R.string.inline_collapse_the_island_for_an_i_d6cfb1d8,
     "ignore" to R.string.inline_skip_this_action_used_alone_058a1980,
@@ -35,7 +35,7 @@ internal val ACTION_HELP = linkedMapOf(
     "clear" to R.string.inline_remove_all_saved_items_cards_88e2a0cf,
     "open_app" to R.string.inline_open_tasker_island_integrati_345243e6,
 )
-internal val MODES = listOf(
+val MODES = listOf(
     "item" to R.string.inline_pill_4b10a36b,
     "brief" to R.string.inline_brief_card_ad60bbee,
     "attach" to R.string.inline_audio_attachment_49344fe4,
@@ -44,12 +44,12 @@ internal val MODES = listOf(
 )
 
 private val ITEM = setOf("item")
-internal val VIEW = setOf("item", "brief", "attach")
+val VIEW = setOf("item", "brief", "attach")
 private val NOT_ACTION = entryLimits.keys
 
 private fun gesture(key: String, label: Int, help: Int) = BuilderField(key, label, BuilderFieldType.GESTURE, help)
 
-internal val GROUPS: List<BuilderGroup> = listOf(
+val GROUPS: List<BuilderGroup> = listOf(
     BuilderGroup(R.string.inline_action_e2921b20, setOf("action"), true, listOf(
         BuilderField("action", R.string.inline_command_58bbd39f, BuilderFieldType.CHOICE, R.string.inline_choose_what_to_do_with_islan_fecaac00,
             listOf("remove", "clear", "expand", "collapse", "dismiss", "peek", "keep_alive", "republish", "open_app", "batch")),
@@ -214,7 +214,7 @@ internal val GROUPS: List<BuilderGroup> = listOf(
     )),
 )
 
-internal fun modeLabelResource(mode: String): Int? = MODES.firstOrNull { it.first == mode }?.second
+fun modeLabelResource(mode: String): Int? = MODES.firstOrNull { it.first == mode }?.second
 
 private val BASIC_FIELDS = mapOf(
     "item" to setOf("key", "text", "emoji"),
@@ -225,7 +225,7 @@ private val BASIC_FIELDS = mapOf(
 )
 
 // Index only static metadata. Draft values and visibility belong to each BuilderRules instance.
-internal class ModeSchema(mode: String) {
+class ModeSchema(mode: String) {
     val groups = GROUPS.filter { mode in it.kinds }
     private val ordered = groups.flatMap { it.fields }
     val fields = ordered.associateBy { it.key }
@@ -236,9 +236,9 @@ internal class ModeSchema(mode: String) {
 
 private val schemas = MODES.associate { (mode, _) -> mode to ModeSchema(mode) }
 
-internal fun modeSchema(mode: String): ModeSchema = schemas[mode] ?: ModeSchema(mode)
+fun modeSchema(mode: String): ModeSchema = schemas[mode] ?: ModeSchema(mode)
 
-internal fun actionLabelResource(value: String): Int? = when (value) {
+fun actionLabelResource(value: String): Int? = when (value) {
     "callback" -> R.string.builder_action_callback
     "collapse" -> R.string.builder_action_collapse
     "ignore" -> R.string.builder_action_ignore

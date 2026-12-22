@@ -18,7 +18,7 @@ import me.nes0x.islandkit.cards.configuration.stringValue
 import me.nes0x.islandkit.cards.configuration.targetKey
 
 /** Validation runs again after Tasker substitutes variables, including nested array fields. */
-internal class ConfigurationValidator(
+class ConfigurationValidator(
     private val rules: BuilderRules,
     private val context: Context,
     private val runtime: Boolean,

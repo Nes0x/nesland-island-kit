@@ -18,7 +18,7 @@ import me.nes0x.islandkit.cards.configuration.integerOrNull
 import me.nes0x.islandkit.cards.configuration.isDisabled
 import me.nes0x.islandkit.cards.configuration.stringValue
 
-internal class BriefCard(fields: IslandConfiguration) {
+class BriefCard(fields: IslandConfiguration) {
     val key = fields.stringValue("key").take(ITEM_KEY_LIMIT)
     val title = fields.fieldValueOrAlias("brief", "title").take(SHORT_TEXT_LIMIT)
     val subtitle = fields.stringValue("subtitle").take(LONG_TEXT_LIMIT)
@@ -36,7 +36,7 @@ internal class BriefCard(fields: IslandConfiguration) {
     }
 }
 
-internal class MediaAttachment(fields: IslandConfiguration) {
+class MediaAttachment(fields: IslandConfiguration) {
     val key = fields.stringValue("key").take(ITEM_KEY_LIMIT)
     val matchTitle = fields["match_title"]?.take(LONG_TEXT_LIMIT)
     val heightDp = (fields.integerOrNull("exp_height") ?: 72).coerceIn(ATTACHMENT_HEIGHT_DP)
@@ -47,7 +47,7 @@ internal class MediaAttachment(fields: IslandConfiguration) {
     private fun IslandConfiguration.finite(name: String) = this[name]?.toFloatOrNull()?.takeIf { it.isFinite() }
 }
 
-internal class IslandOption(fields: IslandConfiguration) {
+class IslandOption(fields: IslandConfiguration) {
     val key = fields.stringValue("key").take(64)
     val title = fields.fieldValueOrAlias("option", "title").ifBlank { fields.stringValue("key") }.take(OPTION_TITLE_LIMIT)
     val checked = fields.booleanValue("checked")
