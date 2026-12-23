@@ -1,21 +1,21 @@
-package me.nes0x.islandkit.cards.configuration.validation
+package pl.nes0x.islandkit.cards.configuration.validation
 
 import android.content.Context
-import me.nes0x.islandkit.cards.core.R
-import me.nes0x.islandkit.cards.configuration.ATTACHMENT_HEIGHT_DP
-import me.nes0x.islandkit.cards.configuration.BEAT_MS
-import me.nes0x.islandkit.cards.configuration.ConfigurationJson
-import me.nes0x.islandkit.cards.configuration.Gestures
-import me.nes0x.islandkit.cards.configuration.IslandConfiguration
-import me.nes0x.islandkit.cards.configuration.MAX_REQUEST_CHARS
-import me.nes0x.islandkit.cards.configuration.PANEL_HEIGHT_DP
-import me.nes0x.islandkit.cards.configuration.booleanValue
-import me.nes0x.islandkit.cards.configuration.dynamic
-import me.nes0x.islandkit.cards.configuration.flagValue
-import me.nes0x.islandkit.cards.configuration.normalizedKind
-import me.nes0x.islandkit.cards.configuration.parseColorValue
-import me.nes0x.islandkit.cards.configuration.stringValue
-import me.nes0x.islandkit.cards.configuration.targetKey
+import pl.nes0x.islandkit.cards.core.R
+import pl.nes0x.islandkit.cards.configuration.ATTACHMENT_HEIGHT_DP
+import pl.nes0x.islandkit.cards.configuration.BEAT_MS
+import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
+import pl.nes0x.islandkit.cards.configuration.Gestures
+import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
+import pl.nes0x.islandkit.cards.configuration.MAX_REQUEST_CHARS
+import pl.nes0x.islandkit.cards.configuration.PANEL_HEIGHT_DP
+import pl.nes0x.islandkit.cards.configuration.booleanValue
+import pl.nes0x.islandkit.cards.configuration.dynamic
+import pl.nes0x.islandkit.cards.configuration.flagValue
+import pl.nes0x.islandkit.cards.configuration.normalizedKind
+import pl.nes0x.islandkit.cards.configuration.parseColorValue
+import pl.nes0x.islandkit.cards.configuration.stringValue
+import pl.nes0x.islandkit.cards.configuration.targetKey
 
 /** Validation runs again after Tasker substitutes variables, including nested array fields. */
 class ConfigurationValidator(

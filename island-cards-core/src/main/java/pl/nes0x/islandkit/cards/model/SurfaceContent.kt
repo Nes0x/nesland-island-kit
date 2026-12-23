@@ -1,13 +1,13 @@
-package me.nes0x.islandkit.cards.model
+package pl.nes0x.islandkit.cards.model
 
-import me.nes0x.islandkit.cards.configuration.IslandConfiguration
-import me.nes0x.islandkit.cards.configuration.SurfaceButton
-import me.nes0x.islandkit.cards.configuration.SurfaceRow
-import me.nes0x.islandkit.cards.configuration.briefTap
-import me.nes0x.islandkit.cards.configuration.fieldValueOrAlias
-import me.nes0x.islandkit.cards.configuration.integerOrNull
-import me.nes0x.islandkit.cards.configuration.isDisabled
-import me.nes0x.islandkit.cards.configuration.stringValue
+import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
+import pl.nes0x.islandkit.cards.configuration.SurfaceButton
+import pl.nes0x.islandkit.cards.configuration.SurfaceRow
+import pl.nes0x.islandkit.cards.configuration.briefTap
+import pl.nes0x.islandkit.cards.configuration.fieldValueOrAlias
+import pl.nes0x.islandkit.cards.configuration.integerOrNull
+import pl.nes0x.islandkit.cards.configuration.isDisabled
+import pl.nes0x.islandkit.cards.configuration.stringValue
 
 /** Shared content for expanded pills, Brief pages, custom cards and media attachments. */
 class SurfaceContent(fields: IslandConfiguration, showHeader: Boolean) {

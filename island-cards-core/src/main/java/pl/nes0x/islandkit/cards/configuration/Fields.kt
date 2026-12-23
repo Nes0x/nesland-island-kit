@@ -1,4 +1,4 @@
-package me.nes0x.islandkit.cards.configuration
+package pl.nes0x.islandkit.cards.configuration
 
 const val ITEM_KEY_LIMIT = 40
 const val SHORT_TEXT_LIMIT = 32

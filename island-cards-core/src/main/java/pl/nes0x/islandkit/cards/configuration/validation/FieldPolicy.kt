@@ -1,16 +1,16 @@
-package me.nes0x.islandkit.cards.configuration.validation
+package pl.nes0x.islandkit.cards.configuration.validation
 
-import me.nes0x.islandkit.cards.configuration.ConfigurationJson
-import me.nes0x.islandkit.cards.configuration.IslandConfiguration
-import me.nes0x.islandkit.cards.configuration.booleanValue
-import me.nes0x.islandkit.cards.configuration.canBeEnabled
-import me.nes0x.islandkit.cards.configuration.cardContentFields
-import me.nes0x.islandkit.cards.configuration.dynamic
-import me.nes0x.islandkit.cards.configuration.hasValue
-import me.nes0x.islandkit.cards.configuration.integerOrNull
-import me.nes0x.islandkit.cards.configuration.isDisabled
-import me.nes0x.islandkit.cards.configuration.stringValue
-import me.nes0x.islandkit.cards.configuration.surfaceField
+import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
+import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
+import pl.nes0x.islandkit.cards.configuration.booleanValue
+import pl.nes0x.islandkit.cards.configuration.canBeEnabled
+import pl.nes0x.islandkit.cards.configuration.cardContentFields
+import pl.nes0x.islandkit.cards.configuration.dynamic
+import pl.nes0x.islandkit.cards.configuration.hasValue
+import pl.nes0x.islandkit.cards.configuration.integerOrNull
+import pl.nes0x.islandkit.cards.configuration.isDisabled
+import pl.nes0x.islandkit.cards.configuration.stringValue
+import pl.nes0x.islandkit.cards.configuration.surfaceField
 
 /** A command carries arguments. A content edit carries settings and conditional surface fields. */
 fun interface FieldPolicy {

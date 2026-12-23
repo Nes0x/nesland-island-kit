@@ -1,4 +1,4 @@
-package me.nes0x.islandkit.cards.configuration
+package pl.nes0x.islandkit.cards.configuration
 
 data class SurfaceRow(val label: String = "", val value: String = "") {
     companion object {

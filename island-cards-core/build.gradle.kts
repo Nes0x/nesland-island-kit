@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "me.nes0x.islandkit.cards.core"
+    namespace = "pl.nes0x.islandkit.cards.core"
     compileSdk = 37
     compileSdkMinor = 1
 

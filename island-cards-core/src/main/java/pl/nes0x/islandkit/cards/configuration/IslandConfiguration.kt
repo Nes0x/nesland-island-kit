@@ -1,4 +1,4 @@
-package me.nes0x.islandkit.cards.configuration
+package pl.nes0x.islandkit.cards.configuration
 
 import androidx.core.graphics.toColorInt
 import org.json.JSONArray

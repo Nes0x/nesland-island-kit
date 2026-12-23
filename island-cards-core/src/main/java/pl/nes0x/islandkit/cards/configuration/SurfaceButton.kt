@@ -1,4 +1,4 @@
-package me.nes0x.islandkit.cards.configuration
+package pl.nes0x.islandkit.cards.configuration
 
 data class SurfaceButton(
     val label: String = "",

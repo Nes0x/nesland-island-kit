@@ -4,7 +4,7 @@ Shared libraries for Nesland and TaskerIslandIntegration.
 
 ## Invariants
 
-- `groupId = me.nes0x.islandkit`; one version for all modules, defined only in the root `build.gradle.kts`.
+- `groupId = pl.nes0x.islandkit`; one version for all modules, defined only in the root `build.gradle.kts`.
 - Never rename `com.sameerasw.island.sdk` packages, AIDL signatures or `com.sameerasw.island.PROVIDER`. Add new API additively.
 - `island-cards-core` must not depend on Compose, services, storage or app code. Dependencies point from consumers to the kit only.
 - Keep Tasker variable substitution and host authentication out of the core. Keep missing, empty and unresolved-variable values distinct.

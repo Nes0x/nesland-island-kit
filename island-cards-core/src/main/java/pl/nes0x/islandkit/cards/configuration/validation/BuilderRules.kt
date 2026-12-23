@@ -1,25 +1,25 @@
-package me.nes0x.islandkit.cards.configuration.validation
+package pl.nes0x.islandkit.cards.configuration.validation
 
 import android.content.Context
-import me.nes0x.islandkit.cards.configuration.ConfigurationJson
-import me.nes0x.islandkit.cards.configuration.Gesture
-import me.nes0x.islandkit.cards.configuration.ITEM_KEY_LIMIT
-import me.nes0x.islandkit.cards.configuration.IslandConfiguration
-import me.nes0x.islandkit.cards.configuration.LONG_TEXT_LIMIT
-import me.nes0x.islandkit.cards.configuration.OPTION_TITLE_LIMIT
-import me.nes0x.islandkit.cards.configuration.SHORT_TEXT_LIMIT
-import me.nes0x.islandkit.cards.configuration.SurfaceButton
-import me.nes0x.islandkit.cards.configuration.TRAILING_TEXT_LIMIT
-import me.nes0x.islandkit.cards.configuration.canBeEnabled
-import me.nes0x.islandkit.cards.configuration.compactCellConfigurations
-import me.nes0x.islandkit.cards.configuration.dynamic
-import me.nes0x.islandkit.cards.configuration.expandedPages
-import me.nes0x.islandkit.cards.configuration.hasBriefPage
-import me.nes0x.islandkit.cards.configuration.hasExpanded
-import me.nes0x.islandkit.cards.configuration.hasValue
-import me.nes0x.islandkit.cards.configuration.isDisabled
-import me.nes0x.islandkit.cards.configuration.normalizedChoice
-import me.nes0x.islandkit.cards.configuration.stringValue
+import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
+import pl.nes0x.islandkit.cards.configuration.Gesture
+import pl.nes0x.islandkit.cards.configuration.ITEM_KEY_LIMIT
+import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
+import pl.nes0x.islandkit.cards.configuration.LONG_TEXT_LIMIT
+import pl.nes0x.islandkit.cards.configuration.OPTION_TITLE_LIMIT
+import pl.nes0x.islandkit.cards.configuration.SHORT_TEXT_LIMIT
+import pl.nes0x.islandkit.cards.configuration.SurfaceButton
+import pl.nes0x.islandkit.cards.configuration.TRAILING_TEXT_LIMIT
+import pl.nes0x.islandkit.cards.configuration.canBeEnabled
+import pl.nes0x.islandkit.cards.configuration.compactCellConfigurations
+import pl.nes0x.islandkit.cards.configuration.dynamic
+import pl.nes0x.islandkit.cards.configuration.expandedPages
+import pl.nes0x.islandkit.cards.configuration.hasBriefPage
+import pl.nes0x.islandkit.cards.configuration.hasExpanded
+import pl.nes0x.islandkit.cards.configuration.hasValue
+import pl.nes0x.islandkit.cards.configuration.isDisabled
+import pl.nes0x.islandkit.cards.configuration.normalizedChoice
+import pl.nes0x.islandkit.cards.configuration.stringValue
 
 class BuilderRules(val mode: String, private val raw: IslandConfiguration) {
     val schema = modeSchema(mode)

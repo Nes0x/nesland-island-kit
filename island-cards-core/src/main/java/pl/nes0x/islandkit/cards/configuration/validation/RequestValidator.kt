@@ -1,15 +1,15 @@
-package me.nes0x.islandkit.cards.configuration.validation
+package pl.nes0x.islandkit.cards.configuration.validation
 
 import android.content.Context
 import com.sameerasw.island.sdk.IslandSurfaceKey
-import me.nes0x.islandkit.cards.core.R
-import me.nes0x.islandkit.cards.configuration.IslandConfiguration
-import me.nes0x.islandkit.cards.configuration.MAX_REQUEST_CHARS
-import me.nes0x.islandkit.cards.configuration.MAX_REQUEST_FIELDS
-import me.nes0x.islandkit.cards.configuration.entryLimits
-import me.nes0x.islandkit.cards.configuration.normalizeBriefTap
-import me.nes0x.islandkit.cards.configuration.normalizedKind
-import me.nes0x.islandkit.cards.configuration.stringValue
+import pl.nes0x.islandkit.cards.core.R
+import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
+import pl.nes0x.islandkit.cards.configuration.MAX_REQUEST_CHARS
+import pl.nes0x.islandkit.cards.configuration.MAX_REQUEST_FIELDS
+import pl.nes0x.islandkit.cards.configuration.entryLimits
+import pl.nes0x.islandkit.cards.configuration.normalizeBriefTap
+import pl.nes0x.islandkit.cards.configuration.normalizedKind
+import pl.nes0x.islandkit.cards.configuration.stringValue
 
 fun configurationMode(context: Context, configuration: IslandConfiguration) =
     if (configuration.stringValue("action").isNotBlank()) "action" else targetKind(context, configuration)

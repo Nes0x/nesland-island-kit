@@ -1,4 +1,4 @@
-package me.nes0x.islandkit.cards.configuration
+package pl.nes0x.islandkit.cards.configuration
 
 /**
  * Gesty zgłaszane przez hosta (Essentials). `field` to pole w specyfikacji elementu, a `wire`

@@ -1,20 +1,20 @@
-package me.nes0x.islandkit.cards.model
+package pl.nes0x.islandkit.cards.model
 
-import me.nes0x.islandkit.cards.configuration.Gesture
-import me.nes0x.islandkit.cards.configuration.Gestures
-import me.nes0x.islandkit.cards.configuration.ITEM_KEY_LIMIT
-import me.nes0x.islandkit.cards.configuration.IslandConfiguration
-import me.nes0x.islandkit.cards.configuration.LONG_TEXT_LIMIT
-import me.nes0x.islandkit.cards.configuration.PANEL_HEIGHT_DP
-import me.nes0x.islandkit.cards.configuration.SHORT_TEXT_LIMIT
-import me.nes0x.islandkit.cards.configuration.booleanValue
-import me.nes0x.islandkit.cards.configuration.compactCellConfigurations
-import me.nes0x.islandkit.cards.configuration.defaultPillIconTone
-import me.nes0x.islandkit.cards.configuration.hasExpanded
-import me.nes0x.islandkit.cards.configuration.integerOrNull
-import me.nes0x.islandkit.cards.configuration.isDisabled
-import me.nes0x.islandkit.cards.configuration.parseColorValue
-import me.nes0x.islandkit.cards.configuration.stringValue
+import pl.nes0x.islandkit.cards.configuration.Gesture
+import pl.nes0x.islandkit.cards.configuration.Gestures
+import pl.nes0x.islandkit.cards.configuration.ITEM_KEY_LIMIT
+import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
+import pl.nes0x.islandkit.cards.configuration.LONG_TEXT_LIMIT
+import pl.nes0x.islandkit.cards.configuration.PANEL_HEIGHT_DP
+import pl.nes0x.islandkit.cards.configuration.SHORT_TEXT_LIMIT
+import pl.nes0x.islandkit.cards.configuration.booleanValue
+import pl.nes0x.islandkit.cards.configuration.compactCellConfigurations
+import pl.nes0x.islandkit.cards.configuration.defaultPillIconTone
+import pl.nes0x.islandkit.cards.configuration.hasExpanded
+import pl.nes0x.islandkit.cards.configuration.integerOrNull
+import pl.nes0x.islandkit.cards.configuration.isDisabled
+import pl.nes0x.islandkit.cards.configuration.parseColorValue
+import pl.nes0x.islandkit.cards.configuration.stringValue
 
 /** Immutable display values. Tasker variables and partial updates are resolved before publication. */
 data class EntryIcon(val emoji: String, val image: String) {

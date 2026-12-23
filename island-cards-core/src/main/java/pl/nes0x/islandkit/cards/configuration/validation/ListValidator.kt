@@ -1,13 +1,13 @@
-package me.nes0x.islandkit.cards.configuration.validation
+package pl.nes0x.islandkit.cards.configuration.validation
 
-import me.nes0x.islandkit.cards.configuration.ConfigurationJson
-import me.nes0x.islandkit.cards.configuration.IslandConfiguration
-import me.nes0x.islandkit.cards.configuration.dynamic
-import me.nes0x.islandkit.cards.configuration.normalizedKind
-import me.nes0x.islandkit.cards.configuration.pageFields
-import me.nes0x.islandkit.cards.configuration.parseConfiguration
-import me.nes0x.islandkit.cards.configuration.shorthandEntries
-import me.nes0x.islandkit.cards.configuration.stringValue
+import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
+import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
+import pl.nes0x.islandkit.cards.configuration.dynamic
+import pl.nes0x.islandkit.cards.configuration.normalizedKind
+import pl.nes0x.islandkit.cards.configuration.pageFields
+import pl.nes0x.islandkit.cards.configuration.parseConfiguration
+import pl.nes0x.islandkit.cards.configuration.shorthandEntries
+import pl.nes0x.islandkit.cards.configuration.stringValue
 
 /** Validate nested shapes independently of serialization and field visibility. */
 object ListValidator {

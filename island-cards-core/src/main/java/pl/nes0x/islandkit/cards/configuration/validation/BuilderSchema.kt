@@ -1,7 +1,7 @@
-package me.nes0x.islandkit.cards.configuration.validation
+package pl.nes0x.islandkit.cards.configuration.validation
 
-import me.nes0x.islandkit.cards.core.R
-import me.nes0x.islandkit.cards.configuration.entryLimits
+import pl.nes0x.islandkit.cards.core.R
+import pl.nes0x.islandkit.cards.configuration.entryLimits
 
 /**
  * Kreator JSON-a dla Taskera. Wszystko, co kreator wie o polach, jest w tablicy GROUPS poniżej

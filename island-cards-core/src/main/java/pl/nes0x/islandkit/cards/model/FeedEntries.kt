@@ -1,22 +1,22 @@
-package me.nes0x.islandkit.cards.model
+package pl.nes0x.islandkit.cards.model
 
-import me.nes0x.islandkit.cards.configuration.ATTACHMENT_HEIGHT_DP
-import me.nes0x.islandkit.cards.configuration.BEAT_MS
-import me.nes0x.islandkit.cards.configuration.ITEM_KEY_LIMIT
-import me.nes0x.islandkit.cards.configuration.IslandConfiguration
-import me.nes0x.islandkit.cards.configuration.LONG_TEXT_LIMIT
-import me.nes0x.islandkit.cards.configuration.OPTION_TITLE_LIMIT
-import me.nes0x.islandkit.cards.configuration.PANEL_HEIGHT_DP
-import me.nes0x.islandkit.cards.configuration.SHORT_TEXT_LIMIT
-import me.nes0x.islandkit.cards.configuration.TRAILING_TEXT_LIMIT
-import me.nes0x.islandkit.cards.configuration.booleanValue
-import me.nes0x.islandkit.cards.configuration.briefCardShape
-import me.nes0x.islandkit.cards.configuration.fieldValueOrAlias
-import me.nes0x.islandkit.cards.configuration.hasBriefPage
-import me.nes0x.islandkit.cards.configuration.hasExpanded
-import me.nes0x.islandkit.cards.configuration.integerOrNull
-import me.nes0x.islandkit.cards.configuration.isDisabled
-import me.nes0x.islandkit.cards.configuration.stringValue
+import pl.nes0x.islandkit.cards.configuration.ATTACHMENT_HEIGHT_DP
+import pl.nes0x.islandkit.cards.configuration.BEAT_MS
+import pl.nes0x.islandkit.cards.configuration.ITEM_KEY_LIMIT
+import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
+import pl.nes0x.islandkit.cards.configuration.LONG_TEXT_LIMIT
+import pl.nes0x.islandkit.cards.configuration.OPTION_TITLE_LIMIT
+import pl.nes0x.islandkit.cards.configuration.PANEL_HEIGHT_DP
+import pl.nes0x.islandkit.cards.configuration.SHORT_TEXT_LIMIT
+import pl.nes0x.islandkit.cards.configuration.TRAILING_TEXT_LIMIT
+import pl.nes0x.islandkit.cards.configuration.booleanValue
+import pl.nes0x.islandkit.cards.configuration.briefCardShape
+import pl.nes0x.islandkit.cards.configuration.fieldValueOrAlias
+import pl.nes0x.islandkit.cards.configuration.hasBriefPage
+import pl.nes0x.islandkit.cards.configuration.hasExpanded
+import pl.nes0x.islandkit.cards.configuration.integerOrNull
+import pl.nes0x.islandkit.cards.configuration.isDisabled
+import pl.nes0x.islandkit.cards.configuration.stringValue
 
 class BriefCard(fields: IslandConfiguration) {
     val key = fields.stringValue("key").take(ITEM_KEY_LIMIT)

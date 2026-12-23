@@ -1,4 +1,4 @@
-package me.nes0x.islandkit.cards.configuration
+package pl.nes0x.islandkit.cards.configuration
 
 import android.content.Context
 import com.google.gson.GsonBuilder
@@ -6,7 +6,7 @@ import com.google.gson.JsonObject
 import com.google.gson.Strictness
 import org.json.JSONArray
 import org.json.JSONObject
-import me.nes0x.islandkit.cards.core.R
+import pl.nes0x.islandkit.cards.core.R
 
 object ConfigurationJson {
     const val ROWS_LIMIT = 64

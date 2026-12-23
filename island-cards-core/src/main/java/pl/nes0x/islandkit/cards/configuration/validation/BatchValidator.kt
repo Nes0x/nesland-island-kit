@@ -1,15 +1,15 @@
-package me.nes0x.islandkit.cards.configuration.validation
+package pl.nes0x.islandkit.cards.configuration.validation
 
 import android.content.Context
 import org.json.JSONArray
-import me.nes0x.islandkit.cards.configuration.ConfigurationJson
-import me.nes0x.islandkit.cards.configuration.booleanValue
-import me.nes0x.islandkit.cards.configuration.dynamic
-import me.nes0x.islandkit.cards.configuration.entryLimits
-import me.nes0x.islandkit.cards.configuration.normalizeBriefTap
-import me.nes0x.islandkit.cards.configuration.normalizedKind
-import me.nes0x.islandkit.cards.configuration.parseConfiguration
-import me.nes0x.islandkit.cards.configuration.stringValue
+import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
+import pl.nes0x.islandkit.cards.configuration.booleanValue
+import pl.nes0x.islandkit.cards.configuration.dynamic
+import pl.nes0x.islandkit.cards.configuration.entryLimits
+import pl.nes0x.islandkit.cards.configuration.normalizeBriefTap
+import pl.nes0x.islandkit.cards.configuration.normalizedKind
+import pl.nes0x.islandkit.cards.configuration.parseConfiguration
+import pl.nes0x.islandkit.cards.configuration.stringValue
 
 /** Validate all entries before applying any of them. A variable kind can only wait in a draft. */
 class BatchValidator(value: String) {
