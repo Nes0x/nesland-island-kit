@@ -7,7 +7,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.stringResource
+import pl.nes0x.taskerislandintegration.design.hostStringResource as stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -51,13 +51,6 @@ private fun canonicalToken(token: String): String = when (tokenBase(token)) {
 }
 
 private fun tokenTarget(token: String): String = if (':' in token) token.substringAfter(':') else ""
-
-private fun moveToken(actions: String, from: Int, to: Int): String {
-    val tokens = tokensOf(actions).toMutableList()
-    if (from !in tokens.indices || to !in tokens.indices) return actions
-    tokens.add(to, tokens.removeAt(from))
-    return tokens.joinToString("+")
-}
 
 private fun removeToken(actions: String, index: Int): String {
     val tokens = tokensOf(actions).toMutableList()
@@ -348,16 +341,6 @@ internal fun ActionEditor(actions: String, allowed: List<String>, onChange: (Str
                     }
                 }
                 if (!hostOrdersLists) FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                    if (!hostOrdersLists) {
-                        TextButton(
-                            enabled = index > 0,
-                            onClick = { onChange(moveToken(actions, index, index - 1)) },
-                        ) { Text(stringResource(R.string.inline_move_up_7b00ca39)) }
-                        TextButton(
-                            enabled = index < tokens.lastIndex,
-                            onClick = { onChange(moveToken(actions, index, index + 1)) },
-                        ) { Text(stringResource(R.string.inline_move_down_42344c33)) }
-                    }
                     TextButton(onClick = { onChange(removeToken(actions, index)) }) {
                         Text(stringResource(R.string.inline_remove_1eefacec))
                     }
@@ -526,7 +509,6 @@ internal fun ButtonsEditor(builderState: BuilderState, rules: BuilderRules) {
         FieldTitle(stringResource(R.string.inline_buttons_up_to_4_05d1d25c), stringResource(R.string.inline_add_buttons_to_the_view_each_15ca830d)) {
             DesignIcon("button", Modifier.size(20.dp))
         }
-        val hostOrdersLists = LocalBuilderOrderEditor.current != null
         val buttons = builderState.buttons.toList()
         if (BuilderOrderControl(buttons.map { it.label.ifBlank { it.identifier } }, buttons) { order ->
             val updated = order.map(buttons::get)
@@ -552,7 +534,6 @@ internal fun ButtonsEditor(builderState: BuilderState, rules: BuilderRules) {
                             inheritedButtonVibration = builderState.values[CardHaptics.BUTTON].orEmpty(),
                         ) { builderState.buttons[index] = button.copy(haptic = it) }
                     }
-                    if (!hostOrdersLists) MoveControls(index, builderState.buttons.size) { builderState.buttons.add(it, builderState.buttons.removeAt(index)) }
                     TextButton(onClick = { builderState.buttons.removeAt(index) }) { Text(context.getString(R.string.inline_remove_button_c6cfa41e)) }
                 }
             }
@@ -571,7 +552,6 @@ internal fun RowsEditor(builderState: BuilderState) {
         FieldTitle(stringResource(CoreR.string.inline_information_rows_4ab5aef4), stringResource(R.string.inline_label_and_value_rows_the_bui_0b06aaea)) {
             DesignIcon("items", Modifier.size(20.dp))
         }
-        val hostOrdersLists = LocalBuilderOrderEditor.current != null
         val rows = builderState.rows.toList()
         if (BuilderOrderControl(rows.map { row -> listOf(row.label, row.value).filter(String::isNotBlank).joinToString(" · ") }, rows) { order ->
             val updated = order.map(rows::get)
@@ -585,7 +565,6 @@ internal fun RowsEditor(builderState: BuilderState) {
                 OutlinedTextField(row.value, { builderState.rows[index] = row.copy(value = it) }, label = { Text(context.getString(R.string.inline_value_c0a60e09)) },
                     supportingText = variableSupport("value", row.value), singleLine = true, modifier = Modifier.weight(1f), shape = IslandInputShape)
             }
-            if (!hostOrdersLists) MoveControls(index, builderState.rows.size) { builderState.rows.add(it, builderState.rows.removeAt(index)) }
             TextButton(onClick = { builderState.rows.removeAt(index) }) { Text(context.getString(R.string.inline_remove_row_9ed817e8)) }
         }
         OutlinedButton(enabled = builderState.rows.size < ConfigurationJson.ROWS_LIMIT, onClick = { builderState.rows.add(SurfaceRow()) }) { Text(context.getString(R.string.inline_add_row_8184648e)) }

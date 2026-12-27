@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="builder_change_order">Change order</string>
+    <string name="builder_drag_order_hint">Drag the handles to change the order, then save.</string>
+    <string name="builder_order_unnamed_item">Element %1$d</string>
+    <string name="builder_order_save">Save</string>
+    <string name="builder_drag_reorder">Drag to reorder</string>
+</resources>

@@ -15,12 +15,13 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
+import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.stringResource
+import pl.nes0x.taskerislandintegration.design.hostStringResource as stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
@@ -97,15 +98,15 @@ internal fun ImageSourceEditor(current: String, maxSide: Int, onUse: (String) ->
                         error = R.string.image_source_file_failed
                     }
                 },
-            ) { Text(stringResource(R.string.image_source_choose_file)) }
+            ) { HostTranslatableText(stringResId = R.string.image_source_choose_file) }
 
             ImageSource.WEB -> {
                 OutlinedTextField(
                     value = link,
                     onValueChange = { link = it.take(MAX_IMAGE_URL_LENGTH); error = null },
                     enabled = !busy,
-                    label = { Text(stringResource(R.string.image_source_link)) },
-                    supportingText = { Text(stringResource(R.string.image_source_web_help)) },
+                    label = { HostTranslatableText(stringResId = R.string.image_source_link) },
+                    supportingText = { HostTranslatableText(stringResId = R.string.image_source_web_help) },
                     singleLine = true,
                     modifier = Modifier.fillMaxWidth(),
                     shape = IslandInputShape,
@@ -115,12 +116,12 @@ internal fun ImageSourceEditor(current: String, maxSide: Int, onUse: (String) ->
                         val url = imageHttpsUrl(link)
                         if (url == null) error = R.string.image_source_link_invalid
                         else load(R.string.image_source_web_failed) { readOnlineImage(url) }
-                    }) { Text(stringResource(R.string.image_source_use_link)) }
+                    }) { HostTranslatableText(stringResId = R.string.image_source_use_link) }
                     TextButton(enabled = !busy, onClick = {
                         if (!context.tryOpen(Intent(Intent.ACTION_VIEW, Uri.parse("https://images.google.com/")))) {
                             error = R.string.image_source_no_browser
                         }
-                    }) { Text(stringResource(R.string.image_source_search_web)) }
+                    }) { HostTranslatableText(stringResId = R.string.image_source_search_web) }
                 }
             }
 
@@ -129,7 +130,7 @@ internal fun ImageSourceEditor(current: String, maxSide: Int, onUse: (String) ->
                 OutlinedTextField(
                     value = variable,
                     onValueChange = { variable = it; error = null },
-                    label = { Text(stringResource(R.string.symbol_image_value)) },
+                    label = { HostTranslatableText(stringResId = R.string.symbol_image_value) },
                     isError = tooLarge || error != null,
                     supportingText = {
                         Text(stringResource(if (tooLarge) R.string.image_size_field_warning else R.string.symbol_image_help))
@@ -143,7 +144,7 @@ internal fun ImageSourceEditor(current: String, maxSide: Int, onUse: (String) ->
                     val value = variable.trim()
                     if (value.dynamic() || decodeEmbeddedImage(value, 64) != null) useImage(value)
                     else error = R.string.symbol_image_invalid
-                }) { Text(stringResource(R.string.symbol_apply)) }
+                }) { HostTranslatableText(stringResId = R.string.symbol_apply) }
             }
         }
         val notice = if (busy) R.string.image_source_working else error

@@ -5,9 +5,10 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Text
+import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.material3.TextButton
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.res.stringResource
+import pl.nes0x.taskerislandintegration.design.hostStringResource as stringResource
 import pl.nes0x.islandkit.cards.ui.R
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.compositionLocalOf
@@ -65,6 +66,6 @@ fun ConfirmationDialog(
         text = { Text(message, Modifier.verticalScroll(rememberScrollState())) },
         contentOwnsScroll = true,
         confirmButton = { Button(onClick = onConfirm) { Text(confirmLabel) } },
-        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.main_cancel)) } },
+        dismissButton = { TextButton(onClick = onDismiss) { HostTranslatableText(stringResId = R.string.main_cancel) } },
     )
 }

@@ -139,8 +139,6 @@
     <string name="inline_copy_json_only_a917d7f1" formatted="false">Kopiuj sam JSON</string>
     <string name="inline_templates_319428a4" formatted="false">Szablony</string>
     <string name="inline_close_573daf18" formatted="false">Zamknij</string>
-    <string name="inline_move_up_7b00ca39" formatted="false">W górę</string>
-    <string name="inline_move_down_42344c33" formatted="false">W dół</string>
     <string name="inline_label_39d86997" formatted="false">Etykieta</string>
     <string name="inline_value_c0a60e09" formatted="false">Wartość</string>
     <string name="inline_text_3f7b586c" formatted="false">Tekst</string>

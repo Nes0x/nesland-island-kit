@@ -16,7 +16,8 @@ val LocalBuilderOrderEditor = compositionLocalOf<(@Composable (BuilderOrderReque
 @Composable
 internal fun BuilderOrderControl(labels: List<String>, revision: Any, onApply: (List<Int>) -> Unit): Boolean {
     if (labels.size < 2) return false
-    return LocalBuilderOrderEditor.current?.invoke(BuilderOrderRequest(labels, revision) { order ->
+    val request = BuilderOrderRequest(labels, revision) { order ->
         if (order.size == labels.size && order.toSet() == labels.indices.toSet()) onApply(order)
-    }) ?: false
+    }
+    return LocalBuilderOrderEditor.current?.invoke(request) ?: SharedBuilderOrderEditor(request)
 }

@@ -35,6 +35,7 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.compositionLocalOf
@@ -44,7 +45,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.res.stringResource
+import pl.nes0x.taskerislandintegration.design.hostStringResource as stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -246,7 +247,7 @@ fun TaskerPluginForm(
                             onValueChange = { value ->
                                 if (value.isEmpty()) values.remove("json") else values["json"] = value
                             },
-                            label = { Text(stringResource(R.string.builder_json_dialog_title)) },
+                            label = { HostTranslatableText(stringResId = R.string.builder_json_dialog_title) },
                             minLines = 5,
                             modifier = Modifier.fillMaxWidth(),
                             shape = MaterialTheme.shapes.medium,
@@ -265,7 +266,7 @@ fun TaskerPluginForm(
                             ) {
                                 PluginIcon("json")
                                 Spacer(Modifier.width(8.dp))
-                                Text(stringResource(R.string.plugin_open_builder))
+                                HostTranslatableText(stringResId = R.string.plugin_open_builder)
                             }
                         }
                     }
@@ -373,15 +374,13 @@ private fun EventFilters(
         )
     }
     if (conflict) {
-        Text(
-            stringResource(R.string.filter_conflict),
+        HostTranslatableText(stringResId = R.string.filter_conflict,
             color = MaterialTheme.colorScheme.error,
             style = MaterialTheme.typography.bodySmall,
         )
     }
     ExpandablePanel(stringResource(R.string.filters), initiallyExpanded = hasFilters) {
-        Text(
-            stringResource(R.string.plugin_optional_filters),
+        HostTranslatableText(stringResId = R.string.plugin_optional_filters,
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
@@ -411,7 +410,7 @@ private fun EventFilters(
 @Composable
 private fun KindFilter(values: MutableMap<String, String>, kinds: Set<String>) {
     val selected = values["kind"].orEmpty()
-    Text(stringResource(R.string.plugin_kind), style = MaterialTheme.typography.labelLarge)
+    HostTranslatableText(stringResId = R.string.plugin_kind, style = MaterialTheme.typography.labelLarge)
     FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         (listOf("") + kinds + selected).distinct().forEach { kind ->
             FilterChip(
@@ -440,13 +439,13 @@ private fun KeyField(
     OutlinedTextField(
         value = value,
         onValueChange = { if (it.isEmpty()) values.remove("key") else values["key"] = it },
-        label = { Text(stringResource(R.string.plugin_key)) },
+        label = { HostTranslatableText(stringResId = R.string.plugin_key) },
         singleLine = true,
         modifier = Modifier.fillMaxWidth(),
         isError = keyTooLong,
         supportingText = when {
             keyTooLong && !event -> { { Text(stringResource(R.string.inline_field_too_long, ITEM_KEY_LIMIT)) } }
-            !event && value.isBlank() -> { { Text(stringResource(R.string.query_default_key)) } }
+            !event && value.isBlank() -> { { HostTranslatableText(stringResId = R.string.query_default_key) } }
             else -> variableSupport("key", value)
         },
         shape = inputShape,
@@ -473,7 +472,7 @@ private fun EventFilterPicker(
         TaskerEventFilter.Any -> hostEventOptions?.wildcardExplanation ?: R.string.plugin_event_any_description
         else -> null
     }
-    Text(stringResource(R.string.plugin_event_type), style = MaterialTheme.typography.titleMedium)
+    HostTranslatableText(stringResId = R.string.plugin_event_type, style = MaterialTheme.typography.titleMedium)
     val hostPicker = LocalHostChoicePicker.current
     if (hostPicker != null) {
         val choices = availableEvents.map { option ->
@@ -566,8 +565,7 @@ private fun EventFilterPicker(
 @Composable
 private fun HostEventFilters(values: MutableMap<String, String>, option: TaskerEventOption) {
     if (option.hasIncompatibleFilters(values)) {
-        Text(
-            stringResource(R.string.filter_conflict),
+        HostTranslatableText(stringResId = R.string.filter_conflict,
             color = MaterialTheme.colorScheme.error,
             style = MaterialTheme.typography.bodySmall,
         )
@@ -586,7 +584,7 @@ private fun HostEventFilters(values: MutableMap<String, String>, option: TaskerE
             FilterChip(
                 selected = key.isBlank(),
                 onClick = { values.remove("key") },
-                label = { Text(stringResource(R.string.plugin_all)) },
+                label = { HostTranslatableText(stringResId = R.string.plugin_all) },
             )
             option.keyOptions.forEach { choice ->
                 FilterChip(
@@ -609,7 +607,7 @@ private fun QueryTypePicker(values: MutableMap<String, String>, availableQueries
         if (option != IslandQueryType.Active) values.remove("key")
         expanded = false
     }
-    Text(stringResource(R.string.plugin_query_prompt), style = MaterialTheme.typography.titleMedium)
+    HostTranslatableText(stringResId = R.string.plugin_query_prompt, style = MaterialTheme.typography.titleMedium)
     val hostPicker = LocalHostChoicePicker.current
     if (hostPicker != null) {
         hostPicker(HostChoiceRequest(
@@ -656,8 +654,7 @@ private fun QueryTypePicker(values: MutableMap<String, String>, availableQueries
         }
     }
     if (selected == IslandQueryType.Active || selected == IslandQueryType.Items) {
-        Text(
-            stringResource(R.string.plugin_active_entry_description),
+        HostTranslatableText(stringResId = R.string.plugin_active_entry_description,
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )

@@ -139,8 +139,6 @@
     <string name="inline_copy_json_only_a917d7f1" formatted="false">Copy JSON only</string>
     <string name="inline_templates_319428a4" formatted="false">Templates</string>
     <string name="inline_close_573daf18" formatted="false">Close</string>
-    <string name="inline_move_up_7b00ca39" formatted="false">Move up</string>
-    <string name="inline_move_down_42344c33" formatted="false">Move down</string>
     <string name="inline_label_39d86997" formatted="false">Label</string>
     <string name="inline_value_c0a60e09" formatted="false">Value</string>
     <string name="inline_text_3f7b586c" formatted="false">Text</string>

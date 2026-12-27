@@ -5,7 +5,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.stringResource
+import pl.nes0x.taskerislandintegration.design.hostStringResource as stringResource
 import androidx.compose.ui.unit.dp
 import org.json.JSONObject
 import pl.nes0x.islandkit.cards.configuration.CardKind
@@ -26,15 +26,6 @@ import pl.nes0x.taskerislandintegration.design.ExpandablePanel
 import pl.nes0x.taskerislandintegration.design.FieldTitle
 import pl.nes0x.taskerislandintegration.design.HelpButton
 import pl.nes0x.taskerislandintegration.design.IslandInputShape
-
-@Composable
-internal fun MoveControls(index: Int, size: Int, move: (Int) -> Unit) {
-    val context = LocalContext.current
-    if (size > 1) FlowRow {
-        TextButton(enabled = index > 0, onClick = { move(index - 1) }) { Text(context.getString(R.string.inline_move_up_7b00ca39)) }
-        TextButton(enabled = index + 1 < size, onClick = { move(index + 1) }) { Text(context.getString(R.string.inline_move_down_42344c33)) }
-    }
-}
 
 @Composable
 internal fun ListTextEditor(
@@ -74,7 +65,6 @@ internal fun ObjectListEditor(
         val list = items.toMutableList().apply(block)
         change(ConfigurationJson.objectList(list))
     }
-    val hostOrdersLists = LocalBuilderOrderEditor.current != null
     val labels = items.map { item ->
         listOf("label", "key", "exp_title", "text", "id", "value")
             .firstNotNullOfOrNull { key -> item.optString(key).takeIf { it.isNotBlank() } }.orEmpty()
@@ -203,7 +193,6 @@ internal fun ObjectListEditor(
             } else {
                 keys.forEach { key(it) { EntryField(it) } }
             }
-            if (!hostOrdersLists) MoveControls(index, items.size) { target -> update { add(target, removeAt(index)) } }
             TextButton(onClick = { update { removeAt(index) } }) { Text(context.getString(R.string.inline_remove_1eefacec)) }
         }
     }

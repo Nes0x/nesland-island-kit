@@ -2,7 +2,7 @@ package pl.nes0x.taskerislandintegration.builder
 
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.res.stringResource
+import pl.nes0x.taskerislandintegration.design.hostStringResource as stringResource
 import pl.nes0x.islandkit.cards.ui.R
 import pl.nes0x.islandkit.cards.configuration.dynamic
 import pl.nes0x.islandkit.cards.configuration.embeddedImageFields

@@ -30,6 +30,12 @@ dependencies {
     api(libs.androidx.compose.material3)
     api(libs.androidx.compose.ui)
     implementation(libs.androidx.activity.compose)
+    implementation(libs.reorderable) {
+        // Android-only Kit already supplies these APIs from the AndroidX Compose BOM.
+        exclude(group = "org.jetbrains.compose.runtime")
+        exclude(group = "org.jetbrains.compose.animation")
+        exclude(group = "org.jetbrains.compose.foundation")
+    }
     implementation(libs.androidx.core.ktx)
 
     testImplementation(libs.junit)
