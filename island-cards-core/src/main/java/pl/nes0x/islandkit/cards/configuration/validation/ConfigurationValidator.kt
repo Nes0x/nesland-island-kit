@@ -1,21 +1,28 @@
 package pl.nes0x.islandkit.cards.configuration.validation
 
 import android.content.Context
-import pl.nes0x.islandkit.cards.core.R
 import pl.nes0x.islandkit.cards.configuration.ATTACHMENT_HEIGHT_DP
 import pl.nes0x.islandkit.cards.configuration.BEAT_MS
+import pl.nes0x.islandkit.cards.configuration.CardCommand
+import pl.nes0x.islandkit.cards.configuration.CardHaptics
 import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
 import pl.nes0x.islandkit.cards.configuration.Gestures
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
 import pl.nes0x.islandkit.cards.configuration.MAX_REQUEST_CHARS
+import pl.nes0x.islandkit.cards.configuration.NativePlacementChoices
 import pl.nes0x.islandkit.cards.configuration.PANEL_HEIGHT_DP
 import pl.nes0x.islandkit.cards.configuration.booleanValue
+import pl.nes0x.islandkit.cards.configuration.configurationMessage
 import pl.nes0x.islandkit.cards.configuration.dynamic
 import pl.nes0x.islandkit.cards.configuration.flagValue
 import pl.nes0x.islandkit.cards.configuration.normalizedKind
 import pl.nes0x.islandkit.cards.configuration.parseColorValue
 import pl.nes0x.islandkit.cards.configuration.stringValue
 import pl.nes0x.islandkit.cards.configuration.targetKey
+import pl.nes0x.islandkit.cards.core.R
+
+/** Keep the field identity separate from the translated message used in the editor and Tasker. */
+data class ValidationIssue(val message: String, val field: String? = null)
 
 /** Validation runs again after Tasker substitutes variables, including nested array fields. */
 class ConfigurationValidator(
@@ -32,6 +39,8 @@ class ConfigurationValidator(
                 token.dynamic() -> !runtime
                 token == "default" -> !cardTap
                 token.startsWith("expand:") -> token.substringAfter(':').isNotBlank()
+                // Legacy alias kept valid for saved profiles; the picker offers "collapse" once.
+                token == "dismiss" -> true
                 else -> token in ACTION_HELP
             }
         }
@@ -42,44 +51,53 @@ class ConfigurationValidator(
         return when (key) {
             "expanded_timeout_s" -> number in 0..86400
             "exp_progress" -> number in 0..100
-            "peek_ms" -> number == 0 || number in 1000..8000
+            "peek_ms" -> number == 0 || number.toLong() in CardCommand.peekRangeMs
             "page_height", "exp_height" -> if (mode == "attach") number in ATTACHMENT_HEIGHT_DP else number in PANEL_HEIGHT_DP
             else -> true
         }
     }
 
-    fun errors(): List<String> = buildList {
-        val action = configuration.stringValue("action")
-        fun invalid(fieldName: String) { add(context.getString(R.string.inline_check_field_1_s_7c59a4e9, fieldName)) }
-        if (mode == "action" && action.isBlank()) invalid("action")
-        if (configuration["action"] == "batch" && configuration.stringValue("entries").isBlank()) invalid("entries")
-        if (action in setOf("collapse", "dismiss", "keep_alive") && configuration.normalizedKind() in setOf("option", "attach")) {
+    fun errors(): List<String> = issues().map { it.message }
+
+    fun issues(): List<ValidationIssue> = buildList {
+        fun report(message: String) { add(ValidationIssue(message)) }
+        val action = CardCommand.fromWire(configuration.stringValue(CardCommand.FIELD))
+        fun invalid(fieldName: String) {
+            val label = rules.fields[fieldName]?.let { context.getString(it.label) } ?: fieldName
+            add(ValidationIssue(context.getString(R.string.inline_check_field_1_s_7c59a4e9, label), fieldName))
+        }
+        if (mode == CardCommand.MODE && action == CardCommand.SET) invalid(CardCommand.FIELD)
+        if (action == CardCommand.BATCH && configuration.stringValue("entries").isBlank()) invalid("entries")
+        if ((action == CardCommand.COLLAPSE || action == CardCommand.DISMISS || action == CardCommand.KEEP_ALIVE) && configuration.normalizedKind() in setOf("option", "attach")) {
             invalid("kind")
         }
         rules.overlongFields(runtime).forEach(::invalid)
-        if (mode != "action" && (runtime || !configuration.stringValue("key").dynamic())) {
-            runCatching { validateKey(context, mode, targetKey(configuration)) }.onFailure { add(it.message.orEmpty()) }
+        if (mode != CardCommand.MODE && (runtime || !configuration.stringValue("key").dynamic())) {
+            runCatching { validateKey(context, mode, targetKey(configuration)) }.onFailure { report(it.message.orEmpty()) }
         }
         for ((name, value) in configuration) {
             val field = rules.fields[name] ?: continue
             if (skip(field, value)) continue
             if (field.type == BuilderFieldType.BUTTONS && !ConfigurationJson.isVariable(value)) {
                 rules.buttons.forEachIndexed { index, button ->
-                    if (!validActions(button.actions)) add(context.getString(R.string.invalid_button_action, index + 1))
+                    if (!validActions(button.actions)) report(context.getString(R.string.invalid_button_action, index + 1))
+                    if (button.haptic.isNotBlank() && !button.haptic.dynamic() && !CardHaptics.isValid(button.haptic)) {
+                        invalid("exp_buttons")
+                    }
                 }
             } else if (!valid(field, value)) invalid(name)
         }
         if (configuration.keys.any { it in ConfigurationJson.lists }) {
             val unknown = mutableListOf<String>()
             runCatching { ListValidator.cleanLists(configuration.toMutableMap(), unknown, "", runtime) }
-                .onFailure { add(context.getString(R.string.inline_check_lists_1d93df50) + " · " + it.message.orEmpty().take(100)) }
-            if (unknown.isNotEmpty()) add(context.getString(R.string.inline_unsupported_fields_8f387403) + " · " + unknown.joinToString())
+                .onFailure { report(it.configurationMessage(context, R.string.inline_check_lists_1d93df50)) }
+            if (unknown.isNotEmpty()) report(context.getString(R.string.inline_unsupported_fields_8f387403) + " · " + unknown.joinToString())
         }
-        if (ConfigurationJson.raw(configuration).length > MAX_REQUEST_CHARS) add(context.getString(R.string.inline_payload_too_large_for_ipc_561879e4))
+        if (ConfigurationJson.raw(configuration).length > MAX_REQUEST_CHARS) report(context.getString(R.string.inline_payload_too_large_for_ipc_561879e4))
     }
 
     private fun skip(field: BuilderField, value: String): Boolean {
-        if (field.key == "kind" && configuration["action"] == "clear" && value.isBlank()) return true
+        if (field.key == "kind" && configuration[CardCommand.FIELD] == CardCommand.CLEAR.wire && value.isBlank()) return true
         return value.isEmpty() && (configuration.booleanValue("merge") || field.type != BuilderFieldType.CHOICE)
     }
 
@@ -100,8 +118,9 @@ class ConfigurationValidator(
             BuilderFieldType.INT -> validInteger(key, value)
             BuilderFieldType.DECIMAL -> value.toFloatOrNull()?.let { it.isFinite() && (key != "beat_ms" || it in BEAT_MS) } == true
             BuilderFieldType.BOOL -> value.flagValue() != null
-            BuilderFieldType.CHOICE -> value.lowercase() in field.options
+            BuilderFieldType.CHOICE -> if (key in NativePlacementChoices.keys) NativePlacementChoices.normalize(value) != null else value.lowercase() in field.options
             BuilderFieldType.COLOR -> (key == "exp_bg" && value.equals("host", true)) || parseColorValue(value) != null
+            BuilderFieldType.HAPTIC -> CardHaptics.isValid(value)
             else -> true
         }
     }

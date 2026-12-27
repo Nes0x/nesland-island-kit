@@ -1,6 +1,8 @@
 package pl.nes0x.islandkit.cards.configuration.validation
 
 import pl.nes0x.islandkit.cards.core.R
+import pl.nes0x.islandkit.cards.configuration.CardCommand
+import pl.nes0x.islandkit.cards.configuration.CardHaptics
 import pl.nes0x.islandkit.cards.configuration.entryLimits
 
 /**
@@ -9,7 +11,7 @@ import pl.nes0x.islandkit.cards.configuration.entryLimits
  * w Tasker → System → Send Intent → Extra.
  */
 
-enum class BuilderFieldType { TEXT, MULTI, INT, DECIMAL, COLOR, BOOL, CHOICE, GESTURE, BUTTONS, ROWS }
+enum class BuilderFieldType { TEXT, MULTI, INT, DECIMAL, COLOR, BOOL, CHOICE, GESTURE, BUTTONS, ROWS, HAPTIC }
 
 class BuilderField(
     val key: String,
@@ -28,7 +30,6 @@ val ACTION_HELP = linkedMapOf(
     "ignore" to R.string.inline_skip_this_action_used_alone_058a1980,
     "default" to R.string.inline_use_essentials_defaults_expa_6a138d1f,
     "expand" to R.string.inline_expand_this_item_use_expand_0a2f0b45,
-    "dismiss" to R.string.inline_close_the_current_item_or_br_828f0d7e,
     "remove" to R.string.inline_remove_this_item_and_update_e865d2d1,
     "peek" to R.string.inline_show_the_current_line_essent_50486bbd,
     "keep_alive" to R.string.inline_delay_automatic_collapse_6f664029,
@@ -40,7 +41,7 @@ val MODES = listOf(
     "brief" to R.string.inline_brief_card_ad60bbee,
     "attach" to R.string.inline_audio_attachment_49344fe4,
     "option" to R.string.inline_switch_b512e941,
-    "action" to R.string.inline_command_58bbd39f,
+    CardCommand.MODE to R.string.inline_command_58bbd39f,
 )
 
 private val ITEM = setOf("item")
@@ -48,11 +49,12 @@ val VIEW = setOf("item", "brief", "attach")
 private val NOT_ACTION = entryLimits.keys
 
 private fun gesture(key: String, label: Int, help: Int) = BuilderField(key, label, BuilderFieldType.GESTURE, help)
+private fun haptic(key: String, label: Int, help: Int) = BuilderField(key, label, BuilderFieldType.HAPTIC, help)
 
 val GROUPS: List<BuilderGroup> = listOf(
-    BuilderGroup(R.string.inline_action_e2921b20, setOf("action"), true, listOf(
-        BuilderField("action", R.string.inline_command_58bbd39f, BuilderFieldType.CHOICE, R.string.inline_choose_what_to_do_with_islan_fecaac00,
-            listOf("remove", "clear", "expand", "collapse", "dismiss", "peek", "keep_alive", "republish", "open_app", "batch")),
+    BuilderGroup(R.string.inline_action_e2921b20, setOf(CardCommand.MODE), true, listOf(
+        BuilderField(CardCommand.FIELD, R.string.inline_command_58bbd39f, BuilderFieldType.CHOICE, R.string.inline_choose_what_to_do_with_islan_fecaac00,
+            CardCommand.choices),
         BuilderField("kind", R.string.inline_item_type_e03a0a34, BuilderFieldType.CHOICE, R.string.inline_choose_the_type_of_item_to_c_a379e1b8, entryLimits.keys.toList()),
         BuilderField("key", R.string.inline_identifier_94d2ff5f, BuilderFieldType.TEXT, R.string.inline_enter_the_identifier_of_the_e9be7e54),
         BuilderField("entries", R.string.inline_items_to_send_8aa196fd, BuilderFieldType.MULTI, R.string.inline_add_1_23_items_to_save_and_p_e0c18166),
@@ -212,6 +214,26 @@ val GROUPS: List<BuilderGroup> = listOf(
         gesture("on_shown", R.string.inline_on_shown_f06d50ae, R.string.inline_run_an_action_when_the_panel_9e2026cf),
         gesture("on_hidden", R.string.inline_on_hidden_f8a79b7e, R.string.inline_run_an_action_when_the_panel_a6dfb0b0),
     )),
+    BuilderGroup(R.string.builder_haptics_item, ITEM, false, listOf(
+        haptic(CardHaptics.PILL, R.string.builder_haptic_pill, R.string.builder_haptic_pill_help),
+        haptic(CardHaptics.LINE, R.string.builder_haptic_line, R.string.builder_haptic_line_help),
+        haptic(CardHaptics.LONG, R.string.builder_haptic_long, R.string.builder_haptic_long_help),
+        haptic(CardHaptics.BACKGROUND, R.string.builder_haptic_background, R.string.builder_haptic_background_help),
+        haptic(CardHaptics.BUTTON, R.string.builder_haptic_button, R.string.builder_haptic_button_help),
+    )),
+    BuilderGroup(R.string.builder_haptics_brief, setOf("brief"), false, listOf(
+        haptic(CardHaptics.CARD, R.string.builder_haptic_card, R.string.builder_haptic_card_help),
+        haptic(CardHaptics.LONG, R.string.builder_haptic_long, R.string.builder_haptic_long_help),
+        haptic(CardHaptics.BACKGROUND, R.string.builder_haptic_background, R.string.builder_haptic_background_help),
+        haptic(CardHaptics.BUTTON, R.string.builder_haptic_button, R.string.builder_haptic_button_help),
+    )),
+    BuilderGroup(R.string.builder_haptics_attach, setOf("attach"), false, listOf(
+        haptic(CardHaptics.BACKGROUND, R.string.builder_haptic_background, R.string.builder_haptic_background_help),
+        haptic(CardHaptics.BUTTON, R.string.builder_haptic_button, R.string.builder_haptic_button_help),
+    )),
+    BuilderGroup(R.string.builder_haptics_option, setOf("option"), false, listOf(
+        haptic(CardHaptics.SWITCH, R.string.builder_haptic_switch, R.string.builder_haptic_switch_help),
+    )),
 )
 
 fun modeLabelResource(mode: String): Int? = MODES.firstOrNull { it.first == mode }?.second
@@ -221,7 +243,7 @@ private val BASIC_FIELDS = mapOf(
     "brief" to setOf("key", "title", "subtitle", "emoji", "brief_tap"),
     "attach" to setOf("key", "match_title", "exp_title", "exp_body"),
     "option" to setOf("key", "title", "checked"),
-    "action" to setOf("action", "kind", "key", "peek_ms", "entries", "token"),
+    CardCommand.MODE to setOf(CardCommand.FIELD, "kind", "key", "peek_ms", "entries", "token"),
 )
 
 // Index only static metadata. Draft values and visibility belong to each BuilderRules instance.
@@ -244,7 +266,8 @@ fun actionLabelResource(value: String): Int? = when (value) {
     "ignore" -> R.string.builder_action_ignore
     "default" -> R.string.builder_action_default
     "expand" -> R.string.builder_action_expand
-    "dismiss" -> R.string.builder_action_dismiss
+    // Legacy gesture alias: "dismiss" and "collapse" close the same view.
+    "dismiss" -> R.string.builder_action_collapse
     "remove" -> R.string.builder_action_remove
     "peek" -> R.string.builder_action_peek
     "keep_alive" -> R.string.builder_action_keep_alive

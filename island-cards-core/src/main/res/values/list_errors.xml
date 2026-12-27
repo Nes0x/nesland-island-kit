@@ -1,0 +1,9 @@
+<resources>
+    <string name="list_limit">%1$s · Use up to %2$d entries.</string>
+    <string name="list_invalid_entry">%1$s · Check entry %2$d.</string>
+    <string name="list_token">%1$s · Remove the access token from entry %2$d.</string>
+    <string name="list_missing_label">%1$s · Add a label to entry %2$d.</string>
+    <string name="list_nested_command">Remove the command or nested group from entry %1$d.</string>
+    <string name="document_too_large">The file is too large. Import fewer elements at a time.</string>
+    <string name="document_missing">Enter or paste JSON first.</string>
+</resources>

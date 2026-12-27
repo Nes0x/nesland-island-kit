@@ -6,59 +6,59 @@
     <string name="builder_action_default">Essentials behavior</string>
     <string name="builder_action_expand">Expand</string>
     <string name="builder_action_dismiss">Dismiss</string>
-    <string name="builder_action_remove">Remove item</string>
+    <string name="builder_action_remove">Remove element</string>
     <string name="builder_action_peek">Show line</string>
     <string name="builder_action_keep_alive">Keep the panel open longer</string>
     <string name="builder_action_clear">Remove all</string>
     <string name="builder_action_open_app">Open app</string>
-    <string name="builder_action_republish">Resend saved items</string>
-    <string name="builder_action_batch">Send items together</string>
+    <string name="builder_action_republish">Resend saved elements</string>
+    <string name="builder_action_batch">Send elements together</string>
     <string name="invalid_button_action">Check the actions for button %1$d.</string>
-    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Tell Tasker what happened, such as a tap. It also gets the item type, ID and any extra data.</string>
-    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">Collapse the panel or Brief page without removing the item.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Send Tasker the event, element type, ID and extra data.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">Close the expanded view or Brief page without removing the element.</string>
     <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">Do not run an action. On its own, Skip does not use the default Essentials action.</string>
     <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Use Essentials defaults. Expand a pill with a view or open a Brief card.</string>
-    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">Expand this item. Use expand:key for a different item. From a pill, expand:brief alone opens the Brief overview.</string>
-    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">Close the current item or Brief page without deleting it.</string>
-    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">Remove this item and update Essentials.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">Expand this element. Use expand:key for a different element. From a pill, expand:brief alone opens the Brief overview.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">Close the current view or Brief page. The saved element can appear again.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">Remove this element and update Essentials.</string>
     <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">Show the line briefly. Wait 10 seconds before trying again.</string>
     <string name="inline_delay_automatic_collapse_6f664029" formatted="false">Keep the current panel open a little longer.</string>
-    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">Remove all saved items, cards, attachments and options.</string>
-    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">Open Tasker Island Integration if allowed in Settings. Otherwise send an event.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">Remove all saved elements, cards, attachments and options.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">Open Tasker Island Integration if allowed. Otherwise, send an event to Tasker.</string>
     <string name="inline_pill_4b10a36b" formatted="false">Pill</string>
     <string name="inline_brief_card_ad60bbee" formatted="false">Brief card</string>
     <string name="inline_audio_attachment_49344fe4" formatted="false">Audio attachment</string>
     <string name="inline_switch_b512e941" formatted="false">Switch</string>
     <string name="inline_command_58bbd39f" formatted="false">Command</string>
     <string name="inline_action_e2921b20" formatted="false">Action</string>
-    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">Choose what to do with island items, such as expanding a pill or removing a card.</string>
-    <string name="inline_item_type_e03a0a34" formatted="false">Item type</string>
-    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">Choose the type of item to control. For Remove all, leave blank to include every type.</string>
-    <string name="inline_identifier_94d2ff5f" formatted="false">Item ID</string>
-    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">Enter the ID of the item you want to control.</string>
-    <string name="inline_items_to_send_8aa196fd" formatted="false">Items to send</string>
-    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">Add 1 to 23 items to save and send together.</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">Choose what to do with Island elements, such as expanding a pill or removing a card.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">Element type</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">Choose the type of element to control. For Remove all, leave blank to include every type.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">Element ID</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">Enter the ID of the element you want to control.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">Elements to send</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">Add 1 to 23 elements to save and send together.</string>
     <string name="inline_line_duration_ms_ab1c9a18" formatted="false">Line duration (ms)</string>
     <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">Enter 1000 to 8000 ms (1 to 8 seconds). Leave blank for 5 seconds or enter 0 to use the Essentials setting.</string>
     <string name="inline_access_token_8c39b13c" formatted="false">Access token</string>
     <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent needs a token unless you allow commands without one.</string>
     <string name="inline_general_4847f71b" formatted="false">General</string>
-    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">Give the item a name, such as battery. Reuse it to update the same item.</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">Give the element an ID such as battery. Reuse this ID to update it.</string>
     <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">Extra data for Tasker</string>
-    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Enter text to pass along with the event. In the Tasker plugin, read it from %ti_data.</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker receives this text in %ti_data with the event.</string>
     <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">Automatic removal</string>
-    <string name="builder_update_item">Updating an item</string>
+    <string name="builder_update_item">Updating an element</string>
     <string name="builder_pill_position_priority">Position and order</string>
     <string name="builder_brief_page">Brief card page</string>
     <string name="builder_view_pages">View pages</string>
     <string name="builder_view_input">Text input</string>
     <string name="builder_view_events">View events</string>
     <string name="inline_remove_after_s_529b2163" formatted="false">Remove after (s)</string>
-    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">Enter 0 to turn off automatic removal. Leaving this blank keeps the current timer only if you update supplied fields. Leaving it blank when replacing the item clears the previous timer.</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">Enter 0 to turn off automatic removal. A blank field keeps the timer on partial updates and clears it on replacement.</string>
     <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">Update only the fields you fill in</string>
-    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">Turn this on to keep the other settings. Turn it off to replace the whole item.</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">Keep fields you do not change. Turn this off to replace the entire element.</string>
     <string name="inline_emoji_icon_85c7ffb2">Icon</string>
-    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">Choose an icon for the pill. If you leave both the icon and text blank, the pill shows a dot.</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">Choose an icon for the pill. A dot marks an empty pill only in the preview.</string>
     <string name="inline_custom_icon_base64_9c5da66f" formatted="false">Custom icon</string>
     <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">Paste a Base64-encoded PNG to replace the pill emoji.</string>
     <string name="inline_pill_text_90f6dd87" formatted="false">Pill text</string>
@@ -66,28 +66,28 @@
     <string name="inline_second_text_d894398a" formatted="false">Second text</string>
     <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">Additional pill text. Available when the icon and first text do not already fill both cells.</string>
     <string name="inline_default_icon_tint_ae20abe1" formatted="false">Default icon color for line and custom layout</string>
-    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">Applies to the line icon and icons in a custom pill layout when they have no color of their own. The standard pill icon has its own setting.</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">Used for line and custom layout icons without their own color. The pill icon has a separate setting.</string>
     <string name="inline_first_text_tint_3709e10c" formatted="false">First text tint</string>
-    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">For compatible Essentials versions. The current version uses its theme\'s text color, so this setting may not affect appearance.</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Some versions of Essentials always use the theme text color.</string>
     <string name="inline_second_text_tint_a463a002" formatted="false">Second text tint</string>
     <string name="inline_pill_icon_tint_30bdc967" formatted="false">Pill icon tint</string>
     <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">Material icons use the Island accent by default. Emoji and pasted images keep their original colors.</string>
     <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">First text only when alone</string>
-    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">Show the first text only when this item is displayed alone on the island.</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">Show the first text only when this element is displayed alone on the Island.</string>
     <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">Second text only when alone</string>
-    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">Show the second text only when this item is displayed alone on the island.</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">Show the second text only when this element is displayed alone on the Island.</string>
     <string name="inline_icon_only_when_alone_e2c02312" formatted="false">Icon only when alone</string>
-    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">Show the icon only when this item is displayed alone on the island.</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">Show the icon only when this element is displayed alone on the Island.</string>
     <string name="inline_show_pill_809940d5" formatted="false">Show pill</string>
     <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">Hide the pill by the camera. You can still ask Essentials to show its line or open its panel.</string>
     <string name="inline_placement_33536f11" formatted="false">Placement</string>
-    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">Pinned: positioned closer to the camera. Dynamic: Essentials chooses placement based on other items and available space.</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">Pinned pills stay near the camera. Dynamic pills use the available space.</string>
     <string name="inline_priority_b6bcf758" formatted="false">Priority</string>
-    <string name="inline_determines_which_items_take_85049037" formatted="false">Essentials uses values from 11 to 100. Lower numbers come first. The default is 30. Your order in Essentials takes priority.</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">Enter 11 to 100 (default 30). Lower numbers come first unless you set an order in Essentials.</string>
     <string name="inline_override_priority_87440d88" formatted="false">Override priority</string>
     <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">Enter a priority from 11 to 100 to override your order in Essentials. Lower numbers come first.</string>
     <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">Close by swiping</string>
-    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">Swipe to close the panel. The item stays saved unless you also set a Remove item action.</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">Swipe to close the panel. The element stays saved unless you also set a Remove element action.</string>
     <string name="inline_custom_pill_layout_417b4a21" formatted="false">Custom pill layout</string>
     <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">Pill contents</string>
     <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">Add one or two fields with text, an icon, or both. This replaces the regular pill text and icon.</string>
@@ -105,7 +105,7 @@
     <string name="inline_line_end_1df16211" formatted="false">Text on the right</string>
     <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">Extra information on the right of the line.</string>
     <string name="inline_peek_after_sending_e2133952" formatted="false">Show line after sending</string>
-    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Ask Essentials to show the line briefly after sending. Wait 10 seconds between attempts. If the panel opens after sending, it takes priority.</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Ask Essentials to show the line after sending. Wait 10 seconds between requests. Expansion takes priority.</string>
     <string name="inline_expand_after_sending_d5e1ef95" formatted="false">Expand after sending</string>
     <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">Ask Essentials to open the panel after sending. Turn on Expanded view first, and wait 30 seconds between attempts.</string>
     <string name="inline_card_title_a29b34d2" formatted="false">Card title</string>
@@ -113,11 +113,11 @@
     <string name="inline_subtitle_34dc44cc" formatted="false">Subtitle</string>
     <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">Extra text on the card. Its position depends on the card shape.</string>
     <string name="inline_card_shape_sdk">Card shape</string>
-    <string name="inline_card_shape_help_sdk">Choose a shape for this card in Brief. Use a different ID for each card. Choosing a shape in Essentials → Island → Brief → Sections → Edit applies it to all cards from this add-on.</string>
+    <string name="inline_card_shape_help_sdk">Give each card a unique ID. The shape set in Essentials → Island → Brief → Sections → Edit applies to all cards from this add-on.</string>
     <string name="inline_draw_card_content">Custom card content</string>
-    <string name="inline_draw_card_content_help">Show a custom title, description, image or progress bar on the card, even when its page is off. Essentials must support card shapes.</string>
+    <string name="inline_draw_card_content_help">Add a title, description, image or progress bar even without a page. Requires support for card shapes.</string>
     <string name="inline_card_tap_action_sdk">Instead of opening the card page</string>
-    <string name="inline_card_tap_action_help_sdk">On versions of Essentials that support card shapes, tapping the card runs this action instead of opening the page. Choose “Send event” to notify Tasker and close Brief.</string>
+    <string name="inline_card_tap_action_help_sdk">On versions of Essentials that support card shapes, this replaces opening the page. “Send event” notifies Tasker and closes Brief.</string>
     <string name="inline_brief_row_appearance_97c7870d" formatted="false">Brief card appearance</string>
     <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">Emoji on the left of the card, such as 📅.</string>
     <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">Paste a Base64-encoded PNG to replace the emoji on the left of the card.</string>
@@ -131,7 +131,7 @@
     <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">Change the tint of the card\'s left icon. Text still follows the Essentials theme.</string>
     <string name="inline_right_icon_tint_2d0540cc" formatted="false">Right icon tint</string>
     <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">Right icon tint. Text uses Essentials colors.</string>
-    <string name="inline_fallback_title_a5040ebe" formatted="false">Fallback title</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">Alternative title</string>
     <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">Used when the card title is blank.</string>
     <string name="inline_brief_tap_and_page_e1639034" formatted="false">Opening the Brief card</string>
     <string name="inline_enable_card_page_f5236807" formatted="false">Open a page when tapped</string>
@@ -141,29 +141,29 @@
     <string name="inline_use_card_header_6f6bc2ae" formatted="false">Use card header</string>
     <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">Use the card title or subtitle when a page has no title or description.</string>
     <string name="inline_initial_page_height_6063e6cf" formatted="false">Starting page height</string>
-    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">Enter 80–640 dp. The page starts at 240 dp with custom content or 96 dp without it. Essentials may resize it after opening.</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">Enter 80 to 640 dp. The page starts at 240 dp with custom content or 96 dp without it. Essentials may resize it.</string>
     <string name="inline_attachment_below_player_aa9133c0" formatted="false">Attachment below player</string>
     <string name="inline_track_title_710fdcc4" formatted="false">Track title</string>
-    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">Enter the full track title. Essentials ignores case and spaces at the ends. Leave it blank to show this panel when no attachment matches.</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">Enter the full title. Case and spaces at either end do not matter. Leave blank to use this panel when no other one matches.</string>
     <string name="inline_glow_period_ms_961be7f2" formatted="false">Time between pulses (ms)</string>
     <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">Enter 250–2000 ms. Shorter intervals make the glow pulse faster.</string>
     <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">Pulse offset (ms)</string>
-    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">Shifts when the glow pulses. Set a pulse period first. Essentials also needs to know the current position in the track.</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">Set the pulse interval first. To shift the pulse, Essentials needs the playback position.</string>
     <string name="inline_moving_lights_4ef8d08f" formatted="false">Moving lights</string>
     <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">Turn off the moving spots of light. The glow can still pulse to the beat.</string>
     <string name="inline_option_16dc3084">Quiet mode switch</string>
     <string name="inline_switch_label_9130c3fb" formatted="false">Switch label</string>
     <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">Text shown beside the switch.</string>
-    <string name="inline_fallback_title_6b7d6ad9" formatted="false">Fallback title</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">Alternative name</string>
     <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">Shown when the switch label is missing. If both fields are blank, the identifier is used.</string>
     <string name="inline_initial_state_bcc18ca8" formatted="false">Initial state</string>
-    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">Choose whether the switch starts on. Changes send an event to Tasker.</string>
-    <string name="inline_item_view_b3582fa1" formatted="false">Item view</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">Choose the initial state. Each change sends an event to Tasker.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">Element view</string>
     <string name="inline_expanded_view_ef24362a" formatted="false">Expanded view</string>
     <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">Enable a larger panel that can open on a pill tap or command. Add text, images, progress and buttons.</string>
     <string name="inline_expansion_timer_23431f0c" formatted="false">How long the panel stays open</string>
     <string name="inline_expanded_duration_s_ad7ba371" formatted="false">Expanded view timer (s)</string>
-    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">Enter 1–86400 seconds. Leave blank to use the Essentials timer or enter 0 to turn it off. When time runs out, the panel closes unless you choose another action.</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">Enter 1 to 86400 seconds, leave blank for the Essentials timer or enter 0 to turn it off. The panel closes when time runs out unless you set another action.</string>
     <string name="inline_on_timeout_3ffa7150" formatted="false">When the timer ends</string>
     <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">Choose what happens when time runs out. If you do not pick an action, the panel collapses.</string>
     <string name="inline_view_content_13abc8d5" formatted="false">View content</string>
@@ -184,7 +184,7 @@
     <string name="inline_content_pages_53b5dc3e" formatted="false">Content pages</string>
     <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">Add up to eight pages navigated with buttons. Each can have its own title, text, image, progress, emoji and rows.</string>
     <string name="inline_on_page_change_7379ea04" formatted="false">On page change</string>
-    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">The Tasker plugin receives the new page number in %ti_value, starting at 1. Choose “Send event” to also send it in %value via TAPPED.</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker gets the page number in %ti_value, starting at 1. “Send event” also sends it in %value via TAPPED.</string>
     <string name="inline_text_input_hint_a53d35df" formatted="false">Text input hint</string>
     <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">Enter a hint, such as Add a note, to show a text field. The Tasker plugin receives the submitted text in %ti_value.</string>
     <string name="inline_text_input_button_label_84b9995c" formatted="false">Text input button label</string>
@@ -197,42 +197,42 @@
     <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">Choose the maximum number of buttons per row. The default is two on Brief pages and four on other panels.</string>
     <string name="inline_appearance_and_size_aecf0745" formatted="false">Appearance and size</string>
     <string name="inline_height_dp_84464c55" formatted="false">Height (dp)</string>
-    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">Initial view height: 80–640 dp, or 40–240 dp for audio attachments. A separate Brief page height takes precedence.</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">Set the height to 80-640 dp, or 40-240 dp for an audio add-on. A separate Brief page height takes priority.</string>
     <string name="inline_view_background_color_ede0b3f6" formatted="false">View background color</string>
-    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">Pick a color or enter a code such as #101820. Essentials background uses the island colors.</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">Pick a color or enter a code such as #101820. Essentials background uses the Island colors.</string>
     <string name="inline_view_text_color_13568e9e" formatted="false">View text color</string>
-    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">Leave blank for automatic contrast with the background. To set your own color, choose one or enter a code such as #FFFFFF.</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">Leave blank for automatic contrast or choose a color, such as #FFFFFF.</string>
     <string name="inline_accent_color_6860f97f" formatted="false">Accent color</string>
-    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">Item, progress and button color, e.g. #FF5722.</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">Element, progress and button color, e.g. #FF5722.</string>
     <string name="inline_gestures_fb680a14" formatted="false">Island gestures</string>
     <string name="inline_tap_1b5e4516" formatted="false">Tap the pill</string>
     <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">Choose what happens when you tap the pill. This does not change what tapping the line does.</string>
     <string name="inline_long_press_ce20c8c4" formatted="false">Long press</string>
-    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">Choose what happens when you hold the item. On the pill, a long-press action set in Essentials takes priority.</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">Choose what happens when you hold the element. On the pill, a long-press action set in Essentials takes priority.</string>
     <string name="inline_background_tap_00675d1c" formatted="false">Background tap</string>
     <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">Choose what happens when the expanded panel background is tapped.</string>
     <string name="inline_on_open_f551468d" formatted="false">On open</string>
-    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Choose what happens when Essentials requests that the item open. This is separate from the view appearing.</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Choose what happens when Essentials requests that the element open. This is separate from the view appearing.</string>
     <string name="inline_on_swipe_dismissal_6808316f" formatted="false">After swiping to close</string>
-    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">Choose what happens after the expanded view is swiped away. Without a remove action, the item stays saved and can return to the island.</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">Swiping closes the view. The element stays saved unless you also choose “Remove element”.</string>
     <string name="inline_on_shown_f06d50ae" formatted="false">When the panel opens</string>
     <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">Run an action when the expanded panel appears, e.g. notify Tasker to refresh data.</string>
     <string name="inline_on_hidden_f8a79b7e" formatted="false">When the panel closes</string>
-    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">Run an action when the expanded panel disappears. This does not mean the saved item was deleted.</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">Run an action when the expanded panel disappears. This does not mean the saved element was deleted.</string>
     <string name="inline_on_expiry_60b5362b" formatted="false">After automatic removal</string>
-    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">Choose what to do when the timer removes the item, such as notifying Tasker.</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">Choose what to do when the timer removes the element, such as notifying Tasker.</string>
     <string name="inline_on_text_submission_6d936e18" formatted="false">On text submission</string>
-    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">The Tasker plugin always receives the submitted text in %ti_value. Choose “Send event” to also send it in %value via TAPPED.</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker gets the text in %ti_value. “Send event” also sends it in %value via TAPPED.</string>
     <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">Choose what happens when the panel background is tapped.</string>
     <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">Run an action when the panel loads. It may run again if Essentials recreates the view.</string>
-    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">Run an action when the panel disappears. This does not mean the saved item was deleted.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">Run an action when the panel disappears. This does not mean the saved element was deleted.</string>
     <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">Choose an action when the switch is removed because its lifetime expired.</string>
     <string name="inline_unsupported_fields_8f387403" formatted="false">Unsupported fields</string>
-    <string name="inline_check_field_1_s_7c59a4e9">Check field %1$s</string>
-    <string name="inline_check_lists_1d93df50" formatted="false">Check the list values</string>
-    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">Too much data to send. Reduce image sizes or split the group.</string>
+    <string name="inline_check_field_1_s_7c59a4e9">Check “%1$s”.</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">Check the list entries.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">Too much data. Use smaller images or split the group.</string>
     <string name="inline_too_many_input_fields_3ec04918" formatted="false">Too many fields to send.</string>
-    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">Too much data to send. Reduce image sizes or split the group.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
     <string name="inline_invalid_token_adc51146" formatted="false">Invalid token.</string>
     <string name="inline_unsupported_fields_1_s_83004d87">Unsupported fields: %1$s</string>
     <string name="inline_unknown_type_1_s_3e255b07">Unknown type: %1$s</string>
@@ -240,4 +240,22 @@
     <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">A switch ID cannot contain =.</string>
     <string name="builder_shared_colors">Shared colors</string>
     <string name="builder_panel_gestures">View gestures</string>
+    <string name="builder_haptics_item">Element vibrations</string>
+    <string name="builder_haptics_brief">Card vibrations</string>
+    <string name="builder_haptics_attach">Panel vibrations</string>
+    <string name="builder_haptics_option">Switch vibration</string>
+    <string name="builder_haptic_pill">Pill tap</string>
+    <string name="builder_haptic_line">Line tap</string>
+    <string name="builder_haptic_card">Card tap</string>
+    <string name="builder_haptic_long">Long press</string>
+    <string name="builder_haptic_background">Background tap</string>
+    <string name="builder_haptic_button">Button vibration</string>
+    <string name="builder_haptic_switch">Switch toggle</string>
+    <string name="builder_haptic_pill_help">Use the Island vibration settings, turn vibration off or choose your own pattern.</string>
+    <string name="builder_haptic_line_help">Vibration when the line peek is tapped.</string>
+    <string name="builder_haptic_card_help">Vibration when this Brief card is tapped.</string>
+    <string name="builder_haptic_long_help">Vibration when this element is held.</string>
+    <string name="builder_haptic_background_help">Vibration when the expanded background is tapped.</string>
+    <string name="builder_haptic_button_help">Set vibration for all buttons. You can change it for each button separately.</string>
+    <string name="builder_haptic_switch_help">Vibration when the switch changes state.</string>
 </resources>

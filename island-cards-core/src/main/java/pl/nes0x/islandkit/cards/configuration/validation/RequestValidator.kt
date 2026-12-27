@@ -3,6 +3,7 @@ package pl.nes0x.islandkit.cards.configuration.validation
 import android.content.Context
 import com.sameerasw.island.sdk.IslandSurfaceKey
 import pl.nes0x.islandkit.cards.core.R
+import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
 import pl.nes0x.islandkit.cards.configuration.MAX_REQUEST_CHARS
 import pl.nes0x.islandkit.cards.configuration.MAX_REQUEST_FIELDS
@@ -12,9 +13,15 @@ import pl.nes0x.islandkit.cards.configuration.normalizedKind
 import pl.nes0x.islandkit.cards.configuration.stringValue
 
 fun configurationMode(context: Context, configuration: IslandConfiguration) =
-    if (configuration.stringValue("action").isNotBlank()) "action" else targetKind(context, configuration)
+    if (configuration.stringValue(CardCommand.FIELD).isNotBlank()) CardCommand.MODE else targetKind(context, configuration)
 
-fun validateInput(context: Context, raw: IslandConfiguration): IslandConfiguration {
+fun validateInput(context: Context, raw: IslandConfiguration): IslandConfiguration = validateInput(context, raw, false)
+
+fun validateInput(
+    context: Context,
+    raw: IslandConfiguration,
+    nativePresentationEnabled: Boolean,
+): IslandConfiguration {
     require(raw.size <= MAX_REQUEST_FIELDS) { context.getString(R.string.inline_too_many_input_fields_3ec04918) }
     require(raw.entries.sumOf { it.key.length.toLong() + it.value.length } <= MAX_REQUEST_CHARS) {
         context.getString(R.string.inline_payload_too_large_for_ipc_19cbeff0)
@@ -22,13 +29,13 @@ fun validateInput(context: Context, raw: IslandConfiguration): IslandConfigurati
     require(raw.stringValue("token").length <= 256) { context.getString(R.string.inline_invalid_token_adc51146) }
 
     val normalized = raw.toMutableMap()
-    val action = normalized.stringValue("action").trim().lowercase()
-    normalized["action"]?.let { normalized["action"] = action }
-    val mode = if (action.isNotBlank()) "action" else targetKind(context, normalized)
+    val action = normalized.stringValue(CardCommand.FIELD).trim().lowercase()
+    normalized[CardCommand.FIELD]?.let { normalized[CardCommand.FIELD] = action }
+    val mode = if (action.isNotBlank()) CardCommand.MODE else targetKind(context, normalized)
     if (mode == "brief") normalized.normalizeBriefTap()
-    if (action == "clear" && normalized.stringValue("kind").isBlank()) normalized.remove("kind")
-    val rules = BuilderRules(mode, normalized)
-    val allowed = rules.fields.keys + "kind" + (if (action.isBlank()) setOf("action") else emptySet())
+    if (action == CardCommand.CLEAR.wire && normalized.stringValue("kind").isBlank()) normalized.remove("kind")
+    val rules = BuilderRules(mode, normalized, nativePresentationEnabled)
+    val allowed = rules.fields.keys + "kind" + (if (action.isBlank()) setOf(CardCommand.FIELD) else emptySet())
     val unknown = normalized.keys - allowed
     require(unknown.isEmpty()) {
         context.getString(R.string.inline_unsupported_fields_1_s_83004d87, unknown.sorted().joinToString())

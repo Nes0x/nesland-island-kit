@@ -1,0 +1,9 @@
+<resources>
+    <string name="list_limit">%1$s · Maksymalna liczba pozycji to %2$d.</string>
+    <string name="list_invalid_entry">%1$s · Sprawdź pozycję nr %2$d.</string>
+    <string name="list_token">%1$s · Usuń token dostępu z pozycji nr %2$d.</string>
+    <string name="list_missing_label">%1$s · Dodaj nazwę w pozycji nr %2$d.</string>
+    <string name="list_nested_command">Usuń polecenie lub grupę z pozycji nr %1$d.</string>
+    <string name="document_too_large">Plik jest za duży. Zaimportuj mniej elementów naraz.</string>
+    <string name="document_missing">Najpierw wpisz lub wklej JSON.</string>
+</resources>

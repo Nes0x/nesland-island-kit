@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="native_element_capsule">Pokazuj w kapsułce</string>
+    <string name="native_element_bubble">Pokazuj w dymku</string>
+    <string name="native_element_presentation_help">Użyj ustawienia źródła, włącz lub wyłącz tę opcję albo wpisz zmienną (inherit, on, off, true, false, 1 lub 0). Włącz też tę opcję w ustawieniach wyspy.</string>
+</resources>

@@ -49,7 +49,15 @@ object ConfigurationJson {
     })
 
     fun buttons(buttons: List<SurfaceButton>) = objectList(buttons.map { button ->
-        JSONObject(mapOf("label" to button.label, "id" to button.identifier, "actions" to button.actions, "value" to button.value))
+        JSONObject(
+            buildMap {
+                put("label", button.label)
+                put("id", button.identifier)
+                put("actions", button.actions)
+                put("value", button.value)
+                if (button.haptic.isNotBlank()) put("haptic", button.haptic)
+            },
+        )
     })
 
     /** Retain the source type of a list when editing individual nested fields. */
@@ -97,8 +105,8 @@ object ConfigurationJson {
 
     fun parse(text: String): JSONObject {
         val source = text.trim().removePrefix("json:").trim()
-        require(source.length <= MAX_DOCUMENT_CHARS)
-        val root = requireNotNull(gson.fromJson(source, JsonObject::class.java))
+        if (source.length > MAX_DOCUMENT_CHARS) throw ConfigurationProblem(R.string.document_too_large)
+        val root = gson.fromJson(source, JsonObject::class.java) ?: throw ConfigurationProblem(R.string.document_missing)
         return JSONObject(root.toString())
     }
 

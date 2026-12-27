@@ -5,6 +5,7 @@ data class SurfaceButton(
     val identifier: String = "",
     val actions: String = "",
     val value: String = "",
+    val haptic: String = "",
 ) {
     companion object {
         const val LIMIT = 4
@@ -21,6 +22,7 @@ data class SurfaceButton(
                     identifier = if (entry.has("actions")) entry.optString("id") else button.identifier,
                     actions = if (entry.has("actions")) entry.optString("actions") else button.actions,
                     value = entry.optString("value"),
+                    haptic = entry.optString("haptic"),
                 )
             }.filter { it.label.isNotBlank() }.take(LIMIT).toList()
         }

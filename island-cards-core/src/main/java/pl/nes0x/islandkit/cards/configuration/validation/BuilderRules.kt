@@ -1,11 +1,14 @@
 package pl.nes0x.islandkit.cards.configuration.validation
 
 import android.content.Context
+import pl.nes0x.islandkit.cards.core.R
+import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
 import pl.nes0x.islandkit.cards.configuration.Gesture
 import pl.nes0x.islandkit.cards.configuration.ITEM_KEY_LIMIT
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
 import pl.nes0x.islandkit.cards.configuration.LONG_TEXT_LIMIT
+import pl.nes0x.islandkit.cards.configuration.NativePlacementChoices
 import pl.nes0x.islandkit.cards.configuration.OPTION_TITLE_LIMIT
 import pl.nes0x.islandkit.cards.configuration.SHORT_TEXT_LIMIT
 import pl.nes0x.islandkit.cards.configuration.SurfaceButton
@@ -21,9 +24,21 @@ import pl.nes0x.islandkit.cards.configuration.isDisabled
 import pl.nes0x.islandkit.cards.configuration.normalizedChoice
 import pl.nes0x.islandkit.cards.configuration.stringValue
 
-class BuilderRules(val mode: String, private val raw: IslandConfiguration) {
+private val nativePresentationFields = NativePlacementChoices.keys.associateWith { key ->
+    val label = if (key == "nesland_capsule") R.string.native_element_capsule else R.string.native_element_bubble
+    BuilderField(key, label, BuilderFieldType.CHOICE, R.string.native_element_presentation_help, NativePlacementChoices.options)
+}
+
+class BuilderRules(
+    val mode: String,
+    private val raw: IslandConfiguration,
+    private val nativePresentationEnabled: Boolean = false,
+) {
     val schema = modeSchema(mode)
-    val fields = schema.fields
+    // Native host extensions are opt-in and deliberately not exposed by shared UI groups.
+    val fields = if (nativePresentationEnabled && mode in setOf("item", "option")) {
+        schema.fields + nativePresentationFields
+    } else schema.fields
     val partialUpdate = raw.canBeEnabled("merge")
     val line = !raw.isDisabled("line_visible")
     val icon = raw.hasValue("emoji") || raw.hasValue("icon_b64")
@@ -41,9 +56,9 @@ class BuilderRules(val mode: String, private val raw: IslandConfiguration) {
     }
     val cardSurface = mode == "brief" && raw.canBeEnabled("draws_content")
 
-    private val action = raw.stringValue("action").normalizedChoice()
+    private val action = raw.stringValue(CardCommand.FIELD).normalizedChoice()
 
-    private val policy = if (mode == "action") CommandFields(action) else EntryFields(this, raw)
+    private val policy = if (mode == CardCommand.MODE) CommandFields(action) else EntryFields(this, raw)
 
     fun active(key: String) = key in fields && policy.active(key)
 
@@ -51,8 +66,8 @@ class BuilderRules(val mode: String, private val raw: IslandConfiguration) {
         when (token) {
             "expand" -> mode == "item" && surface
             "peek" -> mode == "item" && line
-            "collapse" -> mode == "item" || (mode == "brief" && (surface || field == "card_tap"))
-            "dismiss" -> mode == "item" || (mode == "brief" && surface && field != "card_tap")
+            // Collapsing or dismissing a card works even when its page is disabled.
+            "collapse" -> mode == "item" || mode == "brief"
             "keep_alive" -> surface && mode != "attach"
             "default" -> field == "brief_tap" || (mode == "item" && Gesture.entries.any { it.field == field })
             else -> true
@@ -81,7 +96,7 @@ class BuilderRules(val mode: String, private val raw: IslandConfiguration) {
     val inputKeys get() = raw.keys
 
     fun excluding(fields: Set<String>): BuilderRules =
-        if (raw.keys.any(fields::contains)) BuilderRules(mode, raw - fields) else this
+        if (raw.keys.any(fields::contains)) BuilderRules(mode, raw - fields, nativePresentationEnabled) else this
 
     // A rules instance belongs to one draft. Validation, preview and export share its JSON.
     private val normalized by lazy(LazyThreadSafetyMode.NONE) { buildPayload() }
@@ -89,10 +104,10 @@ class BuilderRules(val mode: String, private val raw: IslandConfiguration) {
 
     private fun buildPayload(): IslandConfiguration {
         val result = raw.filterKeys(::active).toMutableMap()
-        if (mode == "action") {
-            if ("action" in result) result["action"] = action
+        if (mode == CardCommand.MODE) {
+            if (CardCommand.FIELD in result) result[CardCommand.FIELD] = action
             result["kind"]?.let { result["kind"] = it.normalizedChoice() }
-            if (action == "batch" && "entries" in result) batch.normalized?.let { result["entries"] = it.toString() }
+            if (action == CardCommand.BATCH.wire && "entries" in result) batch.normalized?.let { result["entries"] = it.toString() }
             return result
         }
         if (mode != "item") result["kind"] = mode
@@ -118,7 +133,7 @@ class BuilderRules(val mode: String, private val raw: IslandConfiguration) {
         return result
     }
 
-    val batch by lazy(LazyThreadSafetyMode.NONE) { BatchValidator(raw.stringValue("entries")) }
+    val batch by lazy(LazyThreadSafetyMode.NONE) { BatchValidator(raw.stringValue("entries"), nativePresentationEnabled) }
 
     fun errors(context: Context, runtime: Boolean = false): List<String> =
         ConfigurationValidator(this, context, runtime).errors()

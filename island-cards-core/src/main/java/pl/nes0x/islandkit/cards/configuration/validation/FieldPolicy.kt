@@ -1,5 +1,6 @@
 package pl.nes0x.islandkit.cards.configuration.validation
 
+import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
 import pl.nes0x.islandkit.cards.configuration.booleanValue
@@ -17,16 +18,19 @@ fun interface FieldPolicy {
     fun active(key: String): Boolean
 }
 
-class CommandFields(private val action: String) : FieldPolicy {
+class CommandFields(action: String) : FieldPolicy {
+    private val pending = action.dynamic()
+    private val command = CardCommand.fromWire(action)
+
     override fun active(key: String): Boolean {
         // Keep the supplied arguments until Tasker resolves a variable command.
-        if (action.dynamic()) return true
+        if (pending) return true
         return when (key) {
-            "action", "token" -> true
-            "kind" -> action in setOf("clear", "remove", "collapse", "dismiss", "keep_alive", "open_app")
-            "key" -> action !in setOf("", "clear", "batch", "republish")
-            "entries" -> action == "batch"
-            "peek_ms" -> action == "peek"
+            CardCommand.FIELD, "token" -> true
+            "kind" -> command?.acceptsKind == true
+            "key" -> command?.acceptsKey != false
+            "entries" -> command == CardCommand.BATCH
+            "peek_ms" -> command == CardCommand.PEEK
             else -> false
         }
     }
@@ -76,6 +80,12 @@ class EntryFields(private val rules: BuilderRules, private val raw: IslandConfig
             "on_page" -> unknownPages || pages.orEmpty().size > 1
             "input_action", "input_clear", "exp_input_button" -> "exp_input" in raw || patch
             "exp_button_columns" -> inherited("exp_buttons") || hasButtons
+            "haptic_line" -> line || patch
+            "haptic_long" -> mode in setOf("item", "brief", "attach")
+            "haptic_card" -> mode == "brief"
+            "haptic_background" -> surface || cardSurface || patch
+            "haptic_button" -> inherited("exp_buttons") || hasButtons
+            "haptic_switch" -> mode == "option"
             "exp_progress_label" -> raw.hasValue("exp_progress") || inherited("exp_progress") || (surface && hasPageProgress)
             "beat_offset_ms" -> raw.hasValue("beat_ms") || inherited("beat_ms")
             "accent" -> mode == "item" || surface || cardSurface

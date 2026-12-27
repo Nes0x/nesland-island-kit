@@ -2,6 +2,7 @@ package pl.nes0x.islandkit.cards.configuration.validation
 
 import android.content.Context
 import org.json.JSONArray
+import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
 import pl.nes0x.islandkit.cards.configuration.booleanValue
 import pl.nes0x.islandkit.cards.configuration.dynamic
@@ -12,7 +13,7 @@ import pl.nes0x.islandkit.cards.configuration.parseConfiguration
 import pl.nes0x.islandkit.cards.configuration.stringValue
 
 /** Validate all entries before applying any of them. A variable kind can only wait in a draft. */
-class BatchValidator(value: String) {
+class BatchValidator(value: String, private val nativePresentationEnabled: Boolean = false) {
     val normalized: JSONArray? by lazy(LazyThreadSafetyMode.NONE) {
         runCatching { normalizeBatch(value) }.getOrNull()
     }
@@ -23,12 +24,12 @@ class BatchValidator(value: String) {
         for (index in 0 until array.length()) {
             val jsonObject = array.getJSONObject(index)
             val entry = parseConfiguration(jsonObject).toMutableMap()
-            require(entry.stringValue("action").isBlank() && !entry.booleanValue("expand") && !entry.booleanValue("peek") && "token" !in entry)
+            require(entry.stringValue(CardCommand.FIELD).isBlank() && !entry.booleanValue("expand") && !entry.booleanValue("peek") && "token" !in entry)
             val kind = entry.normalizedKind()
             if (kind.dynamic()) continue
             require(kind in entryLimits)
             if (kind == "brief") entry.normalizeBriefTap()
-            val rules = BuilderRules(kind, entry)
+            val rules = BuilderRules(kind, entry, nativePresentationEnabled)
             require(entry.keys.all { it == "kind" || it in rules.fields })
             array.put(index, ConfigurationJson.encode(rules.payload(), jsonObject))
         }
@@ -44,7 +45,7 @@ class BatchValidator(value: String) {
                 if (runtime) return false
                 continue
             }
-            if (BuilderRules(kind, entry).errors(context, runtime).isNotEmpty()) return false
+            if (BuilderRules(kind, entry, nativePresentationEnabled).errors(context, runtime).isNotEmpty()) return false
         }
         return true
     }

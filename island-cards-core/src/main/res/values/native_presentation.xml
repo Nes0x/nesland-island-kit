@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="native_element_capsule">Show in a capsule</string>
+    <string name="native_element_bubble">Show in a bubble</string>
+    <string name="native_element_presentation_help">Use the source setting, turn this option on or off, or enter a variable (inherit, on, off, true, false, 1 or 0). The main Island setting must be on.</string>
+</resources>

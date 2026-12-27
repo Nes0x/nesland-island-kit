@@ -24,7 +24,8 @@ fun String.normalizedChoice() = trim().let { if (it.dynamic()) it else it.lowerc
 fun IslandConfiguration.normalizedKind() = stringValue("kind").normalizedChoice().ifEmpty { "item" }
 
 private val surfaceFields = setOf("expanded_tap", "input_action", "input_clear", "on_shown", "on_hidden",
-    "on_page", "expanded_timeout_s", "on_timeout", "expand", "page_header", "page_height", "brief_tap")
+    "on_page", "expanded_timeout_s", "on_timeout", "expand", "page_header", "page_height", "brief_tap",
+    CardHaptics.BACKGROUND, CardHaptics.BUTTON)
 val cardContentFields = setOf(
     "exp_emoji", "exp_icon_b64", "exp_title", "exp_body", "exp_image_b64", "exp_progress", "exp_progress_label",
     "exp_bg", "exp_text_color",
