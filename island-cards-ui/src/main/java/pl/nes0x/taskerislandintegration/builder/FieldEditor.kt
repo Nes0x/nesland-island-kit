@@ -51,6 +51,17 @@ internal fun FieldEditor(
         ?.takeIf { fieldValue.length > it && !fieldValue.dynamic() }
         ?.let { context.getString(R.string.inline_field_too_long, it) }
     if (field.key == "token") return
+    val presentationBlocks = LocalBuilderPresentationBlocks.current
+    val block = when {
+        field.key.isLinePresentationField() -> presentationBlocks.line
+        field.key == "long_press" -> presentationBlocks.longPress
+        field.key == pl.nes0x.islandkit.cards.configuration.CardHaptics.LINE && LocalBuilderHapticBlock.current == null -> presentationBlocks.line
+        else -> null
+    }
+    if (block != null) {
+        BlockedBuilderDependencyRow(label, block, modifier = Modifier.testTag("builder_dependency_${field.key}"))
+        return
+    }
     if (field.key in pl.nes0x.islandkit.cards.configuration.NativePlacementChoices.keys) {
         NativePlacementField(field, fieldValue, rules, showFieldIcon) { builderState.setField(field.key, it) }
         return
@@ -150,9 +161,9 @@ internal fun FieldEditor(
                     nested = true,
                     showDivider = false,
                 ) {
-                    ActionEditor(fieldValue, rules.actions(field.key)) { builderState.setField(field.key, it) }
+                    ActionEditor(fieldValue, rules.actions(field.key).filterNot { it == "peek" && presentationBlocks.line != null }) { builderState.setField(field.key, it) }
                 }
-            } else ActionEditor(fieldValue, rules.actions(field.key)) { builderState.setField(field.key, it) }
+            } else ActionEditor(fieldValue, rules.actions(field.key).filterNot { it == "peek" && presentationBlocks.line != null }) { builderState.setField(field.key, it) }
         }
         BuilderFieldType.BUTTONS -> if (!fieldValue.dynamic()) ButtonsEditor(builderState, rules)
         BuilderFieldType.ROWS -> if (!fieldValue.dynamic()) RowsEditor(builderState)

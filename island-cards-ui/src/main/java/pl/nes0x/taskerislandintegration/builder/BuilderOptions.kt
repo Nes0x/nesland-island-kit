@@ -64,6 +64,7 @@ fun BuilderOptions(
     val sections = optionSections(builderState, rules, switches, supportsExtended, extendedFields)
     val selected = sections.firstOrNull { it.key == focused }
     val hapticBlock = LocalBuilderHapticBlock.current
+    val lineBlock = LocalBuilderPresentationBlocks.current.line
     if (selected != null) {
         val subgroup = selected.groups.firstOrNull { selected.hasSubgroups && it.group.title == focusedSubgroup }
         if (subgroup == null) {
@@ -75,6 +76,11 @@ fun BuilderOptions(
             modifier = Modifier.testTag("builder_options_back"),
         ) {
             Text(stringResource(if (subgroup == null) R.string.builder_back_to_all_options else R.string.builder_back_to_category))
+        }
+        val blockedLine = lineBlock.takeIf { selected.groups.all { group -> group.fields.all { it.key.isLinePresentationField() } } }
+        if (blockedLine != null) {
+            BlockedBuilderDependencyRow(stringResource(selected.title), blockedLine, selected.icon)
+            return
         }
         val block = hapticBlock.takeIf { selected.isHapticOnly }
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
@@ -105,6 +111,16 @@ fun BuilderOptions(
     if (switches.isNotEmpty()) BuilderGroupSurface {
         Text(stringResource(R.string.builder_visibility_section), style = MaterialTheme.typography.titleSmall)
         switches.forEach { field ->
+            if (lineBlock != null && field.isLinePresentationField()) {
+                // One warning owns the whole unavailable line feature.
+                if (field == "line_visible") BlockedBuilderDependencyRow(
+                    stringResource(rules.fields.getValue(field).label),
+                    lineBlock,
+                    "line",
+                    Modifier.testTag("builder_line_blocked"),
+                )
+                return@forEach
+            }
             // Expansion suppresses peek in the payload, not the choice in the editor.
             val canChooseLine = field == "peek" && !draft.isDisabled("line_visible")
             if (canChooseLine || rules.visibleInForm(field)) {
@@ -114,6 +130,7 @@ fun BuilderOptions(
     }
 
     sections.forEach { section ->
+        if (lineBlock != null && section.groups.all { group -> group.fields.all { it.key.isLinePresentationField() } }) return@forEach
         key(section.key) {
             when {
                 section.isHapticOnly && hapticBlock != null -> BlockedBuilderDependencyRow(

@@ -20,5 +20,16 @@ data class BuilderDependencyBlock(
 
 val LocalBuilderHapticBlock = compositionLocalOf<BuilderDependencyBlock?> { null }
 
+/** Host-only presentation gates. Saved values and payloads are intentionally unchanged. */
+data class BuilderPresentationBlocks(
+    val line: BuilderDependencyBlock? = null,
+    val longPress: BuilderDependencyBlock? = null,
+)
+
+val LocalBuilderPresentationBlocks = compositionLocalOf { BuilderPresentationBlocks() }
+
+internal fun String.isLinePresentationField(): Boolean =
+    startsWith("line_") || this in setOf("peek", "peek_ms")
+
 /** An enclosing dependency surface owns the warning for all its disabled fields. */
 internal val LocalBuilderHapticWarningShown = compositionLocalOf { false }
