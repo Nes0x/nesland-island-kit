@@ -2,6 +2,7 @@ package com.sameerasw.island.sdk.compose
 
 import android.os.Handler
 import android.os.Looper
+import android.os.RemoteException
 import android.view.MotionEvent
 import android.view.SurfaceControlViewHost
 import androidx.compose.runtime.Composable
@@ -14,6 +15,8 @@ import com.sameerasw.island.sdk.SurfaceRequest
 abstract class ComposeIslandProviderService : IslandProviderService() {
     private val main = Handler(Looper.getMainLooper())
     private val surfaces = HashMap<String, IslandSurface>()
+    private var surfaceOwner: IslandHostHandle? = null
+    private var destroyed = false
 
     protected val hostInfoState = mutableStateOf<HostInfo?>(null)
 
@@ -24,12 +27,18 @@ abstract class ComposeIslandProviderService : IslandProviderService() {
     protected open fun onInfoChanged(info: HostInfo) {}
 
     final override fun onHostAttached(host: IslandHostHandle, info: HostInfo) {
-        hostInfoState.value = info
+        main.post {
+            if (destroyed || this.host !== host) return@post
+            if (surfaceOwner !== host) releaseSurfaces()
+            surfaceOwner = host
+            hostInfoState.value = info
+        }
         onAttached(host, info)
     }
 
     final override fun onHostInfoChanged(info: HostInfo) {
-        hostInfoState.value = info
+        val owner = host
+        main.post { if (isCurrent(owner)) hostInfoState.value = info }
         onInfoChanged(info)
     }
 
@@ -40,43 +49,77 @@ abstract class ComposeIslandProviderService : IslandProviderService() {
         request: SurfaceRequest,
         deliver: (SurfaceControlViewHost.SurfacePackage?) -> Unit,
     ) {
+        val owner = host
         main.post {
+            if (!isCurrent(owner)) {
+                deliverSafely(null, deliver)
+                return@post
+            }
             surfaces.remove(itemKey)?.release()
-            if (!hasExpandedContent(itemKey)) {
-                deliver(null)
+            if (!hasExpandedContent(itemKey) || request.widthPx <= 0 || request.heightPx <= 0) {
+                deliverSafely(null, deliver)
                 return@post
             }
             val surface = IslandSurface(this, request) { ExpandedContent(itemKey) }
-            surfaces[itemKey] = surface
-            deliver(surface.surfacePackage)
+            val result = surface.surfacePackage.takeIf { isCurrent(owner) }
+            val delivered = deliverSafely(result, deliver)
+            if (result != null && delivered && isCurrent(owner)) surfaces[itemKey] = surface
+            else surface.release()
         }
+    }
+
+    private fun isCurrent(owner: IslandHostHandle?) =
+        !destroyed && owner != null && host === owner && surfaceOwner === owner
+
+    private fun deliverSafely(
+        result: SurfaceControlViewHost.SurfacePackage?,
+        deliver: (SurfaceControlViewHost.SurfacePackage?) -> Unit,
+    ): Boolean = try {
+        deliver(result)
+        true
+    } catch (_: RemoteException) {
+        // The requesting process can disappear while the surface is being created.
+        false
     }
 
     override fun onResizeSurface(itemKey: String, widthPx: Int, heightPx: Int) {
-        main.post { surfaces[itemKey]?.resize(widthPx, heightPx) }
+        val owner = host
+        main.post {
+            if (isCurrent(owner) && widthPx > 0 && heightPx > 0) surfaces[itemKey]?.resize(widthPx, heightPx)
+        }
     }
 
     override fun onReleaseSurface(itemKey: String) {
-        main.post { surfaces.remove(itemKey)?.release() }
+        val owner = host
+        main.post { if (isCurrent(owner)) surfaces.remove(itemKey)?.release() }
     }
 
     override fun onSurfaceTouch(itemKey: String, event: MotionEvent) {
-        main.post {
-            surfaces[itemKey]?.dispatchTouch(event)
-            event.recycle()
+        val owner = host
+        val accepted = main.post {
+            try {
+                if (isCurrent(owner)) surfaces[itemKey]?.dispatchTouch(event)
+            } finally {
+                event.recycle()
+            }
         }
+        if (!accepted) event.recycle()
+    }
+
+    private fun releaseSurfaces() {
+        surfaceOwner = null
+        surfaces.values.forEach { it.release() }
+        surfaces.clear()
+        hostInfoState.value = null
     }
 
     override fun onHostDetached() {
-        main.post {
-            surfaces.values.forEach { it.release() }
-            surfaces.clear()
-        }
+        main.post { if (host == null) releaseSurfaces() }
     }
 
     override fun onDestroy() {
-        surfaces.values.forEach { it.release() }
-        surfaces.clear()
+        destroyed = true
+        releaseSurfaces()
         super.onDestroy()
     }
 }

@@ -9,9 +9,11 @@ import android.view.MotionEvent
 import android.view.SurfaceControlViewHost
 
 abstract class IslandProviderService : Service() {
+    @Volatile
     protected var hostInfo: HostInfo? = null
         private set
 
+    @Volatile
     protected var host: IslandHostHandle? = null
         private set
 
