@@ -16,7 +16,7 @@ enum class CardCommand(val wire: String, val acceptsKind: Boolean = false, val a
 
     companion object {
         const val FIELD = "action"
-        const val MODE = "action"
+        const val MODE = FIELD
         val peekRangeMs = 1_000L..8_000L
         val choices = entries.filterNot { it == SET }.map { it.wire }
         private val byWire = entries.associateBy { it.wire }

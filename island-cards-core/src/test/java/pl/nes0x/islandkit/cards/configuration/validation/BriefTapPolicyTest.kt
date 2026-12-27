@@ -5,6 +5,16 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class BriefTapPolicyTest {
+    @Test fun nativePageLessTapAndKeyScopedClearSurviveFilteringOnlyInTheNativeHost() {
+        val card = mapOf("page" to "false", "brief_tap" to "callback", "on_shown" to "remove")
+        val native = BuilderRules("brief", card, nativePresentationEnabled = true)
+        assertTrue(native.payload()["brief_tap"] == "callback")
+        assertFalse("on_shown" in native.payload())
+        val clear = mapOf("action" to "clear", "key" to "desk")
+        assertTrue(BuilderRules("action", clear, true).payload() == clear)
+        assertFalse("key" in BuilderRules("action", clear).payload())
+    }
+
     @Test
     fun briefTapIsInactiveWithoutAPage() {
         // Shared policy with TaskerIslandIntegration: page off hides page-bound interactions.

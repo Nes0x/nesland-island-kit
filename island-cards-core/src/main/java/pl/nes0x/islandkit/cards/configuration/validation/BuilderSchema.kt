@@ -1,5 +1,7 @@
 package pl.nes0x.islandkit.cards.configuration.validation
 
+import pl.nes0x.islandkit.cards.configuration.CardKind
+import pl.nes0x.islandkit.cards.configuration.CardKinds
 import pl.nes0x.islandkit.cards.core.R
 import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.CardHaptics
@@ -37,15 +39,15 @@ val ACTION_HELP = linkedMapOf(
     "open_app" to R.string.inline_open_tasker_island_integrati_345243e6,
 )
 val MODES = listOf(
-    "item" to R.string.inline_pill_4b10a36b,
-    "brief" to R.string.inline_brief_card_ad60bbee,
-    "attach" to R.string.inline_audio_attachment_49344fe4,
-    "option" to R.string.inline_switch_b512e941,
+    CardKind.ITEM.wire to R.string.inline_pill_4b10a36b,
+    CardKind.BRIEF.wire to R.string.inline_brief_card_ad60bbee,
+    CardKind.ATTACH.wire to R.string.inline_audio_attachment_49344fe4,
+    CardKind.OPTION.wire to R.string.inline_switch_b512e941,
     CardCommand.MODE to R.string.inline_command_58bbd39f,
 )
 
-private val ITEM = setOf("item")
-val VIEW = setOf("item", "brief", "attach")
+private val ITEM = setOf(CardKind.ITEM.wire)
+val VIEW = CardKinds.views
 private val NOT_ACTION = entryLimits.keys
 
 private fun gesture(key: String, label: Int, help: Int) = BuilderField(key, label, BuilderFieldType.GESTURE, help)
@@ -73,7 +75,7 @@ val GROUPS: List<BuilderGroup> = listOf(
         BuilderField("expire_s", R.string.inline_remove_after_s_529b2163, BuilderFieldType.INT, R.string.inline_remove_the_saved_item_after_d016516d),
         gesture("on_expire", R.string.inline_on_expiry_60b5362b, R.string.inline_choose_an_action_when_the_it_e1f477a3),
     )),
-    BuilderGroup(R.string.inline_updates_and_expiry_4c74f8c2, setOf("option"), false, listOf(
+    BuilderGroup(R.string.inline_updates_and_expiry_4c74f8c2, setOf(CardKind.OPTION.wire), false, listOf(
         BuilderField("expire_s", R.string.inline_remove_after_s_529b2163, BuilderFieldType.INT, R.string.inline_remove_the_saved_item_after_d016516d),
         gesture("on_expire", R.string.inline_on_expiry_60b5362b, R.string.inline_choose_an_action_when_the_sw_86b8114e),
     )),
@@ -113,11 +115,11 @@ val GROUPS: List<BuilderGroup> = listOf(
         BuilderField("tone", R.string.inline_default_icon_tint_ae20abe1, BuilderFieldType.CHOICE, R.string.inline_set_the_default_icon_tint_ov_0569cecf, TONES),
         BuilderField("accent", R.string.inline_accent_color_6860f97f, BuilderFieldType.COLOR, R.string.inline_item_progress_and_button_col_deee680d),
     )),
-    BuilderGroup(R.string.inline_brief_card_ad60bbee, setOf("brief"), true, listOf(
+    BuilderGroup(R.string.inline_brief_card_ad60bbee, setOf(CardKind.BRIEF.wire), true, listOf(
         BuilderField("title", R.string.inline_card_title_a29b34d2, BuilderFieldType.TEXT, R.string.inline_up_to_32_characters_in_the_c_e6ff7677),
         BuilderField("subtitle", R.string.inline_subtitle_34dc44cc, BuilderFieldType.TEXT, R.string.inline_up_to_120_characters_in_the_ca0917e4),
     )),
-    BuilderGroup(R.string.inline_brief_row_appearance_97c7870d, setOf("brief"), false, listOf(
+    BuilderGroup(R.string.inline_brief_row_appearance_97c7870d, setOf(CardKind.BRIEF.wire), false, listOf(
         BuilderField("emoji", R.string.inline_emoji_icon_85c7ffb2, BuilderFieldType.TEXT, R.string.inline_emoji_on_the_left_of_the_car_1ad4f821),
         BuilderField("icon_b64", R.string.inline_custom_icon_base64_9c5da66f, BuilderFieldType.MULTI, R.string.inline_paste_a_base64_encoded_png_t_6ae16077),
         BuilderField("shape", R.string.inline_card_shape_sdk, BuilderFieldType.CHOICE, R.string.inline_card_shape_help_sdk, listOf("wide", "square")),
@@ -129,22 +131,22 @@ val GROUPS: List<BuilderGroup> = listOf(
         BuilderField("trailing_tone", R.string.inline_right_icon_tint_2d0540cc, BuilderFieldType.CHOICE, R.string.inline_right_icon_tint_text_uses_es_b2fd29b7, TONES),
         BuilderField("text", R.string.inline_fallback_title_a5040ebe, BuilderFieldType.TEXT, R.string.inline_shown_when_the_card_title_is_e46047f0),
     )),
-    BuilderGroup(R.string.inline_brief_tap_and_page_e1639034, setOf("brief"), true, listOf(
+    BuilderGroup(R.string.inline_brief_tap_and_page_e1639034, setOf(CardKind.BRIEF.wire), true, listOf(
         BuilderField("page", R.string.inline_enable_card_page_f5236807, BuilderFieldType.BOOL, R.string.inline_enable_to_open_the_brief_car_ab32ca6e),
         gesture("brief_tap", R.string.inline_on_card_tap_20bf2d80, R.string.inline_choose_what_happens_after_th_fd3d32e2),
         gesture("card_tap", R.string.inline_card_tap_action_sdk, R.string.inline_card_tap_action_help_sdk),
     )),
-    BuilderGroup(R.string.builder_brief_page, setOf("brief"), false, listOf(
+    BuilderGroup(R.string.builder_brief_page, setOf(CardKind.BRIEF.wire), false, listOf(
         BuilderField("page_header", R.string.inline_use_card_header_6f6bc2ae, BuilderFieldType.BOOL, R.string.inline_fill_a_missing_page_title_or_12930668),
         BuilderField("page_height", R.string.inline_initial_page_height_6063e6cf, BuilderFieldType.INT, R.string.inline_80_640_dp_essentials_adjusts_5f63a9e2),
     )),
-    BuilderGroup(R.string.inline_attachment_below_player_aa9133c0, setOf("attach"), true, listOf(
+    BuilderGroup(R.string.inline_attachment_below_player_aa9133c0, setOf(CardKind.ATTACH.wire), true, listOf(
         BuilderField("match_title", R.string.inline_track_title_710fdcc4, BuilderFieldType.TEXT, R.string.inline_enter_the_track_title_this_p_d37e1ca3),
         BuilderField("beat_ms", R.string.inline_glow_period_ms_961be7f2, BuilderFieldType.DECIMAL, R.string.inline_glow_cycle_duration_250_2000_7bb0c50e),
         BuilderField("beat_offset_ms", R.string.inline_glow_beat_offset_ms_5158d448, BuilderFieldType.DECIMAL, R.string.inline_shift_the_timing_of_the_puls_4043ddc9),
         BuilderField("moving_lights", R.string.inline_moving_lights_4ef8d08f, BuilderFieldType.BOOL, R.string.inline_turn_off_to_keep_the_glow_st_6a1b5c50),
     )),
-    BuilderGroup(R.string.inline_option_16dc3084, setOf("option"), true, listOf(
+    BuilderGroup(R.string.inline_option_16dc3084, setOf(CardKind.OPTION.wire), true, listOf(
         BuilderField("title", R.string.inline_switch_label_9130c3fb, BuilderFieldType.TEXT, R.string.inline_switch_label_up_to_48_charac_b2559b2e),
         BuilderField("text", R.string.inline_fallback_title_6b7d6ad9, BuilderFieldType.TEXT, R.string.inline_shown_when_the_switch_label_816bd54d),
         BuilderField("checked", R.string.inline_initial_state_bcc18ca8, BuilderFieldType.BOOL, R.string.inline_choose_whether_the_switch_st_6bcf316e),
@@ -187,7 +189,7 @@ val GROUPS: List<BuilderGroup> = listOf(
         BuilderField("exp_bg", R.string.inline_view_background_color_ede0b3f6, BuilderFieldType.COLOR, R.string.inline_enter_a_color_such_as_101820_f4aa76c7),
         BuilderField("exp_text_color", R.string.inline_view_text_color_13568e9e, BuilderFieldType.COLOR, R.string.inline_enter_a_text_color_e_g_fffff_7c2d3001),
     )),
-    BuilderGroup(R.string.inline_appearance_and_size_aecf0745, setOf("brief", "attach"), false, listOf(
+    BuilderGroup(R.string.inline_appearance_and_size_aecf0745, setOf(CardKind.BRIEF.wire, CardKind.ATTACH.wire), false, listOf(
         BuilderField("exp_height", R.string.inline_height_dp_84464c55, BuilderFieldType.INT, R.string.inline_initial_view_height_80_640_d_b38c6afc),
         BuilderField("exp_bg", R.string.inline_view_background_color_ede0b3f6, BuilderFieldType.COLOR, R.string.inline_enter_a_color_such_as_101820_f4aa76c7),
         BuilderField("exp_text_color", R.string.inline_view_text_color_13568e9e, BuilderFieldType.COLOR, R.string.inline_enter_a_text_color_e_g_fffff_7c2d3001),
@@ -207,10 +209,10 @@ val GROUPS: List<BuilderGroup> = listOf(
         gesture("on_shown", R.string.inline_on_shown_f06d50ae, R.string.inline_run_an_action_when_the_expan_9cde9b7d),
         gesture("on_hidden", R.string.inline_on_hidden_f8a79b7e, R.string.inline_run_an_action_when_the_expan_0c7310b3),
     )),
-    BuilderGroup(R.string.builder_panel_gestures, setOf("brief", "attach"), false, listOf(
+    BuilderGroup(R.string.builder_panel_gestures, setOf(CardKind.BRIEF.wire, CardKind.ATTACH.wire), false, listOf(
         gesture("expanded_tap", R.string.inline_background_tap_00675d1c, R.string.inline_action_on_tapping_the_panel_811fb927),
     )),
-    BuilderGroup(R.string.builder_view_events, setOf("brief", "attach"), false, listOf(
+    BuilderGroup(R.string.builder_view_events, setOf(CardKind.BRIEF.wire, CardKind.ATTACH.wire), false, listOf(
         gesture("on_shown", R.string.inline_on_shown_f06d50ae, R.string.inline_run_an_action_when_the_panel_9e2026cf),
         gesture("on_hidden", R.string.inline_on_hidden_f8a79b7e, R.string.inline_run_an_action_when_the_panel_a6dfb0b0),
     )),
@@ -221,17 +223,17 @@ val GROUPS: List<BuilderGroup> = listOf(
         haptic(CardHaptics.BACKGROUND, R.string.builder_haptic_background, R.string.builder_haptic_background_help),
         haptic(CardHaptics.BUTTON, R.string.builder_haptic_button, R.string.builder_haptic_button_help),
     )),
-    BuilderGroup(R.string.builder_haptics_brief, setOf("brief"), false, listOf(
+    BuilderGroup(R.string.builder_haptics_brief, setOf(CardKind.BRIEF.wire), false, listOf(
         haptic(CardHaptics.CARD, R.string.builder_haptic_card, R.string.builder_haptic_card_help),
         haptic(CardHaptics.LONG, R.string.builder_haptic_long, R.string.builder_haptic_long_help),
         haptic(CardHaptics.BACKGROUND, R.string.builder_haptic_background, R.string.builder_haptic_background_help),
         haptic(CardHaptics.BUTTON, R.string.builder_haptic_button, R.string.builder_haptic_button_help),
     )),
-    BuilderGroup(R.string.builder_haptics_attach, setOf("attach"), false, listOf(
+    BuilderGroup(R.string.builder_haptics_attach, setOf(CardKind.ATTACH.wire), false, listOf(
         haptic(CardHaptics.BACKGROUND, R.string.builder_haptic_background, R.string.builder_haptic_background_help),
         haptic(CardHaptics.BUTTON, R.string.builder_haptic_button, R.string.builder_haptic_button_help),
     )),
-    BuilderGroup(R.string.builder_haptics_option, setOf("option"), false, listOf(
+    BuilderGroup(R.string.builder_haptics_option, setOf(CardKind.OPTION.wire), false, listOf(
         haptic(CardHaptics.SWITCH, R.string.builder_haptic_switch, R.string.builder_haptic_switch_help),
     )),
 )
@@ -239,10 +241,10 @@ val GROUPS: List<BuilderGroup> = listOf(
 fun modeLabelResource(mode: String): Int? = MODES.firstOrNull { it.first == mode }?.second
 
 private val BASIC_FIELDS = mapOf(
-    "item" to setOf("key", "text", "emoji"),
-    "brief" to setOf("key", "title", "subtitle", "emoji", "brief_tap"),
-    "attach" to setOf("key", "match_title", "exp_title", "exp_body"),
-    "option" to setOf("key", "title", "checked"),
+    CardKind.ITEM.wire to setOf("key", "text", "emoji"),
+    CardKind.BRIEF.wire to setOf("key", "title", "subtitle", "emoji", "brief_tap"),
+    CardKind.ATTACH.wire to setOf("key", "match_title", "exp_title", "exp_body"),
+    CardKind.OPTION.wire to setOf("key", "title", "checked"),
     CardCommand.MODE to setOf(CardCommand.FIELD, "kind", "key", "peek_ms", "entries", "token"),
 )
 

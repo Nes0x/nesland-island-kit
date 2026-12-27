@@ -8,6 +8,21 @@ package pl.nes0x.islandkit.cards.configuration
  * model as the single source of truth for execution, filters and the action sequence editor.
  */
 
+/** Persisted ids are explicit. Unknown input has no kind, including in destructive commands. */
+enum class CardKind(val wire: String, val liveLimit: Int) {
+    ITEM(CardKinds.ITEM, 6),
+    BRIEF(CardKinds.BRIEF, 4),
+    ATTACH(CardKinds.ATTACH, 1),
+    OPTION(CardKinds.OPTION, 12),
+    ;
+
+    companion object {
+        private val byWire = entries.associateBy { it.wire }
+        fun fromWire(value: String?): CardKind? = byWire[value]
+    }
+}
+
+/** Source-compatible string constants for JSON, bundle keys and existing SDK clients. */
 object CardKinds {
     const val ITEM = "item"
     const val BRIEF = "brief"
@@ -15,7 +30,7 @@ object CardKinds {
     const val OPTION = "option"
 
     val views: Set<String> = setOf(ITEM, BRIEF, ATTACH)
-    val all: Set<String> = views + OPTION
+    val all: Set<String> = CardKind.entries.mapTo(linkedSetOf()) { it.wire }
 }
 
 enum class CardEventCategory { GESTURE, LIFECYCLE }
@@ -97,15 +112,25 @@ enum class CardActionKind(val token: String) {
     DEFAULT("default"),
     ;
 
+    companion object {
+        private val byToken = entries.associateBy { it.token } + mapOf(
+            "tasker" to CALLBACK, "none" to IGNORE, "dismiss" to COLLAPSE, "open" to OPEN_APP,
+        )
+        fun fromToken(value: String): CardActionKind? = byToken[value]
+    }
+
     val closesView: Boolean
-        get() = this in setOf(COLLAPSE, EXPAND, EXPAND_TARGET, OPEN_APP, REMOVE, CLEAR)
+        get() = when (this) {
+            COLLAPSE, EXPAND, EXPAND_TARGET, OPEN_APP, REMOVE, CLEAR -> true
+            else -> false
+        }
 }
 
 data class CardActionStep(val kind: CardActionKind, val value: String = "") {
     /** Canonical token stored in the configuration and passed to automation apps. */
     val token: String
         get() = when (kind) {
-            CardActionKind.EXPAND_TARGET -> "expand:$value"
+            CardActionKind.EXPAND_TARGET -> kind.token + value
             else -> kind.token
         }
 }
@@ -127,8 +152,10 @@ data class CardGesturePlan(
 object CardGesture {
     /** Actions offered for a field, without legacy aliases such as "dismiss". */
     val selectableTokens: List<String> = listOf(
-        "callback", "collapse", "ignore", "default", "expand", "peek", "keep_alive", "remove", "clear", "open_app",
-    )
+        CardActionKind.CALLBACK, CardActionKind.COLLAPSE, CardActionKind.IGNORE, CardActionKind.DEFAULT,
+        CardActionKind.EXPAND, CardActionKind.PEEK, CardActionKind.KEEP_ALIVE, CardActionKind.REMOVE,
+        CardActionKind.CLEAR, CardActionKind.OPEN_APP,
+    ).map { it.token }
 
     /**
      * Splits an action list and canonicalizes legacy aliases:
@@ -142,19 +169,12 @@ object CardGesture {
             if (part.isEmpty()) return@forEach
             val name = part.substringBefore(':')
             val value = part.substringAfter(':', "")
-            val step = when (name.lowercase()) {
-                "tasker", "callback" -> CardActionStep(CardActionKind.CALLBACK)
-                "none", "ignore" -> CardActionStep(CardActionKind.IGNORE)
-                "default" -> CardActionStep(CardActionKind.DEFAULT)
-                "collapse", "dismiss" -> CardActionStep(CardActionKind.COLLAPSE)
-                "expand" -> if (value.isBlank()) CardActionStep(CardActionKind.EXPAND) else CardActionStep(CardActionKind.EXPAND_TARGET, value)
-                "peek" -> CardActionStep(CardActionKind.PEEK)
-                "keep_alive" -> CardActionStep(CardActionKind.KEEP_ALIVE)
-                "remove" -> CardActionStep(CardActionKind.REMOVE)
-                "clear" -> CardActionStep(CardActionKind.CLEAR)
-                "open", "open_app" -> if (allowOpen) CardActionStep(CardActionKind.OPEN_APP) else CardActionStep(CardActionKind.CALLBACK)
-                else -> null
-            } ?: return@forEach
+            val kind = CardActionKind.fromToken(name.lowercase()) ?: return@forEach
+            val step = when {
+                kind == CardActionKind.EXPAND && value.isNotBlank() -> CardActionStep(CardActionKind.EXPAND_TARGET, value)
+                kind == CardActionKind.OPEN_APP && !allowOpen -> CardActionStep(CardActionKind.CALLBACK)
+                else -> CardActionStep(kind)
+            }
             if (step !in result) result += step
         }
         return result
@@ -176,8 +196,9 @@ object CardGesture {
         expandable: Boolean = false,
         cardTapConfigured: Boolean = false,
     ): CardGesturePlan {
+        val briefTap = kind == CardKinds.BRIEF && gesture == CardEvent.TAP.wire && !cardTapConfigured
         if (actions == null) {
-            return CardGesturePlan(emptyList(), consume = false, hostDefault = true, openPageAfterTap = kind == CardKinds.BRIEF && gesture == "tap" && !cardTapConfigured)
+            return CardGesturePlan(emptyList(), consume = false, hostDefault = true, openPageAfterTap = briefTap)
         }
         val steps = steps(actions, allowOpen)
         if (steps.isEmpty() || steps.all { it.kind == CardActionKind.IGNORE }) {
@@ -185,11 +206,11 @@ object CardGesture {
         }
         if (steps.size == 1 && steps[0].kind == CardActionKind.DEFAULT) {
             // Expanded background taps always collapse natively; "default" must not fire onOpen.
-            val swallow = gesture == "expanded_tap"
-            val opensPage = kind == CardKinds.BRIEF && gesture == "tap" && !cardTapConfigured && !swallow
+            val swallow = gesture == CardEvent.BACKGROUND_TAP.wire
+            val opensPage = briefTap && !swallow
             return CardGesturePlan(emptyList(), consume = swallow, hostDefault = !swallow, openPageAfterTap = opensPage)
         }
-        val opensPage = kind == CardKinds.BRIEF && gesture == "tap" && !cardTapConfigured &&
+        val opensPage = briefTap &&
             steps.none { it.kind.closesView }
         return CardGesturePlan(
             steps.filter { it.kind != CardActionKind.DEFAULT && it.kind != CardActionKind.IGNORE },

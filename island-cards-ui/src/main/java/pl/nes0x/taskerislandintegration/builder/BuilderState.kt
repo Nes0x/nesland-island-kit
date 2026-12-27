@@ -9,6 +9,7 @@ import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import org.json.JSONObject
+import pl.nes0x.islandkit.cards.configuration.CardKind
 import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
 import pl.nes0x.islandkit.cards.configuration.SurfaceButton
@@ -26,7 +27,7 @@ import pl.nes0x.taskerislandintegration.builder.feedback.BuilderOperation
 import pl.nes0x.taskerislandintegration.builder.feedback.BuilderOperationFeedback
 
 open class BuilderState {
-    var mode by mutableStateOf("item")
+    var mode by mutableStateOf(CardKind.ITEM.wire)
     var step by mutableIntStateOf(0)
     var hapticsEnabled by mutableStateOf(false)
     var nativePresentationEnabled by mutableStateOf(false)
@@ -39,7 +40,7 @@ open class BuilderState {
 
     fun setField(fieldName: String, fieldValue: String) {
         if (fieldValue.isEmpty()) values.remove(fieldName) else values[fieldName] = fieldValue
-        if (mode == "item" && fieldValue.flagValue() == true) {
+        if (mode == CardKind.ITEM.wire && fieldValue.flagValue() == true) {
             val other = when (fieldName) {
                 "peek" -> "expand"
                 "expand" -> "peek"
@@ -79,7 +80,10 @@ open class BuilderState {
         else clearFeedback(BuilderOperation.TEST)
     }
 
-    var dialog by mutableStateOf("")
+    var activeDialog by mutableStateOf<BuilderDialog>(BuilderDialog.Closed)
+    var dialog: String
+        get() = activeDialog.wire
+        set(value) { activeDialog = BuilderDialog.fromWire(value) }
     var rejectedSource by mutableStateOf<String?>(null)
         private set
     var editingJson by mutableStateOf<String?>(null)
@@ -103,10 +107,10 @@ open class BuilderState {
     fun openExisting(context: Context, previous: IslandConfiguration) {
         val source = ConfigurationJson.raw(previous - "token")
         runCatching { importJson(context, source) }.onFailure {
-            reset("item")
+            reset(CardKind.ITEM.wire)
             rejectedSource = source
             editingJson = source
-            dialog = "import"
+            activeDialog = BuilderDialog.Import
             unsupported = listOf(it.configurationMessage(context, R.string.builder_invalid_document))
         }
         previous["token"]?.let { values["token"] = it }

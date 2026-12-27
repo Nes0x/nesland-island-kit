@@ -17,6 +17,7 @@ import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
+import pl.nes0x.islandkit.cards.configuration.CardKind
 import pl.nes0x.islandkit.cards.configuration.NativePlacementChoices
 import pl.nes0x.islandkit.cards.configuration.isDisabled
 import pl.nes0x.islandkit.cards.configuration.validation.BuilderField
@@ -57,8 +58,8 @@ fun BuilderOptions(
 ) {
     val draft = builderState.values
     val switches = when (builderState.mode) {
-        "item" -> listOf("expanded", "compact_visible", "line_visible", "peek", "expand")
-        "brief" -> listOf("page")
+        CardKind.ITEM.wire -> listOf("expanded", "compact_visible", "line_visible", "peek", "expand")
+        CardKind.BRIEF.wire -> listOf("page")
         else -> emptyList()
     } + if (builderState.nativePresentationEnabled) NativePlacementChoices.keys.filter { it in rules.fields } else emptyList()
     val sections = optionSections(builderState, rules, switches, supportsExtended, extendedFields)
@@ -145,7 +146,7 @@ fun BuilderOptions(
             }
         }
     }
-    if (builderState.mode == "item" && !supportsExtended && builderState.legacyHostExtensionsEnabled) {
+    if (builderState.mode == CardKind.ITEM.wire && !supportsExtended && builderState.legacyHostExtensionsEnabled) {
         ExpandablePanel(stringResource(R.string.compatibility), initiallyExpanded = builderState.portable, card = true) {
             SwitchRow(stringResource(R.string.inline_target_nes0x_fork_0b0ef689), builderState.portable) { builderState.portable = it }
             Text(stringResource(R.string.portable_explanation))
@@ -182,12 +183,12 @@ private fun optionSections(
         val group = members.first().group
         val category = builderOptionCategory(group.title)
         val (title, icon) = when (category) {
-            BuilderOptionCategory.PILL -> R.string.builder_pill_options to "item"
-            BuilderOptionCategory.BRIEF -> R.string.builder_brief_options to "brief"
+            BuilderOptionCategory.PILL -> R.string.builder_pill_options to CardKind.ITEM.wire
+            BuilderOptionCategory.BRIEF -> R.string.builder_brief_options to CardKind.BRIEF.wire
             BuilderOptionCategory.PANEL -> when (builderState.mode) {
-                "brief" -> if (rules.surface) R.string.builder_brief_panel_options to "brief"
-                    else R.string.builder_brief_custom_content to "brief"
-                "attach" -> CoreR.string.inline_attachment_below_player_aa9133c0 to "attach"
+                CardKind.BRIEF.wire -> if (rules.surface) R.string.builder_brief_panel_options to CardKind.BRIEF.wire
+                    else R.string.builder_brief_custom_content to CardKind.BRIEF.wire
+                CardKind.ATTACH.wire -> CoreR.string.inline_attachment_below_player_aa9133c0 to CardKind.ATTACH.wire
                 else -> R.string.builder_expanded_options to "peek"
             }
             null -> optionGroupTitle(group) to optionGroupIcon(group)

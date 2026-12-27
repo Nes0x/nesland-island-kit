@@ -8,6 +8,32 @@ class EntryRulesTest {
     private val rules = EntryRules(BriefTapPolicy.KEEP_WITHOUT_PAGE)
     private fun update(vararg fields: Pair<String, String>) = EntryUpdate(CardKinds.ITEM, "desk", mapOf(*fields))
 
+    @Test fun rollingLimitCountsLiveEntriesAndPublishesEveryExpiredRecordOnce() {
+        val due = mapOf("key" to "due", EntryLifetime.EXPIRY to "100")
+        val late = mapOf("key" to "late", EntryLifetime.EXPIRY to "99")
+        val kept = (1..5).map { mapOf("key" to "item$it") }
+        val saved = rules.upsert(listOf(due) + kept + late, update("expire_s" to "2"), 100)
+        val result = EntryLifetime.publication(100) { if (it == CardKinds.ITEM) saved else emptyList() }
+        assertEquals(listOf("desk") + kept.map { it["key"] }, result.live.getValue(CardKinds.ITEM).map { it["key"] })
+        assertEquals(listOf(due, late), result.expired.map { it.second })
+        assertEquals(2_100L, result.nextExpiry)
+        assertTrue(EntryLifetime.publication(100, result.live::getValue).expired.isEmpty())
+    }
+
+    @Test fun clockChangesRescheduleFromWallTimeWithoutLongOverflow() {
+        val timed = mapOf(EntryLifetime.EXPIRY to "501")
+        assertEquals(501L, EntryLifetime.earliest { if (it == CardKinds.OPTION) listOf(timed) else emptyList() })
+        assertNull(EntryLifetime.earliest { listOf(emptyMap()) })
+        assertEquals(0L, EntryLifetime.delayUntil(501, 501))
+        assertEquals(1L, EntryLifetime.delayUntil(501, 500))
+        assertEquals(86_400_000L, EntryLifetime.delayUntil(Long.MAX_VALUE, 0))
+        assertEquals(86_400_000L, EntryLifetime.delayUntil(Long.MAX_VALUE, -10))
+        assertEquals(1L, EntryLifetime.delayUntil(Long.MAX_VALUE, Long.MAX_VALUE - 1))
+        val now = 1_700_000_000_000L
+        val saved = rules.upsert(emptyList(), update("expire_s" to Long.MAX_VALUE.toString()), now)
+        assertTrue(EntryLifetime.expiry(saved.single()) > now)
+    }
+
     @Test fun orderedBatchKeepsEmptyValuesAndExpiryButNotCredentials() {
         val first = update("text" to "a", "token" to "private", "expire_s" to "4", "data" to "%input")
         val patch = update("text" to "", "merge" to "1", "_exp" to "123")

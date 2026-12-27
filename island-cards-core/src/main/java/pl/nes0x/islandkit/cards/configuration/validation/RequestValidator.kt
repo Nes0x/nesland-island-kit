@@ -2,11 +2,13 @@ package pl.nes0x.islandkit.cards.configuration.validation
 
 import android.content.Context
 import com.sameerasw.island.sdk.IslandSurfaceKey
+import pl.nes0x.islandkit.cards.configuration.CardKind
 import pl.nes0x.islandkit.cards.core.R
 import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
 import pl.nes0x.islandkit.cards.configuration.MAX_REQUEST_CHARS
 import pl.nes0x.islandkit.cards.configuration.MAX_REQUEST_FIELDS
+import pl.nes0x.islandkit.cards.configuration.TOKEN_LIMIT
 import pl.nes0x.islandkit.cards.configuration.entryLimits
 import pl.nes0x.islandkit.cards.configuration.normalizeBriefTap
 import pl.nes0x.islandkit.cards.configuration.normalizedKind
@@ -26,13 +28,13 @@ fun validateInput(
     require(raw.entries.sumOf { it.key.length.toLong() + it.value.length } <= MAX_REQUEST_CHARS) {
         context.getString(R.string.inline_payload_too_large_for_ipc_19cbeff0)
     }
-    require(raw.stringValue("token").length <= 256) { context.getString(R.string.inline_invalid_token_adc51146) }
+    require(raw.stringValue("token").length <= TOKEN_LIMIT) { context.getString(R.string.inline_invalid_token_adc51146) }
 
     val normalized = raw.toMutableMap()
     val action = normalized.stringValue(CardCommand.FIELD).trim().lowercase()
     normalized[CardCommand.FIELD]?.let { normalized[CardCommand.FIELD] = action }
     val mode = if (action.isNotBlank()) CardCommand.MODE else targetKind(context, normalized)
-    if (mode == "brief") normalized.normalizeBriefTap()
+    if (mode == CardKind.BRIEF.wire) normalized.normalizeBriefTap()
     if (action == CardCommand.CLEAR.wire && normalized.stringValue("kind").isBlank()) normalized.remove("kind")
     val rules = BuilderRules(mode, normalized, nativePresentationEnabled)
     val allowed = rules.fields.keys + "kind" + (if (action.isBlank()) setOf(CardCommand.FIELD) else emptySet())
@@ -50,8 +52,8 @@ fun targetKind(context: Context, raw: IslandConfiguration): String = raw.normali
 }
 
 fun validateKey(context: Context, kind: String, key: String) {
-    require(kind != "item" || (!IslandSurfaceKey.isBrief(key) && !IslandSurfaceKey.isAttachment(key))) {
+    require(kind != CardKind.ITEM.wire || (!IslandSurfaceKey.isBrief(key) && !IslandSurfaceKey.isAttachment(key))) {
         context.getString(R.string.inline_pill_keys_cannot_start_with_73925d19)
     }
-    require(kind != "option" || '=' !in key) { context.getString(R.string.inline_switch_keys_cannot_contain_53832a4b) }
+    require(kind != CardKind.OPTION.wire || '=' !in key) { context.getString(R.string.inline_switch_keys_cannot_contain_53832a4b) }
 }

@@ -3,7 +3,33 @@ package pl.nes0x.taskerislandintegration.tasker
 import pl.nes0x.islandkit.cards.ui.R
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
 
-enum class TaskerBlockType { COMMAND, QUERY, EVENT, STATE }
+enum class TaskerXmlDefinition(val tag: String) {
+    PROJECT("Project"), PROFILE("Profile"), TASK("Task"), SCENE("Scene"), METRIC("dmetric"),
+}
+
+/** Tasker stores both commands and queries as actions. State records use the condition prefix. */
+enum class TaskerXmlRecord(
+    val tag: String,
+    val parent: TaskerXmlDefinition,
+    private val prefix: String,
+    private val offset: Long,
+) {
+    ACTION("Action", TaskerXmlDefinition.TASK, "A", 1_000L),
+    EVENT("Event", TaskerXmlDefinition.PROFILE, "E", 10_000L),
+    STATE("State", TaskerXmlDefinition.PROFILE, "C", 1_000L),
+    ;
+
+    fun pluginCode(packageName: String, editor: String): Int =
+        (kotlin.math.abs("$prefix.$packageName.$editor".hashCode().toLong()) + offset)
+            .coerceAtMost(Int.MAX_VALUE.toLong()).toInt()
+}
+
+enum class TaskerBlockType(val record: TaskerXmlRecord) {
+    COMMAND(TaskerXmlRecord.ACTION),
+    QUERY(TaskerXmlRecord.ACTION),
+    EVENT(TaskerXmlRecord.EVENT),
+    STATE(TaskerXmlRecord.STATE),
+}
 
 enum class TaskerBlock(val type: TaskerBlockType, val operation: String, val label: Int) {
     IslandAction(TaskerBlockType.COMMAND, "unified", R.string.plugin_island_action),

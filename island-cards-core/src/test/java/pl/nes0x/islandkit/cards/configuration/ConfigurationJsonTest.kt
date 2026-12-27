@@ -4,6 +4,25 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class ConfigurationJsonTest {
+    @Test fun documentsRejectDuplicateDecodedNamesAndTrailingInputButNotRepeatedEntryTargets() {
+        for (invalid in listOf(
+            """{"action":"remove","action":"clear"}""",
+            """{"entries":[{"key":"a","\u006bey":"b"}]}""",
+            """{"key":"a"} {"action":"clear"}""",
+            """{"data":""" + "[".repeat(32) + "]".repeat(32) + "}",
+        )) assertTrue(invalid, runCatching { ConfigurationJson.parse(invalid) }.isFailure)
+        assertEquals(2, ConfigurationJson.parseCollection("""[{"key":"a"},{"key":"a","merge":true}]""").length())
+    }
+
+    @Test fun displayLimitsNeverSplitAnEmojiOrChangeTheStoredValue() {
+        val prefix = "A".repeat(SHORT_TEXT_LIMIT - 1)
+        val text = prefix + "🔔"
+        val original = mapOf("text" to text)
+        assertEquals(prefix, pl.nes0x.islandkit.cards.model.BriefCard(original).title)
+        assertEquals(text, ConfigurationJson.restore(ConfigurationJson.stored(listOf(original))).single()["text"])
+        assertEquals("🔔", "🔔".displayPrefix(2))
+    }
+
     @Test fun storageAndExportKeepDifferentMetadataAndPreserveNestedTypes() {
         val source = ConfigurationJson.parse(
             """json:{"key":"desk","merge":true,"priority":3,"exp_title":null,"exp_pages":[{"exp_rows":[{"label":"A","value":"%test"}]}]}""",

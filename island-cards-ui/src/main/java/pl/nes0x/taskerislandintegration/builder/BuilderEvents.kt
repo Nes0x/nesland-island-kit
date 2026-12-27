@@ -1,6 +1,7 @@
 package pl.nes0x.taskerislandintegration.builder
 
 import android.content.Context
+import pl.nes0x.islandkit.cards.configuration.CardKind
 import pl.nes0x.islandkit.cards.ui.R
 import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.Gestures
@@ -16,7 +17,7 @@ import pl.nes0x.islandkit.cards.configuration.validation.BuilderRules
 fun BuilderState.events(context: Context, allowOpen: Boolean, rules: BuilderRules = rules()): List<String> {
     if (mode == CardCommand.MODE) return emptyList()
     val variablePrefix = if (nativePresentationEnabled) "%nesland_" else "%"
-    if (mode == "option") return buildList {
+    if (mode == CardKind.OPTION.wire) return buildList {
         add(context.getString(R.string.inline_option_id_option_key_value_t_2d0d3de5))
         if ("callback" in Gestures.tokens(rules.payload().stringValue("on_expire"), allowOpen)) add("expire")
     }
@@ -25,16 +26,16 @@ fun BuilderState.events(context: Context, allowOpen: Boolean, rules: BuilderRule
     fun callback(actions: String) = "callback" in Gestures.tokens(actions, allowOpen)
     fun fires(field: String, default: String = "") = callback(payload[field] ?: default)
     val callbackEvents = mutableListOf<String>()
-    if (mode == "item") {
+    if (mode == CardKind.ITEM.wire) {
         if (!payload.isDisabled("compact_visible") && fires("tap", if (expandable) "default" else "callback")) callbackEvents += "tap"
         if (fires("long_press", "callback")) callbackEvents += context.getString(R.string.inline_long_unavailable_if_essentia_003c8b1c)
         if (fires("on_open", "callback")) callbackEvents += "open"
     }
-    if (mode == "brief" && payload.hasBriefPage() && callback(payload.briefTap())) callbackEvents += context.getString(R.string.inline_tap_when_the_card_page_opens_cb44317a)
-    if (mode == "brief" && callback(payload.stringValue("card_tap"))) callbackEvents += "card_tap"
+    if (mode == CardKind.BRIEF.wire && payload.hasBriefPage() && callback(payload.briefTap())) callbackEvents += context.getString(R.string.inline_tap_when_the_card_page_opens_cb44317a)
+    if (mode == CardKind.BRIEF.wire && callback(payload.stringValue("card_tap"))) callbackEvents += "card_tap"
     val hasSurface = when (mode) {
-        "brief" -> payload.hasBriefPage()
-        "item" -> expandable
+        CardKind.BRIEF.wire -> payload.hasBriefPage()
+        CardKind.ITEM.wire -> expandable
         else -> true
     }
     if (hasSurface) {
@@ -50,7 +51,7 @@ fun BuilderState.events(context: Context, allowOpen: Boolean, rules: BuilderRule
     }
     val expandedTimeout = payload.integerOrNull("expanded_timeout_s")
     if (expandable && (expandedTimeout == null || expandedTimeout > 0) && fires("on_timeout")) callbackEvents += "timeout"
-    if (mode == "item" && payload.booleanValue("dismissible") && fires("on_dismiss")) callbackEvents += "dismiss"
+    if (mode == CardKind.ITEM.wire && payload.booleanValue("dismissible") && fires("on_dismiss")) callbackEvents += "dismiss"
     if (fires("on_expire")) callbackEvents += "expire"
     return callbackEvents
 }

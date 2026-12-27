@@ -1,5 +1,9 @@
 package pl.nes0x.islandkit.cards.model
 
+import pl.nes0x.islandkit.cards.configuration.CELL_KEY_LIMIT
+import pl.nes0x.islandkit.cards.configuration.MAX_EXPANDED_TIMEOUT_SECONDS
+import pl.nes0x.islandkit.cards.configuration.displayPrefix
+
 import pl.nes0x.islandkit.cards.configuration.Gesture
 import pl.nes0x.islandkit.cards.configuration.Gestures
 import pl.nes0x.islandkit.cards.configuration.ITEM_KEY_LIMIT
@@ -82,7 +86,7 @@ class Pill private constructor(
             add(PillCell("$key.icon", null, icon, iconTone, fields.booleanValue("icon_solo_only")))
             fun text(name: String, tone: String?, solo: String) {
                 val value = fields.stringValue(name).takeIf { it.isNotBlank() } ?: return
-                add(PillCell("$key.$name", value.take(SHORT_TEXT_LIMIT), null, Tone.from(tone), fields.booleanValue(solo)))
+                add(PillCell("$key.$name", value.displayPrefix(SHORT_TEXT_LIMIT), null, Tone.from(tone), fields.booleanValue(solo)))
             }
             text("text", textTone, "solo_only")
             text("text2", fields["text2_tone"] ?: textTone, "text2_solo_only")
@@ -91,8 +95,8 @@ class Pill private constructor(
         private fun String?.orDefault(fallback: () -> String) = Tone.from(this?.takeIf { it.isNotBlank() } ?: fallback())
 
         private fun customCell(index: Int, cell: IslandConfiguration): PillCell {
-            val suffix = cell.stringValue("key").trim().take(18)
-            val text = cell.stringValue("text").take(SHORT_TEXT_LIMIT).takeIf { it.isNotBlank() }
+            val suffix = cell.stringValue("key").trim().displayPrefix(CELL_KEY_LIMIT)
+            val text = cell.stringValue("text").displayPrefix(SHORT_TEXT_LIMIT).takeIf { it.isNotBlank() }
             val image = EntryIcon.from(cell)
             val tone = (cell["tone"]?.takeIf { it.isNotBlank() } ?: defaultTone).orDefault {
                 if (text == null) defaultPillIconTone(image.image) else "accent"
@@ -106,8 +110,8 @@ class Pill private constructor(
         private fun line(): PillLine? {
             if (fields.isDisabled("line_visible")) return null
             return PillLine(
-                fields.stringValue("line_start").ifBlank { fields.stringValue("text") }.take(LONG_TEXT_LIMIT),
-                fields.stringValue("line_end").take(LONG_TEXT_LIMIT),
+                fields.stringValue("line_start").ifBlank { fields.stringValue("text") }.displayPrefix(LONG_TEXT_LIMIT),
+                fields.stringValue("line_end").displayPrefix(LONG_TEXT_LIMIT),
                 EntryIcon.from(fields, "line_"),
                 Tone.from(fields["line_tone"] ?: defaultTone),
             )
@@ -128,7 +132,7 @@ class Pill private constructor(
             ) else null,
             accent = parseColorValue(fields["accent"]),
             dismissible = fields.booleanValue("dismissible"),
-            timeoutMs = fields["expanded_timeout_s"]?.trim()?.toLongOrNull()?.coerceIn(0L, 86_400L)?.times(1000L),
+            timeoutMs = fields["expanded_timeout_s"]?.trim()?.toLongOrNull()?.coerceIn(0L, MAX_EXPANDED_TIMEOUT_SECONDS.toLong())?.times(1000L),
             gestures = Gesture.entries.mapNotNull { gesture -> fields[gesture.field]?.let { gesture to it } }.toMap(),
         )
     }

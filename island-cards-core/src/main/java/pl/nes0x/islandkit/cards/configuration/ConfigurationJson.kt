@@ -1,9 +1,10 @@
 package pl.nes0x.islandkit.cards.configuration
 
 import android.content.Context
-import com.google.gson.GsonBuilder
-import com.google.gson.JsonObject
 import com.google.gson.Strictness
+import com.google.gson.stream.JsonReader
+import com.google.gson.stream.JsonToken
+import java.io.StringReader
 import org.json.JSONArray
 import org.json.JSONObject
 import pl.nes0x.islandkit.cards.core.R
@@ -13,7 +14,7 @@ object ConfigurationJson {
     const val MAX_DOCUMENT_CHARS = 1_000_000
     private val wholeVariable = Regex("%[A-Za-z][A-Za-z0-9_]*%?")
     fun isVariable(value: String) = wholeVariable.matches(value.trim())
-    private val gson = GsonBuilder().setStrictness(Strictness.STRICT).create()
+    const val MAX_NESTING = 32
     const val BATCH_LIMIT = 23
     const val CELL_LIMIT = 2
     const val PAGE_LIMIT = 8
@@ -41,7 +42,10 @@ object ConfigurationJson {
 
     // Storage must retain _exp and string values, including explicit clears and nested JSON text.
     fun stored(entries: List<IslandConfiguration>): String = JSONArray(entries.map { JSONObject(it) }).toString()
-    fun restore(text: String) = objects(text).map(::fields)
+    fun restore(text: String): List<IslandConfiguration> {
+        checkDocument(text)
+        return objects(text).map(::fields)
+    }
     fun raw(fields: IslandConfiguration): String = JSONObject(fields).toString()
 
     fun rows(rows: List<SurfaceRow>) = objectList(rows.map { row ->
@@ -79,36 +83,85 @@ object ConfigurationJson {
 
     fun readDocument(text: String) = JSONObject(text)
 
-    private fun JSONObject.removePrivateFields() {
+    private fun JSONObject.removePrivateFields(exclude: Set<String>) {
         remove("token")
         remove("_exp")
+        exclude.forEach { remove(it) }
     }
 
-    private fun JSONArray.removeEntryMetadata() {
-        for (index in 0 until length()) optJSONObject(index)?.removePrivateFields()
+    private fun JSONArray.removeEntryMetadata(exclude: Set<String> = emptySet()) {
+        for (index in 0 until length()) optJSONObject(index)?.removePrivateFields(exclude)
     }
 
     /** Preserve legacy list strings and arbitrary user data in a freshly parsed document. */
-    fun publicDocument(document: JSONObject): String {
-        document.removePrivateFields()
+    fun publicDocument(document: JSONObject) = publicDocument(document, emptySet())
+
+    fun publicDocument(document: JSONObject, exclude: Set<String>): String {
+        document.removePrivateFields(exclude)
         val entries = document.opt("entries")
         when {
-            entries is JSONArray -> entries.removeEntryMetadata()
+            entries is JSONArray -> entries.removeEntryMetadata(exclude)
             entries is String && entries.trimStart().startsWith("[") -> {
                 val list = array(entries)
-                list.removeEntryMetadata()
+                list.removeEntryMetadata(exclude)
                 document.put("entries", list.toString())
             }
         }
         return document.toString()
     }
 
-    fun parse(text: String): JSONObject {
+    // Validate before JSONObject can collapse duplicate fields (including escaped names).
+    // A second "kind" or "action" must never change the scope of a reviewed command.
+    private fun JsonReader.checkValue(remaining: Int) {
+        when (peek()) {
+            JsonToken.BEGIN_OBJECT -> {
+                if (remaining <= 0) throw ConfigurationProblem(R.string.document_invalid)
+                beginObject()
+                val names = hashSetOf<String>()
+                while (hasNext()) {
+                    if (!names.add(nextName())) throw ConfigurationProblem(R.string.document_duplicate)
+                    checkValue(remaining - 1)
+                }
+                endObject()
+            }
+            JsonToken.BEGIN_ARRAY -> {
+                if (remaining <= 0) throw ConfigurationProblem(R.string.document_invalid)
+                beginArray()
+                while (hasNext()) checkValue(remaining - 1)
+                endArray()
+            }
+            else -> skipValue()
+        }
+    }
+
+    /** Call on bounded input before constructing a tree that would lose duplicate keys. */
+    fun checkDocument(source: String, maxDepth: Int = MAX_NESTING) {
+        JsonReader(StringReader(source)).use { reader ->
+            reader.strictness = Strictness.STRICT
+            reader.checkValue(maxDepth)
+            if (reader.peek() != JsonToken.END_DOCUMENT) throw ConfigurationProblem(R.string.document_invalid)
+        }
+    }
+
+    private fun documentSource(text: String, opening: Char): String {
         val source = text.trim().removePrefix("json:").trim()
         if (source.length > MAX_DOCUMENT_CHARS) throw ConfigurationProblem(R.string.document_too_large)
-        val root = gson.fromJson(source, JsonObject::class.java) ?: throw ConfigurationProblem(R.string.document_missing)
-        return JSONObject(root.toString())
+        if (source.isEmpty()) throw ConfigurationProblem(R.string.document_missing)
+        if (source.first() != opening) throw ConfigurationProblem(R.string.document_invalid)
+        checkDocument(source)
+        return source
     }
+
+    fun parse(text: String) = JSONObject(documentSource(text, '{')).also(::checkTargets)
+
+    /** A null selector must never become an empty string that widens a command. */
+    fun checkTargets(document: JSONObject) {
+        if (document.has(CardCommand.FIELD) && document.isNull(CardCommand.FIELD) ||
+            document.has("kind") && document.isNull("kind") ||
+            document.has("key") && document.isNull("key")
+        ) throw ConfigurationProblem(R.string.invalid_action_target)
+    }
+    fun parseCollection(text: String) = JSONArray(documentSource(text, '['))
 
     fun encode(configuration: IslandConfiguration, original: JSONObject = JSONObject()): JSONObject {
         val result = JSONObject()

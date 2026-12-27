@@ -21,7 +21,7 @@ fun IslandConfiguration.hasExpanded(): Boolean = booleanValue("expanded") || key
 
 fun String.normalizedChoice() = trim().let { if (it.dynamic()) it else it.lowercase() }
 
-fun IslandConfiguration.normalizedKind() = stringValue("kind").normalizedChoice().ifEmpty { "item" }
+fun IslandConfiguration.normalizedKind() = stringValue("kind").normalizedChoice().ifEmpty { CardKind.ITEM.wire }
 
 private val surfaceFields = setOf("expanded_tap", "input_action", "input_clear", "on_shown", "on_hidden",
     "on_page", "expanded_timeout_s", "on_timeout", "expand", "page_header", "page_height", "brief_tap",
@@ -66,7 +66,7 @@ fun IslandConfiguration.compactCellConfigurations(): List<IslandConfiguration>? 
     require(array.length() in 1..ConfigurationJson.CELL_LIMIT)
     val cells = (0 until array.length()).map { parseConfiguration(array.getJSONObject(it)) }
     require(cells.all { it.stringValue("text").isNotBlank() || it.stringValue("emoji").isNotBlank() || it.stringValue("icon_b64").isNotBlank() })
-    val keys = cells.map { it.stringValue("key").trim().take(18) }.filter { it.isNotEmpty() }
+    val keys = cells.map { it.stringValue("key").trim().displayPrefix(CELL_KEY_LIMIT) }.filter { it.isNotEmpty() }
     require(keys.distinct().size == keys.size)
     cells
 }

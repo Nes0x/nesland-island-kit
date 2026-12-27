@@ -32,6 +32,16 @@ fun BuilderBasics(
     previewRenderer: IslandPreviewRenderer,
     onSelect: (String) -> Unit,
     onChangeMode: (String) -> Unit,
+) = BuilderBasicsContent(builderState, rules, previewRenderer, { onSelect(it.wire) }, onChangeMode)
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun BuilderBasicsContent(
+    builderState: BuilderState,
+    rules: BuilderRules,
+    previewRenderer: IslandPreviewRenderer,
+    onSelect: (BuilderDialog) -> Unit,
+    onChangeMode: (String) -> Unit,
 ) {
     val context = LocalContext.current
     BuilderGroupSurface {
@@ -71,16 +81,16 @@ fun BuilderBasics(
             }
         }
         Text(modeDescription(builderState.mode), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        OutlinedButton(onClick = { onSelect("templates") }, modifier = Modifier.fillMaxWidth()) {
+        OutlinedButton(onClick = { onSelect(BuilderDialog.Templates) }, modifier = Modifier.fillMaxWidth()) {
             DesignIcon("items", Modifier.size(20.dp))
             Spacer(Modifier.width(8.dp))
             Text(context.getString(R.string.inline_start_with_a_template_db97a523))
         }
         ExpandablePanel(context.getString(R.string.inline_more_ways_to_start_025aa8ea), showDivider = false) {
-            OutlinedButton(onClick = { onSelect("library") }, modifier = Modifier.fillMaxWidth()) {
+            OutlinedButton(onClick = { onSelect(BuilderDialog.Library) }, modifier = Modifier.fillMaxWidth()) {
                 Text(context.getString(R.string.inline_library_7fbb546c))
             }
-            OutlinedButton(onClick = { onSelect("import") }, modifier = Modifier.fillMaxWidth()) {
+            OutlinedButton(onClick = { onSelect(BuilderDialog.Import) }, modifier = Modifier.fillMaxWidth()) {
                 Text(context.getString(R.string.inline_import_json_8fd15d8a))
             }
         }
@@ -92,7 +102,7 @@ fun BuilderBasics(
         }
     }
     if (rules.inputKeys.any { it != "kind" && it != "token" }) {
-        TextButton(onClick = { onSelect("reset") }) { Text(context.getString(R.string.inline_clear_form_54b7be48)) }
+        TextButton(onClick = { onSelect(BuilderDialog.Reset) }) { Text(context.getString(R.string.inline_clear_form_54b7be48)) }
     }
 }
 

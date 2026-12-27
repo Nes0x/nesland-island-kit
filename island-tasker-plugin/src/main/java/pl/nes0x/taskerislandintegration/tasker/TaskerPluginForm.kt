@@ -48,6 +48,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import pl.nes0x.islandkit.cards.configuration.CardKind
 import pl.nes0x.islandkit.cards.configuration.CardEvent
 import pl.nes0x.islandkit.cards.configuration.ITEM_KEY_LIMIT
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
@@ -143,7 +144,7 @@ fun TaskerPluginForm(
     onCancel: () -> Unit,
     onSave: (IslandConfiguration) -> Unit,
     eventField: String = "gesture",
-    availableKinds: Set<String> = setOf("item", "brief", "option", "attach"),
+    availableKinds: Set<String> = setOf(CardKind.ITEM.wire, CardKind.BRIEF.wire, CardKind.OPTION.wire, CardKind.ATTACH.wire),
     onOpenBuilder: ((String) -> Unit)? = null,
     saveLabel: String? = null,
     availableQueries: Set<IslandQueryType> = IslandQueryType.entries.toSet(),
@@ -389,7 +390,7 @@ private fun EventFilters(
         if (supportsId || id.isNotBlank()) {
             val label = when (gesture) {
                 "button" -> R.string.inline_identifier_id_6787905b
-                "option" -> R.string.switch_id
+                CardEvent.OPTION.wire -> R.string.switch_id
                 else -> R.string.plugin_identifier
             }
             val idValue = values["id"].orEmpty()

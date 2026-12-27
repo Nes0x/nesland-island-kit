@@ -3,6 +3,9 @@ package pl.nes0x.islandkit.cards.configuration.validation
 import android.content.Context
 import pl.nes0x.islandkit.cards.core.R
 import pl.nes0x.islandkit.cards.configuration.CardCommand
+import pl.nes0x.islandkit.cards.configuration.BriefTapPolicy
+import pl.nes0x.islandkit.cards.configuration.CardActionKind
+import pl.nes0x.islandkit.cards.configuration.CardKind
 import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
 import pl.nes0x.islandkit.cards.configuration.Gesture
 import pl.nes0x.islandkit.cards.configuration.ITEM_KEY_LIMIT
@@ -32,11 +35,13 @@ private val nativePresentationFields = NativePlacementChoices.keys.associateWith
 class BuilderRules(
     val mode: String,
     private val raw: IslandConfiguration,
-    private val nativePresentationEnabled: Boolean = false,
+    internal val nativePresentationEnabled: Boolean = false,
 ) {
+    val kind = CardKind.fromWire(mode)
     val schema = modeSchema(mode)
     // Native host extensions are opt-in and deliberately not exposed by shared UI groups.
-    val fields = if (nativePresentationEnabled && mode in setOf("item", "option")) {
+    internal val briefTapPolicy = if (nativePresentationEnabled) BriefTapPolicy.KEEP_WITHOUT_PAGE else BriefTapPolicy.PAGE_ONLY
+    val fields = if (nativePresentationEnabled && (kind == CardKind.ITEM || kind == CardKind.OPTION)) {
         schema.fields + nativePresentationFields
     } else schema.fields
     val partialUpdate = raw.canBeEnabled("merge")
@@ -48,44 +53,49 @@ class BuilderRules(
     val hasButtons get() = ConfigurationJson.isVariable(raw.stringValue("exp_buttons")) || buttons.isNotEmpty()
     val cells by lazy(LazyThreadSafetyMode.NONE) { raw.compactCellConfigurations() }
     val pages by lazy(LazyThreadSafetyMode.NONE) { raw.expandedPages() }
-    val surface = when (mode) {
-        "brief" -> raw.hasBriefPage()
-        "attach" -> true
-        "item" -> !raw.isDisabled("expanded") && (raw.canBeEnabled("expanded") || raw.hasExpanded() || partialUpdate)
+    val surface = when (kind) {
+        CardKind.BRIEF -> raw.hasBriefPage()
+        CardKind.ATTACH -> true
+        CardKind.ITEM -> !raw.isDisabled("expanded") && (raw.canBeEnabled("expanded") || raw.hasExpanded() || partialUpdate)
         else -> false
     }
-    val cardSurface = mode == "brief" && raw.canBeEnabled("draws_content")
+    val cardSurface = kind == CardKind.BRIEF && raw.canBeEnabled("draws_content")
 
     private val action = raw.stringValue(CardCommand.FIELD).normalizedChoice()
 
     private val policy = if (mode == CardCommand.MODE) CommandFields(action) else EntryFields(this, raw)
 
-    fun active(key: String) = key in fields && policy.active(key)
+    fun active(key: String) = key in fields && (
+        policy.active(key) ||
+            // A previously saved native clear may be restricted to a key. Dropping it would clear every match.
+            (nativePresentationEnabled && mode == CardCommand.MODE && action == CardCommand.CLEAR.wire &&
+                key == "key" && raw.hasValue(key))
+        )
 
     fun actions(field: String) = ACTION_HELP.keys.filter { token ->
-        when (token) {
-            "expand" -> mode == "item" && surface
-            "peek" -> mode == "item" && line
+        when (CardActionKind.fromToken(token)) {
+            CardActionKind.EXPAND -> kind == CardKind.ITEM && surface
+            CardActionKind.PEEK -> kind == CardKind.ITEM && line
             // Collapsing or dismissing a card works even when its page is disabled.
-            "collapse" -> mode == "item" || mode == "brief"
-            "keep_alive" -> surface && mode != "attach"
-            "default" -> field == "brief_tap" || (mode == "item" && Gesture.entries.any { it.field == field })
+            CardActionKind.COLLAPSE -> kind == CardKind.ITEM || kind == CardKind.BRIEF
+            CardActionKind.KEEP_ALIVE -> surface && kind != CardKind.ATTACH
+            CardActionKind.DEFAULT -> field == "brief_tap" || (kind == CardKind.ITEM && Gesture.entries.any { it.field == field })
             else -> true
         }
     }
 
     fun characterLimit(fieldName: String): Int? = when (fieldName) {
         "key" -> ITEM_KEY_LIMIT
-        "text" -> SHORT_TEXT_LIMIT.takeIf { mode in setOf("item", "brief") }
-        "text2" -> SHORT_TEXT_LIMIT.takeIf { mode == "item" }
-        "line_start", "line_end" -> LONG_TEXT_LIMIT.takeIf { mode == "item" }
-        "title" -> when (mode) {
-            "brief" -> SHORT_TEXT_LIMIT
-            "option" -> OPTION_TITLE_LIMIT
+        "text" -> SHORT_TEXT_LIMIT.takeIf { kind == CardKind.ITEM || kind == CardKind.BRIEF }
+        "text2" -> SHORT_TEXT_LIMIT.takeIf { kind == CardKind.ITEM }
+        "line_start", "line_end" -> LONG_TEXT_LIMIT.takeIf { kind == CardKind.ITEM }
+        "title" -> when (kind) {
+            CardKind.BRIEF -> SHORT_TEXT_LIMIT
+            CardKind.OPTION -> OPTION_TITLE_LIMIT
             else -> null
         }
-        "subtitle" -> LONG_TEXT_LIMIT.takeIf { mode == "brief" }
-        "trailing_text" -> TRAILING_TEXT_LIMIT.takeIf { mode == "brief" }
+        "subtitle" -> LONG_TEXT_LIMIT.takeIf { kind == CardKind.BRIEF }
+        "trailing_text" -> TRAILING_TEXT_LIMIT.takeIf { kind == CardKind.BRIEF }
         else -> null
     }
 
@@ -110,9 +120,9 @@ class BuilderRules(
             if (action == CardCommand.BATCH.wire && "entries" in result) batch.normalized?.let { result["entries"] = it.toString() }
             return result
         }
-        if (mode != "item") result["kind"] = mode
+        if (kind != CardKind.ITEM) result["kind"] = mode
         // The line inherits legacy compact content even when the pill is custom.
-        if (mode == "item" && !standard && line) {
+        if (kind == CardKind.ITEM && !standard && line) {
             if (!raw.hasValue("line_start") && raw.hasValue("text")) result["line_start"] = raw.stringValue("text")
             if (!raw.hasValue("line_icon_b64") && !raw.hasValue("line_emoji") && icon) {
                 val source = if (raw.hasValue("icon_b64")) "icon_b64" else "emoji"

@@ -1,5 +1,7 @@
 package pl.nes0x.islandkit.cards.model
 
+import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
+
 /** A cell that has actual text or a successfully resolved icon, not just an icon candidate. */
 data class RenderableCompactCell<T>(val cell: PillCell, val icon: T?)
 
@@ -16,7 +18,7 @@ fun <T> Pill.resolveCompactCells(
                 if (icon == null && cell.text.isNullOrBlank()) null
                 else RenderableCompactCell(cell, icon)
             }
-            .take(2)
+            .take(ConfigurationJson.CELL_LIMIT)
             .toList()
 
     return resolve(cells, custom = true).ifEmpty { resolve(fallbackCells, custom = false) }

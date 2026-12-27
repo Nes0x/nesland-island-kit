@@ -9,6 +9,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.sameerasw.island.sdk.IslandCardShape
+import pl.nes0x.taskerislandintegration.design.PluginGlyph
+import pl.nes0x.islandkit.cards.configuration.CardKind
 import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.Gestures
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
@@ -26,10 +28,10 @@ import pl.nes0x.taskerislandintegration.design.DesignIcon
 
 @Composable
 internal fun modeDescription(mode: String): String = when (mode) {
-    "item" -> stringResource(R.string.builder_mode_item_description)
-    "brief" -> stringResource(R.string.builder_mode_brief_description)
-    "attach" -> stringResource(R.string.builder_mode_attach_description)
-    "option" -> stringResource(R.string.builder_mode_option_description)
+    CardKind.ITEM.wire -> stringResource(R.string.builder_mode_item_description)
+    CardKind.BRIEF.wire -> stringResource(R.string.builder_mode_brief_description)
+    CardKind.ATTACH.wire -> stringResource(R.string.builder_mode_attach_description)
+    CardKind.OPTION.wire -> stringResource(R.string.builder_mode_option_description)
     CardCommand.MODE -> stringResource(R.string.builder_mode_action_description)
     else -> ""
 }
@@ -109,11 +111,11 @@ internal fun groupIcon(group: BuilderGroup): String {
         keys.any { it.startsWith("haptic_") } -> "gesture"
         "compact_cells" in keys -> "items"
         "line_start" in keys -> "peek"
-        "tone" in keys -> "item"
-        "page" in keys || "subtitle" in keys -> "brief"
-        "match_title" in keys -> "attach"
-        "checked" in keys -> "option"
-        CardCommand.FIELD in keys -> "action"
+        "tone" in keys -> CardKind.ITEM.wire
+        "page" in keys || "subtitle" in keys -> CardKind.BRIEF.wire
+        "match_title" in keys -> CardKind.ATTACH.wire
+        "checked" in keys -> CardKind.OPTION.wire
+        CardCommand.FIELD in keys -> PluginGlyph.ACTION.wire
         "expire_s" in keys || "expanded_timeout_s" in keys || keys == setOf("on_expire") -> "time"
         "exp_bg" in keys || "trailing_tone" in keys -> "appearance"
         "tap" in keys || "card_tap" in keys || "expanded_tap" in keys -> "gesture"
@@ -126,13 +128,13 @@ internal fun groupIcon(group: BuilderGroup): String {
 internal fun FormFieldIcon(field: BuilderField) {
     val name = when {
         field.key == "key" -> "key"
-        field.key == CardCommand.FIELD -> "action"
+        field.key == CardCommand.FIELD -> PluginGlyph.ACTION.wire
         field.key == "kind" || field.key == "compact_cells" || field.key == "entries" -> "items"
         field.key == "shape" || field.key == "placement" || field.key.endsWith("_columns") -> "shape"
         field.key == "exp_pages" || field.key == "page" || field.key.startsWith("page_") -> "page"
         field.key == "data" -> "json"
         field.key == "exp_input" || field.key.startsWith("input_") -> "input"
-        field.key == "match_title" -> "attach"
+        field.key == "match_title" -> CardKind.ATTACH.wire
         field.key.contains("emoji") || field.key.endsWith("_b64") -> "image"
         field.type == BuilderFieldType.COLOR || field.options == TONES -> "appearance"
         field.type == BuilderFieldType.GESTURE -> when (field.key) {
@@ -141,7 +143,7 @@ internal fun FormFieldIcon(field: BuilderField) {
             else -> "tap"
         }
         field.key.endsWith("_ms") || field.key.endsWith("_s") -> "time"
-        field.type == BuilderFieldType.BOOL -> "option"
+        field.type == BuilderFieldType.BOOL -> CardKind.OPTION.wire
         field.type == BuilderFieldType.BUTTONS -> "button"
         field.type == BuilderFieldType.HAPTIC -> "gesture"
         field.type in setOf(BuilderFieldType.INT, BuilderFieldType.DECIMAL, BuilderFieldType.ROWS) -> "settings"

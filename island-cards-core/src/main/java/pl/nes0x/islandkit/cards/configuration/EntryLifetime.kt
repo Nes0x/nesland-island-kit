@@ -3,6 +3,19 @@ package pl.nes0x.islandkit.cards.configuration
 /** Untouched entries retain reference identity for delayed host requests. Deadlines are wall-clock times. */
 object EntryLifetime {
     const val EXPIRY = "_exp"
+    private const val MAX_RECHECK_MS = 24L * 60 * 60 * 1_000
+
+    fun delayUntil(deadline: Long, now: Long): Long = when {
+        deadline <= now -> 0L
+        now <= Long.MAX_VALUE - MAX_RECHECK_MS && deadline > now + MAX_RECHECK_MS -> MAX_RECHECK_MS
+        else -> deadline - now
+    }
+
+    fun durationMs(seconds: Long): Long = seconds.coerceIn(0L, Long.MAX_VALUE / 1_000L) * 1_000L
+
+    fun earliest(load: (String) -> List<IslandConfiguration>): Long? =
+        entryLimits.keys.minOf { kind -> load(kind).minOfOrNull(::expiry) ?: Long.MAX_VALUE }
+            .takeUnless { it == Long.MAX_VALUE }
 
     fun expiry(configuration: IslandConfiguration): Long = configuration[EXPIRY]?.toLongOrNull() ?: Long.MAX_VALUE
 

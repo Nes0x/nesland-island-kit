@@ -1,4 +1,8 @@
 <resources>
+    <string name="document_duplicate">A JSON object contains the same field twice. Keep one value for each field.</string>
+    <string name="document_invalid">Check the JSON structure and nesting.</string>
+    <string name="stored_list_unreadable">The saved list could not be read. It was left unchanged.</string>
+    <string name="invalid_action_target">Check the action, element type and ID after variable substitution.</string>
     <string name="list_limit">%1$s · Use up to %2$d entries.</string>
     <string name="list_invalid_entry">%1$s · Check entry %2$d.</string>
     <string name="list_token">%1$s · Remove the access token from entry %2$d.</string>

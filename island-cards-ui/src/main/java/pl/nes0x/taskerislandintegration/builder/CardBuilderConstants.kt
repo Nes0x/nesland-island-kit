@@ -1,4 +1,7 @@
 package pl.nes0x.taskerislandintegration.builder
 
-val EXTENDED_FIELDS = setOf("expanded_timeout_s", "on_timeout", "on_dismiss")
-val CARD_KINDS = listOf("item", "brief", "attach", "option")
+import pl.nes0x.islandkit.cards.configuration.CardKinds
+import pl.nes0x.islandkit.cards.configuration.LEGACY_HOST_FIELDS
+
+val EXTENDED_FIELDS = LEGACY_HOST_FIELDS
+val CARD_KINDS = CardKinds.all.toList()

@@ -1,6 +1,8 @@
 package pl.nes0x.islandkit.cards.configuration.validation
 
 import android.content.Context
+import pl.nes0x.islandkit.cards.configuration.CardActionKind
+import pl.nes0x.islandkit.cards.configuration.CardKind
 import pl.nes0x.islandkit.cards.configuration.ATTACHMENT_HEIGHT_DP
 import pl.nes0x.islandkit.cards.configuration.BEAT_MS
 import pl.nes0x.islandkit.cards.configuration.CardCommand
@@ -9,6 +11,8 @@ import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
 import pl.nes0x.islandkit.cards.configuration.Gestures
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
 import pl.nes0x.islandkit.cards.configuration.MAX_REQUEST_CHARS
+import pl.nes0x.islandkit.cards.configuration.MAX_EXPANDED_TIMEOUT_SECONDS
+import pl.nes0x.islandkit.cards.configuration.ITEM_KEY_LIMIT
 import pl.nes0x.islandkit.cards.configuration.NativePlacementChoices
 import pl.nes0x.islandkit.cards.configuration.PANEL_HEIGHT_DP
 import pl.nes0x.islandkit.cards.configuration.booleanValue
@@ -38,7 +42,7 @@ class ConfigurationValidator(
             when {
                 token.dynamic() -> !runtime
                 token == "default" -> !cardTap
-                token.startsWith("expand:") -> token.substringAfter(':').isNotBlank()
+                token.startsWith(CardActionKind.EXPAND_TARGET.token) -> token.substringAfter(':').let { it.isNotBlank() && it.length <= ITEM_KEY_LIMIT }
                 // Legacy alias kept valid for saved profiles; the picker offers "collapse" once.
                 token == "dismiss" -> true
                 else -> token in ACTION_HELP
@@ -49,10 +53,10 @@ class ConfigurationValidator(
         if (key == "expire_s") return value.trim().toLongOrNull()?.let { it >= 0 } == true
         val number = value.trim().toIntOrNull() ?: return false
         return when (key) {
-            "expanded_timeout_s" -> number in 0..86400
+            "expanded_timeout_s" -> number in 0..MAX_EXPANDED_TIMEOUT_SECONDS
             "exp_progress" -> number in 0..100
             "peek_ms" -> number == 0 || number.toLong() in CardCommand.peekRangeMs
-            "page_height", "exp_height" -> if (mode == "attach") number in ATTACHMENT_HEIGHT_DP else number in PANEL_HEIGHT_DP
+            "page_height", "exp_height" -> if (mode == CardKind.ATTACH.wire) number in ATTACHMENT_HEIGHT_DP else number in PANEL_HEIGHT_DP
             else -> true
         }
     }
@@ -68,7 +72,7 @@ class ConfigurationValidator(
         }
         if (mode == CardCommand.MODE && action == CardCommand.SET) invalid(CardCommand.FIELD)
         if (action == CardCommand.BATCH && configuration.stringValue("entries").isBlank()) invalid("entries")
-        if ((action == CardCommand.COLLAPSE || action == CardCommand.DISMISS || action == CardCommand.KEEP_ALIVE) && configuration.normalizedKind() in setOf("option", "attach")) {
+        if ((action == CardCommand.COLLAPSE || action == CardCommand.DISMISS || action == CardCommand.KEEP_ALIVE) && configuration.normalizedKind() in setOf(CardKind.OPTION.wire, CardKind.ATTACH.wire)) {
             invalid("kind")
         }
         rules.overlongFields(runtime).forEach(::invalid)
@@ -81,7 +85,7 @@ class ConfigurationValidator(
             if (field.type == BuilderFieldType.BUTTONS && !ConfigurationJson.isVariable(value)) {
                 rules.buttons.forEachIndexed { index, button ->
                     if (!validActions(button.actions)) report(context.getString(R.string.invalid_button_action, index + 1))
-                    if (button.haptic.isNotBlank() && !button.haptic.dynamic() && !CardHaptics.isValid(button.haptic)) {
+                    if (button.haptic.isNotBlank() && (runtime || !button.haptic.dynamic()) && !CardHaptics.isValid(button.haptic)) {
                         invalid("exp_buttons")
                     }
                 }
@@ -89,7 +93,7 @@ class ConfigurationValidator(
         }
         if (configuration.keys.any { it in ConfigurationJson.lists }) {
             val unknown = mutableListOf<String>()
-            runCatching { ListValidator.cleanLists(configuration.toMutableMap(), unknown, "", runtime) }
+            runCatching { ListValidator.cleanLists(configuration.toMutableMap(), unknown, "", runtime, rules.nativePresentationEnabled) }
                 .onFailure { report(it.configurationMessage(context, R.string.inline_check_lists_1d93df50)) }
             if (unknown.isNotEmpty()) report(context.getString(R.string.inline_unsupported_fields_8f387403) + " · " + unknown.joinToString())
         }
@@ -103,6 +107,7 @@ class ConfigurationValidator(
 
     private fun valid(field: BuilderField, value: String): Boolean {
         val key = field.key
+        if (key == "key" && runtime && value.dynamic()) return false
         if (key in ConfigurationJson.lists) {
             if (ConfigurationJson.isVariable(value)) return !runtime
             return when (key) {
@@ -128,12 +133,13 @@ class ConfigurationValidator(
     private fun validCell(cell: IslandConfiguration): Boolean {
         val tone = cell.stringValue("tone")
         val solo = cell.stringValue("solo_only")
-        return (tone.isBlank() || tone.lowercase() in TONES || (!runtime && tone.dynamic())) &&
+        return (!runtime || !cell.stringValue("key").dynamic()) &&
+            (tone.isBlank() || tone.lowercase() in TONES || (!runtime && tone.dynamic())) &&
             (solo.isBlank() || solo.flagValue() != null || (!runtime && solo.dynamic()))
     }
 
     private fun validPage(page: IslandConfiguration): Boolean {
         val progress = page["exp_progress"] ?: return true
-        return (!runtime && progress.dynamic()) || validInteger("exp_progress", progress)
+        return progress.isEmpty() || (!runtime && progress.dynamic()) || validInteger("exp_progress", progress)
     }
 }

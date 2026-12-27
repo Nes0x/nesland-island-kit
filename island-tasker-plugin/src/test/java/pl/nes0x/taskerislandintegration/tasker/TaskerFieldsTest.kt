@@ -15,6 +15,35 @@ import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [34])
 class TaskerFieldsTest {
+    @Test fun aBlankReplacementCannotBroadenACommandOrEraseItsTarget() {
+        for (field in listOf("key", "kind", "action")) {
+            val bundle = Bundle()
+            TaskerFields.write(bundle, mapOf(field to "%variable"))
+            bundle.putString("ti_field_$field", "  ")
+            assertTrue(runCatching { TaskerFields.read(bundle) }.isFailure)
+        }
+        val explicit = Bundle()
+        TaskerFields.write(explicit, mapOf("kind" to "", "text" to "%message"))
+        explicit.putString("ti_field_text", "")
+        assertEquals(mapOf("kind" to "", "text" to ""), TaskerFields.read(explicit))
+    }
+
+    @Test fun nestedTargetsStayRequiredButOpaqueDataAndDisplayTextCanBeCleared() {
+        val bundle = Bundle()
+        val fields = TaskerFields.write(bundle, mapOf("json" to
+            """{"action":"batch","entries":[{"key":"%entry","data":{"key":"%data"},"text":"%title"}]}"""))
+        fun replace(variable: String, value: String) {
+            bundle.putString(fields.single { bundle.getString(it) == variable }, value)
+        }
+        replace("%data", "")
+        replace("%title", "")
+        val item = JSONObject(TaskerFields.read(bundle).getValue("json")).getJSONArray("entries").getJSONObject(0)
+        assertEquals("", item.getString("text"))
+        assertEquals("", item.getJSONObject("data").getString("key"))
+        replace("%entry", "")
+        assertTrue(runCatching { TaskerFields.read(bundle) }.isFailure)
+    }
+
     @Test fun nestedTaskerVariablesAreSubstitutedWithoutExposingTokensAsReplaceableFields() {
         val configuration: IslandConfiguration = mapOf(
             "token" to "secret",

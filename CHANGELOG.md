@@ -2,6 +2,10 @@
 
 ## 0.1.0-alpha.1 (unreleased)
 
+- Share card kinds and capacities, host storage, Tasker XML record identities, action aliases and editor dialog states without changing serialized identifiers.
+- Check ambiguous JSON, batch targets and nested rows before updating drafts. Keep expired records available for callback processing and apply rolling limits to live entries only.
+- Mark dynamic Tasker targets in new bundles. Keep format 1 and existing replacement names. Gate native placement fields and page-independent Brief taps by host.
+
 - Resolve compact content consistently for both hosts and share icon rendering.
 - Share confirmation dialogs, Tasker event filters and query fields. Localize field feedback and legacy action names while retaining stable keys for validation and import.
 

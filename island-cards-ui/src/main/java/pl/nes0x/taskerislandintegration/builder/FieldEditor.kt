@@ -17,6 +17,8 @@ import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.unit.dp
+import pl.nes0x.taskerislandintegration.design.PluginGlyph
+import pl.nes0x.islandkit.cards.configuration.CardKind
 import pl.nes0x.islandkit.cards.ui.R
 import pl.nes0x.islandkit.cards.ui.preview.IslandPreviewRenderer
 import pl.nes0x.taskerislandintegration.design.FieldTitle
@@ -122,7 +124,9 @@ internal fun FieldEditor(
             val action = builderState.values[CardCommand.FIELD]?.normalizedChoice()
             val options = when {
                 field.key == CardCommand.FIELD -> field.options
-                field.key == "kind" && action in setOf("collapse", "dismiss", "keep_alive") -> listOf("", "item", "brief")
+                field.key == "kind" && CardCommand.fromWire(action.orEmpty()) in
+                    setOf(CardCommand.COLLAPSE, CardCommand.DISMISS, CardCommand.KEEP_ALIVE) ->
+                    listOf("", CardKind.ITEM.wire, CardKind.BRIEF.wire)
                 else -> listOf("") + field.options
             }
             ChipsField(field, fieldValue, options, {
@@ -157,7 +161,7 @@ internal fun FieldEditor(
                 ExpandablePanel(
                     stringResource(R.string.inline_advanced_card_tap_actions_3978858d),
                     initiallyExpanded = custom,
-                    icon = "action",
+                    icon = PluginGlyph.ACTION.wire,
                     nested = true,
                     showDivider = false,
                 ) {

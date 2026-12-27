@@ -2,6 +2,7 @@ package pl.nes0x.taskerislandintegration.builder
 
 import android.content.Context
 import org.json.JSONObject
+import pl.nes0x.islandkit.cards.configuration.CardKind
 import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
 import pl.nes0x.islandkit.cards.configuration.ConfigurationProblem
@@ -42,10 +43,10 @@ class DraftImport(
                 importedValues[CardCommand.FIELD] = importedValues.stringValue(CardCommand.FIELD).normalizedChoice()
                 importedValues["kind"]?.let { importedValues["kind"] = it.normalizedChoice() }
             } else importedValues.remove("kind")
-            if (newMode == "brief") importedValues.normalizeBriefTap()
+            if (newMode == CardKind.BRIEF.wire) importedValues.normalizeBriefTap()
             val fields = BuilderRules(newMode, importedValues, nativePresentationEnabled).fields
             val unknown = (importedValues.keys - fields.keys).toMutableList()
-            ListValidator.cleanLists(importedValues, unknown, "")
+            ListValidator.cleanLists(importedValues, unknown, "", runtime = false, nativePresentationEnabled)
             if (!acceptUnknown && unknown.isNotEmpty()) {
                 throw UnknownDraftFields(unknown)
             }
@@ -64,8 +65,10 @@ class DraftImport(
         }
     }
 
-    fun validate(context: Context) {
-        val errors = BuilderRules(mode, draftFields(values, buttons, rows)).errors(context)
+    fun validate(context: Context) = validate(context, nativePresentationEnabled = false)
+
+    fun validate(context: Context, nativePresentationEnabled: Boolean) {
+        val errors = BuilderRules(mode, draftFields(values, buttons, rows), nativePresentationEnabled).errors(context)
         require(errors.isEmpty()) { errors.joinToString() }
     }
 }

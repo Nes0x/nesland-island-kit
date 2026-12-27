@@ -1,5 +1,9 @@
 package pl.nes0x.islandkit.cards.configuration.validation
 
+import pl.nes0x.islandkit.cards.configuration.CardKind
+import pl.nes0x.islandkit.cards.configuration.CardKinds
+import pl.nes0x.islandkit.cards.configuration.BriefTapPolicy
+
 import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
@@ -41,6 +45,7 @@ class EntryFields(private val rules: BuilderRules, private val raw: IslandConfig
     private val patch = rules.partialUpdate
     private val surface = rules.surface
     private val cardSurface = rules.cardSurface
+    private val keepBriefTap = rules.briefTapPolicy == BriefTapPolicy.KEEP_WITHOUT_PAGE
     private val line = rules.line
     private val icon = rules.icon
     private val standard = rules.standard
@@ -54,15 +59,16 @@ class EntryFields(private val rules: BuilderRules, private val raw: IslandConfig
         listOf("emoji", "icon_b64", "text").any { raw.stringValue(it).dynamic() }
 
     override fun active(key: String): Boolean {
+        if (key == "brief_tap" && keepBriefTap) return true
         if (surfaceField(key) && !surface && !(cardSurface && key in cardContentFields)) return false
         if (key.startsWith("line_") && key != "line_visible" && !line) return false
         return when (key) {
-            "text" -> if (mode == "item") standard else !raw.hasValue("title") || patch || raw.stringValue("title").dynamic()
-            "exp_height" -> mode != "brief" || !raw.hasValue("page_height")
+            "text" -> if (rules.kind == CardKind.ITEM) standard else !raw.hasValue("title") || patch || raw.stringValue("title").dynamic()
+            "exp_height" -> rules.kind != CardKind.BRIEF || !raw.hasValue("page_height")
             "priority" -> !raw.hasValue("priority_override") || patch
-            "tone" -> mode == "item" || icon || trailing || patch
-            "icon_b64" -> mode != "item" || standard
-            "emoji" -> (mode != "item" || standard) && (!raw.hasValue("icon_b64") || raw.stringValue("icon_b64").dynamic())
+            "tone" -> rules.kind == CardKind.ITEM || icon || trailing || patch
+            "icon_b64" -> rules.kind != CardKind.ITEM || standard
+            "emoji" -> (rules.kind != CardKind.ITEM || standard) && (!raw.hasValue("icon_b64") || raw.stringValue("icon_b64").dynamic())
             "text2" -> standard && second
             "text_tone" -> standard && (raw.hasValue("text") || raw.hasValue("text2") || patch)
             "solo_only" -> standard && (raw.hasValue("text") || patch)
@@ -81,14 +87,14 @@ class EntryFields(private val rules: BuilderRules, private val raw: IslandConfig
             "input_action", "input_clear", "exp_input_button" -> "exp_input" in raw || patch
             "exp_button_columns" -> inherited("exp_buttons") || hasButtons
             "haptic_line" -> line || patch
-            "haptic_long" -> mode in setOf("item", "brief", "attach")
-            "haptic_card" -> mode == "brief"
+            "haptic_long" -> mode in CardKinds.views
+            "haptic_card" -> rules.kind == CardKind.BRIEF
             "haptic_background" -> surface || cardSurface || patch
             "haptic_button" -> inherited("exp_buttons") || hasButtons
-            "haptic_switch" -> mode == "option"
+            "haptic_switch" -> rules.kind == CardKind.OPTION
             "exp_progress_label" -> raw.hasValue("exp_progress") || inherited("exp_progress") || (surface && hasPageProgress)
             "beat_offset_ms" -> raw.hasValue("beat_ms") || inherited("beat_ms")
-            "accent" -> mode == "item" || surface || cardSurface
+            "accent" -> rules.kind == CardKind.ITEM || surface || cardSurface
             else -> true
         }
     }

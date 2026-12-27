@@ -35,13 +35,18 @@ class EntryRules @JvmOverloads constructor(
         updated.keys.removeAll(commandFields)
         updated["key"] = key
         expiryAfterUpdate(fields, previous, now)?.let { updated[EntryLifetime.EXPIRY] = it }
-        return buildList(if (retainedLimit == null) limit else entries.size + 1) {
+        return buildList(entries.size + 1) {
             add(updated)
+            var liveCount = 1
             for (entry in entries) {
-                // Keep expired records for EntryLifetime.publication to emit their normal events.
-                // Imported larger collections may be edited but cannot gain another live entry.
-                if (retainedLimit == null && size == limit) break
-                if (entry["key"] != key) add(entry)
+                if (entry["key"] == key) continue
+                // Deadlines can pass before a delayed publication. Keep the expiry event
+                // even at the tail, without evicting a live entry to make room for it.
+                if (EntryLifetime.isLive(entry, now)) {
+                    if (retainedLimit == null && liveCount >= limit) continue
+                    liveCount++
+                }
+                add(entry)
             }
         }
     }
@@ -76,8 +81,8 @@ class EntryRules @JvmOverloads constructor(
     private fun expiryAfterUpdate(input: IslandConfiguration, previous: IslandConfiguration, now: Long): String? {
         val seconds = input.stringValue("expire_s").trim().toLongOrNull() ?: return previous[EntryLifetime.EXPIRY]
         if (seconds <= 0) return null
-        val maximum = (Long.MAX_VALUE - now) / MILLIS_PER_SECOND
-        return (now + seconds.coerceAtMost(maximum) * MILLIS_PER_SECOND).toString()
+        val duration = EntryLifetime.durationMs(seconds)
+        return if (now > Long.MAX_VALUE - duration) Long.MAX_VALUE.toString() else (now + duration).toString()
     }
 
     /** Repeated keys merge against earlier operations in the same batch. No partial result escapes. */
@@ -95,7 +100,6 @@ class EntryRules @JvmOverloads constructor(
     }
 
     private companion object {
-        const val MILLIS_PER_SECOND = 1_000L
         val commandFields = setOf(
             CardCommand.FIELD, "token", "json", "peek", "peek_ms", "expand", "merge", "expire_s", EntryLifetime.EXPIRY, "entries",
         )

@@ -8,6 +8,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import org.json.JSONObject
+import pl.nes0x.islandkit.cards.configuration.CardKind
 import pl.nes0x.islandkit.cards.configuration.CardHaptics
 import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
 import pl.nes0x.islandkit.cards.configuration.builderLegacyAlias
@@ -93,7 +94,7 @@ internal fun ObjectListEditor(
                                 val allowed = BuilderRules(identifier, entry, nativePresentationEnabled).fields
                                 val common = entry.filterKeys { it in allowed }
                                 val changed = ConfigurationJson.encode(common, jsonObject).put("kind", identifier)
-                                if (nativePresentationEnabled && identifier == "item" && !changed.has("line_visible")) {
+                                if (nativePresentationEnabled && identifier == CardKind.ITEM.wire && !changed.has("line_visible")) {
                                     changed.put("line_visible", "false")
                                 }
                                 this[index] = changed

@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.islandkit.cards.configuration.CardKind
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
 import pl.nes0x.islandkit.cards.configuration.booleanValue
 import pl.nes0x.islandkit.cards.configuration.dynamic
@@ -16,7 +17,7 @@ fun IslandConfiguration.hasLineContent(): Boolean =
         .any { stringValue(it).isNotBlank() }
 
 /** Only report a definite draft conflict when it does not depend on a Tasker value. */
-fun afterSendLineHint(draft: IslandConfiguration, rules: BuilderRules = BuilderRules("item", draft)): Int? {
+fun afterSendLineHint(draft: IslandConfiguration, rules: BuilderRules = BuilderRules(CardKind.ITEM.wire, draft)): Int? {
     val peek = draft.booleanValue("peek")
     if (draft.isDisabled("line_visible")) return if (peek) R.string.line_hint_disabled else null
     val variablePeek = draft.stringValue("peek").dynamic()
@@ -35,12 +36,12 @@ fun afterSendLineHint(draft: IslandConfiguration, rules: BuilderRules = BuilderR
 }
 
 fun visibilityConflict(mode: String, draft: IslandConfiguration): Int? = when {
-    mode == "item" && draft.isDisabled("compact_visible") && draft.isDisabled("line_visible") &&
+    mode == CardKind.ITEM.wire && draft.isDisabled("compact_visible") && draft.isDisabled("line_visible") &&
         !BuilderRules(mode, draft).surface -> R.string.warn_both_hidden
-    mode == "item" && draft.isDisabled("expanded") && draft.any { (key, value) ->
+    mode == CardKind.ITEM.wire && draft.isDisabled("expanded") && draft.any { (key, value) ->
         value.isNotBlank() && (key == "expand" && draft.booleanValue(key) || key.startsWith("exp_"))
     } -> R.string.warn_expanded
-    mode == "brief" && draft.isDisabled("page") -> {
+    mode == CardKind.BRIEF.wire && draft.isDisabled("page") -> {
         val rules = BuilderRules(mode, draft)
         R.string.warn_page.takeIf {
             draft.any { (key, value) ->

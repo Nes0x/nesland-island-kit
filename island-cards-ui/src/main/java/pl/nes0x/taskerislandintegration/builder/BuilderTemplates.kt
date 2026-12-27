@@ -15,6 +15,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
+import pl.nes0x.islandkit.cards.configuration.CardKind
 import pl.nes0x.islandkit.cards.core.R as CoreR
 import pl.nes0x.islandkit.cards.ui.R
 
@@ -62,7 +63,7 @@ fun TemplateDialog(
     onLoad: (String) -> Unit,
     profileContent: (@Composable () -> Unit)? = null,
 ) {
-    var selected by rememberSaveable { mutableIntStateOf(if (mode == "brief") 1 else 0) }
+    var selected by rememberSaveable { mutableIntStateOf(if (mode == CardKind.BRIEF.wire) 1 else 0) }
     val sections = templateGroups.map { it.title } + (if (profileContent != null) listOf(R.string.template_profiles) else emptyList())
     Dialog(onDismissRequest = onDismiss, properties = DialogProperties(usePlatformDefaultWidth = false)) {
         Surface(
