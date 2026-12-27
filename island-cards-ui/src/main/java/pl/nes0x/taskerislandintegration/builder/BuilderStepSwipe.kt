@@ -23,12 +23,13 @@ fun Modifier.builderStepSwipe(
     previousStep: Int?,
     nextStep: Int?,
     enabled: Boolean,
+    rejectLongPress: Boolean = false,
     onStep: (Int) -> Unit,
 ): Modifier {
     val navigate by rememberUpdatedState(onStep)
     val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
     if (!enabled || (previousStep == null && nextStep == null)) return this
-    return builderAxisSwipe(SwipeAxis.Horizontal, previousStep, nextStep, rtl) { delta, minimumDistance ->
+    return builderAxisSwipe(SwipeAxis.Horizontal, previousStep, nextStep, rtl, rejectLongPress = rejectLongPress) { delta, minimumDistance ->
         builderSwipeTarget(delta.x, delta.y, minimumDistance, previousStep, nextStep, rtl)?.let(navigate)
     }
 }
@@ -86,8 +87,9 @@ private enum class SwipeAxis { Horizontal, Vertical }
 private fun Modifier.builderAxisSwipe(
     axis: SwipeAxis,
     vararg keys: Any?,
+    rejectLongPress: Boolean = false,
     onSwipe: (Offset, Float) -> Unit,
-): Modifier = pointerInput(axis, *keys) {
+): Modifier = pointerInput(axis, rejectLongPress, *keys) {
     val slop = viewConfiguration.touchSlop
     val minimumDistance = maxOf(48.dp.toPx(), slop * 3f)
     awaitEachGesture {
@@ -110,6 +112,7 @@ private fun Modifier.builderAxisSwipe(
             }
             if (change.isConsumed) return@awaitEachGesture
             if (!claimed) {
+                if (rejectLongPress && change.uptimeMillis - down.uptimeMillis >= viewConfiguration.longPressTimeoutMillis) return@awaitEachGesture
                 val main = abs(if (axis == SwipeAxis.Horizontal) delta.x else delta.y)
                 val cross = abs(if (axis == SwipeAxis.Horizontal) delta.y else delta.x)
                 if (cross >= slop && cross >= main) return@awaitEachGesture
