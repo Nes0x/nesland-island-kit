@@ -5,11 +5,29 @@ data class EntryUpdate(val kind: String, val key: String, val fields: IslandConf
 
 enum class BriefTapPolicy { PAGE_ONLY, KEEP_WITHOUT_PAGE }
 
+/** A non-evicting host capacity was reached. The caller must not persist a partial batch. */
+class EntryCapacityExceeded(val kind: String, val maximum: Int) : IllegalArgumentException()
+
 /** Pure entry transitions. A host writes the returned lists only after the whole request succeeds. */
-class EntryRules(private val briefTap: BriefTapPolicy) {
+class EntryRules @JvmOverloads constructor(
+    private val briefTap: BriefTapPolicy,
+    // By default legacy providers keep rolling latest-entry limits. A native host may
+    // retain entries until explicit removal, expiry or replacement instead.
+    private val retainedLimits: Map<String, Int> = emptyMap(),
+) {
+    init {
+        require(retainedLimits.all { (kind, maximum) -> kind in entryLimits && maximum > 0 })
+    }
     fun upsert(entries: List<IslandConfiguration>, update: EntryUpdate, now: Long): List<IslandConfiguration> {
         val (kind, key, fields) = update
-        val limit = entryLimits.getValue(kind)
+        val retainedLimit = retainedLimits[kind]
+        val limit = retainedLimit ?: entryLimits.getValue(kind)
+        if (retainedLimit != null) {
+            val replacingLive = entries.any { it["key"] == key && EntryLifetime.isLive(it, now) }
+            if (!replacingLive && entries.count { EntryLifetime.isLive(it, now) } >= retainedLimit) {
+                throw EntryCapacityExceeded(kind, retainedLimit)
+            }
+        }
         val previous = if (fields.booleanValue("merge")) {
             entries.firstOrNull { it["key"] == key && EntryLifetime.isLive(it, now) }.orEmpty()
         } else emptyMap()
@@ -17,10 +35,12 @@ class EntryRules(private val briefTap: BriefTapPolicy) {
         updated.keys.removeAll(commandFields)
         updated["key"] = key
         expiryAfterUpdate(fields, previous, now)?.let { updated[EntryLifetime.EXPIRY] = it }
-        return buildList(limit) {
+        return buildList(if (retainedLimit == null) limit else entries.size + 1) {
             add(updated)
             for (entry in entries) {
-                if (size == limit) break
+                // Keep expired records for EntryLifetime.publication to emit their normal events.
+                // Imported larger collections may be edited but cannot gain another live entry.
+                if (retainedLimit == null && size == limit) break
                 if (entry["key"] != key) add(entry)
             }
         }

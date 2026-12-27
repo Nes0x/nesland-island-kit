@@ -54,4 +54,42 @@ class EntryRulesTest {
         assertEquals(CardCommand.choices.distinct(), CardCommand.choices)
         assertFalse("" in CardCommand.choices)
     }
+
+    @Test fun providerStillKeepsFourNewestBriefCardsButOptInHostRetainsThem() {
+        val updates = (0..5).map { EntryUpdate(CardKinds.BRIEF, "b$it", mapOf("title" to "$it")) }
+        val original = rules.batch(updates.asSequence(), 0) { emptyList() }.getValue(CardKinds.BRIEF)
+        assertEquals(listOf("b5", "b4", "b3", "b2"), original.map { it["key"] })
+
+        val retaining = EntryRules(BriefTapPolicy.KEEP_WITHOUT_PAGE, retainedLimits = mapOf(CardKinds.BRIEF to 6))
+        val retained = retaining.batch(updates.asSequence(), 0) { emptyList() }.getValue(CardKinds.BRIEF)
+        assertEquals(6, retained.size)
+        val problem = assertThrows(EntryCapacityExceeded::class.java) {
+            retaining.upsert(retained, EntryUpdate(CardKinds.BRIEF, "new", emptyMap()), 0)
+        }
+        assertEquals(CardKinds.BRIEF, problem.kind)
+        assertEquals(6, problem.maximum)
+        assertEquals("b0", retained.last()["key"])
+    }
+
+    @Test fun retainedCapacityUsesOnlyLiveEntriesAndLeavesExpiredEventsForPublication() {
+        val retaining = EntryRules(BriefTapPolicy.KEEP_WITHOUT_PAGE, retainedLimits = mapOf(CardKinds.BRIEF to 2))
+        val expired = mapOf("key" to "dead", "_exp" to "100")
+        val kept = mapOf("key" to "live", "title" to "keep")
+        val saved = retaining.upsert(listOf(kept, expired), EntryUpdate(CardKinds.BRIEF, "new", emptyMap()), 100)
+        assertEquals(3, saved.size)
+        val publication = EntryLifetime.publication(100) { if (it == CardKinds.BRIEF) saved else emptyList() }
+        assertEquals(listOf("new", "live"), publication.live.getValue(CardKinds.BRIEF).map { it["key"] })
+        assertEquals(listOf(CardKinds.BRIEF to expired), publication.expired)
+    }
+
+    @Test fun retainedCapacityAllowsExistingKeyUpdatesWithoutTruncatingImportedCollection() {
+        val retaining = EntryRules(BriefTapPolicy.KEEP_WITHOUT_PAGE, retainedLimits = mapOf(CardKinds.BRIEF to 2))
+        val imported = listOf("a", "b", "c").map { mapOf("key" to it) }
+        val updated = retaining.upsert(imported, EntryUpdate(CardKinds.BRIEF, "c", mapOf("title" to "changed")), 0)
+        assertEquals(listOf("c", "a", "b"), updated.map { it["key"] })
+        assertEquals("changed", updated.first()["title"])
+        assertThrows(EntryCapacityExceeded::class.java) {
+            retaining.upsert(updated, EntryUpdate(CardKinds.BRIEF, "d", emptyMap()), 0)
+        }
+    }
 }
