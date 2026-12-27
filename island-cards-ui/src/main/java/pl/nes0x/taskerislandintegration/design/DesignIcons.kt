@@ -17,6 +17,10 @@ import pl.nes0x.islandkit.cards.ui.R
 
 @Composable
 fun DesignIcon(name: String, modifier: Modifier = Modifier, tint: Color = MaterialTheme.colorScheme.primary) {
+    if (name == "info" || name == "warning") {
+        BuilderIcon(name, modifier, tint)
+        return
+    }
     val resource = when (name) {
         "item" -> R.drawable.ic_plugin_item
         "brief" -> R.drawable.ic_plugin_brief

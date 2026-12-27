@@ -1,0 +1,3 @@
+<resources>
+    <string name="builder_invalid_document">Nie udało się odczytać konfiguracji. Sprawdź JSON.</string>
+</resources>

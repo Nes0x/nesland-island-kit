@@ -9,6 +9,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import pl.nes0x.islandkit.cards.ui.R
+import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.stringValue
 import pl.nes0x.islandkit.cards.configuration.validation.BuilderRules
 import pl.nes0x.islandkit.cards.configuration.validation.MODES
@@ -17,6 +18,10 @@ import pl.nes0x.taskerislandintegration.design.BuilderIcon
 import pl.nes0x.taskerislandintegration.design.DesignIcon
 import pl.nes0x.taskerislandintegration.design.ExpandablePanel
 import pl.nes0x.taskerislandintegration.design.FieldTitle
+import pl.nes0x.taskerislandintegration.design.HostChoiceOption
+import pl.nes0x.taskerislandintegration.design.HostChoiceRequest
+import pl.nes0x.taskerislandintegration.design.HostChoiceScope
+import pl.nes0x.taskerislandintegration.design.LocalHostChoicePicker
 import pl.nes0x.islandkit.cards.ui.preview.IslandPreviewRenderer
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -31,24 +36,37 @@ fun BuilderBasics(
     val context = LocalContext.current
     BuilderGroupSurface {
         FieldTitle(stringResource(R.string.inline_what_would_you_like_to_creat_0fafd524), stringResource(R.string.inline_fields_accept_tasker_variabl_9c6e5bab))
-        var showModes by remember { mutableStateOf(false) }
-        Box(Modifier.fillMaxWidth()) {
-            OutlinedButton(onClick = { showModes = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
-                BuilderIcon(builderState.mode)
-                Spacer(Modifier.width(12.dp))
-                Text(modeLabelResource(builderState.mode)?.let(context::getString) ?: builderState.mode, Modifier.weight(1f))
-                Text("⌄")
-            }
-            DropdownMenu(expanded = showModes, onDismissRequest = { showModes = false }) {
-                MODES.forEach { (identifier, name) ->
-                    DropdownMenuItem(
-                        text = { Text(context.getString(name)) },
-                        leadingIcon = { BuilderIcon(identifier) },
-                        onClick = {
-                            showModes = false
-                            if (identifier != builderState.mode) onChangeMode(identifier)
-                        },
-                    )
+        val hostPicker = LocalHostChoicePicker.current
+        if (hostPicker != null) {
+            hostPicker(HostChoiceRequest(
+                scope = HostChoiceScope.BUILDER_MODE,
+                title = stringResource(R.string.inline_what_would_you_like_to_creat_0fafd524),
+                selected = builderState.mode,
+                choices = MODES.map { (id, name) ->
+                    HostChoiceOption(id, stringResource(name), modeDescription(id))
+                },
+                onSelected = { identifier -> if (identifier != builderState.mode) onChangeMode(identifier) },
+            ))
+        } else {
+            var showModes by remember { mutableStateOf(false) }
+            Box(Modifier.fillMaxWidth()) {
+                OutlinedButton(onClick = { showModes = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
+                    BuilderIcon(builderState.mode)
+                    Spacer(Modifier.width(12.dp))
+                    Text(modeLabelResource(builderState.mode)?.let(context::getString) ?: builderState.mode, Modifier.weight(1f))
+                    Text("⌄")
+                }
+                DropdownMenu(expanded = showModes, onDismissRequest = { showModes = false }) {
+                    MODES.forEach { (identifier, name) ->
+                        DropdownMenuItem(
+                            text = { Text(context.getString(name)) },
+                            leadingIcon = { BuilderIcon(identifier) },
+                            onClick = {
+                                showModes = false
+                                if (identifier != builderState.mode) onChangeMode(identifier)
+                            },
+                        )
+                    }
                 }
             }
         }
@@ -106,8 +124,8 @@ fun BuilderExport(
     val configuration = rules.payload()
     Text(configurationSummary(builderState.mode, configuration), style = MaterialTheme.typography.titleMedium)
 
-    if (builderState.mode == "action") {
-        commandDescription(configuration.stringValue("action"))?.let { Text(stringResource(it)) }
+    if (builderState.mode == CardCommand.MODE) {
+        commandDescription(configuration.stringValue(CardCommand.FIELD))?.let { Text(stringResource(it)) }
     }
     ExpandablePanel(context.getString(R.string.inline_show_json_ab3dcc66), icon = "json", card = true) {
         FieldTitle(stringResource(R.string.inline_configuration_details_6695a488),

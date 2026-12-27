@@ -31,31 +31,55 @@ fun FloatingNavigationSurface(
     )
 }
 
-private val dockedNavigationShape = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp)
+object DockDimensions {
+    val SideMargin = 24.dp
+    val Corner = 24.dp
+    val ItemHeight = 60.dp
+}
 
 @Composable
 fun DockedNavigationSurface(
     modifier: Modifier = Modifier,
     content: @Composable () -> Unit,
 ) {
-    Box(
-        modifier = Modifier.fillMaxWidth().padding(horizontal = 20.dp),
-        contentAlignment = Alignment.BottomCenter,
-    ) {
-        // Paint through the system navigation inset; keep the actions above it or the IME.
+    NavigationDock(surfaceModifier = modifier) { content() }
+}
+
+@Composable
+fun NavigationDock(
+    modifier: Modifier = Modifier,
+    surfaceModifier: Modifier = Modifier,
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    Box(modifier.fillMaxWidth().padding(horizontal = DockDimensions.SideMargin)) {
         Surface(
-            modifier = modifier.widthIn(max = FloatingNavigationMaxWidth).fillMaxWidth(),
-            shape = dockedNavigationShape,
+            modifier = surfaceModifier.fillMaxWidth(),
+            shape = RoundedCornerShape(topStart = DockDimensions.Corner, topEnd = DockDimensions.Corner),
             color = MaterialTheme.colorScheme.surfaceContainerHigh,
-            shadowElevation = 4.dp,
+            tonalElevation = 3.dp,
+            shadowElevation = 6.dp,
         ) {
-            Box(
+            Column(
                 modifier = Modifier.fillMaxWidth().windowInsetsPadding(
                     WindowInsets.navigationBars.union(WindowInsets.displayCutout).union(WindowInsets.ime)
                         .only(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom),
                 ),
-                contentAlignment = Alignment.Center,
-            ) { content() }
+                content = content,
+            )
         }
     }
+}
+
+@Composable
+fun DockedNavigationRow(
+    modifier: Modifier = Modifier,
+    content: @Composable RowScope.() -> Unit,
+) {
+    Row(
+        modifier = modifier.fillMaxWidth().heightIn(min = DockDimensions.ItemHeight)
+            .padding(horizontal = 5.dp, vertical = 6.dp),
+        horizontalArrangement = Arrangement.spacedBy(4.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        content = content,
+    )
 }

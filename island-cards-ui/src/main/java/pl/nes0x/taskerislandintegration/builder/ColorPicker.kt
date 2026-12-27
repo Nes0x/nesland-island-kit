@@ -19,6 +19,7 @@ import pl.nes0x.islandkit.cards.ui.R
 import pl.nes0x.islandkit.cards.configuration.dynamic
 import pl.nes0x.taskerislandintegration.surface.colorOf
 import pl.nes0x.taskerislandintegration.design.CustomColorDialog
+import pl.nes0x.taskerislandintegration.design.HostDialog
 import pl.nes0x.taskerislandintegration.design.BuilderIcon
 import pl.nes0x.taskerislandintegration.design.IslandInputShape
 import pl.nes0x.taskerislandintegration.design.colorHex
@@ -82,7 +83,7 @@ private fun FormColorDialog(
         var variable by rememberSaveable { mutableStateOf(value.takeIf { it.dynamic() } ?: "%") }
         val trimmed = variable.trim()
         val valid = trimmed.startsWith('%') && trimmed.dynamic()
-        AlertDialog(
+        HostDialog(
             onDismissRequest = { dialog = "palette" },
             title = { Text(stringResource(R.string.color_tasker_variable)) },
             text = {
@@ -104,8 +105,9 @@ private fun FormColorDialog(
         )
         return
     }
-    AlertDialog(
+    HostDialog(
         onDismissRequest = onDismiss,
+        contentOwnsScroll = true,
         title = { Text(title) },
         text = {
             Column(

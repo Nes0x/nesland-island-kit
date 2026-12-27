@@ -2,8 +2,9 @@ package pl.nes0x.taskerislandintegration.builder
 
 import android.content.Context
 import org.json.JSONObject
-import pl.nes0x.islandkit.cards.ui.R
+import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
+import pl.nes0x.islandkit.cards.configuration.ConfigurationProblem
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
 import pl.nes0x.islandkit.cards.configuration.SurfaceButton
 import pl.nes0x.islandkit.cards.configuration.SurfaceRow
@@ -15,6 +16,10 @@ import pl.nes0x.islandkit.cards.configuration.validation.BuilderRules
 import pl.nes0x.islandkit.cards.configuration.validation.ListValidator
 import pl.nes0x.islandkit.cards.configuration.validation.configurationMode
 import pl.nes0x.islandkit.cards.configuration.validation.modeSchema
+import pl.nes0x.islandkit.cards.core.R as CoreR
+
+class UnknownDraftFields(names: List<String>) :
+    ConfigurationProblem(CoreR.string.inline_unsupported_fields_1_s_83004d87, names.joinToString())
 
 /** Parse into private data first. Only apply a complete, accepted document to the editor. */
 class DraftImport(
@@ -26,20 +31,23 @@ class DraftImport(
     val unknown: List<String>,
 ) {
     companion object {
-        fun parse(context: Context, text: String, acceptUnknown: Boolean = false): DraftImport {
+        fun parse(
+            context: Context, text: String, acceptUnknown: Boolean = false,
+            nativePresentationEnabled: Boolean = false,
+        ): DraftImport {
             val jsonObject = ConfigurationJson.parse(text)
             val importedValues = parseConfiguration(jsonObject).toMutableMap()
             val newMode = configurationMode(context, importedValues)
-            if (newMode == "action") {
-                importedValues["action"] = importedValues.stringValue("action").normalizedChoice()
+            if (newMode == CardCommand.MODE) {
+                importedValues[CardCommand.FIELD] = importedValues.stringValue(CardCommand.FIELD).normalizedChoice()
                 importedValues["kind"]?.let { importedValues["kind"] = it.normalizedChoice() }
             } else importedValues.remove("kind")
             if (newMode == "brief") importedValues.normalizeBriefTap()
-            val fields = modeSchema(newMode).fields
+            val fields = BuilderRules(newMode, importedValues, nativePresentationEnabled).fields
             val unknown = (importedValues.keys - fields.keys).toMutableList()
             ListValidator.cleanLists(importedValues, unknown, "")
-            require(acceptUnknown || unknown.isEmpty()) {
-                context.getString(R.string.inline_unsupported_fields_8f387403) + " · " + unknown.joinToString()
+            if (!acceptUnknown && unknown.isNotEmpty()) {
+                throw UnknownDraftFields(unknown)
             }
             val values = importedValues.filterKeys { it in fields }.toMutableMap()
             val buttons = values.takeList("exp_buttons", SurfaceButton::parse)

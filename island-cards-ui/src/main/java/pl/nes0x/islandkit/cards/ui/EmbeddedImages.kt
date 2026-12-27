@@ -2,6 +2,9 @@ package pl.nes0x.islandkit.cards.ui
 
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
+import android.graphics.Canvas
+import android.graphics.Paint
+import androidx.core.graphics.createBitmap
 import android.util.Base64
 import androidx.core.graphics.scale
 import pl.nes0x.islandkit.cards.configuration.exceedsEmbeddedImageLimit
@@ -27,4 +30,22 @@ fun decodeEmbeddedImage(encoded: String, maxSide: Int): Bitmap? {
     } catch (_: IllegalArgumentException) {
         null
     }
+}
+
+private const val ICON_SIZE = 64
+
+fun renderEntryIcon(emoji: String, base64Image: String): Bitmap? {
+    decodeEmbeddedImage(base64Image, ICON_SIZE)?.let { return it }
+    if (emoji.isBlank()) return null
+    val bitmap = createBitmap(ICON_SIZE, ICON_SIZE)
+    val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        textSize = 46f
+        textAlign = Paint.Align.CENTER
+    }
+    val label = emoji.take(64)
+    val width = paint.measureText(label)
+    if (width > ICON_SIZE) paint.textSize *= ICON_SIZE / width
+    val center = ICON_SIZE / 2f
+    Canvas(bitmap).drawText(label, center, center - (paint.descent() + paint.ascent()) / 2, paint)
+    return bitmap
 }

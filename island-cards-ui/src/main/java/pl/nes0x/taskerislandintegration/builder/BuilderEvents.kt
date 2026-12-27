@@ -2,6 +2,7 @@ package pl.nes0x.taskerislandintegration.builder
 
 import android.content.Context
 import pl.nes0x.islandkit.cards.ui.R
+import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.Gestures
 import pl.nes0x.islandkit.cards.configuration.booleanValue
 import pl.nes0x.islandkit.cards.configuration.briefTap
@@ -13,7 +14,8 @@ import pl.nes0x.islandkit.cards.configuration.stringValue
 import pl.nes0x.islandkit.cards.configuration.validation.BuilderRules
 
 fun BuilderState.events(context: Context, allowOpen: Boolean, rules: BuilderRules = rules()): List<String> {
-    if (mode == "action") return emptyList()
+    if (mode == CardCommand.MODE) return emptyList()
+    val variablePrefix = if (nativePresentationEnabled) "%nesland_" else "%"
     if (mode == "option") return buildList {
         add(context.getString(R.string.inline_option_id_option_key_value_t_2d0d3de5))
         if ("callback" in Gestures.tokens(rules.payload().stringValue("on_expire"), allowOpen)) add("expire")
@@ -29,7 +31,7 @@ fun BuilderState.events(context: Context, allowOpen: Boolean, rules: BuilderRule
         if (fires("on_open", "callback")) callbackEvents += "open"
     }
     if (mode == "brief" && payload.hasBriefPage() && callback(payload.briefTap())) callbackEvents += context.getString(R.string.inline_tap_when_the_card_page_opens_cb44317a)
-    if (mode == "brief" && callback(payload.stringValue("card_tap"))) callbackEvents += context.getString(R.string.event_card_tap)
+    if (mode == "brief" && callback(payload.stringValue("card_tap"))) callbackEvents += "card_tap"
     val hasSurface = when (mode) {
         "brief" -> payload.hasBriefPage()
         "item" -> expandable
@@ -39,8 +41,8 @@ fun BuilderState.events(context: Context, allowOpen: Boolean, rules: BuilderRule
         if (fires("expanded_tap", "callback")) callbackEvents += "expanded_tap"
         if (payload.containsKey("exp_input") && fires("input_action", "callback")) callbackEvents += context.getString(R.string.inline_input_value_entered_text_653cec3f)
         buttons.filter { it.label.isNotBlank() && callback(it.actions) }.forEach {
-            callbackEvents += "button · ${it.label} · %id = ${it.identifier.ifBlank { context.getString(R.string.inline_empty_cbd61297) }}" +
-                if (it.value.isNotBlank()) " · %value = ${it.value}" else ""
+            callbackEvents += "button · ${it.label} · ${variablePrefix}id = ${it.identifier.ifBlank { context.getString(R.string.inline_empty_cbd61297) }}" +
+                if (it.value.isNotBlank()) " · ${variablePrefix}value = ${it.value}" else ""
         }
         if (rules.pages.orEmpty().size > 1 && fires("on_page")) callbackEvents += context.getString(R.string.inline_page_value_page_number_5ecf6eb0)
         if (fires("on_shown")) callbackEvents += "shown"

@@ -12,7 +12,23 @@ Shared Island libraries for Nesland. Maven `groupId`: `pl.nes0x.islandkit`, vers
 
 The SDK keeps the `com.sameerasw.island` packages and the `com.sameerasw.island.PROVIDER` action so providers and hosts built for Essentials keep working.
 
-`TaskerIslandIntegration` supplies its existing Essentials-backed preview renderer and keeps its manifest component wrappers, host dispatch, saved profiles and Tasker wire names in the app. The shared UI module depends on card contracts, not on application services. Nesland may implement its own engine preview when Phase 4 begins; this phase does not add the builder to the Nesland app.
+`TaskerIslandIntegration` supplies its existing Essentials-backed preview renderer and keeps its manifest component wrappers, host dispatch, saved profiles and Tasker wire names in the app. The shared UI module depends on card contracts, not on application services. Nesland embeds the editor and supplies an in-process preview and runtime adapter.
+
+## Architecture
+
+- Core provides CardCommand, CardEventData, EntryRules and EntryLifetime. Hosts select the Brief tap policy. The native editor keeps a page-less tap and the companion removes page actions. Unchanged entries retain identity across publication. Storage, timers and delivery belong to clients.
+- The Tasker module provides field substitution, filter matching and a bounded TaskerEventBuffer. Its Android factory checks elapsed time on every read and schedules one cleanup for the oldest event. Clients own the nonce field, capacity, credentials, component names and variable prefix. Hosts may inject extra, localized event choices into the shared editor through `TaskerHostEventOptions`; without those options the companion form and wire filters stay unchanged.
+- The SDK and Compose SDK remain separate from the editor. Compose surface requests, resizes, releases and touches belong to one attached handle. A stale request receives an empty result. The host SDK contract and AIDL names stay unchanged.
+
+Hosts can opt into a categorized editor using `LocalHostChoicePicker` (builder mode, command, event and query) and `LocalTaskerPluginFooter` (event/query/state forms). The shared UI provides the existing choice IDs, labels and callbacks; hosts only supply the presentation. Null/default slots preserve the companion editor and its saved wire values.
+
+Hosts may also provide `LocalHostDialog` to apply their own modal visual system. Dialog requests preserve all title, body, confirm/dismiss callbacks and indicate whether existing content owns its scroll; omitting the slot retains the companion Material AlertDialog.
+
+### Compact content and editor feedback
+
+Both apps call `Pill.resolveCompactCells` with their own image resolver. Try custom cells first, then fall back to standard cells if none render. Skip empty slots before taking two cells. Keep explicit text, including a literal dot. The host adapter owns any structural SDK placeholder and must hide an empty compact view.
+
+The editor groups validation issues by field key and displays localized field names. Unknown fields require a separate confirmation before applying the draft. Shared event and query fields accept each host's available choices. Saved values and identifiers stay independent of translated labels.
 
 ## Local consumption
 
@@ -38,3 +54,11 @@ Run once at the end of a phase: `.\gradlew.bat testDebugUnitTest assembleDebug`.
 ## License
 
 See [`LICENSE`](LICENSE), [`LICENSING.md`](LICENSING.md) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
+## English and Polish resources
+
+The core module owns field descriptions and validation messages. The UI module owns reusable controls and templates. Consumers reference the owning R class and supply host-specific resources. Keep values and values-pl in sync, including positional arguments and plural forms.
+
+## Shared builder layout
+
+Both apps use `BuilderLayout` for the header, step tabs, pinned preview, feedback and scrollable form. In short windows the header and preview area can scroll independently so the form and dock remain reachable. Keyboard focus begins on the selected step rather than the first input. Edit `BuilderPreviewSurface` for the preview toggle and `BuilderDock` for the footer. The shared `builderSteps` and `builderBackAction` functions define navigation. Keep the rendering of island content, review, persistence, exit and delivery callbacks in the consuming apps.

@@ -1,6 +1,5 @@
 package pl.nes0x.taskerislandintegration.builder
 
-import pl.nes0x.islandkit.cards.ui.R
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
 import pl.nes0x.islandkit.cards.configuration.booleanValue
 import pl.nes0x.islandkit.cards.configuration.dynamic
@@ -9,6 +8,8 @@ import pl.nes0x.islandkit.cards.configuration.isDisabled
 import pl.nes0x.islandkit.cards.configuration.stringValue
 import pl.nes0x.islandkit.cards.configuration.surfaceField
 import pl.nes0x.islandkit.cards.configuration.validation.BuilderRules
+import pl.nes0x.islandkit.cards.core.R as CoreR
+import pl.nes0x.islandkit.cards.ui.R
 
 fun IslandConfiguration.hasLineContent(): Boolean =
     listOf("line_start", "line_end", "line_emoji", "line_icon_b64", "text", "emoji", "icon_b64")
@@ -54,20 +55,20 @@ fun groupConflicts(group: Int, draft: IslandConfiguration, rules: BuilderRules):
     fun entered(key: String) = draft.stringValue(key).isNotBlank()
     fun inactive(key: String) = entered(key) && !rules.active(key)
     when (group) {
-        R.string.inline_pill_4b10a36b -> if (!draft.isDisabled("compact_visible")) {
+        CoreR.string.inline_pill_4b10a36b -> if (!draft.isDisabled("compact_visible")) {
             if (entered("compact_cells") && !draft.stringValue("compact_cells").dynamic() &&
                 listOf("text", "text2", "emoji", "icon_b64").any(::inactive)) add(R.string.warn_cells)
             else if (!entered("compact_cells") && inactive("text2")) add(R.string.warn_slots)
         }
-        R.string.inline_expansion_timer_23431f0c ->
+        CoreR.string.inline_expansion_timer_23431f0c ->
             if (inactive("on_timeout") && draft.integerOrNull("expanded_timeout_s") == 0) add(R.string.warn_timer)
-        R.string.builder_view_pages ->
+        CoreR.string.builder_view_pages ->
             if (inactive("on_page") && !draft.stringValue("exp_pages").dynamic()) add(R.string.warn_pages)
-        R.string.builder_view_input ->
+        CoreR.string.builder_view_input ->
             if (listOf("input_action", "exp_input_button").any(::inactive)) add(R.string.warn_input)
-        R.string.builder_panel_gestures ->
+        CoreR.string.builder_panel_gestures ->
             if (inactive("on_dismiss") && !draft.stringValue("dismissible").dynamic()) add(R.string.warn_swipe)
-        R.string.inline_updates_and_expiry_4c74f8c2 ->
+        CoreR.string.inline_updates_and_expiry_4c74f8c2 ->
             if (inactive("on_expire") && !draft.stringValue("expire_s").dynamic()) add(R.string.warn_expire)
     }
 }
@@ -75,14 +76,14 @@ fun groupConflicts(group: Int, draft: IslandConfiguration, rules: BuilderRules):
 enum class BuilderOptionCategory { PILL, BRIEF, PANEL }
 
 fun builderOptionCategory(group: Int): BuilderOptionCategory? = when (group) {
-    R.string.inline_pill_4b10a36b, R.string.inline_custom_pill_layout_417b4a21,
-    R.string.builder_pill_position_priority -> BuilderOptionCategory.PILL
-    R.string.inline_brief_row_appearance_97c7870d,
-    R.string.inline_brief_tap_and_page_e1639034 -> BuilderOptionCategory.BRIEF
-    R.string.inline_expansion_timer_23431f0c, R.string.inline_view_content_13abc8d5,
-    R.string.builder_view_pages, R.string.builder_view_input, R.string.inline_buttons_b1d42693,
-    R.string.inline_appearance_and_size_aecf0745, R.string.builder_brief_page, R.string.builder_panel_gestures,
-    R.string.builder_view_events, R.string.inline_attachment_below_player_aa9133c0 -> BuilderOptionCategory.PANEL
+    CoreR.string.inline_pill_4b10a36b, CoreR.string.inline_custom_pill_layout_417b4a21,
+    CoreR.string.builder_pill_position_priority -> BuilderOptionCategory.PILL
+    CoreR.string.inline_brief_row_appearance_97c7870d,
+    CoreR.string.inline_brief_tap_and_page_e1639034 -> BuilderOptionCategory.BRIEF
+    CoreR.string.inline_expansion_timer_23431f0c, CoreR.string.inline_view_content_13abc8d5,
+    CoreR.string.builder_view_pages, CoreR.string.builder_view_input, CoreR.string.inline_buttons_b1d42693,
+    CoreR.string.inline_appearance_and_size_aecf0745, CoreR.string.builder_brief_page, CoreR.string.builder_panel_gestures,
+    CoreR.string.builder_view_events, CoreR.string.inline_attachment_below_player_aa9133c0 -> BuilderOptionCategory.PANEL
     else -> null
 }
 

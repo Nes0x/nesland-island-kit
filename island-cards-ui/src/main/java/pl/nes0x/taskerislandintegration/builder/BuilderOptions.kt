@@ -4,6 +4,8 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.draw.alpha
+import androidx.compose.foundation.clickable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.testTag
@@ -15,16 +17,19 @@ import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
-import pl.nes0x.islandkit.cards.ui.R
+import pl.nes0x.islandkit.cards.configuration.NativePlacementChoices
 import pl.nes0x.islandkit.cards.configuration.isDisabled
 import pl.nes0x.islandkit.cards.configuration.validation.BuilderField
+import pl.nes0x.islandkit.cards.configuration.validation.BuilderFieldType
 import pl.nes0x.islandkit.cards.configuration.validation.BuilderGroup
 import pl.nes0x.islandkit.cards.configuration.validation.BuilderRules
+import pl.nes0x.islandkit.cards.core.R as CoreR
+import pl.nes0x.islandkit.cards.ui.R
+import pl.nes0x.islandkit.cards.ui.preview.IslandPreviewRenderer
 import pl.nes0x.taskerislandintegration.design.DesignIcon
 import pl.nes0x.taskerislandintegration.design.ExpandablePanel
 import pl.nes0x.taskerislandintegration.design.SectionIcon
 import pl.nes0x.taskerislandintegration.design.SwitchRow
-import pl.nes0x.islandkit.cards.ui.preview.IslandPreviewRenderer
 
 private data class OptionsSection(
     val key: String,
@@ -34,6 +39,9 @@ private data class OptionsSection(
     val hasSubgroups: Boolean,
 ) {
     val opensPage: Boolean get() = groups.sumOf { it.fields.size } > 1
+    val isHapticOnly: Boolean get() = groups.all { content ->
+        content.fields.all { it.type == BuilderFieldType.HAPTIC }
+    }
 }
 
 @Composable
@@ -52,9 +60,10 @@ fun BuilderOptions(
         "item" -> listOf("expanded", "compact_visible", "line_visible", "peek", "expand")
         "brief" -> listOf("page")
         else -> emptyList()
-    }
+    } + if (builderState.nativePresentationEnabled) NativePlacementChoices.keys.filter { it in rules.fields } else emptyList()
     val sections = optionSections(builderState, rules, switches, supportsExtended, extendedFields)
     val selected = sections.firstOrNull { it.key == focused }
+    val hapticBlock = LocalBuilderHapticBlock.current
     if (selected != null) {
         val subgroup = selected.groups.firstOrNull { selected.hasSubgroups && it.group.title == focusedSubgroup }
         if (subgroup == null) {
@@ -67,18 +76,24 @@ fun BuilderOptions(
         ) {
             Text(stringResource(if (subgroup == null) R.string.builder_back_to_all_options else R.string.builder_back_to_category))
         }
-        Text(
-            stringResource(subgroup?.let { optionGroupTitle(it.group) } ?: selected.title),
-            Modifier.semantics { heading() },
-            style = MaterialTheme.typography.titleLarge,
-        )
+        val block = hapticBlock.takeIf { selected.isHapticOnly }
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                stringResource(subgroup?.let { optionGroupTitle(it.group) } ?: selected.title),
+                Modifier.weight(1f).semantics { heading() }.alpha(if (block != null) 0.38f else 1f),
+                style = MaterialTheme.typography.titleLarge,
+            )
+            block?.warning?.invoke()
+        }
         BuilderGroupSurface {
-            when {
-                subgroup != null -> OptionFields(subgroup, builderState, rules, previewRenderer)
-                selected.hasSubgroups -> OptionSubgroups(selected, builderState, rules, previewRenderer, animateExpansion = true) {
-                    onFocus(selected.key, it)
+            CompositionLocalProvider(LocalBuilderHapticWarningShown provides (block != null)) {
+                when {
+                    subgroup != null -> OptionFields(subgroup, builderState, rules, previewRenderer)
+                    selected.hasSubgroups -> OptionSubgroups(selected, builderState, rules, previewRenderer, animateExpansion = true) {
+                        onFocus(selected.key, it)
+                    }
+                    else -> OptionFields(selected.groups.single(), builderState, rules, previewRenderer)
                 }
-                else -> OptionFields(selected.groups.single(), builderState, rules, previewRenderer)
             }
         }
         return
@@ -101,6 +116,10 @@ fun BuilderOptions(
     sections.forEach { section ->
         key(section.key) {
             when {
+                section.isHapticOnly && hapticBlock != null -> BlockedBuilderDependencyRow(
+                    stringResource(section.title), hapticBlock, section.icon,
+                    Modifier.testTag("builder_haptics_blocked"),
+                )
                 section.opensPage -> OptionsDestination(section.title, section.icon) { onFocus(section.key, null) }
                 section.hasSubgroups -> ExpandablePanel(stringResource(section.title), icon = section.icon, card = true) {
                     OptionSubgroups(section, builderState, rules, previewRenderer) { onFocus(section.key, it) }
@@ -109,7 +128,7 @@ fun BuilderOptions(
             }
         }
     }
-    if (builderState.mode == "item" && !supportsExtended) {
+    if (builderState.mode == "item" && !supportsExtended && builderState.legacyHostExtensionsEnabled) {
         ExpandablePanel(stringResource(R.string.compatibility), initiallyExpanded = builderState.portable, card = true) {
             SwitchRow(stringResource(R.string.inline_target_nes0x_fork_0b0ef689), builderState.portable) { builderState.portable = it }
             Text(stringResource(R.string.portable_explanation))
@@ -126,14 +145,15 @@ private fun optionSections(
 ): List<OptionsSection> {
     val draft = builderState.values
     val groups = rules.schema.groups.sortedBy { group ->
-        group.title in setOf(R.string.inline_general_4847f71b, R.string.inline_updates_and_expiry_4c74f8c2, R.string.builder_update_item)
+        group.title in setOf(CoreR.string.inline_general_4847f71b, CoreR.string.inline_updates_and_expiry_4c74f8c2, CoreR.string.builder_update_item)
     }.mapNotNull { group ->
         val category = builderOptionCategory(group.title)
         if (category == BuilderOptionCategory.PANEL && !hasPanelOptions(rules)) return@mapNotNull null
         val fields = group.fields.filter {
             it.key != "token" && it.key !in switches && it.key in rules.schema.advanced && rules.visibleInForm(it.key) &&
                 (it.key != "tap" || !draft.isDisabled("compact_visible")) &&
-                (builderState.portable || supportsExtended || it.key !in extendedFields)
+                (it.type != BuilderFieldType.HAPTIC || builderState.hapticsEnabled) &&
+                (it.key !in extendedFields || (builderState.legacyHostExtensionsEnabled && (builderState.portable || supportsExtended)))
         }
         if (fields.isEmpty()) null else OptionGroupContent(group, fields)
     }
@@ -150,12 +170,45 @@ private fun optionSections(
             BuilderOptionCategory.PANEL -> when (builderState.mode) {
                 "brief" -> if (rules.surface) R.string.builder_brief_panel_options to "brief"
                     else R.string.builder_brief_custom_content to "brief"
-                "attach" -> R.string.inline_attachment_below_player_aa9133c0 to "attach"
+                "attach" -> CoreR.string.inline_attachment_below_player_aa9133c0 to "attach"
                 else -> R.string.builder_expanded_options to "peek"
             }
             null -> optionGroupTitle(group) to optionGroupIcon(group)
         }
         OptionsSection(key, title, icon, members, hasSubgroups = category != null)
+    }
+}
+
+/** A dependency-blocked option gives the same explanation on row tap and on its accessible icon. */
+@Composable
+internal fun BlockedBuilderDependencyRow(
+    title: String,
+    block: BuilderDependencyBlock,
+    icon: String? = null,
+    modifier: Modifier = Modifier,
+) {
+    Surface(
+        modifier = modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.large,
+        color = MaterialTheme.colorScheme.surfaceContainerLow,
+    ) {
+        Row(
+            Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            Row(
+                Modifier.weight(1f).heightIn(min = 48.dp)
+                    .clickable(role = Role.Button, onClick = block.explain)
+                    .alpha(0.38f),
+                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                icon?.let { SectionIcon(it, Modifier.size(22.dp)) }
+                Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
+            }
+            block.warning()
+        }
     }
 }
 
@@ -214,22 +267,22 @@ private data class OptionGroupContent(
 )
 
 private fun optionGroupTitle(group: BuilderGroup): Int = when (group.title) {
-    R.string.inline_general_4847f71b -> R.string.tasker_data
-    R.string.inline_pill_4b10a36b -> R.string.builder_pill_appearance
-    R.string.inline_attachment_below_player_aa9133c0 -> R.string.builder_player_lighting
+    CoreR.string.inline_general_4847f71b -> R.string.tasker_data
+    CoreR.string.inline_pill_4b10a36b -> R.string.builder_pill_appearance
+    CoreR.string.inline_attachment_below_player_aa9133c0 -> R.string.builder_player_lighting
     else -> group.title
 }
 
 private fun optionGroupIcon(group: BuilderGroup): String? = when (group.title) {
-    R.string.builder_update_item -> "refresh"
-    R.string.inline_pill_4b10a36b, R.string.builder_shared_colors -> "appearance"
-    R.string.builder_pill_position_priority -> "shape"
-    R.string.inline_brief_tap_and_page_e1639034, R.string.builder_panel_gestures -> "tap"
-    R.string.builder_brief_page, R.string.builder_view_pages -> "page"
-    R.string.builder_view_input -> "input"
-    R.string.inline_buttons_b1d42693 -> "button"
-    R.string.builder_view_events -> "event"
-    R.string.inline_attachment_below_player_aa9133c0 -> "appearance"
+    CoreR.string.builder_update_item -> "refresh"
+    CoreR.string.inline_pill_4b10a36b, CoreR.string.builder_shared_colors -> "appearance"
+    CoreR.string.builder_pill_position_priority -> "shape"
+    CoreR.string.inline_brief_tap_and_page_e1639034, CoreR.string.builder_panel_gestures -> "tap"
+    CoreR.string.builder_brief_page, CoreR.string.builder_view_pages -> "page"
+    CoreR.string.builder_view_input -> "input"
+    CoreR.string.inline_buttons_b1d42693 -> "button"
+    CoreR.string.builder_view_events -> "event"
+    CoreR.string.inline_attachment_below_player_aa9133c0 -> "appearance"
     else -> groupIcon(group)
 }
 

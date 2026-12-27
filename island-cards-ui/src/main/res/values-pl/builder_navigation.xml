@@ -1,0 +1,12 @@
+<resources>
+    <string name="builder_title">Kreator</string>
+    <string name="builder_step_content">Treść</string>
+    <string name="builder_step_options">Opcje</string>
+    <string name="builder_step_export">Eksport</string>
+    <string name="builder_preview">Podgląd</string>
+    <string name="builder_next">Dalej</string>
+    <string name="builder_back">Wstecz</string>
+    <string name="builder_test">Testuj na wyspie</string>
+    <string name="builder_test_short">Testuj</string>
+    <string name="builder_exit">Wyjdź z kreatora</string>
+</resources>

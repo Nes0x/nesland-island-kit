@@ -9,7 +9,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.sameerasw.island.sdk.IslandCardShape
-import pl.nes0x.islandkit.cards.ui.R
+import pl.nes0x.islandkit.cards.configuration.CardCommand
+import pl.nes0x.islandkit.cards.configuration.Gestures
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
 import pl.nes0x.islandkit.cards.configuration.stringValue
 import pl.nes0x.islandkit.cards.configuration.validation.BuilderField
@@ -18,6 +19,8 @@ import pl.nes0x.islandkit.cards.configuration.validation.BuilderGroup
 import pl.nes0x.islandkit.cards.configuration.validation.TONES
 import pl.nes0x.islandkit.cards.configuration.validation.actionLabelResource
 import pl.nes0x.islandkit.cards.configuration.validation.modeLabelResource
+import pl.nes0x.islandkit.cards.core.R as CoreR
+import pl.nes0x.islandkit.cards.ui.R
 import pl.nes0x.taskerislandintegration.design.BuilderIcon
 import pl.nes0x.taskerislandintegration.design.DesignIcon
 
@@ -27,7 +30,7 @@ internal fun modeDescription(mode: String): String = when (mode) {
     "brief" -> stringResource(R.string.builder_mode_brief_description)
     "attach" -> stringResource(R.string.builder_mode_attach_description)
     "option" -> stringResource(R.string.builder_mode_option_description)
-    "action" -> stringResource(R.string.builder_mode_action_description)
+    CardCommand.MODE -> stringResource(R.string.builder_mode_action_description)
     else -> ""
 }
 
@@ -39,6 +42,12 @@ internal fun actionLabel(value: String): String =
 @Composable
 internal fun choiceLabel(field: BuilderField, value: String): String = when {
     value.isEmpty() -> stringResource(R.string.builder_choice_default)
+    field.key in setOf("nesland_capsule", "nesland_bubble") -> when (value) {
+        "inherit" -> stringResource(R.string.builder_choice_default)
+        "on" -> stringResource(R.string.builder_choice_yes)
+        "off" -> stringResource(R.string.builder_choice_no)
+        else -> value
+    }
     field.type == BuilderFieldType.BOOL -> when (value) {
         "true" -> stringResource(R.string.builder_choice_yes)
         "false" -> stringResource(R.string.builder_choice_no)
@@ -49,7 +58,7 @@ internal fun choiceLabel(field: BuilderField, value: String): String = when {
         IslandCardShape.SQUARE -> stringResource(R.string.builder_shape_square)
         else -> value
     }
-    field.key == "action" -> actionLabel(value)
+    field.key == CardCommand.FIELD -> actionLabel(value)
     field.key == "kind" -> modeLabelResource(value)?.let { stringResource(it) } ?: value
     field.options == TONES -> when (value) {
         "accent" -> stringResource(R.string.builder_choice_accent)
@@ -69,25 +78,25 @@ internal fun choiceLabel(field: BuilderField, value: String): String = when {
 fun actionSummary(actions: String) = actionSummary(LocalContext.current, actions)
 
 fun actionSummary(context: Context, actions: String): String =
-    actions.split("+", ",").joinToString(" → ") { raw ->
-        val value = raw.trim()
+    actions.split("+", ",").map(String::trim).filter(String::isNotEmpty).joinToString(" → ") { value ->
         val name = value.substringBefore(":")
-        val label = actionLabelResource(name)?.let(context::getString) ?: name
+        val action = Gestures.tokens(name, allowOpen = true).firstOrNull()
+        val label = action?.let(::actionLabelResource)?.let(context::getString) ?: name
         if (":" in value) "$label · ${value.substringAfter(':')}" else label
     }
 
 @Composable
 fun configurationSummary(mode: String, configuration: IslandConfiguration): String {
-    val action = configuration.stringValue("action")
-    val kind = if (mode == "action") configuration.stringValue("kind") else mode
+    val action = configuration.stringValue(CardCommand.FIELD)
+    val kind = if (mode == CardCommand.MODE) configuration.stringValue("kind") else mode
     val type = when {
         action == "clear" && kind.isBlank() -> stringResource(R.string.all_types)
-        kind.isBlank() -> stringResource(R.string.inline_pill_4b10a36b)
+        kind.isBlank() -> stringResource(CoreR.string.inline_pill_4b10a36b)
         else -> modeLabelResource(kind)?.let { stringResource(it) } ?: kind
     }
     val id = configuration.stringValue("key").ifBlank { "default" }
     return when (action) {
-        "" -> if (mode == "action") stringResource(R.string.inline_choose_an_action_02302009) else "$type · $id"
+        "" -> if (mode == CardCommand.MODE) stringResource(R.string.inline_choose_an_action_02302009) else "$type · $id"
         "republish", "batch" -> actionLabel(action)
         "clear" -> "${actionLabel(action)} · $type"
         else -> "${actionLabel(action)} · $type · $id"
@@ -97,13 +106,14 @@ fun configurationSummary(mode: String, configuration: IslandConfiguration): Stri
 internal fun groupIcon(group: BuilderGroup): String {
     val keys = group.fields.map { it.key }.toSet()
     return when {
+        keys.any { it.startsWith("haptic_") } -> "gesture"
         "compact_cells" in keys -> "items"
         "line_start" in keys -> "peek"
         "tone" in keys -> "item"
         "page" in keys || "subtitle" in keys -> "brief"
         "match_title" in keys -> "attach"
         "checked" in keys -> "option"
-        "action" in keys -> "action"
+        CardCommand.FIELD in keys -> "action"
         "expire_s" in keys || "expanded_timeout_s" in keys || keys == setOf("on_expire") -> "time"
         "exp_bg" in keys || "trailing_tone" in keys -> "appearance"
         "tap" in keys || "card_tap" in keys || "expanded_tap" in keys -> "gesture"
@@ -116,7 +126,7 @@ internal fun groupIcon(group: BuilderGroup): String {
 internal fun FormFieldIcon(field: BuilderField) {
     val name = when {
         field.key == "key" -> "key"
-        field.key == "action" -> "action"
+        field.key == CardCommand.FIELD -> "action"
         field.key == "kind" || field.key == "compact_cells" || field.key == "entries" -> "items"
         field.key == "shape" || field.key == "placement" || field.key.endsWith("_columns") -> "shape"
         field.key == "exp_pages" || field.key == "page" || field.key.startsWith("page_") -> "page"
@@ -133,6 +143,7 @@ internal fun FormFieldIcon(field: BuilderField) {
         field.key.endsWith("_ms") || field.key.endsWith("_s") -> "time"
         field.type == BuilderFieldType.BOOL -> "option"
         field.type == BuilderFieldType.BUTTONS -> "button"
+        field.type == BuilderFieldType.HAPTIC -> "gesture"
         field.type in setOf(BuilderFieldType.INT, BuilderFieldType.DECIMAL, BuilderFieldType.ROWS) -> "settings"
         else -> "text"
     }

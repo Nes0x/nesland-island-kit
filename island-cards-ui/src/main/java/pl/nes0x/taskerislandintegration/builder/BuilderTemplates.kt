@@ -15,6 +15,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
+import pl.nes0x.islandkit.cards.core.R as CoreR
 import pl.nes0x.islandkit.cards.ui.R
 
 data class BuilderTemplate(
@@ -47,7 +48,7 @@ val templateGroups = listOf(
         BuilderTemplate(R.string.inline_note_04cdd747, R.string.template_note_desc, R.drawable.ic_plugin_item, R.string.inline_key_notatka_emoji_text_note_df08918e),
         BuilderTemplate(R.string.inline_stream_1a753dd5, R.string.template_stream_desc, R.drawable.ic_plugin_peek, R.string.inline_key_stream_emoji_exp_emoji_e_2d7cd996),
         BuilderTemplate(R.string.inline_attachment_62ed0464, R.string.template_music_desc, R.drawable.ic_plugin_attach, R.string.inline_kind_attach_key_tekst_match_0c572898),
-        BuilderTemplate(R.string.inline_option_16dc3084, R.string.template_switch_desc, R.drawable.ic_plugin_option, R.string.inline_kind_option_key_ciche_title_06bca2c9),
+        BuilderTemplate(CoreR.string.inline_option_16dc3084, R.string.template_switch_desc, R.drawable.ic_plugin_option, R.string.inline_kind_option_key_ciche_title_06bca2c9),
         BuilderTemplate(R.string.inline_batch_pill_and_brief_d2d72390, R.string.template_batch_desc, R.drawable.ic_plugin_batch, R.string.inline_action_batch_entries_key_sta_c182c240),
         BuilderTemplate(R.string.inline_remove_flashlight_6aa7b454, R.string.template_remove_desc, R.drawable.ic_plugin_remove, R.string.preset_remove_flashlight),
     )),

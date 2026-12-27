@@ -31,8 +31,10 @@ fun HelpButton(title: String, detail: String, adjacent: Boolean = false) {
                 color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.titleMedium)
         }
     }
-    if (open) AlertDialog(
+    if (open) HostDialog(
         onDismissRequest = { open = false },
+        contentOwnsScroll = true,
+        informational = true,
         title = { Text(title) },
         text = {
             SelectionContainer { Text(detail, Modifier.verticalScroll(rememberScrollState())) }
@@ -56,14 +58,29 @@ fun FieldTitle(label: String, help: String, leadingIcon: (@Composable () -> Unit
 }
 
 @Composable
-fun SwitchRow(label: String, checked: Boolean, leadingIcon: (@Composable () -> Unit)? = null, onChange: (Boolean) -> Unit) {
+fun SwitchRow(label: String, checked: Boolean, leadingIcon: (@Composable () -> Unit)? = null, onChange: (Boolean) -> Unit) =
+    SwitchRowWithStatus(label, checked, leadingIcon = leadingIcon, onChange = onChange)
+
+@Composable
+internal fun SwitchRowWithStatus(
+    label: String,
+    checked: Boolean,
+    status: String? = null,
+    enabled: Boolean = true,
+    leadingIcon: (@Composable () -> Unit)? = null,
+    onChange: (Boolean) -> Unit,
+) {
     Row(
-        Modifier.fillMaxWidth().heightIn(min = 48.dp).toggleable(checked, role = Role.Switch, onValueChange = onChange),
+        Modifier.fillMaxWidth().heightIn(min = 48.dp).toggleable(checked, enabled = enabled, role = Role.Switch, onValueChange = onChange),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         leadingIcon?.invoke()
-        Text(label, Modifier.weight(1f))
-        Switch(checked, onCheckedChange = null)
+        Column(Modifier.weight(1f)) {
+            Text(label)
+            if (status != null) Text(status, style = MaterialTheme.typography.labelSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        Switch(checked, onCheckedChange = null, enabled = enabled)
     }
 }

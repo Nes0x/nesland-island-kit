@@ -24,6 +24,7 @@ import pl.nes0x.taskerislandintegration.design.ExpandablePanel
 import pl.nes0x.taskerislandintegration.design.HelpButton
 import pl.nes0x.taskerislandintegration.design.IslandInputShape
 import pl.nes0x.taskerislandintegration.design.appExpansionMotion
+import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.dynamic
 import pl.nes0x.islandkit.cards.configuration.fieldValueOrAlias
 import pl.nes0x.islandkit.cards.configuration.normalizedChoice
@@ -50,6 +51,10 @@ internal fun FieldEditor(
         ?.takeIf { fieldValue.length > it && !fieldValue.dynamic() }
         ?.let { context.getString(R.string.inline_field_too_long, it) }
     if (field.key == "token") return
+    if (field.key in pl.nes0x.islandkit.cards.configuration.NativePlacementChoices.keys) {
+        NativePlacementField(field, fieldValue, rules, showFieldIcon) { builderState.setField(field.key, it) }
+        return
+    }
     if (field.key in symbolFields) {
         val imageKey = symbolFields[field.key]
         SymbolField(label, help, fieldValue, imageKey?.let { builderState.values[it].orEmpty() }) { emoji, image ->
@@ -66,7 +71,7 @@ internal fun FieldEditor(
     }
     if (field.key in setOf("entries", "compact_cells", "exp_pages")) {
         FieldTitle(label, help, leadingIcon = leading)
-        ObjectListEditor(field.key, fieldValue) { builderState.setField(field.key, it) }
+        ObjectListEditor(field.key, fieldValue, hapticsEnabled = builderState.hapticsEnabled, inheritedButtonVibration = builderState.values["haptic_button"].orEmpty(), nativePresentationEnabled = builderState.nativePresentationEnabled, legacyHostExtensionsEnabled = builderState.legacyHostExtensionsEnabled) { builderState.setField(field.key, it) }
         ListTextEditor(field.key, fieldValue) { builderState.setField(field.key, it) }
         return
     }
@@ -103,9 +108,9 @@ internal fun FieldEditor(
         )
         BuilderFieldType.BOOL -> BooleanField(field, fieldValue, rules, showFieldIcon) { builderState.setField(field.key, it) }
         BuilderFieldType.CHOICE -> Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            val action = builderState.values["action"]?.normalizedChoice()
+            val action = builderState.values[CardCommand.FIELD]?.normalizedChoice()
             val options = when {
-                field.key == "action" -> field.options
+                field.key == CardCommand.FIELD -> field.options
                 field.key == "kind" && action in setOf("collapse", "dismiss", "keep_alive") -> listOf("", "item", "brief")
                 else -> listOf("") + field.options
             }
@@ -123,11 +128,11 @@ internal fun FieldEditor(
                     Box(Modifier.testTag("builder_shape_preview")) { previewRenderer.BriefCard(configuration) }
                 }
             }
-            if (field.key == "action") commandDescription(fieldValue)?.let {
+            if (field.key == CardCommand.FIELD) commandDescription(fieldValue)?.let {
                 Text(stringResource(it), style = MaterialTheme.typography.bodySmall)
             }
         }
-        BuilderFieldType.GESTURE -> Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        BuilderFieldType.GESTURE -> NativeGestureSection(builderState.nativePresentationEnabled) {
             FieldTitle(label, help, leadingIcon = leading)
             if (field.key == "brief_tap") {
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -151,7 +156,26 @@ internal fun FieldEditor(
         }
         BuilderFieldType.BUTTONS -> if (!fieldValue.dynamic()) ButtonsEditor(builderState, rules)
         BuilderFieldType.ROWS -> if (!fieldValue.dynamic()) RowsEditor(builderState)
+        BuilderFieldType.HAPTIC -> HapticField(label, help, fieldValue, testKey = field.key) { builderState.setField(field.key, it) }
     }
+}
+
+/** A discrete gesture block in the native Builder; other hosts retain their layout. */
+@Composable
+internal fun NativeGestureSection(nativeHost: Boolean, content: @Composable ColumnScope.() -> Unit) {
+    if (nativeHost) {
+        Surface(
+            modifier = Modifier.fillMaxWidth(),
+            shape = androidx.compose.foundation.shape.RoundedCornerShape(18.dp),
+            color = MaterialTheme.colorScheme.surfaceContainerHigh,
+        ) {
+            Column(
+                modifier = Modifier.padding(12.dp),
+                verticalArrangement = Arrangement.spacedBy(6.dp),
+                content = content,
+            )
+        }
+    } else Column(verticalArrangement = Arrangement.spacedBy(4.dp), content = content)
 }
 
 fun commandDescription(action: String): Int? = when (action) {

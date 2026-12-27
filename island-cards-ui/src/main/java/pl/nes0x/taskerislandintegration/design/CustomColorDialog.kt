@@ -47,8 +47,9 @@ fun CustomColorDialog(
         hex = colorHex(Color.hsv(h, s, v, a))
     }
 
-    AlertDialog(
+    HostDialog(
         onDismissRequest = onDismiss,
+        contentOwnsScroll = true,
         title = { Text(title) },
         text = {
             Column(

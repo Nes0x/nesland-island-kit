@@ -1,0 +1,12 @@
+<resources>
+    <string name="builder_title">Builder</string>
+    <string name="builder_step_content">Content</string>
+    <string name="builder_step_options">Options</string>
+    <string name="builder_step_export">Export</string>
+    <string name="builder_preview">Preview</string>
+    <string name="builder_next">Next</string>
+    <string name="builder_back">Back</string>
+    <string name="builder_test">Test on Island</string>
+    <string name="builder_test_short">Test</string>
+    <string name="builder_exit">Exit builder</string>
+</resources>

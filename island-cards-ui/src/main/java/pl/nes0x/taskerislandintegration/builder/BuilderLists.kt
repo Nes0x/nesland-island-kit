@@ -8,7 +8,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import org.json.JSONObject
-import pl.nes0x.islandkit.cards.ui.R
+import pl.nes0x.islandkit.cards.configuration.CardHaptics
 import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
 import pl.nes0x.islandkit.cards.configuration.builderLegacyAlias
 import pl.nes0x.islandkit.cards.configuration.fieldValueOrAlias
@@ -19,6 +19,8 @@ import pl.nes0x.islandkit.cards.configuration.validation.BuilderFieldType
 import pl.nes0x.islandkit.cards.configuration.validation.BuilderRules
 import pl.nes0x.islandkit.cards.configuration.validation.modeLabelResource
 import pl.nes0x.islandkit.cards.configuration.validation.modeSchema
+import pl.nes0x.islandkit.cards.core.R as CoreR
+import pl.nes0x.islandkit.cards.ui.R
 import pl.nes0x.taskerislandintegration.design.ExpandablePanel
 import pl.nes0x.taskerislandintegration.design.FieldTitle
 import pl.nes0x.taskerislandintegration.design.HelpButton
@@ -50,7 +52,16 @@ internal fun ListTextEditor(
 }
 
 @Composable
-internal fun ObjectListEditor(field: String, raw: String, parent: BuilderRules? = null, change: (String) -> Unit) {
+internal fun ObjectListEditor(
+    field: String,
+    raw: String,
+    parent: BuilderRules? = null,
+    hapticsEnabled: Boolean = false,
+    inheritedButtonVibration: String = "",
+    nativePresentationEnabled: Boolean = false,
+    legacyHostExtensionsEnabled: Boolean = true,
+    change: (String) -> Unit,
+) {
     val context = LocalContext.current
     val items = remember(raw) {
         runCatching {
@@ -62,6 +73,14 @@ internal fun ObjectListEditor(field: String, raw: String, parent: BuilderRules? 
         val list = items.toMutableList().apply(block)
         change(ConfigurationJson.objectList(list))
     }
+    val hostOrdersLists = LocalBuilderOrderEditor.current != null
+    val labels = items.map { item ->
+        listOf("label", "key", "exp_title", "text", "id", "value")
+            .firstNotNullOfOrNull { key -> item.optString(key).takeIf { it.isNotBlank() } }.orEmpty()
+    }
+    if (BuilderOrderControl(labels, raw) { order ->
+        change(ConfigurationJson.objectList(order.map(items::get)))
+    }) return
     items.forEachIndexed { index, jsonObject ->
         val entry = remember(raw, index) { parseConfiguration(jsonObject) }
         val kind = entry.normalizedKind()
@@ -71,20 +90,28 @@ internal fun ObjectListEditor(field: String, raw: String, parent: BuilderRules? 
                     CARD_KINDS.forEach { identifier ->
                         FilterChip(kind == identifier, {
                             if (identifier != kind) update {
-                                val common = entry.filterKeys { it in modeSchema(identifier).fields }
-                                this[index] = ConfigurationJson.encode(common, jsonObject).put("kind", identifier)
+                                val allowed = BuilderRules(identifier, entry, nativePresentationEnabled).fields
+                                val common = entry.filterKeys { it in allowed }
+                                val changed = ConfigurationJson.encode(common, jsonObject).put("kind", identifier)
+                                if (nativePresentationEnabled && identifier == "item" && !changed.has("line_visible")) {
+                                    changed.put("line_visible", "false")
+                                }
+                                this[index] = changed
                             }
                         }, { Text(modeLabelResource(identifier)?.let(context::getString) ?: identifier) })
                     }
                 }
             }
-            val rules = remember(entry, kind) { BuilderRules(kind, entry) }
+            val rules = remember(entry, kind, nativePresentationEnabled) { BuilderRules(kind, entry, nativePresentationEnabled) }
             val keys = when (field) {
                 "compact_cells" -> listOf("key", "text", "emoji", "tone", "solo_only")
                 "exp_pages" -> pageFields.filterNot { it == "exp_icon_b64" }
-                "exp_buttons" -> listOf("label", "id", "value", "actions")
+                "exp_buttons" -> listOf("label", "id", "value", "actions") + if (hapticsEnabled) listOf("haptic") else emptyList()
                 "exp_rows" -> listOf("label", "value")
-                else -> rules.fields.keys.filter { rules.visibleInForm(it) && it !in setOf("token","peek","peek_ms","expand","entries") }
+                else -> rules.fields.keys.filter {
+                    rules.visibleInForm(it) && it !in setOf("token","peek","peek_ms","expand","entries") &&
+                        (legacyHostExtensionsEnabled || it !in EXTENDED_FIELDS)
+                }
             }
             @Composable fun EntryField(key: String) {
                 val value = if (field == "entries") entry.fieldValueOrAlias(kind, key) else jsonObject.optString(key)
@@ -97,6 +124,7 @@ internal fun ObjectListEditor(field: String, raw: String, parent: BuilderRules? 
                 val definition = rules.fields[key]
                 val help = definition?.help?.takeIf { it != 0 }?.let(context::getString).orEmpty()
                 val label = when (key) {
+                    "haptic" -> context.getString(CoreR.string.builder_haptic_button)
                     "label" -> context.getString(R.string.inline_label_39d86997)
                     "value" -> context.getString(R.string.inline_value_c0a60e09)
                     "key" -> stringResource(if (field == "compact_cells") R.string.cell_id else R.string.plugin_key)
@@ -122,16 +150,34 @@ internal fun ObjectListEditor(field: String, raw: String, parent: BuilderRules? 
                     key == "exp_image_b64" -> SymbolField(label, help, "", value, imageOnly = true) { _, image ->
                         updateField(image)
                     }
+                    key == "haptic" -> HapticField(
+                        label,
+                        context.getString(CoreR.string.builder_haptic_button_help),
+                        value,
+                        testKey = CardHaptics.BUTTON_FIELD,
+                        inheritedButtonVibration = inheritedButtonVibration,
+                    ) { updateField(it) }
+                    hapticsEnabled && definition?.type == BuilderFieldType.HAPTIC -> HapticField(
+                        label, help, value, testKey = key,
+                    ) { updateField(it) }
                     key in ConfigurationJson.lists -> {
                         FieldTitle(label, help)
-                        ObjectListEditor(key, value, rules, ::updateField)
+                        ObjectListEditor(
+                            key, value, rules, hapticsEnabled,
+                            inheritedButtonVibration = if (field == "entries") entry[CardHaptics.BUTTON].orEmpty() else inheritedButtonVibration,
+                            nativePresentationEnabled = nativePresentationEnabled,
+                            legacyHostExtensionsEnabled = legacyHostExtensionsEnabled,
+                            change = ::updateField,
+                        )
                         ListTextEditor(key, value, onChange = ::updateField)
                     }
-                    key == "actions" || definition?.type == BuilderFieldType.GESTURE -> {
+                    key == "actions" || definition?.type == BuilderFieldType.GESTURE -> NativeGestureSection(nativePresentationEnabled) {
                         FieldTitle(label, help)
                         ActionEditor(value, (parent ?: rules).actions(key), ::updateField)
                     }
                     definition?.type == BuilderFieldType.BOOL -> BooleanField(definition, value, rules, onPick = ::updateField)
+                    definition != null && key in pl.nes0x.islandkit.cards.configuration.NativePlacementChoices.keys ->
+                        NativePlacementField(definition, value, rules, onPick = ::updateField)
                     definition?.type == BuilderFieldType.CHOICE ->
                         ChipsField(definition, value, listOf("") + definition.options, { choiceLabel(definition, it) }, onPick = ::updateField)
                     else -> OutlinedTextField(value, ::updateField, label = { Text(label) },
@@ -141,6 +187,10 @@ internal fun ObjectListEditor(field: String, raw: String, parent: BuilderRules? 
                 }
             }
             if (field == "entries") {
+                val nativeFields = pl.nes0x.islandkit.cards.configuration.NativePlacementChoices.keys.filter { it in keys }
+                if (nativeFields.isNotEmpty()) ExpandablePanel(stringResource(R.string.builder_visibility_section), initiallyExpanded = true) {
+                    nativeFields.forEach { key(it) { EntryField(it) } }
+                }
                 rules.schema.groups.forEach { group ->
                     val visible = group.fields.filter { it.key in keys }
                     if (visible.isNotEmpty()) key(kind, group.title) {
@@ -152,12 +202,18 @@ internal fun ObjectListEditor(field: String, raw: String, parent: BuilderRules? 
             } else {
                 keys.forEach { key(it) { EntryField(it) } }
             }
-            MoveControls(index, items.size) { target -> update { add(target, removeAt(index)) } }
+            if (!hostOrdersLists) MoveControls(index, items.size) { target -> update { add(target, removeAt(index)) } }
             TextButton(onClick = { update { removeAt(index) } }) { Text(context.getString(R.string.inline_remove_1eefacec)) }
         }
     }
     OutlinedButton(enabled = items.size < limit, onClick = {
-        update { add(if (field == "exp_buttons") JSONObject().put("actions", "callback") else JSONObject()) }
+        update {
+            add(when {
+                field == "exp_buttons" -> JSONObject().put("actions", "callback")
+                field == "entries" && nativePresentationEnabled -> JSONObject().put("line_visible", "false")
+                else -> JSONObject()
+            })
+        }
     }) {
         Text(when (field) {
             "compact_cells" -> context.getString(R.string.inline_add_cell_b5128f5f)

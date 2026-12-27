@@ -9,22 +9,30 @@ import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import org.json.JSONObject
-import pl.nes0x.islandkit.cards.ui.R
-import pl.nes0x.taskerislandintegration.builder.feedback.BuilderOperation
-import pl.nes0x.taskerislandintegration.builder.feedback.BuilderOperationFeedback
 import pl.nes0x.islandkit.cards.configuration.ConfigurationJson
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
 import pl.nes0x.islandkit.cards.configuration.SurfaceButton
 import pl.nes0x.islandkit.cards.configuration.SurfaceRow
 import pl.nes0x.islandkit.cards.configuration.booleanValue
 import pl.nes0x.islandkit.cards.configuration.builderLegacyAlias
+import pl.nes0x.islandkit.cards.configuration.configurationMessage
 import pl.nes0x.islandkit.cards.configuration.flagValue
 import pl.nes0x.islandkit.cards.configuration.parseConfiguration
 import pl.nes0x.islandkit.cards.configuration.validation.BuilderRules
+import pl.nes0x.islandkit.cards.configuration.validation.ConfigurationValidator
+import pl.nes0x.islandkit.cards.configuration.validation.ValidationIssue
+import pl.nes0x.islandkit.cards.ui.R
+import pl.nes0x.taskerislandintegration.builder.feedback.BuilderOperation
+import pl.nes0x.taskerislandintegration.builder.feedback.BuilderOperationFeedback
 
 open class BuilderState {
     var mode by mutableStateOf("item")
     var step by mutableIntStateOf(0)
+    var hapticsEnabled by mutableStateOf(false)
+    var nativePresentationEnabled by mutableStateOf(false)
+    // A provider targeting the original SDK can hide host-specific legacy extensions without
+    // changing the shared schema or discarding imported values.
+    var legacyHostExtensionsEnabled by mutableStateOf(true)
     val values = mutableStateMapOf<String, String>()
     val buttons = mutableStateListOf<SurfaceButton>()
     val rows = mutableStateListOf<SurfaceRow>()
@@ -99,7 +107,7 @@ open class BuilderState {
             rejectedSource = source
             editingJson = source
             dialog = "import"
-            unsupported = listOf(it.message.orEmpty())
+            unsupported = listOf(it.configurationMessage(context, R.string.builder_invalid_document))
         }
         previous["token"]?.let { values["token"] = it }
     }
@@ -119,22 +127,26 @@ open class BuilderState {
     fun draft() = draftFields(values, buttons, rows)
 
     // Snapshot reads invalidate this only on a field, list or mode change.
-    private val currentRules by derivedStateOf { BuilderRules(mode, draft()) }
+    private val currentRules by derivedStateOf { BuilderRules(mode, draft(), nativePresentationEnabled) }
     fun rules() = currentRules
     fun buildConfiguration(): IslandConfiguration = rules().payload()
-    fun errors(context: Context, rules: BuilderRules = rules()): List<String> = buildList {
-        addAll(rules.errors(context))
-        if (rules.surface && buttons.any { it.label.isBlank() }) add(context.getString(R.string.inline_enter_button_labels_94db1118))
-        if (rules.surface && rows.any { it.label.isBlank() }) add(context.getString(R.string.inline_enter_row_labels_f4c628a6))
+    fun errors(context: Context, rules: BuilderRules = rules()): List<String> =
+        issues(context, rules).map { it.message }
+
+    fun issues(context: Context, rules: BuilderRules = rules()): List<ValidationIssue> = buildList {
+        addAll(ConfigurationValidator(rules, context, runtime = false).issues())
+        if (rules.surface && buttons.any { it.label.isBlank() }) add(ValidationIssue(context.getString(R.string.inline_enter_button_labels_94db1118)))
+        if (rules.surface && rows.any { it.label.isBlank() }) add(ValidationIssue(context.getString(R.string.inline_enter_row_labels_f4c628a6)))
     }
+
     fun json(configuration: IslandConfiguration = buildConfiguration()) = ConfigurationJson.encode(configuration, original)
 
     fun importJson(context: Context, text: String, acceptUnknown: Boolean = false) =
-        applyImport(DraftImport.parse(context, text, acceptUnknown))
+        applyImport(DraftImport.parse(context, text, acceptUnknown, nativePresentationEnabled))
 
     fun applyImport(draft: DraftImport) {
         reset(draft.mode)
-        portable = draft.values.keys.any { it in EXTENDED_FIELDS }
+        portable = legacyHostExtensionsEnabled && draft.values.keys.any { it in EXTENDED_FIELDS }
         original = draft.original
         unsupported = draft.unknown
         values.putAll(draft.values)
@@ -147,7 +159,7 @@ open class BuilderState {
         if (unsupported.isEmpty()) context.getString(R.string.inline_loaded_b73f304a) else
             context.getString(R.string.inline_skipped_fields_5f56df1f) + " · " + unsupported.joinToString()
     } catch (exception: Exception) {
-        context.getString(R.string.inline_invalid_json_1_s_af89acca, exception.message)
+        exception.configurationMessage(context, R.string.builder_invalid_document)
     }
 
 }
