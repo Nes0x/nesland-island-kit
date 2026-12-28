@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">الترجمات</string>
+    <string name="local_translation_edit">تعديل الترجمة</string>
+    <string name="translation_row_edit_title">ترجمة التسمية</string>
+    <string name="translation_row_edit_description">ترجمة الوصف</string>
+    <string name="local_translation_save">حفظ</string>
+</resources>

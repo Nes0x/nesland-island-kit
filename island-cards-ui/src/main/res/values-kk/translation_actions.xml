@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Аудармалар</string>
+    <string name="local_translation_edit">Аударманы өңдеу</string>
+    <string name="translation_row_edit_title">Атауды аудару</string>
+    <string name="translation_row_edit_description">Сипаттаманы аудару</string>
+    <string name="local_translation_save">Сақтау</string>
+</resources>

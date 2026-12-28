@@ -1,5 +1,8 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostFilterChip
+import pl.nes0x.taskerislandintegration.design.HostTextButton
+import pl.nes0x.taskerislandintegration.design.HostOutlinedButton
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.*
@@ -100,11 +103,9 @@ private fun FormColorDialog(
                 }
             },
             confirmButton = {
-                TextButton(enabled = valid, onClick = { onChoose(trimmed) }) {
-                    HostTranslatableText(R.string.color_use_variable)
-                }
+                HostTextButton(R.string.color_use_variable, enabled = valid, onClick = { onChoose(trimmed) })
             },
-            dismissButton = { TextButton(onClick = { dialog = ColorPanel.PALETTE }) { HostTranslatableText(R.string.main_cancel) } },
+            dismissButton = { HostTextButton(R.string.main_cancel, onClick = { dialog = ColorPanel.PALETTE }) },
         )
         return
     }
@@ -144,20 +145,18 @@ private fun FormColorDialog(
                     }
                 }
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    OutlinedButton(onClick = { dialog = ColorPanel.CUSTOM }) { HostTranslatableText(R.string.color_custom) }
-                    OutlinedButton(onClick = { dialog = ColorPanel.VARIABLE }) { HostTranslatableText(R.string.color_tasker_variable) }
+                    HostOutlinedButton(R.string.color_custom, onClick = { dialog = ColorPanel.CUSTOM })
+                    HostOutlinedButton(R.string.color_tasker_variable, onClick = { dialog = ColorPanel.VARIABLE })
                 }
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    FilterChip(value.isEmpty(), { onChoose("") }, { HostTranslatableText(R.string.form_color_default) })
+                    HostFilterChip(R.string.form_color_default, value.isEmpty(), { onChoose("") })
                     if (backgroundField) {
-                        FilterChip(value.equals("host", true), { onChoose("host") },
-                            { HostTranslatableText(R.string.form_color_host) })
-                        FilterChip(value.equals("transparent", true), { onChoose("transparent") },
-                            { HostTranslatableText(R.string.form_color_transparent) })
+                        HostFilterChip(R.string.form_color_host, value.equals("host", true), { onChoose("host") })
+                        HostFilterChip(R.string.form_color_transparent, value.equals("transparent", true), { onChoose("transparent") })
                     }
                 }
             }
         },
-        confirmButton = { TextButton(onClick = onDismiss) { HostTranslatableText(R.string.inline_close_573daf18) } },
+        confirmButton = { HostTextButton(R.string.inline_close_573daf18, onClick = onDismiss) },
     )
 }

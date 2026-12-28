@@ -1,12 +1,11 @@
 package pl.nes0x.taskerislandintegration.design
 
+import androidx.annotation.StringRes
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Text
-import pl.nes0x.taskerislandintegration.design.HostTranslatableText
-import androidx.compose.material3.TextButton
 import androidx.compose.ui.Modifier
 import pl.nes0x.taskerislandintegration.design.hostStringResource as stringResource
 import pl.nes0x.islandkit.cards.ui.R
@@ -66,6 +65,31 @@ fun ConfirmationDialog(
         text = { Text(message, Modifier.verticalScroll(rememberScrollState())) },
         contentOwnsScroll = true,
         confirmButton = { Button(onClick = onConfirm) { Text(confirmLabel) } },
-        dismissButton = { TextButton(onClick = onDismiss) { HostTranslatableText(stringResId = R.string.main_cancel) } },
+        dismissButton = { HostTextButton(R.string.main_cancel, onClick = onDismiss) },
+    )
+}
+
+/** Keep the package name outside editable text and preserve the original String overload. */
+@Composable
+fun ConfirmationDialog(
+    @StringRes title: Int,
+    @StringRes message: Int,
+    @StringRes confirmLabel: Int,
+    messagePrefix: String = "",
+    onDismiss: () -> Unit,
+    onConfirm: () -> Unit,
+) {
+    HostDialog(
+        onDismissRequest = onDismiss,
+        title = { HostTranslatableText(title) },
+        text = {
+            HostTranslatableText(
+                message, Modifier.verticalScroll(rememberScrollState()),
+                displayText = messagePrefix + stringResource(message),
+            )
+        },
+        contentOwnsScroll = true,
+        confirmButton = { HostButton(confirmLabel, onClick = onConfirm) },
+        dismissButton = { HostTextButton(R.string.main_cancel, onClick = onDismiss) },
     )
 }

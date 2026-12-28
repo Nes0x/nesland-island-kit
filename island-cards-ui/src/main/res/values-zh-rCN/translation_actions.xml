@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">翻译</string>
+    <string name="local_translation_edit">编辑翻译</string>
+    <string name="translation_row_edit_title">翻译标签</string>
+    <string name="translation_row_edit_description">翻译说明</string>
+    <string name="local_translation_save">保存</string>
+</resources>

@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.hostTranslationEditTarget
 import pl.nes0x.taskerislandintegration.design.HostActionTarget
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
@@ -34,14 +35,14 @@ fun BuilderDock(
         BoxWithConstraints(Modifier.fillMaxWidth()) {
             val compact = maxWidth < 320.dp || LocalDensity.current.fontScale > 1.2f
             DockedNavigationRow {
-                IconButton(onClick = onExit, modifier = Modifier.size(48.dp)) {
+                IconButton(onClick = onExit, modifier = Modifier.hostTranslationEditTarget(R.string.builder_exit).size(48.dp)) {
                     Icon(
                         painterResource(R.drawable.builder_close_24), stringResource(R.string.builder_exit),
                         tint = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 }
                 if (canGoBack) {
-                    IconButton(onClick = onBack, modifier = Modifier.size(48.dp)) {
+                    IconButton(onClick = onBack, modifier = Modifier.hostTranslationEditTarget(R.string.builder_back).size(48.dp)) {
                         Icon(
                             painterResource(R.drawable.builder_arrow_back_24), stringResource(R.string.builder_back),
                             tint = MaterialTheme.colorScheme.onSurfaceVariant,

@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">अनुवादहरू</string>
+    <string name="local_translation_edit">अनुवाद सम्पादन गर्नुहोस्</string>
+    <string name="translation_row_edit_title">लेबल अनुवाद गर्नुहोस्</string>
+    <string name="translation_row_edit_description">विवरण अनुवाद गर्नुहोस्</string>
+    <string name="local_translation_save">सेभ गर्नुहोस्</string>
+</resources>

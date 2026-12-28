@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Mga pagsasalin</string>
+    <string name="local_translation_edit">I-edit ang pagsasalin</string>
+    <string name="translation_row_edit_title">Isalin ang label</string>
+    <string name="translation_row_edit_description">Isalin ang paglalarawan</string>
+    <string name="local_translation_save">I-save</string>
+</resources>

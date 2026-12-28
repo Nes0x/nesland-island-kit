@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">மொழிபெயர்ப்புகள்</string>
+    <string name="local_translation_edit">மொழிபெயர்ப்பைத் திருத்து</string>
+    <string name="translation_row_edit_title">லேபிளை மொழிபெயர்</string>
+    <string name="translation_row_edit_description">விளக்கத்தை மொழிபெயர்</string>
+    <string name="local_translation_save">சேமி</string>
+</resources>

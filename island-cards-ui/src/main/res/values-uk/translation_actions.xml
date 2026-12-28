@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Переклади</string>
+    <string name="local_translation_edit">Редагувати переклад</string>
+    <string name="translation_row_edit_title">Перекласти назву</string>
+    <string name="translation_row_edit_description">Перекласти опис</string>
+    <string name="local_translation_save">Зберегти</string>
+</resources>

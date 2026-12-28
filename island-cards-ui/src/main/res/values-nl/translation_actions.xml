@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Vertalingen</string>
+    <string name="local_translation_edit">Vertaling bewerken</string>
+    <string name="translation_row_edit_title">Label vertalen</string>
+    <string name="translation_row_edit_description">Beschrijving vertalen</string>
+    <string name="local_translation_save">Opslaan</string>
+</resources>

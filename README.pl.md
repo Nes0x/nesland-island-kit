@@ -4,6 +4,8 @@
 
 Biblioteki Android współdzielone przez Nesland i Tasker Island Integration. Pobierz kod do folderu obok wybranej aplikacji. Gradle użyje go bez publikacji w Maven.
 
+Przytrzymanie elementu w trybie tłumaczenia wyróżnia go i otwiera menu lub edytor. Wspólne polecenia tłumaczenia i zapisu są dostępne we wszystkich 41 wersjach językowych.
+
 | Moduł | Zastosowanie |
 | --- | --- |
 | island-sdk | Kontrakt dostawcy wyspy i AIDL zgodne z Essentials |

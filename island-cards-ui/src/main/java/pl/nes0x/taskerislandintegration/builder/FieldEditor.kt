@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostFilterChip
 import pl.nes0x.taskerislandintegration.design.HostActionTarget
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.foundation.background
@@ -26,7 +27,6 @@ import pl.nes0x.islandkit.cards.ui.preview.IslandPreviewRenderer
 import pl.nes0x.taskerislandintegration.design.FieldTitle
 import pl.nes0x.taskerislandintegration.design.ExpandablePanel
 import pl.nes0x.taskerislandintegration.design.HelpButton
-import pl.nes0x.taskerislandintegration.design.HostBuilderLabel
 import pl.nes0x.taskerislandintegration.design.IslandInputShape
 import pl.nes0x.taskerislandintegration.design.appExpansionMotion
 import pl.nes0x.islandkit.cards.configuration.CardCommand
@@ -185,7 +185,7 @@ private fun FieldContent(
             if (field.key == "brief_tap") {
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     listOf("default" to R.string.inline_show_page_e4d3a604, "callback" to R.string.inline_send_and_show_7e8613c6, "callback+collapse" to R.string.inline_send_and_collapse_b69d0e0d).forEach { (actions, actionRes) ->
-                        FilterChip(selected = fieldValue.ifBlank { "default" } == actions, onClick = { builderState.setField(field.key, actions) }, label = { HostBuilderLabel(actionRes) })
+                        HostFilterChip(actionRes, selected = fieldValue.ifBlank { "default" } == actions, onClick = { builderState.setField(field.key, actions) })
                     }
                 }
             }

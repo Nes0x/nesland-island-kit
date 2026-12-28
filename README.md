@@ -4,7 +4,7 @@
 
 Shared Android libraries for Nesland and Tasker Island Integration. Maven `groupId`: `pl.nes0x.islandkit`, version `1.0.0`.
 
-Both hosts use the language catalog and region icons from `island-cards-ui`. Builder links use only form keys and stable section names. The host resolves them against the active draft. Both clients mount `TranslationHost` inside their activity theme. The shared store keys private edits by locale and resource name. `HostActionTarget` handles a complete control with a single menu for translation, links and other available actions. A client without a host keeps Android resources. Text selection and slider gestures remain local to the corresponding controls.
+Both hosts use the language catalog and region icons from `island-cards-ui`. Builder links use only form keys and stable section names. The host resolves them against the active draft. Both clients mount `TranslationHost` inside their activity theme. The shared store keys private edits by locale and resource name. `HostActionTarget` handles a complete control with a single menu for translation, links and other available actions. A client without a host keeps Android resources. Direct editor targets use the same focus treatment as menu rows. Text selection and slider gestures remain local to the corresponding controls.
 
 Run `python scripts/generate_translation_catalog.py ../TaskerIslandIntegration` for the companion or `python ../Nesland/scripts/generate_translation_catalog.py` for Nesland. Each catalog covers that app and this Kit. The editor validates formatting and exports only local, allowlisted string edits. Wire templates, credentials and app data stay outside the catalog.
 

@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Μεταφράσεις</string>
+    <string name="local_translation_edit">Επεξεργασία μετάφρασης</string>
+    <string name="translation_row_edit_title">Μετάφραση ετικέτας</string>
+    <string name="translation_row_edit_description">Μετάφραση περιγραφής</string>
+    <string name="local_translation_save">Αποθήκευση</string>
+</resources>

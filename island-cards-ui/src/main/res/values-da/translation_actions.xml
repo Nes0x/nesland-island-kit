@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Oversættelser</string>
+    <string name="local_translation_edit">Rediger oversættelse</string>
+    <string name="translation_row_edit_title">Oversæt etiket</string>
+    <string name="translation_row_edit_description">Oversæt beskrivelse</string>
+    <string name="local_translation_save">Gem</string>
+</resources>

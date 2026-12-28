@@ -1,5 +1,8 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.hostTranslationEditTarget
+import pl.nes0x.taskerislandintegration.design.HostTextButton
+import pl.nes0x.taskerislandintegration.design.HostButton
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -13,7 +16,6 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
@@ -56,6 +58,7 @@ fun SharedBuilderOrderEditor(
 
     if (!editing) {
         Button(
+            modifier = Modifier.hostTranslationEditTarget(R.string.builder_change_order),
             onClick = {
                 haptic()
                 order = request.labels.indices.toList()
@@ -64,7 +67,7 @@ fun SharedBuilderOrderEditor(
         ) {
             Icon(painterResource(R.drawable.builder_swap_vert_24), contentDescription = null, modifier = Modifier.size(20.dp))
             Spacer(Modifier.size(8.dp))
-            HostTranslatableText(stringResId = R.string.builder_change_order)
+            Text(stringResource(R.string.builder_change_order))
         }
         return false
     }
@@ -119,12 +122,12 @@ fun SharedBuilderOrderEditor(
             }
         }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Button(onClick = {
+            HostButton(R.string.builder_order_save, onClick = {
                 val updated = order
                 cancel()
                 request.onApply(updated)
-            }) { HostTranslatableText(stringResId = R.string.builder_order_save) }
-            TextButton(onClick = ::cancel) { HostTranslatableText(stringResId = R.string.main_cancel) }
+            })
+            HostTextButton(R.string.main_cancel, onClick = ::cancel)
         }
     }
     return true

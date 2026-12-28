@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Preklady</string>
+    <string name="local_translation_edit">Upraviť preklad</string>
+    <string name="translation_row_edit_title">Preložiť názov</string>
+    <string name="translation_row_edit_description">Preložiť popis</string>
+    <string name="local_translation_save">Uložiť</string>
+</resources>

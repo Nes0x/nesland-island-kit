@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostTextButton
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
@@ -197,7 +198,7 @@ internal fun ObjectListEditor(
             } else {
                 keys.forEach { key(it) { EntryField(it) } }
             }
-            TextButton(onClick = { update { removeAt(index) } }) { HostTranslatableText(R.string.inline_remove_1eefacec) }
+            HostTextButton(R.string.inline_remove_1eefacec, onClick = { update { removeAt(index) } })
         }
     }
     OutlinedButton(enabled = items.size < limit, onClick = {

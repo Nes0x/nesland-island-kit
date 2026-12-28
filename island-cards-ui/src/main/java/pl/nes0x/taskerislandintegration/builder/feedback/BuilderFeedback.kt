@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder.feedback
 
+import pl.nes0x.taskerislandintegration.design.HostTextButton
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.tween
@@ -158,9 +159,9 @@ fun BuilderFeedbackDialog(
                             feedback.problems.forEach { FeedbackEntry(it, attention = true) }
                             if (unsupportedFields.isNotEmpty()) {
                                 if (hasRejectedSource) {
-                                    TextButton(onClick = onCorrectJson) { HostTranslatableText(R.string.inline_correct_json_03f12043) }
+                                    HostTextButton(R.string.inline_correct_json_03f12043, onClick = onCorrectJson)
                                 } else {
-                                    TextButton(onClick = onAcknowledgeUnknown) { HostTranslatableText(R.string.inline_skip_these_fields_46bfbaba) }
+                                    HostTextButton(R.string.inline_skip_these_fields_46bfbaba, onClick = onAcknowledgeUnknown)
                                 }
                             }
                         }
@@ -188,9 +189,7 @@ fun BuilderFeedbackDialog(
                     }
                 }
                 HorizontalDivider()
-                TextButton(onClick = close, modifier = Modifier.align(Alignment.End).padding(horizontal = 12.dp, vertical = 4.dp)) {
-                    HostTranslatableText(R.string.inline_close_573daf18)
-                }
+                HostTextButton(R.string.inline_close_573daf18, onClick = close, modifier = Modifier.align(Alignment.End).padding(horizontal = 12.dp, vertical = 4.dp))
             }
         }
     }
