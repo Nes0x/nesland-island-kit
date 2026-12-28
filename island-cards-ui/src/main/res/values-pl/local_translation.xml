@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="local_translation_title">Tłumaczenia</string>
+    <string name="local_translation_summary">Zmieniaj teksty aplikacji w swoim języku. Zmiany zostaną na tym urządzeniu.</string>
+    <string name="local_translation_edit_mode">Tłumacz po przytrzymaniu elementu lub tekstu</string>
+    <string name="local_translation_visible">Używaj moich tłumaczeń</string>
+    <string name="local_translation_count">Twoje zmiany: %1$d</string>
+    <string name="local_translation_edit">Edytuj tłumaczenie</string>
+    <string name="local_translation_english">Oryginał angielski</string>
+    <string name="local_translation_value">Twoje tłumaczenie</string>
+    <string name="local_translation_invalid">Wpisz tekst i zachowaj wszystkie znaczniki formatowania.</string>
+    <string name="local_translation_save">Zapisz</string>
+    <string name="local_translation_reset">Przywróć oryginał</string>
+    <string name="local_translation_reset_all">Przywróć wszystkie oryginalne teksty</string>
+    <string name="local_translation_reset_confirm">Usunąć Twoje zmiany w bieżącym języku?</string>
+    <string name="local_translation_sequential">Tłumacz po kolei</string>
+    <string name="local_translation_progress">%1$d z %2$d</string>
+    <string name="local_translation_next">Zapisz i dalej</string>
+    <string name="local_translation_previous">Wstecz</string>
+    <string name="local_translation_skip">Pomiń</string>
+    <string name="local_translation_complete">To koniec katalogu tekstów.</string>
+    <string name="local_translation_done">Gotowe</string>
+    <string name="local_translation_export">Eksportuj moje tłumaczenia</string>
+    <string name="local_translation_exported">Zapisano tłumaczenia</string>
+    <string name="local_translation_export_error">Nie udało się zapisać pliku</string>
+    <string name="local_translation_github">Współtwórz na GitHubie</string>
+    <string name="local_translation_github_info">Wyeksportuj plik XML i otwórz projekt na GitHubie, jeśli masz do niego dostęp. Utwórz własną kopię i pull request. To Ty decydujesz, co wysłać.</string>
+    <string name="local_translation_browser_error">Nie udało się otworzyć GitHuba</string>
+    <string name="local_translation_missing_only">Tylko brakujące tłumaczenia</string>
+    <string name="local_translation_missing_entry">Brak tłumaczenia w aplikacji</string>
+</resources>

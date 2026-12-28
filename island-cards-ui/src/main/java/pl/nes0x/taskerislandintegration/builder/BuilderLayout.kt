@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostActionTarget
 import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -39,7 +40,6 @@ import pl.nes0x.taskerislandintegration.builder.feedback.BuilderFeedbackHighligh
 import pl.nes0x.taskerislandintegration.design.FloatingNavigationMaxWidth
 import pl.nes0x.taskerislandintegration.design.FloatingNavigationSurface
 import pl.nes0x.taskerislandintegration.design.PluginScreenHeader
-import pl.nes0x.taskerislandintegration.design.HostBuilderLabel
 
 private val elementSteps = listOf(0, 1, 2)
 private val commandSteps = listOf(0, 2)
@@ -178,28 +178,30 @@ private fun BuilderStepTabs(
         ) {
             steps.forEach { step ->
                 val selected = current == step
-                Box(
-                    Modifier.weight(1f).heightIn(min = 48.dp)
-                        .then(if (step == 1) optionsModifier else Modifier)
-                        .clip(CircleShape)
-                        .background(if (selected) colors.primary else colors.surfaceContainerHigh)
-                        .then(if (selected) Modifier.focusRequester(initialFocus).focusProperties { canFocus = true } else Modifier)
-                        .selectable(selected = selected, role = Role.Tab) { if (!selected) onStep(step) }
-                        .then(if (selected) Modifier.semantics { stateDescription = progress } else Modifier),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    HostBuilderLabel(
-                        labelRes = stepLabels[step],
-                        key = BuilderLinkDestination.forStep(step).key,
-                        modifier = Modifier.padding(horizontal = 6.dp, vertical = 8.dp),
-                        style = MaterialTheme.typography.labelLarge.copy(
-                            fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
-                            textAlign = TextAlign.Center,
-                        ),
-                        color = if (selected) colors.onPrimary else colors.onSurfaceVariant,
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis,
-                    )
+                HostActionTarget(stepLabels[step], BuilderLinkDestination.forStep(step).key, Modifier.weight(1f)) { target ->
+                    Box(
+                        Modifier.fillMaxWidth().heightIn(min = 48.dp)
+                            .then(if (step == 1) optionsModifier else Modifier)
+                            .clip(CircleShape)
+                            .background(if (selected) colors.primary else colors.surfaceContainerHigh)
+                            .then(if (selected) Modifier.focusRequester(initialFocus).focusProperties { canFocus = true } else Modifier)
+                            .selectable(selected = selected, role = Role.Tab) { if (!selected) onStep(step) }
+                            .then(target)
+                            .then(if (selected) Modifier.semantics { stateDescription = progress } else Modifier),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        androidx.compose.material3.Text(
+                            text = stringResource(stepLabels[step]),
+                            modifier = Modifier.padding(horizontal = 6.dp, vertical = 8.dp),
+                            style = MaterialTheme.typography.labelLarge.copy(
+                                fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
+                                textAlign = TextAlign.Center,
+                            ),
+                            color = if (selected) colors.onPrimary else colors.onSurfaceVariant,
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                    }
                 }
             }
         }

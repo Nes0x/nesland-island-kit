@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="translation_row_edit_title">Przetłumacz nazwę</string>
+    <string name="translation_row_edit_description">Przetłumacz opis</string>
+</resources>

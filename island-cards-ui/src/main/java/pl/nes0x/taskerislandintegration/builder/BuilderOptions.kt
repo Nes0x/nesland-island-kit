@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostActionTarget
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
@@ -237,53 +238,56 @@ internal fun BlockedBuilderDependencyRow(
     labelRes: Int? = null,
     fieldKey: String? = null,
 ) {
-    Surface(
-        modifier = modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.large,
-        color = MaterialTheme.colorScheme.surfaceContainerLow,
-    ) {
-        Row(
-            Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(14.dp),
+    HostActionTarget(labelRes, fieldKey, modifier) { target ->
+        Surface(
+            modifier = Modifier.fillMaxWidth().then(target),
+            shape = MaterialTheme.shapes.large,
+            color = MaterialTheme.colorScheme.surfaceContainerLow,
         ) {
             Row(
-                Modifier.weight(1f).heightIn(min = 48.dp)
-                    .clickable(role = Role.Button, onClick = block.explain)
-                    .alpha(0.38f),
-                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
                 verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(14.dp),
             ) {
-                icon?.let { SectionIcon(it, Modifier.size(22.dp)) }
-                if (labelRes != null) HostBuilderLabel(labelRes, fieldKey, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
-                else Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
+                Row(
+                    Modifier.weight(1f).heightIn(min = 48.dp)
+                        .clickable(role = Role.Button, onClick = block.explain)
+                        .alpha(0.38f),
+                    horizontalArrangement = Arrangement.spacedBy(14.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    icon?.let { SectionIcon(it, Modifier.size(22.dp)) }
+                    Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
+                }
+                block.warning()
             }
-            block.warning()
         }
     }
 }
 
 @Composable
 private fun OptionsDestination(title: Int, icon: String?, nested: Boolean = false, linkKey: String? = null, onClick: () -> Unit) {
-    Surface(
-        modifier = Modifier.fillMaxWidth().semantics { role = Role.Button },
-        onClick = onClick,
-        shape = MaterialTheme.shapes.large,
-        color = if (nested) MaterialTheme.colorScheme.surfaceContainer else MaterialTheme.colorScheme.surfaceContainerLow,
-    ) {
-        Row(
-            Modifier.heightIn(min = 56.dp).padding(horizontal = if (nested) 8.dp else 16.dp, vertical = 12.dp),
-            horizontalArrangement = Arrangement.spacedBy(14.dp),
-            verticalAlignment = Alignment.CenterVertically,
+    HostActionTarget(title, linkKey) { target ->
+        Surface(
+            modifier = Modifier.fillMaxWidth().semantics { role = Role.Button },
+            onClick = onClick,
+            shape = MaterialTheme.shapes.large,
+            color = if (nested) MaterialTheme.colorScheme.surfaceContainer else MaterialTheme.colorScheme.surfaceContainerLow,
         ) {
-            icon?.let { SectionIcon(it, Modifier.size(if (nested) 18.dp else 22.dp)) }
-            HostBuilderLabel(title, linkKey, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
-            Text(
-                if (LocalLayoutDirection.current == LayoutDirection.Rtl) "‹" else "›",
-                Modifier.clearAndSetSemantics {},
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                style = MaterialTheme.typography.headlineSmall,
-            )
+            Row(
+                Modifier.fillMaxWidth().heightIn(min = 56.dp).then(target).padding(horizontal = if (nested) 8.dp else 16.dp, vertical = 12.dp),
+                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                icon?.let { SectionIcon(it, Modifier.size(if (nested) 18.dp else 22.dp)) }
+                Text(stringResource(title), Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
+                Text(
+                    if (LocalLayoutDirection.current == LayoutDirection.Rtl) "‹" else "›",
+                    Modifier.clearAndSetSemantics {},
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    style = MaterialTheme.typography.headlineSmall,
+                )
+            }
         }
     }
 }

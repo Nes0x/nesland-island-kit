@@ -396,7 +396,7 @@ private fun EventFilters(
             OutlinedTextField(
                 value = idValue,
                 onValueChange = { if (it.isEmpty()) values.remove("id") else values["id"] = it },
-                label = { Text(stringResource(label)) },
+                label = { HostTranslatableText(label) },
                 supportingText = variableSupport("id", idValue),
                 singleLine = true,
                 shape = MaterialTheme.shapes.medium,
@@ -444,7 +444,7 @@ private fun KeyField(
         modifier = Modifier.fillMaxWidth(),
         isError = keyTooLong,
         supportingText = when {
-            keyTooLong && !event -> { { Text(stringResource(R.string.inline_field_too_long, ITEM_KEY_LIMIT)) } }
+            keyTooLong && !event -> { { HostTranslatableText(R.string.inline_field_too_long, formatArgs = arrayOf(ITEM_KEY_LIMIT)) } }
             !event && value.isBlank() -> { { HostTranslatableText(stringResId = R.string.query_default_key) } }
             else -> variableSupport("key", value)
         },
@@ -535,8 +535,7 @@ private fun EventFilterPicker(
                 }
                 if (hostEventOptions != null && hostEventOptions.choices.isNotEmpty()) {
                     HorizontalDivider()
-                    Text(
-                        stringResource(hostEventOptions.groupLabel),
+                    HostTranslatableText(hostEventOptions.groupLabel,
                         style = MaterialTheme.typography.labelLarge,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                         modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
@@ -544,7 +543,7 @@ private fun EventFilterPicker(
                 }
                 hostEventOptions?.choices.orEmpty().forEach { option ->
                     DropdownMenuItem(
-                        text = { Text(stringResource(option.label)) },
+                        text = { HostTranslatableText(option.label) },
                         leadingIcon = { PluginIcon(eventIcon(option.gesture)) },
                         onClick = {
                             // Only the event changes; incompatible saved filters must be explicitly cleared.
@@ -557,7 +556,7 @@ private fun EventFilterPicker(
         }
     }
     (hostSelected?.explanation ?: explanationFor(selected))?.let { explanation ->
-        Text(stringResource(explanation), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        HostTranslatableText(explanation, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
 }
 
@@ -574,12 +573,12 @@ private fun HostEventFilters(values: MutableMap<String, String>, option: TaskerE
             values.remove("id")
             if (option.keyOptions.none { it.key == values["key"] }) values.remove("key")
         }) {
-            Text(stringResource(option.clearFiltersLabel))
+            HostTranslatableText(option.clearFiltersLabel)
         }
     }
     if (option.keyOptions.isNotEmpty()) {
         val key = values["key"].orEmpty()
-        Text(stringResource(option.keyPrompt), style = MaterialTheme.typography.labelLarge)
+        HostTranslatableText(option.keyPrompt, style = MaterialTheme.typography.labelLarge)
         FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             FilterChip(
                 selected = key.isBlank(),
@@ -590,7 +589,7 @@ private fun HostEventFilters(values: MutableMap<String, String>, option: TaskerE
                 FilterChip(
                     selected = key == choice.key,
                     onClick = { values["key"] = choice.key },
-                    label = { Text(stringResource(choice.label)) },
+                    label = { HostTranslatableText(choice.label) },
                 )
             }
         }
@@ -645,7 +644,7 @@ private fun QueryTypePicker(values: MutableMap<String, String>, availableQueries
             DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {
                 IslandQueryType.entries.filter { it in availableQueries }.forEach { option ->
                     DropdownMenuItem(
-                        text = { Text(stringResource(option.label)) },
+                        text = { HostTranslatableText(option.label) },
                         leadingIcon = { PluginIcon(option.icon) },
                         onClick = { choose(option) },
                     )

@@ -50,20 +50,25 @@ fun HelpButton(title: String, detail: String, adjacent: Boolean = false, titleRe
 
 @Composable
 fun FieldTitle(label: String, help: String, labelRes: Int? = null, helpRes: Int? = null, fieldKey: String? = null, leadingIcon: (@Composable () -> Unit)? = null) {
-    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-        if (leadingIcon != null) {
-            leadingIcon()
-            Spacer(Modifier.width(8.dp))
+    HostActionTarget(labelRes, fieldKey, descriptionRes = helpRes) { target ->
+        Row(Modifier.fillMaxWidth().then(target), verticalAlignment = Alignment.CenterVertically) {
+            if (leadingIcon != null) {
+                leadingIcon()
+                Spacer(Modifier.width(8.dp))
+            }
+            Text(label, Modifier.weight(1f), style = MaterialTheme.typography.labelLarge)
+            HelpButton(label, help, titleRes = labelRes, detailRes = helpRes, fieldKey = fieldKey)
         }
-        if (labelRes != null) HostBuilderLabel(labelRes, fieldKey, Modifier.weight(1f), style = MaterialTheme.typography.labelLarge)
-        else Text(label, Modifier.weight(1f), style = MaterialTheme.typography.labelLarge)
-        HelpButton(label, help, titleRes = labelRes, detailRes = helpRes, fieldKey = fieldKey)
     }
 }
 
 @Composable
 fun SwitchRow(label: String, checked: Boolean, leadingIcon: (@Composable () -> Unit)? = null, onChange: (Boolean) -> Unit) =
     SwitchRowWithStatus(label, checked, leadingIcon = leadingIcon, onChange = onChange)
+
+@Composable
+fun SwitchRow(labelRes: Int, checked: Boolean, leadingIcon: (@Composable () -> Unit)? = null, onChange: (Boolean) -> Unit) =
+    SwitchRowWithStatus(stringResource(labelRes), checked, leadingIcon = leadingIcon, labelRes = labelRes, onChange = onChange)
 
 @Composable
 internal fun SwitchRowWithStatus(
@@ -74,19 +79,24 @@ internal fun SwitchRowWithStatus(
     leadingIcon: (@Composable () -> Unit)? = null,
     labelRes: Int? = null,
     fieldKey: String? = null,
+    helpRes: Int? = null,
     onChange: (Boolean) -> Unit,
 ) {
-    Row(
-        Modifier.fillMaxWidth().heightIn(min = 48.dp).toggleable(checked, enabled = enabled, role = Role.Switch, onValueChange = onChange),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(12.dp),
-    ) {
-        leadingIcon?.invoke()
-        Column(Modifier.weight(1f)) {
-            if (labelRes != null) HostBuilderLabel(labelRes, fieldKey) else Text(label)
-            if (status != null) Text(status, style = MaterialTheme.typography.labelSmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant)
+    HostActionTarget(labelRes, fieldKey, descriptionRes = helpRes) { target ->
+        Row(
+            Modifier.fillMaxWidth().heightIn(min = 48.dp)
+                .toggleable(checked, enabled = enabled, role = Role.Switch, onValueChange = onChange)
+                .then(target),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            leadingIcon?.invoke()
+            Column(Modifier.weight(1f)) {
+                Text(label)
+                if (status != null) Text(status, style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+            Switch(checked, onCheckedChange = null, enabled = enabled)
         }
-        Switch(checked, onCheckedChange = null, enabled = enabled)
     }
 }

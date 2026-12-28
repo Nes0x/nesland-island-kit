@@ -33,7 +33,7 @@ import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 
-/** Optional host-local translations; the standalone companion keeps Android resources. */
+/** Optional local translations. Hosts that do not opt in keep ordinary Android resources. */
 val LocalHostStringResolver = staticCompositionLocalOf<(@Composable (Int, Array<out Any>) -> String)?> { null }
 val LocalHostTranslationTarget = staticCompositionLocalOf<(@Composable (Modifier, Int) -> Modifier)?> { null }
 
@@ -73,7 +73,6 @@ fun HostTranslatableText(
     linkKey: String? = null,
     displayText: String? = null,
 ) {
-    val actions = hostBuilderContextActions(linkKey, stringResId)
     val label = displayText ?: hostStringResource(stringResId, *formatArgs)
     val content: @Composable (Modifier) -> Unit = { target ->
         Text(
@@ -85,11 +84,10 @@ fun HostTranslatableText(
         maxLines = maxLines, minLines = minLines, onTextLayout = onTextLayout, style = style,
         )
     }
-    if (actions.isEmpty()) content(modifier.hostTranslationEditTarget(stringResId))
-    else HostActionMenu(modifier, stringResId, linkKey, actions, content)
+    HostActionTarget(stringResId, linkKey, modifier, content = content)
 }
 
-/** Host actions are additive, absent in companion, and keep resource identity separate from link keys. */
+/** Host actions keep resource identity separate from link keys. */
 data class HostBuilderContextAction(
     val title: String,
     val onClick: () -> Unit,
@@ -103,6 +101,31 @@ val LocalHostBuilderContextActions = staticCompositionLocalOf<(@Composable (Stri
 @Composable
 fun hostBuilderContextActions(key: String?, @StringRes labelRes: Int): List<HostBuilderContextAction> =
     LocalHostBuilderContextActions.current?.invoke(LocalHostFieldKey.current ?: key, labelRes).orEmpty()
+
+internal val LocalDescriptionAction =
+    staticCompositionLocalOf<(@Composable (Int) -> HostBuilderContextAction?)?> { null }
+
+/** Give the entire control one gesture and one menu. Put the returned modifier after clickable
+ * or selectable and before padding. Children with their own editing gestures keep priority. */
+@Composable
+fun HostActionTarget(
+    @StringRes labelRes: Int?,
+    key: String? = null,
+    modifier: Modifier = Modifier,
+    @StringRes descriptionRes: Int? = null,
+    content: @Composable (Modifier) -> Unit,
+) {
+    if (labelRes == null) {
+        content(modifier)
+        return
+    }
+    val actions = hostBuilderContextActions(key, labelRes)
+    val description = if (descriptionRes != null && descriptionRes != labelRes) {
+        LocalDescriptionAction.current?.invoke(descriptionRes)
+    } else null
+    if (actions.isEmpty() && description == null) content(modifier.hostTranslationEditTarget(labelRes))
+    else HostActionMenu(modifier, labelRes, key, if (description == null) actions else actions + description, content)
+}
 
 /** Append these actions to an existing menu, never install a second gesture on the same row. */
 @Composable
@@ -160,7 +183,7 @@ private fun HostActionMenu(
     content: @Composable (Modifier) -> Unit,
 ) {
     var menu by remember(labelRes, key) { mutableStateOf(false) }
-    Box(modifier) {
+    Box(modifier, propagateMinConstraints = true) {
         content(Modifier.labelLongPress(labelRes, key) { menu = true })
         DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
             HostBuilderContextMenuItems(actions) { menu = false }

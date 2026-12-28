@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostActionTarget
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -118,30 +119,39 @@ private fun FieldContent(
         }
     }
     when (field.type) {
-        BuilderFieldType.TEXT, BuilderFieldType.MULTI, BuilderFieldType.INT, BuilderFieldType.DECIMAL, BuilderFieldType.COLOR -> OutlinedTextField(
-            value = fieldValue,
-            onValueChange = { builderState.setVisibleField(field.key, it) },
-            label = { HostBuilderLabel(field.label, field.key) },
-            leadingIcon = leading,
-            isError = characterLimitError != null,
-            supportingText = variableSupport(field.key, fieldValue),
-            singleLine = field.type != BuilderFieldType.MULTI,
-            minLines = if (field.type == BuilderFieldType.MULTI) 2 else 1,
-            trailingIcon = if (help.isNotEmpty() || field.type == BuilderFieldType.COLOR) {
-                {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        if (field.type == BuilderFieldType.COLOR) {
-                            FormColorButton(field.label, fieldValue, backgroundField = field.key == "exp_bg") {
-                                builderState.setField(field.key, it)
+        BuilderFieldType.TEXT, BuilderFieldType.MULTI, BuilderFieldType.INT, BuilderFieldType.DECIMAL, BuilderFieldType.COLOR -> {
+            // Keep selection and the clipboard menu on non-empty user text. Empty fields can
+            // use the entire control as the translation and navigation target.
+            val empty = fieldValue.isEmpty()
+            HostActionTarget(field.label, field.key, descriptionRes = helpRes) { target ->
+                OutlinedTextField(
+                    value = fieldValue,
+                    onValueChange = { builderState.setVisibleField(field.key, it) },
+                    label = { Text(label, if (empty) Modifier else target) },
+                    leadingIcon = if (empty || leading == null) leading else ({
+                        Box(target) { leading() }
+                    }),
+                    isError = characterLimitError != null,
+                    supportingText = variableSupport(field.key, fieldValue),
+                    singleLine = field.type != BuilderFieldType.MULTI,
+                    minLines = if (field.type == BuilderFieldType.MULTI) 2 else 1,
+                    trailingIcon = if (help.isNotEmpty() || field.type == BuilderFieldType.COLOR) {
+                        {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                if (field.type == BuilderFieldType.COLOR) {
+                                    FormColorButton(field.label, fieldValue, backgroundField = field.key == "exp_bg") {
+                                        builderState.setField(field.key, it)
+                                    }
+                                }
+                                HelpButton(label, help, titleRes = field.label, detailRes = helpRes, fieldKey = field.key)
                             }
                         }
-                        HelpButton(label, help, titleRes = field.label, detailRes = helpRes, fieldKey = field.key)
-                    }
-                }
-            } else null,
-            modifier = Modifier.fillMaxWidth(),
-            shape = IslandInputShape,
-        )
+                    } else null,
+                    modifier = Modifier.fillMaxWidth().then(if (empty) target else Modifier),
+                    shape = IslandInputShape,
+                )
+            }
+        }
         BuilderFieldType.BOOL -> BooleanField(field, fieldValue, rules, showFieldIcon) { builderState.setField(field.key, it) }
         BuilderFieldType.CHOICE -> Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
             val action = builderState.values[CardCommand.FIELD]?.normalizedChoice()

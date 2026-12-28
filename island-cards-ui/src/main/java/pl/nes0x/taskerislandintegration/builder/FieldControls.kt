@@ -100,7 +100,7 @@ internal fun BooleanField(
     }
     var menu by remember { mutableStateOf(false) }
     Row(verticalAlignment = Alignment.CenterVertically) {
-        Box(Modifier.weight(1f)) { SwitchRowWithStatus(label, checked, labelRes = field.label, fieldKey = field.key) { onPick(it.toString()) } }
+        Box(Modifier.weight(1f)) { SwitchRowWithStatus(label, checked, labelRes = field.label, fieldKey = field.key, helpRes = field.help.takeIf { it != 0 }) { onPick(it.toString()) } }
         if (field.help != 0) HelpButton(label, stringResource(field.help), titleRes = field.label, detailRes = field.help, fieldKey = field.key)
         Box {
             val more = stringResource(R.string.more_for, label)
@@ -160,12 +160,14 @@ internal fun ChipsField(
                         field.key == "kind" && option.isNotBlank() -> option
                         else -> null
                     }
-                    FilterChip(selected = value == option, onClick = { onPick(option) },
-                        leadingIcon = if (icon != null) { { DesignIcon(icon, Modifier.size(18.dp)) } } else null,
-                        label = {
-                            val res = labelRes(option)
-                            if (res != null) HostBuilderLabel(res) else Text(option)
-                        })
+                    val res = labelRes(option)
+                    pl.nes0x.taskerislandintegration.design.HostActionTarget(res, field.key) { target ->
+                        FilterChip(
+                            selected = value == option, onClick = { onPick(option) }, modifier = target,
+                            leadingIcon = if (icon != null) { { DesignIcon(icon, Modifier.size(18.dp)) } } else null,
+                            label = { Text(if (res != null) stringResource(res) else option) },
+                        )
+                    }
                 }
                 if (field.key != CardCommand.FIELD) {
                     val variable = stringResource(R.string.inline_tasker_variable_69a258e5)

@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostActionTarget
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import android.content.Context
 import android.graphics.Bitmap
@@ -48,7 +49,6 @@ import pl.nes0x.islandkit.cards.ui.decodeEmbeddedImage
 import pl.nes0x.taskerislandintegration.design.DesignIcon
 import pl.nes0x.taskerislandintegration.design.BuilderIcon
 import pl.nes0x.taskerislandintegration.design.HelpButton
-import pl.nes0x.taskerislandintegration.design.HostBuilderLabel
 import pl.nes0x.taskerislandintegration.design.IslandInputShape
 
 // Keep symbols and the full-size panel image in separate slots.
@@ -118,22 +118,23 @@ internal fun SymbolField(
             Modifier.heightIn(min = 56.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Row(
-                Modifier.weight(1f)
-                    .heightIn(min = 56.dp)
-                    .clickable(role = Role.Button, onClick = { open = true })
-                    .semantics { if (current != null) stateDescription = current }
-                    .padding(start = 12.dp, end = 8.dp),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(12.dp),
-            ) {
-                Box(Modifier.size(24.dp), contentAlignment = Alignment.Center) {
-                    if (bitmap != null) Image(bitmap, contentDescription = null, modifier = Modifier.size(22.dp))
-                    else if (shownEmoji != null) Text(shownEmoji, Modifier.clearAndSetSemantics {})
-                    else BuilderIcon("image", Modifier.size(20.dp))
+            HostActionTarget(labelRes, fieldKey, Modifier.weight(1f), helpRes) { target ->
+                Row(
+                    Modifier.fillMaxWidth()
+                        .heightIn(min = 56.dp)
+                        .clickable(role = Role.Button, onClick = { open = true })
+                        .semantics { if (current != null) stateDescription = current }
+                        .then(target).padding(start = 12.dp, end = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(12.dp),
+                ) {
+                    Box(Modifier.size(24.dp), contentAlignment = Alignment.Center) {
+                        if (bitmap != null) Image(bitmap, contentDescription = null, modifier = Modifier.size(22.dp))
+                        else if (shownEmoji != null) Text(shownEmoji, Modifier.clearAndSetSemantics {})
+                        else BuilderIcon("image", Modifier.size(20.dp))
+                    }
+                    Text(label, color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyLarge)
                 }
-                if (labelRes != null) HostBuilderLabel(labelRes, fieldKey, color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyLarge)
-                else Text(label, color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyLarge)
             }
             HelpButton(label, help, titleRes = labelRes, detailRes = helpRes, fieldKey = fieldKey)
         }

@@ -42,22 +42,23 @@ fun ExpandablePanel(
     }
     val expansion = if (nested && !animateNestedExpansion) Modifier else Modifier.appExpansionMotion()
     Column(Modifier.fillMaxWidth().then(panelModifier).then(expansion)) {
-        Row(
-            Modifier.fillMaxWidth()
-                .clickable(role = Role.Button, onClickLabel = if (open) context.getString(R.string.inline_collapse_46838b30) else context.getString(R.string.inline_expand_a5bc43ba)) { open = !open }
-                .semantics { stateDescription = if (open) context.getString(R.string.inline_expanded_aeea3495) else context.getString(R.string.inline_collapsed_3f545724) }
-                .heightIn(min = 58.dp)
-                .padding(horizontal = inset, vertical = 12.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            if (icon != null) {
-                val size = if (nested) 18.dp else 22.dp
-                SectionIcon(icon, Modifier.size(size))
-                Spacer(Modifier.width(if (nested) 10.dp else 12.dp))
+        HostActionTarget(labelRes, linkKey) { target ->
+            Row(
+                Modifier.fillMaxWidth()
+                    .clickable(role = Role.Button, onClickLabel = if (open) context.getString(R.string.inline_collapse_46838b30) else context.getString(R.string.inline_expand_a5bc43ba)) { open = !open }
+                    .semantics { stateDescription = if (open) context.getString(R.string.inline_expanded_aeea3495) else context.getString(R.string.inline_collapsed_3f545724) }
+                    .then(target).heightIn(min = 58.dp)
+                    .padding(horizontal = inset, vertical = 12.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                if (icon != null) {
+                    val size = if (nested) 18.dp else 22.dp
+                    SectionIcon(icon, Modifier.size(size))
+                    Spacer(Modifier.width(if (nested) 10.dp else 12.dp))
+                }
+                Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
+                Text(if (open) "−" else "+", Modifier.clearAndSetSemantics {}, color = MaterialTheme.colorScheme.primary)
             }
-            if (labelRes != null) HostTranslatableText(labelRes, Modifier.weight(1f), displayText = title, linkKey = linkKey, style = MaterialTheme.typography.titleSmall)
-            else Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
-            Text(if (open) "−" else "+", Modifier.clearAndSetSemantics {}, color = MaterialTheme.colorScheme.primary)
         }
         if (open) Column(
             Modifier.padding(start = inset, end = inset, top = if (nested) 6.dp else 0.dp, bottom = if (nested) 20.dp else 16.dp),

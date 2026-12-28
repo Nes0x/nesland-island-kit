@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="local_translation_title">Translations</string>
+    <string name="local_translation_summary">Change the app text in your language. Your changes stay on this device.</string>
+    <string name="local_translation_edit_mode">Hold a control or label to translate it</string>
+    <string name="local_translation_visible">Use my translations</string>
+    <string name="local_translation_count">Your changes: %1$d</string>
+    <string name="local_translation_edit">Edit translation</string>
+    <string name="local_translation_english">English original</string>
+    <string name="local_translation_value">Your translation</string>
+    <string name="local_translation_invalid">Keep all formatting markers and enter some text.</string>
+    <string name="local_translation_save">Save</string>
+    <string name="local_translation_reset">Restore original</string>
+    <string name="local_translation_reset_all">Restore all original text</string>
+    <string name="local_translation_reset_confirm">Remove your changes for the current language?</string>
+    <string name="local_translation_sequential">Translate one by one</string>
+    <string name="local_translation_progress">%1$d of %2$d</string>
+    <string name="local_translation_next">Save and next</string>
+    <string name="local_translation_previous">Previous</string>
+    <string name="local_translation_skip">Skip</string>
+    <string name="local_translation_complete">You reached the end of the catalog.</string>
+    <string name="local_translation_done">Done</string>
+    <string name="local_translation_export">Export my translations</string>
+    <string name="local_translation_exported">Translations saved</string>
+    <string name="local_translation_export_error">Could not save the file</string>
+    <string name="local_translation_github">Contribute on GitHub</string>
+    <string name="local_translation_github_info">Export your XML file and open the project on GitHub if you have access. Create your own fork and pull request. Only you decide what to submit.</string>
+    <string name="local_translation_browser_error">Could not open GitHub</string>
+    <string name="local_translation_missing_only">Only missing bundled translations</string>
+    <string name="local_translation_missing_entry">Missing translation in the app</string>
+</resources>
