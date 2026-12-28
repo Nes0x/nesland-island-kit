@@ -2,6 +2,8 @@
 
 Shared Island libraries for Nesland. Maven `groupId`: `pl.nes0x.islandkit`, version `0.1.0-alpha.1` (target stable `1.0.0`).
 
+Both hosts use the language catalog and region icons from `island-cards-ui`. Builder links use only form keys and stable section names. The host resolves them against the active draft. Local translation, links and numeric entry are optional host actions. The default editor still uses Android strings and its existing slider.
+
 | Module | Contents | Android namespace / boundary |
 | --- | --- | --- |
 | `island-sdk` | Provider SDK contracts and AIDL, unchanged wire format | `com.sameerasw.island.sdk` |

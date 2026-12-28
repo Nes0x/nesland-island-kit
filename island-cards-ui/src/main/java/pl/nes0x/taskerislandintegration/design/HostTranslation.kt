@@ -1,6 +1,21 @@
 package pl.nes0x.taskerislandintegration.design
 
 import androidx.annotation.StringRes
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.gestures.awaitLongPressOrCancellation
+import androidx.compose.foundation.layout.Box
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.semantics.onLongClick
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.Text
 import androidx.compose.ui.graphics.Color
@@ -54,13 +69,101 @@ fun HostTranslatableText(
     minLines: Int = 1,
     onTextLayout: (TextLayoutResult) -> Unit = {},
     style: TextStyle = LocalTextStyle.current,
+    formatArgs: Array<out Any> = emptyArray(),
+    linkKey: String? = null,
+    displayText: String? = null,
 ) {
-    Text(
-        text = hostStringResource(stringResId),
-        modifier = modifier.hostTranslationEditTarget(stringResId),
+    val actions = hostBuilderContextActions(linkKey, stringResId)
+    val label = displayText ?: hostStringResource(stringResId, *formatArgs)
+    val content: @Composable (Modifier) -> Unit = { target ->
+        Text(
+        text = label,
+        modifier = target,
         color = color, fontSize = fontSize, fontStyle = fontStyle, fontWeight = fontWeight,
         fontFamily = fontFamily, letterSpacing = letterSpacing, textDecoration = textDecoration,
         textAlign = textAlign, lineHeight = lineHeight, overflow = overflow, softWrap = softWrap,
         maxLines = maxLines, minLines = minLines, onTextLayout = onTextLayout, style = style,
-    )
+        )
+    }
+    if (actions.isEmpty()) content(modifier.hostTranslationEditTarget(stringResId))
+    else HostActionMenu(modifier, stringResId, linkKey, actions, content)
+}
+
+/** Host actions are additive, absent in companion, and keep resource identity separate from link keys. */
+data class HostBuilderContextAction(
+    val title: String,
+    val onClick: () -> Unit,
+    val icon: (@Composable () -> Unit)? = null,
+)
+
+internal val LocalHostFieldKey = androidx.compose.runtime.compositionLocalOf<String?> { null }
+
+val LocalHostBuilderContextActions = staticCompositionLocalOf<(@Composable (String?, Int) -> List<HostBuilderContextAction>)?> { null }
+
+@Composable
+fun hostBuilderContextActions(key: String?, @StringRes labelRes: Int): List<HostBuilderContextAction> =
+    LocalHostBuilderContextActions.current?.invoke(LocalHostFieldKey.current ?: key, labelRes).orEmpty()
+
+/** Append these actions to an existing menu, never install a second gesture on the same row. */
+@Composable
+fun HostBuilderContextMenuItems(actions: List<HostBuilderContextAction>, onDismiss: () -> Unit) {
+    actions.forEach { action ->
+        DropdownMenuItem(
+            text = { Text(action.title) },
+            leadingIcon = action.icon,
+            onClick = { onDismiss(); action.onClick() },
+        )
+    }
+}
+
+/** The label owns only long-press; parent tap, switch and input gestures remain untouched. */
+@Composable
+fun HostBuilderLabel(
+    @StringRes labelRes: Int,
+    key: String? = null,
+    modifier: Modifier = Modifier,
+    style: TextStyle = LocalTextStyle.current,
+    color: Color = Color.Unspecified,
+    maxLines: Int = Int.MAX_VALUE,
+    overflow: TextOverflow = TextOverflow.Clip,
+) {
+    HostTranslatableText(labelRes, modifier, style = style, color = color, maxLines = maxLines,
+        overflow = overflow, linkKey = key)
+}
+
+/** Observe the down on Main. An Initial-pass down would be seen again as consumed
+ * by an enclosing selectable during the same event, cancelling the hold immediately. */
+@Composable
+fun Modifier.labelLongPress(@StringRes labelRes: Int, key: String? = null, action: () -> Unit): Modifier {
+    val currentAction by rememberUpdatedState(action)
+    return pointerInput(labelRes, key) {
+        awaitEachGesture {
+            val down = awaitFirstDown(requireUnconsumed = false)
+            val press = awaitLongPressOrCancellation(down.id) ?: return@awaitEachGesture
+            press.consume()
+            currentAction()
+            // A held switch, chip or step must not also tap its parent on release.
+            do {
+                val event = awaitPointerEvent(PointerEventPass.Initial)
+                event.changes.forEach { it.consume() }
+            } while (event.changes.any { it.pressed })
+        }
+    }.semantics { onLongClick { currentAction(); true } }
+}
+
+@Composable
+private fun HostActionMenu(
+    modifier: Modifier,
+    labelRes: Int,
+    key: String?,
+    actions: List<HostBuilderContextAction>,
+    content: @Composable (Modifier) -> Unit,
+) {
+    var menu by remember(labelRes, key) { mutableStateOf(false) }
+    Box(modifier) {
+        content(Modifier.labelLongPress(labelRes, key) { menu = true })
+        DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
+            HostBuilderContextMenuItems(actions) { menu = false }
+        }
+    }
 }

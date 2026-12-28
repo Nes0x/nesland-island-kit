@@ -2,6 +2,8 @@
 
 ## 0.1.0-alpha.1 (unreleased)
 
+- Share the locale catalog, language icons, option navigation and stable Creator targets. Let hosts supply contextual actions and numeric intensity input without changing the provider protocol.
+
 - Share card kinds and capacities, host storage, Tasker XML record identities, action aliases and editor dialog states without changing serialized identifiers.
 - Check ambiguous JSON, batch targets and nested rows before updating drafts. Keep expired records available for callback processing and apply rolling limits to live entries only.
 - Mark dynamic Tasker targets in new bundles. Keep format 1 and existing replacement names. Gate native placement fields and page-independent Brief taps by host.

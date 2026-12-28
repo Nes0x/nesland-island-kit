@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Canvas
@@ -47,6 +48,7 @@ import pl.nes0x.islandkit.cards.ui.decodeEmbeddedImage
 import pl.nes0x.taskerislandintegration.design.DesignIcon
 import pl.nes0x.taskerislandintegration.design.BuilderIcon
 import pl.nes0x.taskerislandintegration.design.HelpButton
+import pl.nes0x.taskerislandintegration.design.HostBuilderLabel
 import pl.nes0x.taskerislandintegration.design.IslandInputShape
 
 // Keep symbols and the full-size panel image in separate slots.
@@ -59,8 +61,10 @@ internal val symbolFields = mapOf(
 
 // Essentials consumes the icon tint but not the text tint. Preserve imported wire fields.
 internal val essentialsTextTintFields = setOf("text_tone", "text2_tone")
-fun BuilderRules.visibleInForm(key: String) = key !in symbolFields.values && key !in essentialsTextTintFields &&
-    builderAliasTarget(mode, key) == null && (active(key) || symbolFields[key]?.let(::active) == true)
+internal fun isFormField(mode: String, key: String) = key !in symbolFields.values &&
+    key !in essentialsTextTintFields && builderAliasTarget(mode, key) == null
+
+fun BuilderRules.visibleInForm(key: String) = isFormField(mode, key) && (active(key) || symbolFields[key]?.let(::active) == true)
 
 private enum class SymbolTab { MATERIAL, CUSTOM }
 private enum class CustomSymbolSource { TEXT, IMAGE }
@@ -89,6 +93,9 @@ internal fun SymbolField(
     emoji: String,
     image: String?,
     imageOnly: Boolean = false,
+    labelRes: Int? = null,
+    helpRes: Int? = null,
+    fieldKey: String? = null,
     onChange: (emoji: String, image: String) -> Unit,
 ) {
     var open by rememberSaveable { mutableStateOf(false) }
@@ -125,14 +132,15 @@ internal fun SymbolField(
                     else if (shownEmoji != null) Text(shownEmoji, Modifier.clearAndSetSemantics {})
                     else BuilderIcon("image", Modifier.size(20.dp))
                 }
-                Text(label, color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyLarge)
+                if (labelRes != null) HostBuilderLabel(labelRes, fieldKey, color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyLarge)
+                else Text(label, color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyLarge)
             }
-            HelpButton(label, help)
+            HelpButton(label, help, titleRes = labelRes, detailRes = helpRes, fieldKey = fieldKey)
         }
     }
     if (open) {
         SymbolCatalogDialog(
-            label = label,
+            label = label, labelRes = labelRes,
             supportsMaterial = supportsMaterial,
             imageOnly = imageOnly,
             currentEmoji = emoji,
@@ -151,6 +159,7 @@ internal fun SymbolField(
 @Composable
 private fun SymbolCatalogDialog(
     label: String,
+    labelRes: Int?,
     supportsMaterial: Boolean,
     imageOnly: Boolean,
     currentEmoji: String,
@@ -188,27 +197,28 @@ private fun SymbolCatalogDialog(
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                    Text(label, Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
-                    TextButton(onClick = onDismiss) { Text(stringResource(R.string.inline_close_573daf18)) }
+                    if (labelRes != null) HostTranslatableText(labelRes, Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
+                    else Text(label, Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
+                    TextButton(onClick = onDismiss) { HostTranslatableText(R.string.inline_close_573daf18) }
                 }
                 if (supportsMaterial) FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     FilterChip(tab == SymbolTab.MATERIAL, { tab = SymbolTab.MATERIAL },
-                        { Text(stringResource(R.string.symbol_material)) })
+                        { HostTranslatableText(R.string.symbol_material) })
                     FilterChip(tab == SymbolTab.CUSTOM, { tab = SymbolTab.CUSTOM },
-                        { Text(stringResource(R.string.symbol_custom_tab)) })
+                        { HostTranslatableText(R.string.symbol_custom_tab) })
                 }
                 when (tab) {
                     SymbolTab.MATERIAL -> {
                         OutlinedTextField(
                             query, { query = it }, singleLine = true,
-                            label = { Text(stringResource(R.string.symbol_search)) },
-                            placeholder = { Text(stringResource(R.string.symbol_search_hint)) },
+                            label = { HostTranslatableText(R.string.symbol_search) },
+                            placeholder = { HostTranslatableText(R.string.symbol_search_hint) },
                             leadingIcon = { DesignIcon("query", Modifier.size(20.dp)) },
                             modifier = Modifier.fillMaxWidth(),
                             shape = IslandInputShape,
                         )
                         if (glyphs.isEmpty()) {
-                            Text(stringResource(R.string.symbol_no_matches), modifier = Modifier.weight(1f).padding(vertical = 12.dp),
+                            HostTranslatableText(R.string.symbol_no_matches, modifier = Modifier.weight(1f).padding(vertical = 12.dp),
                                 style = MaterialTheme.typography.bodyMedium)
                         } else {
                             Text(
@@ -242,20 +252,20 @@ private fun SymbolCatalogDialog(
                         if (supportsMaterial) {
                             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                                 FilterChip(source == CustomSymbolSource.TEXT, { source = CustomSymbolSource.TEXT },
-                                    { Text(stringResource(R.string.symbol_source_emoji)) })
+                                    { HostTranslatableText(R.string.symbol_source_emoji) })
                                 FilterChip(source == CustomSymbolSource.IMAGE, { source = CustomSymbolSource.IMAGE },
-                                    { Text(stringResource(R.string.symbol_source_image)) })
+                                    { HostTranslatableText(R.string.symbol_source_image) })
                             }
                         }
                         if (source == CustomSymbolSource.TEXT) {
                             OutlinedTextField(
-                                custom, { custom = it }, label = { Text(stringResource(R.string.symbol_custom_value)) },
-                                supportingText = { Text(stringResource(R.string.variable_emoji_hint)) },
+                                custom, { custom = it }, label = { HostTranslatableText(R.string.symbol_custom_value) },
+                                supportingText = { HostTranslatableText(R.string.variable_emoji_hint) },
                                 singleLine = true, modifier = Modifier.fillMaxWidth(),
                                 shape = IslandInputShape,
                             )
                             Button(onClick = { onChoose(custom, "") }, enabled = custom.isNotBlank()) {
-                                Text(stringResource(R.string.symbol_apply))
+                                HostTranslatableText(R.string.symbol_apply)
                             }
                         } else {
                             ImageSourceEditor(ownImage, maxSide = if (imageOnly) 512 else 96) {
@@ -264,7 +274,7 @@ private fun SymbolCatalogDialog(
                         }
                     }
                 }
-                if (canClear) TextButton(onClick = { onChoose("", "") }) { Text(stringResource(R.string.symbol_clear)) }
+                if (canClear) TextButton(onClick = { onChoose("", "") }) { HostTranslatableText(R.string.symbol_clear) }
             }
         }
     }

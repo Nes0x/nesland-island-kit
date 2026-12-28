@@ -4,7 +4,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
+import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -83,7 +83,7 @@ private fun PreviewToggle(
         horizontalArrangement = Arrangement.spacedBy(6.dp),
     ) {
         if (expanded) {
-            Text(label, Modifier.weight(1f), style = MaterialTheme.typography.labelLarge,
+            HostTranslatableText(R.string.builder_preview, Modifier.weight(1f), style = MaterialTheme.typography.labelLarge,
                 color = color, maxLines = 1, overflow = TextOverflow.Ellipsis)
         } else {
             compact(Modifier.weight(1f))

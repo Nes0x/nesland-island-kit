@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder.feedback
 
+import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.layout.Arrangement
@@ -113,7 +114,7 @@ fun BuilderFeedbackHighlight(feedback: BuilderFeedback, enabled: Boolean, onOpen
             DesignIcon(if (current.attention) "warning" else "installed", Modifier.size(18.dp), tint = LocalContentColor.current)
             Text(current.text, Modifier.weight(1f), maxLines = 2, overflow = TextOverflow.Ellipsis,
                 style = MaterialTheme.typography.bodySmall)
-            Text(stringResource(R.string.builder_feedback_title), style = MaterialTheme.typography.labelMedium)
+            HostTranslatableText(R.string.builder_feedback_title, style = MaterialTheme.typography.labelMedium)
         }
     }
 }
@@ -141,8 +142,7 @@ fun BuilderFeedbackDialog(
             color = colors.surface,
         ) {
             Column(Modifier.heightIn(max = maximumHeight)) {
-                Text(
-                    stringResource(R.string.builder_feedback_title),
+                HostTranslatableText(R.string.builder_feedback_title,
                     modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 18.dp, bottom = 12.dp)
                         .semantics { heading() },
                     style = MaterialTheme.typography.headlineSmall,
@@ -152,15 +152,15 @@ fun BuilderFeedbackDialog(
                     Modifier.weight(1f, fill = false).fillMaxWidth().verticalScroll(rememberScrollState()).padding(16.dp),
                     verticalArrangement = Arrangement.spacedBy(16.dp),
                 ) {
-                    if (feedback.count == 0) Text(stringResource(R.string.builder_feedback_none))
+                    if (feedback.count == 0) HostTranslatableText(R.string.builder_feedback_none)
                     if (feedback.problems.isNotEmpty()) {
                         FeedbackGroup(R.string.builder_feedback_fix, "warning", blocking = true) {
                             feedback.problems.forEach { FeedbackEntry(it, attention = true) }
                             if (unsupportedFields.isNotEmpty()) {
                                 if (hasRejectedSource) {
-                                    TextButton(onClick = onCorrectJson) { Text(stringResource(R.string.inline_correct_json_03f12043)) }
+                                    TextButton(onClick = onCorrectJson) { HostTranslatableText(R.string.inline_correct_json_03f12043) }
                                 } else {
-                                    TextButton(onClick = onAcknowledgeUnknown) { Text(stringResource(R.string.inline_skip_these_fields_46bfbaba)) }
+                                    TextButton(onClick = onAcknowledgeUnknown) { HostTranslatableText(R.string.inline_skip_these_fields_46bfbaba) }
                                 }
                             }
                         }
@@ -189,7 +189,7 @@ fun BuilderFeedbackDialog(
                 }
                 HorizontalDivider()
                 TextButton(onClick = close, modifier = Modifier.align(Alignment.End).padding(horizontal = 12.dp, vertical = 4.dp)) {
-                    Text(stringResource(R.string.inline_close_573daf18))
+                    HostTranslatableText(R.string.inline_close_573daf18)
                 }
             }
         }
@@ -229,7 +229,7 @@ private fun FeedbackGroup(title: Int, icon: String, blocking: Boolean = false, c
         ) {
             val tint = if (blocking) colors.error else colors.primary
             DesignIcon(icon, Modifier.size(18.dp), tint = tint)
-            Text(stringResource(title), Modifier.semantics { heading() }, style = MaterialTheme.typography.titleMedium, color = tint)
+            HostTranslatableText(title, Modifier.semantics { heading() }, style = MaterialTheme.typography.titleMedium, color = tint)
         }
         content()
     }

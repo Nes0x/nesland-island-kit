@@ -85,7 +85,7 @@ internal fun ImageSourceEditor(current: String, maxSide: Int, onUse: (String) ->
         FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
             ImageSource.entries.forEach { option ->
                 FilterChip(source == option, { source = option; error = null }, enabled = !busy,
-                    label = { Text(stringResource(option.label)) })
+                    label = { HostTranslatableText(option.label) })
             }
         }
         when (source) {
@@ -133,7 +133,7 @@ internal fun ImageSourceEditor(current: String, maxSide: Int, onUse: (String) ->
                     label = { HostTranslatableText(stringResId = R.string.symbol_image_value) },
                     isError = tooLarge || error != null,
                     supportingText = {
-                        Text(stringResource(if (tooLarge) R.string.image_size_field_warning else R.string.symbol_image_help))
+                        HostTranslatableText(if (tooLarge) R.string.image_size_field_warning else R.string.symbol_image_help)
                     },
                     minLines = 1,
                     maxLines = 3,
@@ -148,8 +148,7 @@ internal fun ImageSourceEditor(current: String, maxSide: Int, onUse: (String) ->
             }
         }
         val notice = if (busy) R.string.image_source_working else error
-        if (notice != null) Text(
-            stringResource(notice),
+        if (notice != null) HostTranslatableText(notice,
             Modifier.semantics { liveRegion = LiveRegionMode.Polite },
             color = if (busy) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.error,
             style = MaterialTheme.typography.bodySmall,

@@ -18,7 +18,7 @@ import androidx.compose.ui.unit.dp
 import pl.nes0x.islandkit.cards.ui.R
 
 @Composable
-fun HelpButton(title: String, detail: String, adjacent: Boolean = false) {
+fun HelpButton(title: String, detail: String, adjacent: Boolean = false, titleRes: Int? = null, detailRes: Int? = null, fieldKey: String? = null) {
     if (detail.isBlank()) return
     var open by rememberSaveable { mutableStateOf(false) }
     val description = stringResource(R.string.help_for, title)
@@ -35,25 +35,29 @@ fun HelpButton(title: String, detail: String, adjacent: Boolean = false) {
         onDismissRequest = { open = false },
         contentOwnsScroll = true,
         informational = true,
-        title = { Text(title) },
+        title = { if (titleRes != null) HostBuilderLabel(titleRes, fieldKey) else Text(title) },
         text = {
-            SelectionContainer { Text(detail, Modifier.verticalScroll(rememberScrollState())) }
+            SelectionContainer {
+                val scroll = Modifier.verticalScroll(rememberScrollState())
+                if (detailRes != null) HostBuilderLabel(detailRes, modifier = scroll) else Text(detail, scroll)
+            }
         },
         confirmButton = {
-            TextButton(onClick = { open = false }) { Text(stringResource(R.string.inline_close_573daf18)) }
+            TextButton(onClick = { open = false }) { HostTranslatableText(R.string.inline_close_573daf18) }
         },
     )
 }
 
 @Composable
-fun FieldTitle(label: String, help: String, leadingIcon: (@Composable () -> Unit)? = null) {
+fun FieldTitle(label: String, help: String, labelRes: Int? = null, helpRes: Int? = null, fieldKey: String? = null, leadingIcon: (@Composable () -> Unit)? = null) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
         if (leadingIcon != null) {
             leadingIcon()
             Spacer(Modifier.width(8.dp))
         }
-        Text(label, Modifier.weight(1f), style = MaterialTheme.typography.labelLarge)
-        HelpButton(label, help)
+        if (labelRes != null) HostBuilderLabel(labelRes, fieldKey, Modifier.weight(1f), style = MaterialTheme.typography.labelLarge)
+        else Text(label, Modifier.weight(1f), style = MaterialTheme.typography.labelLarge)
+        HelpButton(label, help, titleRes = labelRes, detailRes = helpRes, fieldKey = fieldKey)
     }
 }
 
@@ -68,6 +72,8 @@ internal fun SwitchRowWithStatus(
     status: String? = null,
     enabled: Boolean = true,
     leadingIcon: (@Composable () -> Unit)? = null,
+    labelRes: Int? = null,
+    fieldKey: String? = null,
     onChange: (Boolean) -> Unit,
 ) {
     Row(
@@ -77,7 +83,7 @@ internal fun SwitchRowWithStatus(
     ) {
         leadingIcon?.invoke()
         Column(Modifier.weight(1f)) {
-            Text(label)
+            if (labelRes != null) HostBuilderLabel(labelRes, fieldKey) else Text(label)
             if (status != null) Text(status, style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant)
         }

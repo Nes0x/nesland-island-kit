@@ -1,6 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
-import androidx.compose.material3.Text
+import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.runtime.Composable
 import pl.nes0x.taskerislandintegration.design.hostStringResource as stringResource
 import pl.nes0x.islandkit.cards.ui.R
@@ -10,13 +10,13 @@ import pl.nes0x.islandkit.cards.configuration.validation.BuilderField
 
 /** Use the options visible for this command. Blank means omission, not a Tasker value. */
 @Composable
-internal fun choiceVariableHint(field: BuilderField, options: List<String>): String {
+internal fun ChoiceVariableHint(field: BuilderField, options: List<String>) {
     val name = if (field.key == "shape") stringResource(R.string.variable_shape_name) else "%${field.key}"
     val values = options.filter(String::isNotBlank).map { token ->
         val label = choiceLabel(field, token)
         if (label == token) token else "$token ($label)"
     }
-    return stringResource(R.string.variable_choices, name, values.joinToString(", "))
+    HostTranslatableText(R.string.variable_choices, formatArgs = arrayOf(name, values.joinToString(", ")))
 }
 
 fun listVariableExample(key: String) = when (key) {
@@ -43,5 +43,5 @@ fun variableSupport(key: String, value: String): (@Composable () -> Unit)? {
         in embeddedImageFields -> R.string.image_size_variable_help
         else -> R.string.variable_text_hint
     }
-    return { Text(stringResource(hint)) }
+    return { HostTranslatableText(hint) }
 }

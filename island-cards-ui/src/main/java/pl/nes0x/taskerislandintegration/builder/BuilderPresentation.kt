@@ -27,13 +27,15 @@ import pl.nes0x.taskerislandintegration.design.BuilderIcon
 import pl.nes0x.taskerislandintegration.design.DesignIcon
 
 @Composable
-internal fun modeDescription(mode: String): String = when (mode) {
-    CardKind.ITEM.wire -> stringResource(R.string.builder_mode_item_description)
-    CardKind.BRIEF.wire -> stringResource(R.string.builder_mode_brief_description)
-    CardKind.ATTACH.wire -> stringResource(R.string.builder_mode_attach_description)
-    CardKind.OPTION.wire -> stringResource(R.string.builder_mode_option_description)
-    CardCommand.MODE -> stringResource(R.string.builder_mode_action_description)
-    else -> ""
+internal fun modeDescription(mode: String): String = modeDescriptionResource(mode)?.let { stringResource(it) }.orEmpty()
+
+internal fun modeDescriptionResource(mode: String): Int? = when (mode) {
+    CardKind.ITEM.wire -> R.string.builder_mode_item_description
+    CardKind.BRIEF.wire -> R.string.builder_mode_brief_description
+    CardKind.ATTACH.wire -> R.string.builder_mode_attach_description
+    CardKind.OPTION.wire -> R.string.builder_mode_option_description
+    CardCommand.MODE -> R.string.builder_mode_action_description
+    else -> null
 }
 
 // Display text only. Never substitute these labels for the underlying protocol values.
@@ -41,40 +43,43 @@ internal fun modeDescription(mode: String): String = when (mode) {
 internal fun actionLabel(value: String): String =
     actionLabelResource(value)?.let { stringResource(it) } ?: value
 
-@Composable
-internal fun choiceLabel(field: BuilderField, value: String): String = when {
-    value.isEmpty() -> stringResource(R.string.builder_choice_default)
+internal fun choiceLabelResource(field: BuilderField, value: String): Int? = when {
+    value.isEmpty() -> R.string.builder_choice_default
     field.key in setOf("nesland_capsule", "nesland_bubble") -> when (value) {
-        "inherit" -> stringResource(R.string.builder_choice_default)
-        "on" -> stringResource(R.string.builder_choice_yes)
-        "off" -> stringResource(R.string.builder_choice_no)
-        else -> value
+        "inherit" -> R.string.builder_choice_default
+        "on" -> R.string.builder_choice_yes
+        "off" -> R.string.builder_choice_no
+        else -> null
     }
     field.type == BuilderFieldType.BOOL -> when (value) {
-        "true" -> stringResource(R.string.builder_choice_yes)
-        "false" -> stringResource(R.string.builder_choice_no)
-        else -> value
+        "true" -> R.string.builder_choice_yes
+        "false" -> R.string.builder_choice_no
+        else -> null
     }
     field.key == "shape" -> when (value.lowercase()) {
-        IslandCardShape.WIDE -> stringResource(R.string.builder_shape_wide)
-        IslandCardShape.SQUARE -> stringResource(R.string.builder_shape_square)
-        else -> value
+        IslandCardShape.WIDE -> R.string.builder_shape_wide
+        IslandCardShape.SQUARE -> R.string.builder_shape_square
+        else -> null
     }
-    field.key == CardCommand.FIELD -> actionLabel(value)
-    field.key == "kind" -> modeLabelResource(value)?.let { stringResource(it) } ?: value
+    field.key == CardCommand.FIELD -> actionLabelResource(value)
+    field.key == "kind" -> modeLabelResource(value)
     field.options == TONES -> when (value) {
-        "accent" -> stringResource(R.string.builder_choice_accent)
-        "alert" -> stringResource(R.string.builder_choice_warning)
-        "none" -> stringResource(R.string.builder_choice_original_colors)
-        else -> value
+        "accent" -> R.string.builder_choice_accent
+        "alert" -> R.string.builder_choice_warning
+        "none" -> R.string.builder_choice_original_colors
+        else -> null
     }
     field.key == "placement" -> when (value) {
-        "dynamic" -> stringResource(R.string.builder_choice_dynamic)
-        "pinned" -> stringResource(R.string.builder_choice_pinned)
-        else -> value
+        "dynamic" -> R.string.builder_choice_dynamic
+        "pinned" -> R.string.builder_choice_pinned
+        else -> null
     }
-    else -> value
+    else -> null
 }
+
+@Composable
+internal fun choiceLabel(field: BuilderField, value: String): String =
+    choiceLabelResource(field, value)?.let { stringResource(it) } ?: value
 
 @Composable
 fun actionSummary(actions: String) = actionSummary(LocalContext.current, actions)

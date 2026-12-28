@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -29,6 +30,7 @@ import pl.nes0x.islandkit.cards.ui.R
 import pl.nes0x.taskerislandintegration.design.DesignIcon
 import pl.nes0x.taskerislandintegration.design.FieldTitle
 import pl.nes0x.taskerislandintegration.design.HelpButton
+import pl.nes0x.taskerislandintegration.design.HostBuilderLabel
 import pl.nes0x.taskerislandintegration.design.HostChoiceOption
 import pl.nes0x.taskerislandintegration.design.HostChoiceRequest
 import pl.nes0x.taskerislandintegration.design.HostChoiceScope
@@ -66,6 +68,16 @@ private fun addToken(actions: String, token: String): String {
 }
 
 @Composable
+private fun BooleanOptionLabel(field: BuilderField, option: String, keepCurrent: Boolean = false) {
+    val label = when {
+        option == "%" -> R.string.inline_tasker_variable_69a258e5
+        keepCurrent && option.isEmpty() -> R.string.keep_current
+        else -> choiceLabelResource(field, option)
+    }
+    if (label != null) HostBuilderLabel(label) else Text(option)
+}
+
+@Composable
 internal fun BooleanField(
     field: BuilderField, rawValue: String, rules: BuilderRules,
     showFieldIcon: Boolean = false, onPick: (String) -> Unit,
@@ -76,8 +88,8 @@ internal fun BooleanField(
     // In a partial update an omitted flag leaves the previous value alone.
     if (value !in options || (rules.partialUpdate && field.key != "merge")) {
         ChipsField(field, value, options, {
-            if (it.isEmpty() && rules.partialUpdate && field.key != "merge") stringResource(R.string.keep_current)
-            else choiceLabel(field, it)
+            if (it.isEmpty() && rules.partialUpdate && field.key != "merge") R.string.keep_current
+            else choiceLabelResource(field, it)
         }, showFieldIcon = showFieldIcon, onPick = onPick)
         return
     }
@@ -88,8 +100,8 @@ internal fun BooleanField(
     }
     var menu by remember { mutableStateOf(false) }
     Row(verticalAlignment = Alignment.CenterVertically) {
-        Box(Modifier.weight(1f)) { SwitchRow(label, checked) { onPick(it.toString()) } }
-        if (field.help != 0) HelpButton(label, stringResource(field.help))
+        Box(Modifier.weight(1f)) { SwitchRowWithStatus(label, checked, labelRes = field.label, fieldKey = field.key) { onPick(it.toString()) } }
+        if (field.help != 0) HelpButton(label, stringResource(field.help), titleRes = field.label, detailRes = field.help, fieldKey = field.key)
         Box {
             val more = stringResource(R.string.more_for, label)
             IconButton(onClick = { menu = true }) {
@@ -98,11 +110,8 @@ internal fun BooleanField(
             DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
                 (options + "%").forEach { option ->
                     DropdownMenuItem(
-                        text = {
-                            val name = if (option == "%") stringResource(R.string.inline_tasker_variable_69a258e5)
-                                else choiceLabel(field, option)
-                            Text(if (option == value) "✓ $name" else name)
-                        },
+                        text = { BooleanOptionLabel(field, option) },
+                        trailingIcon = if (option == value) ({ Text("\u2713") }) else null,
                         onClick = { menu = false; onPick(option) },
                     )
                 }
@@ -114,12 +123,12 @@ internal fun BooleanField(
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 internal fun ChipsField(
-    field: BuilderField, value: String, options: List<String>, label: @Composable (String) -> String,
+    field: BuilderField, value: String, options: List<String>, labelRes: (String) -> Int?,
     showFieldIcon: Boolean = false, onPick: (String) -> Unit,
 ) {
     val context = LocalContext.current
     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-        val description = field.help.takeIf { it != 0 }?.let(context::getString).orEmpty()
+        val description = field.help.takeIf { it != 0 }?.let { stringResource(it) }.orEmpty()
         val help = if (field.options == TONES) listOf(
             description,
             stringResource(R.string.inline_uses_the_island_accent_color_55bde464),
@@ -129,6 +138,9 @@ internal fun ChipsField(
         FieldTitle(
             if (field.key == CardCommand.FIELD) stringResource(R.string.choose_command) else stringResource(field.label),
             help,
+            labelRes = if (field.key == CardCommand.FIELD) R.string.choose_command else field.label,
+            helpRes = field.help.takeIf { it != 0 && field.options != TONES },
+            fieldKey = field.key,
             leadingIcon = if (showFieldIcon) ({ FormFieldIcon(field) }) else null,
         )
         val hostPicker = LocalHostChoicePicker.current
@@ -137,7 +149,7 @@ internal fun ChipsField(
                 scope = HostChoiceScope.BUILDER_COMMAND,
                 title = stringResource(R.string.choose_command),
                 selected = value,
-                choices = options.map { option -> HostChoiceOption(option, label(option)) },
+                choices = options.map { option -> HostChoiceOption(option, labelRes(option)?.let { stringResource(it) } ?: option) },
                 onSelected = onPick,
             ))
         } else {
@@ -150,7 +162,10 @@ internal fun ChipsField(
                     }
                     FilterChip(selected = value == option, onClick = { onPick(option) },
                         leadingIcon = if (icon != null) { { DesignIcon(icon, Modifier.size(18.dp)) } } else null,
-                        label = { Text(label(option)) })
+                        label = {
+                            val res = labelRes(option)
+                            if (res != null) HostBuilderLabel(res) else Text(option)
+                        })
                 }
                 if (field.key != CardCommand.FIELD) {
                     val variable = stringResource(R.string.inline_tasker_variable_69a258e5)
@@ -163,8 +178,8 @@ internal fun ChipsField(
         if (value.isNotEmpty() && value !in options) {
             if (field.key != "kind" || value !in field.options) {
                 OutlinedTextField(
-                    value, onPick, label = { Text(stringResource(R.string.inline_tasker_variable_69a258e5)) },
-                    supportingText = { Text(choiceVariableHint(field, options)) },
+                    value, onPick, label = { HostTranslatableText(R.string.inline_tasker_variable_69a258e5) },
+                    supportingText = { ChoiceVariableHint(field, options) },
                     singleLine = true, modifier = Modifier.fillMaxWidth(),
                     shape = IslandInputShape,
                 )
@@ -208,11 +223,12 @@ internal fun NativePlacementField(
                     label = label,
                     checked = checked == true,
                     status = status,
+                    labelRes = field.label, fieldKey = field.key,
                     enabled = checked != null,
                     leadingIcon = if (showFieldIcon) ({ FormFieldIcon(field) }) else null,
                 ) { onPick(if (it) "on" else "off") }
             }
-            if (field.help != 0) HelpButton(label, stringResource(field.help))
+            if (field.help != 0) HelpButton(label, stringResource(field.help), titleRes = field.label, detailRes = field.help, fieldKey = field.key)
             Box {
                 val more = stringResource(R.string.more_for, label)
                 IconButton(onClick = { menu = true }) {
@@ -223,14 +239,7 @@ internal fun NativePlacementField(
                     (options + "%").forEach { option ->
                         val active = if (option == "%") variable else selected == option
                         DropdownMenuItem(
-                            text = {
-                                val name = when (option) {
-                                    "%" -> variableLabel
-                                    "" -> stringResource(R.string.keep_current)
-                                    else -> choiceLabel(field, option)
-                                }
-                                Text(name)
-                            },
+                            text = { BooleanOptionLabel(field, option, keepCurrent = true) },
                             trailingIcon = if (active) ({ Text("\u2713") }) else null,
                             onClick = {
                                 menu = false
@@ -243,8 +252,8 @@ internal fun NativePlacementField(
         }
         if (variable) OutlinedTextField(
             value, onPick,
-            label = { Text(variableLabel) },
-            supportingText = { Text(choiceVariableHint(field, options)) },
+            label = { HostBuilderLabel(R.string.inline_tasker_variable_69a258e5) },
+            supportingText = { ChoiceVariableHint(field, options) },
             singleLine = true,
             modifier = Modifier.fillMaxWidth(),
             shape = IslandInputShape,
@@ -267,11 +276,11 @@ internal fun ActionEditor(actions: String, allowed: List<String>, onChange: (Str
         OutlinedTextField(
             value = actions,
             onValueChange = onChange,
-            label = { Text(stringResource(R.string.inline_actions_in_execution_order_ebbdeaae)) },
+            label = { HostTranslatableText(R.string.inline_actions_in_execution_order_ebbdeaae) },
             supportingText = if (hostOrdersLists) null else ({
                 Column {
-                    Text(stringResource(R.string.inline_join_actions_with_example_ca_00da97d2))
-                    Text(stringResource(R.string.action_sequence_variable_note, allowed.joinToString(", ")))
+                    HostTranslatableText(R.string.inline_join_actions_with_example_ca_00da97d2)
+                    HostTranslatableText(R.string.action_sequence_variable_note, formatArgs = arrayOf(allowed.joinToString(", ")))
                 }
             }),
             trailingIcon = if (hostOrdersLists) ({
@@ -289,14 +298,12 @@ internal fun ActionEditor(actions: String, allowed: List<String>, onChange: (Str
     }
 
     if (!hostOrdersLists) {
-        Text(
-            stringResource(R.string.action_sequence_order_hint),
+        HostTranslatableText(R.string.action_sequence_order_hint,
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         if (tokens.isEmpty()) {
-            Text(
-                stringResource(R.string.action_sequence_empty),
+            HostTranslatableText(R.string.action_sequence_empty,
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -326,9 +333,11 @@ internal fun ActionEditor(actions: String, allowed: List<String>, onChange: (Str
                         color = MaterialTheme.colorScheme.primary,
                     )
                     DesignIcon(commandIcon(base), Modifier.size(20.dp))
-                    Text(label, Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
+                    val labelRes = pl.nes0x.islandkit.cards.configuration.validation.actionLabelResource(base)
+                    if (labelRes != null) HostTranslatableText(labelRes, Modifier.weight(1f), displayText = label, style = MaterialTheme.typography.bodyMedium)
+                    else Text(label, Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
                     ACTION_HELP[base]?.let { help ->
-                        HelpButton(label, context.getString(help), adjacent = true)
+                        HelpButton(label, stringResource(help), adjacent = true, detailRes = help)
                     }
                     if (hostOrdersLists) {
                         val removeLabel = stringResource(R.string.inline_remove_1eefacec)
@@ -342,7 +351,7 @@ internal fun ActionEditor(actions: String, allowed: List<String>, onChange: (Str
                 }
                 if (!hostOrdersLists) FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                     TextButton(onClick = { onChange(removeToken(actions, index)) }) {
-                        Text(stringResource(R.string.inline_remove_1eefacec))
+                        HostTranslatableText(R.string.inline_remove_1eefacec)
                     }
                 }
             }
@@ -353,12 +362,12 @@ internal fun ActionEditor(actions: String, allowed: List<String>, onChange: (Str
     if (hostOrdersLists && available.isNotEmpty()) {
         Box {
             OutlinedButton(onClick = { addMenu = true }) {
-                Text(stringResource(R.string.action_sequence_add))
+                HostTranslatableText(R.string.action_sequence_add)
             }
             DropdownMenu(expanded = addMenu, onDismissRequest = { addMenu = false }) {
                 available.forEach { token ->
                     DropdownMenuItem(
-                        text = { Text(actionLabel(token)) },
+                        text = { pl.nes0x.islandkit.cards.configuration.validation.actionLabelResource(token)?.let { HostBuilderLabel(it) } ?: Text(token) },
                         leadingIcon = { DesignIcon(commandIcon(token), Modifier.size(20.dp)) },
                         onClick = { addMenu = false; onChange(addToken(actions, token)) },
                     )
@@ -366,7 +375,7 @@ internal fun ActionEditor(actions: String, allowed: List<String>, onChange: (Str
             }
         }
     } else if (!hostOrdersLists && allowed.isNotEmpty()) {
-        Text(stringResource(R.string.action_sequence_add), style = MaterialTheme.typography.labelLarge)
+        HostTranslatableText(R.string.action_sequence_add, style = MaterialTheme.typography.labelLarge)
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             allowed.forEach { token ->
                 // expand can be added once; expand:ID stays editable through the text editor.
@@ -376,25 +385,25 @@ internal fun ActionEditor(actions: String, allowed: List<String>, onChange: (Str
                         selected = false,
                         onClick = { onChange(addToken(actions, token)) },
                         leadingIcon = { DesignIcon(commandIcon(token), Modifier.size(18.dp)) },
-                        label = { Text(actionLabel(token)) },
+                        label = { pl.nes0x.islandkit.cards.configuration.validation.actionLabelResource(token)?.let { HostBuilderLabel(it) } ?: Text(token) },
                     )
                 }
             }
         }
     }
     if ("clear" in canonical) {
-        Text(stringResource(CoreR.string.inline_remove_all_saved_items_cards_88e2a0cf), color = MaterialTheme.colorScheme.error)
+        HostTranslatableText(CoreR.string.inline_remove_all_saved_items_cards_88e2a0cf, color = MaterialTheme.colorScheme.error)
     }
 
     TextButton(onClick = { rawEditor = !rawEditor }) {
-        Text(stringResource(if (rawEditor) R.string.action_sequence_hide_text else R.string.action_sequence_edit_text))
+        HostTranslatableText(if (rawEditor) R.string.action_sequence_hide_text else R.string.action_sequence_edit_text)
     }
     if (rawEditor) {
         OutlinedTextField(
             value = actions,
             onValueChange = onChange,
-            label = { Text(stringResource(R.string.inline_actions_in_execution_order_ebbdeaae)) },
-            supportingText = if (hostOrdersLists) null else ({ Text(stringResource(R.string.inline_join_actions_with_example_ca_00da97d2)) }),
+            label = { HostTranslatableText(R.string.inline_actions_in_execution_order_ebbdeaae) },
+            supportingText = if (hostOrdersLists) null else ({ HostTranslatableText(R.string.inline_join_actions_with_example_ca_00da97d2) }),
             trailingIcon = if (hostOrdersLists) ({
                 HelpButton(stringResource(R.string.action_sequence_edit_text), stringResource(R.string.inline_join_actions_with_example_ca_00da97d2))
             }) else null,
@@ -416,18 +425,21 @@ internal fun HapticField(
     value: String,
     testKey: String? = null,
     inheritedButtonVibration: String = "",
+    labelRes: Int? = null,
+    helpRes: Int? = null,
     onChange: (String) -> Unit,
 ) {
     val block = LocalBuilderHapticBlock.current
     if (block != null && !LocalBuilderHapticWarningShown.current) {
-        BlockedBuilderDependencyRow(label, block)
+        BlockedBuilderDependencyRow(label, block, labelRes = labelRes)
         return
     }
     val enabled = block == null
     val config = CardHaptics.parse(value)
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         if (label.isNotBlank()) {
-            if (enabled) FieldTitle(label, help)
+            if (enabled) FieldTitle(label, help, labelRes, helpRes)
+            else if (labelRes != null) HostBuilderLabel(labelRes, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.38f))
             else Text(label, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.38f),
                 style = MaterialTheme.typography.labelLarge)
         }
@@ -436,13 +448,13 @@ internal fun HapticField(
                 enabled = enabled,
                 selected = config.mode == CardHaptics.DEFAULT,
                 onClick = { onChange(CardHaptics.DEFAULT) },
-                label = { Text(stringResource(R.string.builder_haptic_default)) },
+                label = { HostTranslatableText(R.string.builder_haptic_default) },
             )
             FilterChip(
                 enabled = enabled,
                 selected = config.mode == CardHaptics.OFF,
                 onClick = { onChange(CardHaptics.OFF) },
-                label = { Text(stringResource(R.string.builder_haptic_off)) },
+                label = { HostTranslatableText(R.string.builder_haptic_off) },
             )
             FilterChip(
                 enabled = enabled,
@@ -456,7 +468,7 @@ internal fun HapticField(
                         ),
                     )
                 },
-                label = { Text(stringResource(R.string.builder_haptic_custom)) },
+                label = { HostTranslatableText(R.string.builder_haptic_custom) },
             )
         }
         if (config.mode == "custom") {
@@ -466,23 +478,28 @@ internal fun HapticField(
                         enabled = enabled,
                         selected = config.type == type,
                         onClick = { onChange(CardHaptics.encode("custom", type, config.intensity)) },
-                        label = { Text(hapticTypeLabel(type)) },
+                        label = { hapticTypeLabel(type)?.let { HostBuilderLabel(it) } ?: Text(type) },
                     )
                 }
             }
-            Text(
-                stringResource(R.string.builder_haptic_intensity, config.intensity),
-                style = MaterialTheme.typography.labelMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = if (enabled) 1f else 0.38f),
-            )
-            Slider(
-                enabled = enabled,
-                value = config.intensity.toFloat(),
-                onValueChange = { onChange(CardHaptics.encode("custom", config.type, it.toInt())) },
-                valueRange = CardHaptics.INTENSITY_MIN.toFloat()..CardHaptics.INTENSITY_MAX.toFloat(),
-                steps = 8,
-                modifier = Modifier.fillMaxWidth(),
-            )
+            val intensity = LocalBuilderIntensity.current
+            val change: (Int) -> Unit = { onChange(CardHaptics.encode("custom", config.type, it)) }
+            if (intensity != null) {
+                intensity(pl.nes0x.taskerislandintegration.design.LocalHostFieldKey.current, enabled, config.intensity, change)
+            } else {
+                HostTranslatableText(R.string.builder_haptic_intensity, formatArgs = arrayOf(config.intensity),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = if (enabled) 1f else 0.38f),
+                )
+                Slider(
+                    enabled = enabled,
+                    value = config.intensity.toFloat(),
+                    onValueChange = { change(it.toInt()) },
+                    valueRange = CardHaptics.INTENSITY_MIN.toFloat()..CardHaptics.INTENSITY_MAX.toFloat(),
+                    steps = 8,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
         }
         if (enabled && testKey != null) {
             LocalBuilderHapticTest.current?.invoke(BuilderHapticTestRequest(testKey, value, inheritedButtonVibration))
@@ -490,23 +507,22 @@ internal fun HapticField(
     }
 }
 
-@Composable
-private fun hapticTypeLabel(type: String): String = when (type) {
-    CardHaptics.TYPES_DEFAULT -> stringResource(R.string.builder_haptic_default)
-    "subtle" -> stringResource(R.string.builder_haptic_type_subtle)
-    "tick" -> stringResource(R.string.builder_haptic_type_tick)
-    "click" -> stringResource(R.string.builder_haptic_type_click)
-    "double" -> stringResource(R.string.builder_haptic_type_double)
-    "strong" -> stringResource(R.string.builder_haptic_type_strong)
-    "rumble" -> stringResource(R.string.builder_haptic_type_rumble)
-    else -> type
+private fun hapticTypeLabel(type: String): Int? = when (type) {
+    CardHaptics.TYPES_DEFAULT -> R.string.builder_haptic_default
+    "subtle" -> R.string.builder_haptic_type_subtle
+    "tick" -> R.string.builder_haptic_type_tick
+    "click" -> R.string.builder_haptic_type_click
+    "double" -> R.string.builder_haptic_type_double
+    "strong" -> R.string.builder_haptic_type_strong
+    "rumble" -> R.string.builder_haptic_type_rumble
+    else -> null
 }
 
 @Composable
 internal fun ButtonsEditor(builderState: BuilderState, rules: BuilderRules) {
     val context = LocalContext.current
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        FieldTitle(stringResource(R.string.inline_buttons_up_to_4_05d1d25c), stringResource(R.string.inline_add_buttons_to_the_view_each_15ca830d)) {
+        FieldTitle(stringResource(R.string.inline_buttons_up_to_4_05d1d25c), stringResource(R.string.inline_add_buttons_to_the_view_each_15ca830d), labelRes = R.string.inline_buttons_up_to_4_05d1d25c, helpRes = R.string.inline_add_buttons_to_the_view_each_15ca830d) {
             DesignIcon("button", Modifier.size(20.dp))
         }
         val buttons = builderState.buttons.toList()
@@ -518,11 +534,11 @@ internal fun ButtonsEditor(builderState: BuilderState, rules: BuilderRules) {
         builderState.buttons.forEachIndexed { index, button ->
             Card(Modifier.fillMaxWidth()) {
                 Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    OutlinedTextField(button.label, { builderState.buttons[index] = button.copy(label = it) }, label = { Text(context.getString(R.string.inline_button_label_e19d60a5)) },
+                    OutlinedTextField(button.label, { builderState.buttons[index] = button.copy(label = it) }, label = { HostTranslatableText(R.string.inline_button_label_e19d60a5) },
                         supportingText = variableSupport("label", button.label), singleLine = true, modifier = Modifier.fillMaxWidth(), shape = IslandInputShape)
-                    OutlinedTextField(button.identifier, { builderState.buttons[index] = button.copy(identifier = it) }, label = { Text(context.getString(R.string.inline_identifier_id_6787905b)) },
+                    OutlinedTextField(button.identifier, { builderState.buttons[index] = button.copy(identifier = it) }, label = { HostTranslatableText(R.string.inline_identifier_id_6787905b) },
                         supportingText = variableSupport("id", button.identifier), singleLine = true, modifier = Modifier.fillMaxWidth(), shape = IslandInputShape)
-                    OutlinedTextField(button.value, { builderState.buttons[index] = button.copy(value = it) }, label = { Text(context.getString(R.string.inline_value_value_optional_eb60c812)) },
+                    OutlinedTextField(button.value, { builderState.buttons[index] = button.copy(value = it) }, label = { HostTranslatableText(R.string.inline_value_value_optional_eb60c812) },
                         supportingText = variableSupport("value", button.value), singleLine = true, modifier = Modifier.fillMaxWidth(), shape = IslandInputShape)
                     ActionEditor(button.actions, rules.actions("button")) { builderState.buttons[index] = button.copy(actions = it) }
                     if (builderState.hapticsEnabled) {
@@ -531,17 +547,18 @@ internal fun ButtonsEditor(builderState: BuilderState, rules: BuilderRules) {
                             context.getString(CoreR.string.builder_haptic_button_help),
                             button.haptic,
                             testKey = CardHaptics.BUTTON_FIELD,
+                            labelRes = CoreR.string.builder_haptic_button, helpRes = CoreR.string.builder_haptic_button_help,
                             inheritedButtonVibration = builderState.values[CardHaptics.BUTTON].orEmpty(),
                         ) { builderState.buttons[index] = button.copy(haptic = it) }
                     }
-                    TextButton(onClick = { builderState.buttons.removeAt(index) }) { Text(context.getString(R.string.inline_remove_button_c6cfa41e)) }
+                    TextButton(onClick = { builderState.buttons.removeAt(index) }) { HostTranslatableText(R.string.inline_remove_button_c6cfa41e) }
                 }
             }
         }
         OutlinedButton(
             onClick = { builderState.buttons.add(SurfaceButton(actions = "callback")) },
             enabled = builderState.buttons.size < SurfaceButton.LIMIT,
-        ) { Text(context.getString(R.string.inline_add_button_b49ead73)) }
+        ) { HostTranslatableText(R.string.inline_add_button_b49ead73) }
     }
 }
 
@@ -549,7 +566,7 @@ internal fun ButtonsEditor(builderState: BuilderState, rules: BuilderRules) {
 internal fun RowsEditor(builderState: BuilderState) {
     val context = LocalContext.current
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        FieldTitle(stringResource(CoreR.string.inline_information_rows_4ab5aef4), stringResource(R.string.inline_label_and_value_rows_the_bui_0b06aaea)) {
+        FieldTitle(stringResource(CoreR.string.inline_information_rows_4ab5aef4), stringResource(R.string.inline_label_and_value_rows_the_bui_0b06aaea), labelRes = CoreR.string.inline_information_rows_4ab5aef4, helpRes = R.string.inline_label_and_value_rows_the_bui_0b06aaea) {
             DesignIcon("items", Modifier.size(20.dp))
         }
         val rows = builderState.rows.toList()
@@ -560,13 +577,13 @@ internal fun RowsEditor(builderState: BuilderState) {
         }) return@Column
         builderState.rows.forEachIndexed { index, row ->
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                OutlinedTextField(row.label, { builderState.rows[index] = row.copy(label = it) }, label = { Text(context.getString(R.string.inline_label_39d86997)) },
+                OutlinedTextField(row.label, { builderState.rows[index] = row.copy(label = it) }, label = { HostTranslatableText(R.string.inline_label_39d86997) },
                     supportingText = variableSupport("label", row.label), singleLine = true, modifier = Modifier.weight(1f), shape = IslandInputShape)
-                OutlinedTextField(row.value, { builderState.rows[index] = row.copy(value = it) }, label = { Text(context.getString(R.string.inline_value_c0a60e09)) },
+                OutlinedTextField(row.value, { builderState.rows[index] = row.copy(value = it) }, label = { HostTranslatableText(R.string.inline_value_c0a60e09) },
                     supportingText = variableSupport("value", row.value), singleLine = true, modifier = Modifier.weight(1f), shape = IslandInputShape)
             }
-            TextButton(onClick = { builderState.rows.removeAt(index) }) { Text(context.getString(R.string.inline_remove_row_9ed817e8)) }
+            TextButton(onClick = { builderState.rows.removeAt(index) }) { HostTranslatableText(R.string.inline_remove_row_9ed817e8) }
         }
-        OutlinedButton(enabled = builderState.rows.size < ConfigurationJson.ROWS_LIMIT, onClick = { builderState.rows.add(SurfaceRow()) }) { Text(context.getString(R.string.inline_add_row_8184648e)) }
+        OutlinedButton(enabled = builderState.rows.size < ConfigurationJson.ROWS_LIMIT, onClick = { builderState.rows.add(SurfaceRow()) }) { HostTranslatableText(R.string.inline_add_row_8184648e) }
     }
 }

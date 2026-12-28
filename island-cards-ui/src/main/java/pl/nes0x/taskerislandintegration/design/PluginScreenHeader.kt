@@ -32,6 +32,7 @@ fun PluginScreenHeader(
     modifier: Modifier = Modifier,
     badgeIcon: String? = null,
     leading: (@Composable () -> Unit)? = null,
+    titleRes: Int? = null,
     actions: @Composable RowScope.() -> Unit = {},
 ) {
     val colors = MaterialTheme.colorScheme
@@ -61,7 +62,7 @@ fun PluginScreenHeader(
         }
         Text(
             text = title,
-            modifier = Modifier.weight(1f),
+            modifier = if (titleRes != null) Modifier.weight(1f).hostTranslationEditTarget(titleRes) else Modifier.weight(1f),
             style = MaterialTheme.typography.headlineSmall,
             fontWeight = FontWeight.Bold,
             color = colors.onSurface,

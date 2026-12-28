@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
@@ -19,7 +20,7 @@ import pl.nes0x.taskerislandintegration.design.DockedNavigationSurface
 @Composable
 fun BuilderDock(
     canGoBack: Boolean,
-    nextLabel: String,
+    nextLabel: String = "",
     nextEnabled: Boolean,
     onExit: () -> Unit,
     onBack: () -> Unit,
@@ -27,6 +28,7 @@ fun BuilderDock(
     onTest: (() -> Unit)? = null,
     testEnabled: Boolean = true,
     testDescription: String = stringResource(R.string.builder_test),
+    nextLabelRes: Int? = null,
 ) {
     DockedNavigationSurface(Modifier.testTag("builder_footer")) {
         BoxWithConstraints(Modifier.fillMaxWidth()) {
@@ -56,7 +58,7 @@ fun BuilderDock(
                         Icon(painterResource(R.drawable.builder_play_arrow_24), testDescription, Modifier.size(18.dp))
                         if (!compact) {
                             Spacer(Modifier.width(4.dp))
-                            Text(stringResource(R.string.builder_test_short), style = MaterialTheme.typography.labelMedium,
+                            HostTranslatableText(R.string.builder_test_short, style = MaterialTheme.typography.labelMedium,
                                 fontWeight = FontWeight.Bold, maxLines = 1)
                         }
                     }
@@ -67,7 +69,10 @@ fun BuilderDock(
                     modifier = Modifier.weight(1f).heightIn(min = 48.dp).testTag("builder_next"),
                     contentPadding = PaddingValues(horizontal = 8.dp, vertical = 4.dp),
                 ) {
-                    Text(
+                    if (nextLabelRes != null) HostTranslatableText(
+                        nextLabelRes, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold,
+                        textAlign = TextAlign.Center, maxLines = 2, overflow = TextOverflow.Ellipsis,
+                    ) else Text(
                         nextLabel, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold,
                         textAlign = TextAlign.Center, maxLines = 2, overflow = TextOverflow.Ellipsis,
                     )

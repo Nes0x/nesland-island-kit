@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.*
@@ -76,15 +77,15 @@ fun TemplateDialog(
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                    Text(stringResource(R.string.inline_templates_319428a4), Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
-                    TextButton(onClick = onDismiss) { Text(stringResource(R.string.inline_close_573daf18)) }
+                    HostTranslatableText(R.string.inline_templates_319428a4, Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
+                    TextButton(onClick = onDismiss) { HostTranslatableText(R.string.inline_close_573daf18) }
                 }
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     sections.forEachIndexed { index, title ->
                         FilterChip(
                             selected = selected == index,
                             onClick = { selected = index },
-                            label = { Text(stringResource(title)) },
+                            label = { HostTranslatableText(title) },
                         )
                     }
                 }
@@ -113,7 +114,7 @@ fun TemplateDialog(
 
 @Composable
 fun TemplateCaption(@StringRes text: Int) {
-    Text(stringResource(text), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    HostTranslatableText(text, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
 }
 
 @Composable
@@ -144,9 +145,8 @@ fun TemplateRow(
                 }
             }
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Text(stringResource(title), style = MaterialTheme.typography.titleSmall)
-                Text(
-                    stringResource(description),
+                HostTranslatableText(title, style = MaterialTheme.typography.titleSmall)
+                HostTranslatableText(description,
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )

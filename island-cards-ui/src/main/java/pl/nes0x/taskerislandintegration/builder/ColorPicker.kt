@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -33,14 +34,14 @@ private val formColorSwatches = listOf(
 
 @Composable
 internal fun FormColorButton(
-    label: String,
+    labelRes: Int,
     value: String,
     backgroundField: Boolean,
     onChoose: (String) -> Unit,
 ) {
     var open by rememberSaveable { mutableStateOf(false) }
     val current = colorOf(value)
-    val description = stringResource(R.string.choose_form_color_for, label)
+    val description = stringResource(R.string.choose_form_color_for, stringResource(labelRes))
     IconButton(onClick = { open = true }, modifier = Modifier.semantics { contentDescription = description }) {
         if (current != null) {
             Surface(
@@ -54,7 +55,7 @@ internal fun FormColorButton(
         }
     }
     if (open) FormColorDialog(
-        title = label, value = value, backgroundField = backgroundField,
+        titleRes = labelRes, value = value, backgroundField = backgroundField,
         onDismiss = { open = false },
         onChoose = { onChoose(it); open = false },
     )
@@ -65,7 +66,7 @@ private enum class ColorPanel { PALETTE, CUSTOM, VARIABLE }
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun FormColorDialog(
-    title: String,
+    titleRes: Int,
     value: String,
     backgroundField: Boolean,
     onDismiss: () -> Unit,
@@ -75,7 +76,7 @@ private fun FormColorDialog(
     if (dialog == ColorPanel.CUSTOM) {
         CustomColorDialog(
             initial = colorOf(value) ?: MaterialTheme.colorScheme.primary,
-            title = title, allowAlpha = true,
+            title = stringResource(titleRes), titleRes = titleRes, allowAlpha = true,
             onDismiss = { dialog = ColorPanel.PALETTE },
             onConfirm = { onChoose(colorHex(it)) },
         )
@@ -87,30 +88,30 @@ private fun FormColorDialog(
         val valid = trimmed.startsWith('%') && trimmed.dynamic()
         HostDialog(
             onDismissRequest = { dialog = ColorPanel.PALETTE },
-            title = { Text(stringResource(R.string.color_tasker_variable)) },
+            title = { HostTranslatableText(R.string.color_tasker_variable) },
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Text(stringResource(R.string.color_tasker_variable_hint))
+                    HostTranslatableText(R.string.color_tasker_variable_hint)
                     OutlinedTextField(
                         variable, { variable = it }, singleLine = true,
-                        label = { Text(stringResource(R.string.color_tasker_variable)) },
+                        label = { HostTranslatableText(R.string.color_tasker_variable) },
                         shape = IslandInputShape,
                     )
                 }
             },
             confirmButton = {
                 TextButton(enabled = valid, onClick = { onChoose(trimmed) }) {
-                    Text(stringResource(R.string.color_use_variable))
+                    HostTranslatableText(R.string.color_use_variable)
                 }
             },
-            dismissButton = { TextButton(onClick = { dialog = ColorPanel.PALETTE }) { Text(stringResource(R.string.main_cancel)) } },
+            dismissButton = { TextButton(onClick = { dialog = ColorPanel.PALETTE }) { HostTranslatableText(R.string.main_cancel) } },
         )
         return
     }
     HostDialog(
         onDismissRequest = onDismiss,
         contentOwnsScroll = true,
-        title = { Text(title) },
+        title = { HostTranslatableText(titleRes) },
         text = {
             Column(
                 Modifier.verticalScroll(rememberScrollState()),
@@ -143,20 +144,20 @@ private fun FormColorDialog(
                     }
                 }
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    OutlinedButton(onClick = { dialog = ColorPanel.CUSTOM }) { Text(stringResource(R.string.color_custom)) }
-                    OutlinedButton(onClick = { dialog = ColorPanel.VARIABLE }) { Text(stringResource(R.string.color_tasker_variable)) }
+                    OutlinedButton(onClick = { dialog = ColorPanel.CUSTOM }) { HostTranslatableText(R.string.color_custom) }
+                    OutlinedButton(onClick = { dialog = ColorPanel.VARIABLE }) { HostTranslatableText(R.string.color_tasker_variable) }
                 }
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    FilterChip(value.isEmpty(), { onChoose("") }, { Text(stringResource(R.string.form_color_default)) })
+                    FilterChip(value.isEmpty(), { onChoose("") }, { HostTranslatableText(R.string.form_color_default) })
                     if (backgroundField) {
                         FilterChip(value.equals("host", true), { onChoose("host") },
-                            { Text(stringResource(R.string.form_color_host)) })
+                            { HostTranslatableText(R.string.form_color_host) })
                         FilterChip(value.equals("transparent", true), { onChoose("transparent") },
-                            { Text(stringResource(R.string.form_color_transparent)) })
+                            { HostTranslatableText(R.string.form_color_transparent) })
                     }
                 }
             }
         },
-        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.inline_close_573daf18)) } },
+        confirmButton = { TextButton(onClick = onDismiss) { HostTranslatableText(R.string.inline_close_573daf18) } },
     )
 }

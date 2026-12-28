@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -24,6 +25,7 @@ import pl.nes0x.islandkit.cards.ui.preview.IslandPreviewRenderer
 import pl.nes0x.taskerislandintegration.design.FieldTitle
 import pl.nes0x.taskerislandintegration.design.ExpandablePanel
 import pl.nes0x.taskerislandintegration.design.HelpButton
+import pl.nes0x.taskerislandintegration.design.HostBuilderLabel
 import pl.nes0x.taskerislandintegration.design.IslandInputShape
 import pl.nes0x.taskerislandintegration.design.appExpansionMotion
 import pl.nes0x.islandkit.cards.configuration.CardCommand
@@ -34,7 +36,9 @@ import pl.nes0x.islandkit.cards.configuration.validation.ACTION_HELP
 import pl.nes0x.islandkit.cards.configuration.validation.BuilderField
 import pl.nes0x.islandkit.cards.configuration.validation.BuilderFieldType
 import pl.nes0x.islandkit.cards.configuration.validation.BuilderRules
-@OptIn(ExperimentalLayoutApi::class)
+/** Hosts can highlight a single top-level control without putting presentation state in the draft. */
+val LocalBuilderFieldModifier = compositionLocalOf<(String) -> Modifier> { { Modifier } }
+
 @Composable
 internal fun FieldEditor(
     field: BuilderField,
@@ -44,15 +48,34 @@ internal fun FieldEditor(
     quick: Boolean = false,
     showFieldIcon: Boolean = true,
 ) {
+    if (field.key == "token") return
+    val modifier = LocalBuilderFieldModifier.current(field.key)
+    CompositionLocalProvider(pl.nes0x.taskerislandintegration.design.LocalHostFieldKey provides field.key) {
+        Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            FieldContent(field, builderState, rules, previewRenderer, quick, showFieldIcon)
+        }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun FieldContent(
+    field: BuilderField,
+    builderState: BuilderState,
+    rules: BuilderRules,
+    previewRenderer: IslandPreviewRenderer,
+    quick: Boolean = false,
+    showFieldIcon: Boolean = true,
+) {
     val context = LocalContext.current
     val fieldValue = builderState.values.fieldValueOrAlias(builderState.mode, field.key)
-    val label = context.getString(field.label)
+    val label = stringResource(field.label)
     val leading: (@Composable () -> Unit)? = if (showFieldIcon) ({ FormFieldIcon(field) }) else null
-    val help = field.help.takeIf { it != 0 }?.let(context::getString).orEmpty()
+    val helpRes = field.help.takeIf { it != 0 }
+    val help = if (helpRes != null) stringResource(helpRes) else ""
     val characterLimitError = rules.characterLimit(field.key)
         ?.takeIf { fieldValue.length > it && !fieldValue.dynamic() }
         ?.let { context.getString(R.string.inline_field_too_long, it) }
-    if (field.key == "token") return
     val presentationBlocks = LocalBuilderPresentationBlocks.current
     val block = when {
         field.key.isLinePresentationField() -> presentationBlocks.line
@@ -61,7 +84,7 @@ internal fun FieldEditor(
         else -> null
     }
     if (block != null) {
-        BlockedBuilderDependencyRow(label, block, modifier = Modifier.testTag("builder_dependency_${field.key}"))
+        BlockedBuilderDependencyRow(label, block, modifier = Modifier.testTag("builder_dependency_${field.key}"), labelRes = field.label, fieldKey = field.key)
         return
     }
     if (field.key in pl.nes0x.islandkit.cards.configuration.NativePlacementChoices.keys) {
@@ -70,20 +93,20 @@ internal fun FieldEditor(
     }
     if (field.key in symbolFields) {
         val imageKey = symbolFields[field.key]
-        SymbolField(label, help, fieldValue, imageKey?.let { builderState.values[it].orEmpty() }) { emoji, image ->
+        SymbolField(label, help, fieldValue, imageKey?.let { builderState.values[it].orEmpty() }, labelRes = field.label, helpRes = helpRes, fieldKey = field.key) { emoji, image ->
             builderState.setField(field.key, emoji)
             imageKey?.let { builderState.setField(it, image) }
         }
         return
     }
     if (field.key == "exp_image_b64") {
-        SymbolField(label, help, "", fieldValue, imageOnly = true) { _, image ->
+        SymbolField(label, help, "", fieldValue, imageOnly = true, labelRes = field.label, helpRes = helpRes, fieldKey = field.key) { _, image ->
             builderState.setVisibleField(field.key, image)
         }
         return
     }
     if (field.key in setOf("entries", "compact_cells", "exp_pages")) {
-        FieldTitle(label, help, leadingIcon = leading)
+        FieldTitle(label, help, labelRes = field.label, helpRes = helpRes, fieldKey = field.key, leadingIcon = leading)
         ObjectListEditor(field.key, fieldValue, hapticsEnabled = builderState.hapticsEnabled, inheritedButtonVibration = builderState.values["haptic_button"].orEmpty(), nativePresentationEnabled = builderState.nativePresentationEnabled, legacyHostExtensionsEnabled = builderState.legacyHostExtensionsEnabled) { builderState.setField(field.key, it) }
         ListTextEditor(field.key, fieldValue) { builderState.setField(field.key, it) }
         return
@@ -98,7 +121,7 @@ internal fun FieldEditor(
         BuilderFieldType.TEXT, BuilderFieldType.MULTI, BuilderFieldType.INT, BuilderFieldType.DECIMAL, BuilderFieldType.COLOR -> OutlinedTextField(
             value = fieldValue,
             onValueChange = { builderState.setVisibleField(field.key, it) },
-            label = { Text(label) },
+            label = { HostBuilderLabel(field.label, field.key) },
             leadingIcon = leading,
             isError = characterLimitError != null,
             supportingText = variableSupport(field.key, fieldValue),
@@ -108,11 +131,11 @@ internal fun FieldEditor(
                 {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         if (field.type == BuilderFieldType.COLOR) {
-                            FormColorButton(label, fieldValue, backgroundField = field.key == "exp_bg") {
+                            FormColorButton(field.label, fieldValue, backgroundField = field.key == "exp_bg") {
                                 builderState.setField(field.key, it)
                             }
                         }
-                        HelpButton(label, help)
+                        HelpButton(label, help, titleRes = field.label, detailRes = helpRes, fieldKey = field.key)
                     }
                 }
             } else null,
@@ -131,28 +154,28 @@ internal fun FieldEditor(
             }
             ChipsField(field, fieldValue, options, {
                 if (field.key == "kind" && it.isEmpty()) {
-                    if (action == "clear") stringResource(R.string.plugin_all) else stringResource(R.string.default_pill)
-                } else choiceLabel(field, it)
+                    if (action == "clear") R.string.plugin_all else R.string.default_pill
+                } else choiceLabelResource(field, it)
             }, showFieldIcon = showFieldIcon) { selection ->
                 builderState.setField(field.key, selection)
             }
             if (field.key == "shape") {
                 val configuration = rules.payload()
                 if (fieldValue.isNotBlank() && !fieldValue.dynamic() && fieldValue != "%") {
-                    Text(stringResource(R.string.brief_shape_preview), style = MaterialTheme.typography.labelSmall)
+                    HostTranslatableText(R.string.brief_shape_preview, style = MaterialTheme.typography.labelSmall)
                     Box(Modifier.testTag("builder_shape_preview")) { previewRenderer.BriefCard(configuration) }
                 }
             }
             if (field.key == CardCommand.FIELD) commandDescription(fieldValue)?.let {
-                Text(stringResource(it), style = MaterialTheme.typography.bodySmall)
+                HostTranslatableText(it, style = MaterialTheme.typography.bodySmall)
             }
         }
         BuilderFieldType.GESTURE -> NativeGestureSection(builderState.nativePresentationEnabled) {
-            FieldTitle(label, help, leadingIcon = leading)
+            FieldTitle(label, help, labelRes = field.label, helpRes = helpRes, fieldKey = field.key, leadingIcon = leading)
             if (field.key == "brief_tap") {
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    listOf("default" to context.getString(R.string.inline_show_page_e4d3a604), "callback" to context.getString(R.string.inline_send_and_show_7e8613c6), "callback+collapse" to context.getString(R.string.inline_send_and_collapse_b69d0e0d)).forEach { (actions, label) ->
-                        FilterChip(selected = fieldValue.ifBlank { "default" } == actions, onClick = { builderState.setField(field.key, actions) }, label = { Text(label) })
+                    listOf("default" to R.string.inline_show_page_e4d3a604, "callback" to R.string.inline_send_and_show_7e8613c6, "callback+collapse" to R.string.inline_send_and_collapse_b69d0e0d).forEach { (actions, actionRes) ->
+                        FilterChip(selected = fieldValue.ifBlank { "default" } == actions, onClick = { builderState.setField(field.key, actions) }, label = { HostBuilderLabel(actionRes) })
                     }
                 }
             }
@@ -161,6 +184,7 @@ internal fun FieldEditor(
                 ExpandablePanel(
                     stringResource(R.string.inline_advanced_card_tap_actions_3978858d),
                     initiallyExpanded = custom,
+                    labelRes = R.string.inline_advanced_card_tap_actions_3978858d,
                     icon = PluginGlyph.ACTION.wire,
                     nested = true,
                     showDivider = false,
@@ -171,7 +195,7 @@ internal fun FieldEditor(
         }
         BuilderFieldType.BUTTONS -> if (!fieldValue.dynamic()) ButtonsEditor(builderState, rules)
         BuilderFieldType.ROWS -> if (!fieldValue.dynamic()) RowsEditor(builderState)
-        BuilderFieldType.HAPTIC -> HapticField(label, help, fieldValue, testKey = field.key) { builderState.setField(field.key, it) }
+        BuilderFieldType.HAPTIC -> HapticField(label, help, fieldValue, testKey = field.key, labelRes = field.label, helpRes = helpRes) { builderState.setField(field.key, it) }
     }
 }
 

@@ -12,6 +12,9 @@ data class BuilderHapticTestRequest(
 
 val LocalBuilderHapticTest = compositionLocalOf<(@Composable (BuilderHapticTestRequest) -> Unit)?> { null }
 
+/** Reuse the host's numeric entry, range validation and context menu when supplied. */
+val LocalBuilderIntensity = compositionLocalOf<(@Composable (String?, Boolean, Int, (Int) -> Unit) -> Unit)?> { null }
+
 /** A host capability that blocks editing; companion clients opt out by leaving it null. */
 data class BuilderDependencyBlock(
     val explain: () -> Unit,

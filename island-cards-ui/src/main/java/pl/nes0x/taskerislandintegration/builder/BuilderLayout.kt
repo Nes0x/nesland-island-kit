@@ -14,6 +14,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.key
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
@@ -38,6 +39,7 @@ import pl.nes0x.taskerislandintegration.builder.feedback.BuilderFeedbackHighligh
 import pl.nes0x.taskerislandintegration.design.FloatingNavigationMaxWidth
 import pl.nes0x.taskerislandintegration.design.FloatingNavigationSurface
 import pl.nes0x.taskerislandintegration.design.PluginScreenHeader
+import pl.nes0x.taskerislandintegration.design.HostBuilderLabel
 
 private val elementSteps = listOf(0, 1, 2)
 private val commandSteps = listOf(0, 2)
@@ -45,6 +47,16 @@ private val stepLabels = listOf(R.string.builder_step_content, R.string.builder_
 internal val builderPanelShape = RoundedCornerShape(24.dp)
 
 fun builderSteps(hasPreview: Boolean): List<Int> = if (hasPreview) elementSteps else commandSteps
+
+/** Keep the parent list composed while navigating to nested option pages in either host. */
+@Composable
+fun rememberBuilderFormScroll(mode: String, step: Int, section: String?, subgroup: Int?): ScrollState {
+    val form = key(step) { rememberScrollState() }
+    val options = key(mode) { rememberScrollState() }
+    val sectionScroll = section?.let { key(mode, it) { rememberScrollState() } }
+    val subgroupScroll = subgroup?.let { key(mode, section, it) { rememberScrollState() } }
+    return if (step == 1) subgroupScroll ?: sectionScroll ?: options else form
+}
 
 /** The host owns the draft, horizontal navigation, insets and preview renderer. */
 @Composable
@@ -98,7 +110,7 @@ fun BuilderLayout(
             val inlineHeaderActions = compactHeaderActions && maxWidth >= 400.dp
             Column(Modifier.fillMaxSize()) {
                 if (!shortWindow) PluginScreenHeader(
-                    title = stringResource(R.string.builder_title),
+                    title = stringResource(R.string.builder_title), titleRes = R.string.builder_title,
                     modifier = Modifier.padding(horizontal = 4.dp),
                     leading = headerLeading,
                     actions = headerActions ?: {},
@@ -176,13 +188,15 @@ private fun BuilderStepTabs(
                         .then(if (selected) Modifier.semantics { stateDescription = progress } else Modifier),
                     contentAlignment = Alignment.Center,
                 ) {
-                    Text(
-                        stringResource(stepLabels[step]),
+                    HostBuilderLabel(
+                        labelRes = stepLabels[step],
+                        key = BuilderLinkDestination.forStep(step).key,
                         modifier = Modifier.padding(horizontal = 6.dp, vertical = 8.dp),
-                        style = MaterialTheme.typography.labelLarge,
-                        fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
+                        style = MaterialTheme.typography.labelLarge.copy(
+                            fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
+                            textAlign = TextAlign.Center,
+                        ),
                         color = if (selected) colors.onPrimary else colors.onSurfaceVariant,
-                        textAlign = TextAlign.Center,
                         maxLines = 2,
                         overflow = TextOverflow.Ellipsis,
                     )

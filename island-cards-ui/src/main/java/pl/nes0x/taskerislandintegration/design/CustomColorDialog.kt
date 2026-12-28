@@ -28,6 +28,7 @@ fun CustomColorDialog(
     title: String,
     allowAlpha: Boolean,
     onDismiss: () -> Unit,
+    titleRes: Int? = null,
     onConfirm: (Color) -> Unit,
 ) {
     val start = if (allowAlpha) initial else initial.copy(alpha = 1f)
@@ -50,7 +51,7 @@ fun CustomColorDialog(
     HostDialog(
         onDismissRequest = onDismiss,
         contentOwnsScroll = true,
-        title = { Text(title) },
+        title = { if (titleRes != null) HostTranslatableText(titleRes) else Text(title) },
         text = {
             Column(
                 Modifier.verticalScroll(rememberScrollState()),
@@ -86,7 +87,7 @@ fun CustomColorDialog(
                             }
                         },
                         modifier = Modifier.weight(1f),
-                        label = { Text(stringResource(R.string.color_hex)) },
+                        label = { HostTranslatableText(R.string.color_hex) },
                         singleLine = true,
                         isError = parsed == null,
                         shape = IslandInputShape,
@@ -96,10 +97,10 @@ fun CustomColorDialog(
         },
         confirmButton = {
             TextButton(onClick = { parsed?.let(onConfirm) }, enabled = parsed != null) {
-                Text(stringResource(R.string.color_apply))
+                HostTranslatableText(R.string.color_apply)
             }
         },
-        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.main_cancel)) } },
+        dismissButton = { TextButton(onClick = onDismiss) { HostTranslatableText(R.string.main_cancel) } },
     )
 }
 

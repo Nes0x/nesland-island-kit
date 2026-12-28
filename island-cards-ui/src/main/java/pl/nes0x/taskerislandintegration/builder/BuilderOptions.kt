@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -28,6 +29,7 @@ import pl.nes0x.islandkit.cards.core.R as CoreR
 import pl.nes0x.islandkit.cards.ui.R
 import pl.nes0x.islandkit.cards.ui.preview.IslandPreviewRenderer
 import pl.nes0x.taskerislandintegration.design.DesignIcon
+import pl.nes0x.taskerislandintegration.design.HostBuilderLabel
 import pl.nes0x.taskerislandintegration.design.ExpandablePanel
 import pl.nes0x.taskerislandintegration.design.SectionIcon
 import pl.nes0x.taskerislandintegration.design.SwitchRow
@@ -56,12 +58,7 @@ fun BuilderOptions(
     previewRenderer: IslandPreviewRenderer,
     onFocus: (String?, Int?) -> Unit,
 ) {
-    val draft = builderState.values
-    val switches = when (builderState.mode) {
-        CardKind.ITEM.wire -> listOf("expanded", "compact_visible", "line_visible", "peek", "expand")
-        CardKind.BRIEF.wire -> listOf("page")
-        else -> emptyList()
-    } + if (builderState.nativePresentationEnabled) NativePlacementChoices.keys.filter { it in rules.fields } else emptyList()
+    val switches = builderSwitches(builderState, rules)
     val sections = optionSections(builderState, rules, switches, supportsExtended, extendedFields)
     val selected = sections.firstOrNull { it.key == focused }
     val hapticBlock = LocalBuilderHapticBlock.current
@@ -76,18 +73,20 @@ fun BuilderOptions(
             onClick = { onFocus(if (subgroup != null) selected.key else null, null) },
             modifier = Modifier.testTag("builder_options_back"),
         ) {
-            Text(stringResource(if (subgroup == null) R.string.builder_back_to_all_options else R.string.builder_back_to_category))
+            HostTranslatableText(if (subgroup == null) R.string.builder_back_to_all_options else R.string.builder_back_to_category)
         }
         val blockedLine = lineBlock.takeIf { selected.groups.all { group -> group.fields.all { it.key.isLinePresentationField() } } }
         if (blockedLine != null) {
-            BlockedBuilderDependencyRow(stringResource(selected.title), blockedLine, selected.icon)
+            BlockedBuilderDependencyRow(stringResource(selected.title), blockedLine, selected.icon,
+                labelRes = selected.title, fieldKey = selected.linkDestination()?.key)
             return
         }
         val block = hapticBlock.takeIf { selected.isHapticOnly }
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Text(
-                stringResource(subgroup?.let { optionGroupTitle(it.group) } ?: selected.title),
-                Modifier.weight(1f).semantics { heading() }.alpha(if (block != null) 0.38f else 1f),
+            HostBuilderLabel(
+                labelRes = subgroup?.let { optionGroupTitle(it.group) } ?: selected.title,
+                key = subgroup?.let { BuilderLinkDestination.forGroup(it.group.title) }?.key ?: selected.linkDestination()?.key,
+                modifier = Modifier.weight(1f).semantics { heading() }.alpha(if (block != null) 0.38f else 1f),
                 style = MaterialTheme.typography.titleLarge,
             )
             block?.warning?.invoke()
@@ -110,7 +109,7 @@ fun BuilderOptions(
     LaunchedEffect(focused) { if (focused != null) onFocus(null, null) }
 
     if (switches.isNotEmpty()) BuilderGroupSurface {
-        Text(stringResource(R.string.builder_visibility_section), style = MaterialTheme.typography.titleSmall)
+        HostBuilderLabel(R.string.builder_visibility_section, BuilderLinkDestination.OPTIONS.key, style = MaterialTheme.typography.titleSmall)
         switches.forEach { field ->
             if (lineBlock != null && field.isLinePresentationField()) {
                 // One warning owns the whole unavailable line feature.
@@ -118,13 +117,12 @@ fun BuilderOptions(
                     stringResource(rules.fields.getValue(field).label),
                     lineBlock,
                     "line",
-                    Modifier.testTag("builder_line_blocked"),
+                    Modifier.testTag("builder_line_blocked"), labelRes = rules.fields.getValue(field).label, fieldKey = field,
                 )
                 return@forEach
             }
             // Expansion suppresses peek in the payload, not the choice in the editor.
-            val canChooseLine = field == "peek" && !draft.isDisabled("line_visible")
-            if (canChooseLine || rules.visibleInForm(field)) {
+            if (visibleSwitch(builderState, rules, field)) {
                 key(field) { FieldEditor(rules.fields.getValue(field), builderState, rules, previewRenderer, showFieldIcon = false) }
             }
         }
@@ -136,10 +134,10 @@ fun BuilderOptions(
             when {
                 section.isHapticOnly && hapticBlock != null -> BlockedBuilderDependencyRow(
                     stringResource(section.title), hapticBlock, section.icon,
-                    Modifier.testTag("builder_haptics_blocked"),
+                    Modifier.testTag("builder_haptics_blocked"), labelRes = section.title, fieldKey = section.linkDestination()?.key,
                 )
-                section.opensPage -> OptionsDestination(section.title, section.icon) { onFocus(section.key, null) }
-                section.hasSubgroups -> ExpandablePanel(stringResource(section.title), icon = section.icon, card = true) {
+                section.opensPage -> OptionsDestination(section.title, section.icon, linkKey = section.linkDestination()?.key) { onFocus(section.key, null) }
+                section.hasSubgroups -> ExpandablePanel(stringResource(section.title), icon = section.icon, card = true, labelRes = section.title, linkKey = section.linkDestination()?.key) {
                     OptionSubgroups(section, builderState, rules, previewRenderer) { onFocus(section.key, it) }
                 }
                 else -> BuilderOptionGroup(section.groups.single(), builderState, rules, previewRenderer, nested = false)
@@ -149,9 +147,41 @@ fun BuilderOptions(
     if (builderState.mode == CardKind.ITEM.wire && !supportsExtended && builderState.legacyHostExtensionsEnabled) {
         ExpandablePanel(stringResource(R.string.compatibility), initiallyExpanded = builderState.portable, card = true) {
             SwitchRow(stringResource(R.string.inline_target_nes0x_fork_0b0ef689), builderState.portable) { builderState.portable = it }
-            Text(stringResource(R.string.portable_explanation))
+            HostTranslatableText(R.string.portable_explanation)
         }
     }
+}
+
+internal fun builderSwitches(builderState: BuilderState, rules: BuilderRules): List<String> = when (builderState.mode) {
+        CardKind.ITEM.wire -> listOf("expanded", "compact_visible", "line_visible", "peek", "expand")
+        CardKind.BRIEF.wire -> listOf("page")
+        else -> emptyList()
+    } + if (builderState.nativePresentationEnabled) NativePlacementChoices.keys.filter { it in rules.fields } else emptyList()
+
+private fun OptionsSection.linkDestination(): BuilderLinkDestination? = groups.firstOrNull()?.group?.title?.let { title ->
+    builderOptionCategory(title)?.let { BuilderLinkDestination.forCategory(it) } ?: BuilderLinkDestination.forGroup(title)
+}
+
+/** Resolve against the very same visible section graph used by BuilderOptions. */
+fun resolveBuilderOptionLink(builderState: BuilderState, rules: BuilderRules, destination: BuilderLinkDestination): BuilderOptionLinkFocus? {
+    val sections = optionSections(builderState, rules, builderSwitches(builderState, rules), true, emptySet())
+    if (destination.category != null) {
+        return sections.firstOrNull { it.linkDestination() == destination }?.let { BuilderOptionLinkFocus(it.key, null) }
+    }
+    val section = sections.firstOrNull { section -> section.groups.any { it.group.title in destination.groups } } ?: return null
+    val subgroup = section.groups.first { it.group.title in destination.groups }.group.title.takeIf { section.hasSubgroups }
+    return BuilderOptionLinkFocus(section.key, subgroup)
+}
+
+private fun visibleSwitch(state: BuilderState, rules: BuilderRules, key: String): Boolean =
+    rules.visibleInForm(key) || (key == "peek" && !state.values.isDisabled("line_visible"))
+
+internal fun optionFieldDestination(state: BuilderState, rules: BuilderRules, key: String): BuilderLinkDestination? {
+    val switches = builderSwitches(state, rules)
+    if (key in switches) return BuilderLinkDestination.OPTIONS.takeIf { visibleSwitch(state, rules, key) }
+    val group = optionSections(state, rules, switches, true, emptySet())
+        .flatMap { it.groups }.firstOrNull { content -> content.fields.any { it.key == key } } ?: return null
+    return BuilderLinkDestination.forGroup(group.group.title)
 }
 
 private fun optionSections(
@@ -204,6 +234,8 @@ internal fun BlockedBuilderDependencyRow(
     block: BuilderDependencyBlock,
     icon: String? = null,
     modifier: Modifier = Modifier,
+    labelRes: Int? = null,
+    fieldKey: String? = null,
 ) {
     Surface(
         modifier = modifier.fillMaxWidth(),
@@ -223,7 +255,8 @@ internal fun BlockedBuilderDependencyRow(
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 icon?.let { SectionIcon(it, Modifier.size(22.dp)) }
-                Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
+                if (labelRes != null) HostBuilderLabel(labelRes, fieldKey, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
+                else Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
             }
             block.warning()
         }
@@ -231,7 +264,7 @@ internal fun BlockedBuilderDependencyRow(
 }
 
 @Composable
-private fun OptionsDestination(title: Int, icon: String?, nested: Boolean = false, onClick: () -> Unit) {
+private fun OptionsDestination(title: Int, icon: String?, nested: Boolean = false, linkKey: String? = null, onClick: () -> Unit) {
     Surface(
         modifier = Modifier.fillMaxWidth().semantics { role = Role.Button },
         onClick = onClick,
@@ -244,7 +277,7 @@ private fun OptionsDestination(title: Int, icon: String?, nested: Boolean = fals
             verticalAlignment = Alignment.CenterVertically,
         ) {
             icon?.let { SectionIcon(it, Modifier.size(if (nested) 18.dp else 22.dp)) }
-            Text(stringResource(title), Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
+            HostBuilderLabel(title, linkKey, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
             Text(
                 if (LocalLayoutDirection.current == LayoutDirection.Rtl) "‹" else "›",
                 Modifier.clearAndSetSemantics {},
@@ -268,7 +301,7 @@ private fun OptionSubgroups(
         section.groups.forEach { subgroup ->
             key(subgroup.group.title) {
                 if (subgroup.fields.size > 1) {
-                    OptionsDestination(optionGroupTitle(subgroup.group), optionGroupIcon(subgroup.group), nested = true) {
+                    OptionsDestination(optionGroupTitle(subgroup.group), optionGroupIcon(subgroup.group), nested = true, linkKey = BuilderLinkDestination.forGroup(subgroup.group.title)?.key) {
                         onOpen(subgroup.group.title)
                     }
                 } else {
@@ -322,6 +355,8 @@ private fun BuilderOptionGroup(
             showDivider = false,
             nested = nested,
             animateNestedExpansion = animateNestedExpansion,
+            labelRes = optionGroupTitle(group),
+            linkKey = BuilderLinkDestination.forGroup(group.title)?.key,
         ) {
             OptionFields(content, builderState, rules, previewRenderer)
         }

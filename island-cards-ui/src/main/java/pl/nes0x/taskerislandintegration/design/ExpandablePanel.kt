@@ -26,6 +26,8 @@ fun ExpandablePanel(
     showDivider: Boolean = !card,
     nested: Boolean = false,
     animateNestedExpansion: Boolean = false,
+    labelRes: Int? = null,
+    linkKey: String? = null,
     content: @Composable ColumnScope.() -> Unit,
 ) {
     val context = LocalContext.current
@@ -53,7 +55,8 @@ fun ExpandablePanel(
                 SectionIcon(icon, Modifier.size(size))
                 Spacer(Modifier.width(if (nested) 10.dp else 12.dp))
             }
-            Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
+            if (labelRes != null) HostTranslatableText(labelRes, Modifier.weight(1f), displayText = title, linkKey = linkKey, style = MaterialTheme.typography.titleSmall)
+            else Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
             Text(if (open) "−" else "+", Modifier.clearAndSetSemantics {}, color = MaterialTheme.colorScheme.primary)
         }
         if (open) Column(
