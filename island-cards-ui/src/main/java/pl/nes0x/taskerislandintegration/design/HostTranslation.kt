@@ -183,10 +183,25 @@ private fun HostActionMenu(
     content: @Composable (Modifier) -> Unit,
 ) {
     var menu by remember(labelRes, key) { mutableStateOf(false) }
-    Box(modifier, propagateMinConstraints = true) {
+    Box(modifier.contextMenuFocus(menu), propagateMinConstraints = true) {
         content(Modifier.labelLongPress(labelRes, key) { menu = true })
         DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
             HostBuilderContextMenuItems(actions) { menu = false }
+        }
+    }
+}
+
+/** A button's whole hit area owns its translation menu, not just its text glyphs. */
+@Composable
+fun HostOutlinedButton(
+    @StringRes labelRes: Int,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+) {
+    HostActionTarget(labelRes, modifier = modifier) { target ->
+        androidx.compose.material3.OutlinedButton(onClick = onClick, enabled = enabled, modifier = target) {
+            Text(hostStringResource(labelRes))
         }
     }
 }

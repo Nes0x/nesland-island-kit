@@ -2,6 +2,8 @@
 
 ## 0.1.0-alpha.1 (unreleased)
 
+- Share context-menu focus and full-area Creator button translation targets.
+
 - Share the locale catalog, language icons, option navigation and stable Creator targets. Let hosts supply contextual actions and numeric intensity input without changing the provider protocol.
 
 - Share card kinds and capacities, host storage, Tasker XML record identities, action aliases and editor dialog states without changing serialized identifiers.

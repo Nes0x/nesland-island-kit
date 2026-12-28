@@ -162,12 +162,12 @@ fun translatedStringResource(@StringRes id: Int, vararg formatArgs: Any): String
 }
 
 @Composable
-fun Modifier.translationEditTarget(@StringRes id: Int): Modifier {
+fun Modifier.translationEditTarget(@StringRes id: Int, onBeforeOpen: () -> Unit = {}): Modifier {
     val context = LocalContext.current
     val store = TranslationStore.get(context)
     if (!store.editing || !TranslationEditorRequests.canOpen(context) || store.resourceKey(context, id) == null) return this
     // Explicit, known resource only; ordinary taps and disabled-mode long presses remain unchanged.
-    return labelLongPress(id) { TranslationEditorRequests.open(context, id) }
+    return labelLongPress(id) { onBeforeOpen(); TranslationEditorRequests.open(context, id) }
 }
 
 object TranslationEditorRequests {

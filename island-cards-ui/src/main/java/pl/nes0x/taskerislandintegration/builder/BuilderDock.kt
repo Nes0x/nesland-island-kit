@@ -1,6 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
-import pl.nes0x.taskerislandintegration.design.HostTranslatableText
+import pl.nes0x.taskerislandintegration.design.HostActionTarget
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
@@ -49,33 +49,34 @@ fun BuilderDock(
                     }
                 }
                 if (onTest != null) {
+                    HostActionTarget(R.string.builder_test_short) { target ->
                     FilledTonalButton(
                         onClick = onTest,
                         enabled = testEnabled,
-                        modifier = Modifier.height(48.dp).widthIn(min = 48.dp).testTag("builder_test"),
+                        modifier = target.height(48.dp).widthIn(min = 48.dp).testTag("builder_test"),
                         contentPadding = PaddingValues(horizontal = 12.dp),
                     ) {
                         Icon(painterResource(R.drawable.builder_play_arrow_24), testDescription, Modifier.size(18.dp))
                         if (!compact) {
                             Spacer(Modifier.width(4.dp))
-                            HostTranslatableText(R.string.builder_test_short, style = MaterialTheme.typography.labelMedium,
+                            Text(stringResource(R.string.builder_test_short), style = MaterialTheme.typography.labelMedium,
                                 fontWeight = FontWeight.Bold, maxLines = 1)
                         }
                     }
+                    }
                 }
+                HostActionTarget(nextLabelRes, modifier = Modifier.weight(1f)) { target ->
                 Button(
                     onClick = onNext,
                     enabled = nextEnabled,
-                    modifier = Modifier.weight(1f).heightIn(min = 48.dp).testTag("builder_next"),
+                    modifier = target.fillMaxWidth().heightIn(min = 48.dp).testTag("builder_next"),
                     contentPadding = PaddingValues(horizontal = 8.dp, vertical = 4.dp),
                 ) {
-                    if (nextLabelRes != null) HostTranslatableText(
-                        nextLabelRes, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold,
-                        textAlign = TextAlign.Center, maxLines = 2, overflow = TextOverflow.Ellipsis,
-                    ) else Text(
-                        nextLabel, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold,
+                    Text(
+                        nextLabelRes?.let { stringResource(it) } ?: nextLabel, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold,
                         textAlign = TextAlign.Center, maxLines = 2, overflow = TextOverflow.Ellipsis,
                     )
+                }
                 }
             }
         }

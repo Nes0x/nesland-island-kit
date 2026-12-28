@@ -5,6 +5,8 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.platform.LocalContext
 import pl.nes0x.islandkit.cards.ui.R
 import pl.nes0x.taskerislandintegration.design.LocalDescriptionAction
+import pl.nes0x.taskerislandintegration.design.LocalMenuFocusState
+import pl.nes0x.taskerislandintegration.design.MenuFocusState
 import pl.nes0x.taskerislandintegration.design.HostBuilderContextAction
 import pl.nes0x.taskerislandintegration.design.LocalHostBuilderContextActions
 import pl.nes0x.taskerislandintegration.design.LocalHostStringResolver
@@ -41,10 +43,12 @@ fun TranslationHost(
     val installed = LocalEditorInstalled.current
     val install = !installed && TranslationEditorRequests.canOpen(LocalContext.current)
     val existing = LocalHostBuilderContextActions.current
+    val menuFocus = if (installed) LocalMenuFocusState.current else remember { MenuFocusState() }
     val actions: @Composable (String?, Int) -> List<HostBuilderContextAction> =
         { _, id -> listOfNotNull(translationContextAction(id)) }
     CompositionLocalProvider(
         LocalTranslationStyle provides style,
+        LocalMenuFocusState provides menuFocus,
         LocalEditorInstalled provides (installed || install),
         LocalHostStringResolver provides { id, args -> translatedStringResource(id, *args) },
         LocalHostTranslationTarget provides { modifier, id -> modifier.translationEditTarget(id) },
