@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostDropdownMenuItem
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
@@ -67,14 +68,10 @@ private fun addToken(actions: String, token: String): String {
     return (tokens + token).joinToString("+")
 }
 
-@Composable
-private fun BooleanOptionLabel(field: BuilderField, option: String, keepCurrent: Boolean = false) {
-    val label = when {
-        option == "%" -> R.string.inline_tasker_variable_69a258e5
-        keepCurrent && option.isEmpty() -> R.string.keep_current
-        else -> choiceLabelResource(field, option)
-    }
-    if (label != null) HostBuilderLabel(label) else Text(option)
+private fun booleanOptionLabelResource(field: BuilderField, option: String, keepCurrent: Boolean = false): Int? = when {
+    option == "%" -> R.string.inline_tasker_variable_69a258e5
+    keepCurrent && option.isEmpty() -> R.string.keep_current
+    else -> choiceLabelResource(field, option)
 }
 
 @Composable
@@ -109,8 +106,11 @@ internal fun BooleanField(
             }
             DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
                 (options + "%").forEach { option ->
-                    DropdownMenuItem(
-                        text = { BooleanOptionLabel(field, option) },
+                    HostDropdownMenuItem(
+                        labelRes = booleanOptionLabelResource(field, option),
+                        fallbackLabel = option,
+                        key = field.key,
+                        onDismiss = { menu = false },
                         trailingIcon = if (option == value) ({ Text("\u2713") }) else null,
                         onClick = { menu = false; onPick(option) },
                     )
@@ -241,8 +241,11 @@ internal fun NativePlacementField(
                 DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
                     (options + "%").forEach { option ->
                         val active = if (option == "%") variable else selected == option
-                        DropdownMenuItem(
-                            text = { BooleanOptionLabel(field, option, keepCurrent = true) },
+                        HostDropdownMenuItem(
+                            labelRes = booleanOptionLabelResource(field, option, keepCurrent = true),
+                            fallbackLabel = option,
+                            key = field.key,
+                            onDismiss = { menu = false },
                             trailingIcon = if (active) ({ Text("\u2713") }) else null,
                             onClick = {
                                 menu = false
@@ -369,8 +372,10 @@ internal fun ActionEditor(actions: String, allowed: List<String>, onChange: (Str
             }
             DropdownMenu(expanded = addMenu, onDismissRequest = { addMenu = false }) {
                 available.forEach { token ->
-                    DropdownMenuItem(
-                        text = { pl.nes0x.islandkit.cards.configuration.validation.actionLabelResource(token)?.let { HostBuilderLabel(it) } ?: Text(token) },
+                    HostDropdownMenuItem(
+                        labelRes = pl.nes0x.islandkit.cards.configuration.validation.actionLabelResource(token),
+                        fallbackLabel = token,
+                        onDismiss = { addMenu = false },
                         leadingIcon = { DesignIcon(commandIcon(token), Modifier.size(20.dp)) },
                         onClick = { addMenu = false; onChange(addToken(actions, token)) },
                     )

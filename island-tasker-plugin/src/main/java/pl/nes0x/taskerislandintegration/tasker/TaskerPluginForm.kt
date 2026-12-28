@@ -24,7 +24,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
+import pl.nes0x.taskerislandintegration.design.HostDropdownMenuItem
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -519,16 +519,9 @@ private fun EventFilterPicker(
             }
             DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {
                 availableEvents.forEach { option ->
-                    DropdownMenuItem(
-                        text = {
-                            Text(
-                                stringResource(
-                                    if (option == TaskerEventFilter.Any && hostEventOptions != null) {
-                                        hostEventOptions.wildcardLabel
-                                    } else option.label,
-                                ),
-                            )
-                        },
+                    HostDropdownMenuItem(
+                        labelRes = if (option == TaskerEventFilter.Any && hostEventOptions != null) hostEventOptions.wildcardLabel else option.label,
+                        onDismiss = { expanded = false },
                         leadingIcon = { PluginIcon(eventIcon(option.gesture)) },
                         onClick = {
                             if (option.gesture.isEmpty()) values.remove(eventField) else values[eventField] = option.gesture
@@ -545,8 +538,9 @@ private fun EventFilterPicker(
                     )
                 }
                 hostEventOptions?.choices.orEmpty().forEach { option ->
-                    DropdownMenuItem(
-                        text = { HostTranslatableText(option.label) },
+                    HostDropdownMenuItem(
+                        labelRes = option.label,
+                        onDismiss = { expanded = false },
                         leadingIcon = { PluginIcon(eventIcon(option.gesture)) },
                         onClick = {
                             // Only the event changes; incompatible saved filters must be explicitly cleared.
@@ -651,8 +645,9 @@ private fun QueryTypePicker(values: MutableMap<String, String>, availableQueries
             }
             DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {
                 IslandQueryType.entries.filter { it in availableQueries }.forEach { option ->
-                    DropdownMenuItem(
-                        text = { HostTranslatableText(option.label) },
+                    HostDropdownMenuItem(
+                        labelRes = option.label,
+                        onDismiss = { expanded = false },
                         leadingIcon = { PluginIcon(option.icon) },
                         onClick = { choose(option) },
                     )
