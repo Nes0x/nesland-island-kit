@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Käännökset</string>
+    <string name="local_translation_edit">Muokkaa käännöstä</string>
+    <string name="translation_row_edit_title">Käännä nimi</string>
+    <string name="translation_row_edit_description">Käännä kuvaus</string>
+    <string name="local_translation_save">Tallenna</string>
+</resources>

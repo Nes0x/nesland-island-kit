@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Bản dịch</string>
+    <string name="local_translation_edit">Chỉnh sửa bản dịch</string>
+    <string name="translation_row_edit_title">Dịch nhãn</string>
+    <string name="translation_row_edit_description">Dịch mô tả</string>
+    <string name="local_translation_save">Lưu</string>
+</resources>

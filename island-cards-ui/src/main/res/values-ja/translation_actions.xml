@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">翻訳</string>
+    <string name="local_translation_edit">翻訳を編集</string>
+    <string name="translation_row_edit_title">ラベルを翻訳</string>
+    <string name="translation_row_edit_description">説明を翻訳</string>
+    <string name="local_translation_save">保存</string>
+</resources>

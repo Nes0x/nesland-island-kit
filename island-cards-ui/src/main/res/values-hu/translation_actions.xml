@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Fordítások</string>
+    <string name="local_translation_edit">Fordítás szerkesztése</string>
+    <string name="translation_row_edit_title">Címke fordítása</string>
+    <string name="translation_row_edit_description">Leírás fordítása</string>
+    <string name="local_translation_save">Mentés</string>
+</resources>

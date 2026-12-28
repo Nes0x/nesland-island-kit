@@ -8,3 +8,5 @@ Exact English and Polish matches, or unambiguous English phrases and common cont
 | island-cards-ui | 227 |
 | island-tasker-plugin | 0 |
 | TaskerIslandIntegration | 126 |
+
+The shared editor adds five manually maintained labels in each of the 39 community locales. These 195 entries are separate from imported strings. Review idiom and wrapping on devices before claiming complete language support.

@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Översättningar</string>
+    <string name="local_translation_edit">Redigera översättning</string>
+    <string name="translation_row_edit_title">Översätt etikett</string>
+    <string name="translation_row_edit_description">Översätt beskrivning</string>
+    <string name="local_translation_save">Spara</string>
+</resources>

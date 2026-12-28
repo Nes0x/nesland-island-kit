@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Gony lok</string>
+    <string name="local_translation_edit">Yub lok ma kigonyo</string>
+    <string name="translation_row_edit_title">Gony nying</string>
+    <string name="translation_row_edit_description">Gony lok me nyutu</string>
+    <string name="local_translation_save">Gwok</string>
+</resources>

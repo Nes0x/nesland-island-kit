@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Traductions</string>
+    <string name="local_translation_edit">Modifier la traduction</string>
+    <string name="translation_row_edit_title">Traduire le libellé</string>
+    <string name="translation_row_edit_description">Traduire la description</string>
+    <string name="local_translation_save">Enregistrer</string>
+</resources>

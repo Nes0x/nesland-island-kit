@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Traduceri</string>
+    <string name="local_translation_edit">Editează traducerea</string>
+    <string name="translation_row_edit_title">Tradu eticheta</string>
+    <string name="translation_row_edit_description">Tradu descrierea</string>
+    <string name="local_translation_save">Salvează</string>
+</resources>

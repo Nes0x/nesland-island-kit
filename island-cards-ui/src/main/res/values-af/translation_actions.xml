@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Vertalings</string>
+    <string name="local_translation_edit">Wysig vertaling</string>
+    <string name="translation_row_edit_title">Vertaal etiket</string>
+    <string name="translation_row_edit_description">Vertaal beskrywing</string>
+    <string name="local_translation_save">Stoor</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">תרגומים</string>
+    <string name="local_translation_edit">עריכת התרגום</string>
+    <string name="translation_row_edit_title">תרגום התווית</string>
+    <string name="translation_row_edit_description">תרגום התיאור</string>
+    <string name="local_translation_save">שמירה</string>
+</resources>

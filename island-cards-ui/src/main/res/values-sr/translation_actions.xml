@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Преводи</string>
+    <string name="local_translation_edit">Измени превод</string>
+    <string name="translation_row_edit_title">Преведи ознаку</string>
+    <string name="translation_row_edit_description">Преведи опис</string>
+    <string name="local_translation_save">Сачувај</string>
+</resources>

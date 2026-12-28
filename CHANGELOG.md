@@ -2,6 +2,8 @@
 
 ## 1.0.0 (unreleased)
 
+- Focus the held control when it opens the translation editor directly. Localize the translation menu and Save action across all 41 locales.
+
 - Route plugin state and event queries to Tasker, MacroDroid and Automate with isolated delivery.
 - Keep menu focus readable with a short dim transition that respects reduced motion.
 - Use the selected language and English fallback even with multiple system languages. Prefer an explicit Chinese script over a conflicting country.

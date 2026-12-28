@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">번역</string>
+    <string name="local_translation_edit">번역 수정</string>
+    <string name="translation_row_edit_title">라벨 번역</string>
+    <string name="translation_row_edit_description">설명 번역</string>
+    <string name="local_translation_save">저장</string>
+</resources>

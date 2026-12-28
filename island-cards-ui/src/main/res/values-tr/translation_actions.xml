@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Çeviriler</string>
+    <string name="local_translation_edit">Çeviriyi düzenle</string>
+    <string name="translation_row_edit_title">Etiketi çevir</string>
+    <string name="translation_row_edit_description">Açıklamayı çevir</string>
+    <string name="local_translation_save">Kaydet</string>
+</resources>

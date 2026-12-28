@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">පරිවර්තන</string>
+    <string name="local_translation_edit">පරිවර්තනය සංස්කරණය කරන්න</string>
+    <string name="translation_row_edit_title">ලේබලය පරිවර්තනය කරන්න</string>
+    <string name="translation_row_edit_description">විස්තරය පරිවර්තනය කරන්න</string>
+    <string name="local_translation_save">සුරකින්න</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Překlady</string>
+    <string name="local_translation_edit">Upravit překlad</string>
+    <string name="translation_row_edit_title">Přeložit popisek</string>
+    <string name="translation_row_edit_description">Přeložit popis</string>
+    <string name="local_translation_save">Uložit</string>
+</resources>

@@ -7,6 +7,8 @@ import android.content.res.Configuration
 import androidx.annotation.StringRes
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import pl.nes0x.taskerislandintegration.design.contextMenuFocus
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
@@ -188,11 +190,15 @@ fun Modifier.translationEditTarget(@StringRes id: Int, onBeforeOpen: () -> Unit 
     val store = TranslationStore.get(context)
     if (!store.editing || !TranslationEditorRequests.canOpen(context) || store.resourceKey(context, id) == null) return this
     // Explicit, known resource only; ordinary taps and disabled-mode long presses remain unchanged.
-    return labelLongPress(id) { onBeforeOpen(); TranslationEditorRequests.open(context, id) }
+    val owner = remember(id) { Any() }
+    return contextMenuFocus(TranslationEditorRequests.focused(owner)).labelLongPress(id) {
+        onBeforeOpen()
+        TranslationEditorRequests.openFromControl(context, id, owner)
+    }
 }
 
 object TranslationEditorRequests {
-    private data class Request(val activity: java.lang.ref.WeakReference<Activity>, val id: Int)
+    private data class Request(val activity: java.lang.ref.WeakReference<Activity>, val id: Int, val control: Any?)
     private var request by mutableStateOf<Request?>(null)
 
     private fun activity(context: Context): Activity? = when (context) {
@@ -203,11 +209,16 @@ object TranslationEditorRequests {
 
     fun canOpen(context: Context): Boolean = activity(context)?.let { !it.isFinishing && !it.isDestroyed } == true
 
-    fun open(context: Context, @StringRes id: Int) {
+    fun open(context: Context, @StringRes id: Int) = openFromControl(context, id, null)
+
+    // Resource IDs can repeat in a list. Only focus the control that received the hold.
+    internal fun focused(control: Any): Boolean = request?.control === control
+
+    internal fun openFromControl(context: Context, @StringRes id: Int, control: Any?) {
         val owner = activity(context) ?: return
         if (owner.isFinishing || owner.isDestroyed || !TranslationStore.get(context).editing) return
         if (TranslationStore.get(context).resourceKey(context, id) == null) return
-        request = Request(java.lang.ref.WeakReference(owner), id)
+        request = Request(java.lang.ref.WeakReference(owner), id, control)
     }
 
     fun target(context: Context): Int? {

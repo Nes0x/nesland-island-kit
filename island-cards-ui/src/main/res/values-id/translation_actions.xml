@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Terjemahan</string>
+    <string name="local_translation_edit">Edit terjemahan</string>
+    <string name="translation_row_edit_title">Terjemahkan label</string>
+    <string name="translation_row_edit_description">Terjemahkan deskripsi</string>
+    <string name="local_translation_save">Simpan</string>
+</resources>

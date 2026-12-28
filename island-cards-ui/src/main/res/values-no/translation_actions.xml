@@ -1,0 +1,7 @@
+<resources>
+    <string name="local_translation_title">Oversettelser</string>
+    <string name="local_translation_edit">Rediger oversettelse</string>
+    <string name="translation_row_edit_title">Oversett etikett</string>
+    <string name="translation_row_edit_description">Oversett beskrivelse</string>
+    <string name="local_translation_save">Lagre</string>
+</resources>
