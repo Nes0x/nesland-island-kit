@@ -7,7 +7,7 @@ plugins {
 
 // Single source of truth for coordinates and version of every kit artifact.
 val kitGroup = "pl.nes0x.islandkit"
-val kitVersion = "0.1.0-alpha.1"
+val kitVersion = "1.0.0"
 
 subprojects {
     group = kitGroup

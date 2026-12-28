@@ -95,7 +95,7 @@ class TranslationStore private constructor(context: Context) {
     fun editedValue(context: Context, @StringRes id: Int, locale: String): String? =
         resourceKey(context, id)?.let { edits.value[normalize(locale)]?.get(it) }
 
-    fun currentLocale(context: Context): String = LanguageUtils.resolveSupportedLanguageTag(context.resources.configuration.locales[0].toLanguageTag())
+    fun currentLocale(context: Context): String = LanguageUtils.resolveSupportedLanguageTag(context.resources.configuration.locales[0]?.toLanguageTag())
 
     fun bundled(context: Context, @StringRes id: Int, locale: String): String =
         localizedContext(context, locale).resources.getString(id)
@@ -130,7 +130,14 @@ class TranslationStore private constructor(context: Context) {
     fun exportXml(locale: String): String = TranslationFormat.toXml(localeEdits(locale).filterKeys { it in allowedKeys }, allowedKeys)
 
     fun resolve(context: Context, @StringRes id: Int, vararg args: Any): String {
-        val fallback = { if (args.isEmpty()) context.getString(id) else context.getString(id, *args) }
+        // With several preferred languages Android can silently fill a missing label
+        // from the second language. Use the same single locale as the editor preview.
+        val resources = context.resources
+        val multiple = resources.configuration.locales.size() > 1
+        val fallback = {
+            val source = if (multiple) primaryResources(context) else resources
+            if (args.isEmpty()) source.getString(id) else source.getString(id, *args)
+        }
         if (!showOverrides || edits.value.isEmpty()) return fallback()
         val locale = currentLocale(context)
         if (localeEdits(locale).isEmpty()) return fallback()
@@ -138,6 +145,20 @@ class TranslationStore private constructor(context: Context) {
         return if (args.isEmpty()) override else runCatching {
             String.format(Locale.forLanguageTag(locale), override, *args)
         }.getOrElse { fallback() }
+    }
+
+    private var primary: Pair<Configuration, android.content.res.Resources>? = null
+
+    @Synchronized
+    private fun primaryResources(context: Context): android.content.res.Resources {
+        val config = context.resources.configuration
+        primary?.let { if (it.first == config) return it.second }
+        val single = Configuration(config).apply {
+            setLocales(LocaleList(Locale.forLanguageTag(currentLocale(context))))
+        }
+        return catalogContext.createConfigurationContext(single).resources.also {
+            primary = Configuration(config) to it
+        }
     }
 
     companion object {

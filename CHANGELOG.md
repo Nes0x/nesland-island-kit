@@ -1,6 +1,12 @@
 # Changelog
 
-## 0.1.0-alpha.1 (unreleased)
+## 1.0.0 (unreleased)
+
+- Route plugin state and event queries to Tasker, MacroDroid and Automate with isolated delivery.
+- Keep menu focus readable with a short dim transition that respects reduced motion.
+- Use the selected language and English fallback even with multiple system languages. Prefer an explicit Chinese script over a conflicting country.
+
+- Reuse typed full-area button targets on Creator template, library, import, clear and JSON copy actions.
 
 - Share context-menu focus and full-area Creator button translation targets.
 

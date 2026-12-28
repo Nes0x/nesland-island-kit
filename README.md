@@ -1,6 +1,8 @@
 # nesland-island-kit
 
-Shared Island libraries for Nesland. Maven `groupId`: `pl.nes0x.islandkit`, version `0.1.0-alpha.1` (target stable `1.0.0`).
+**English** · [Polski](README.pl.md) · [Changelog](CHANGELOG.md) · [Release guide](RELEASING.md)
+
+Shared Android libraries for Nesland and Tasker Island Integration. Maven `groupId`: `pl.nes0x.islandkit`, version `1.0.0`.
 
 Both hosts use the language catalog and region icons from `island-cards-ui`. Builder links use only form keys and stable section names. The host resolves them against the active draft. Both clients mount `TranslationHost` inside their activity theme. The shared store keys private edits by locale and resource name. `HostActionTarget` handles a complete control with a single menu for translation, links and other available actions. A client without a host keeps Android resources. Text selection and slider gestures remain local to the corresponding controls.
 
@@ -17,6 +19,8 @@ Run `python scripts/generate_translation_catalog.py ../TaskerIslandIntegration` 
 The SDK keeps the `com.sameerasw.island` packages and the `com.sameerasw.island.PROVIDER` action so providers and hosts built for Essentials keep working.
 
 `TaskerIslandIntegration` supplies its existing Essentials-backed preview renderer and keeps its manifest component wrappers, host dispatch, saved profiles and Tasker wire names in the app. The shared UI module depends on card contracts, not on application services. Nesland embeds the editor and supplies an in-process preview and runtime adapter.
+
+The plugin module lists Tasker, MacroDroid and Automate. An explicit query targets each package separately. Only the activity name and optional event lookup metadata travel with a request. Validate the returned bundle in the consuming app before resolving the event. Keep raw callbacks and Tasker profile files in the client.
 
 ## Architecture
 
@@ -46,11 +50,11 @@ Consumers use a composite build, nothing is published:
 // settings.gradle.kts
 includeBuild("../nesland-island-kit")
 // build.gradle.kts
-implementation("pl.nes0x.islandkit:island-sdk:0.1.0-alpha.1")
-implementation("pl.nes0x.islandkit:island-sdk-compose:0.1.0-alpha.1")
-implementation("pl.nes0x.islandkit:island-cards-core:0.1.0-alpha.1")
-implementation("pl.nes0x.islandkit:island-cards-ui:0.1.0-alpha.1")
-implementation("pl.nes0x.islandkit:island-tasker-plugin:0.1.0-alpha.1")
+implementation("pl.nes0x.islandkit:island-sdk:1.0.0")
+implementation("pl.nes0x.islandkit:island-sdk-compose:1.0.0")
+implementation("pl.nes0x.islandkit:island-cards-core:1.0.0")
+implementation("pl.nes0x.islandkit:island-cards-ui:1.0.0")
+implementation("pl.nes0x.islandkit:island-tasker-plugin:1.0.0")
 ```
 
 Publishing is local only: `.\gradlew.bat publishToMavenLocal`. Remote publication needs explicit owner approval.

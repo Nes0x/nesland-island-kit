@@ -5,6 +5,7 @@ import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.gestures.awaitLongPressOrCancellation
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.RowScope
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.runtime.getValue
@@ -198,9 +199,28 @@ fun HostOutlinedButton(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     enabled: Boolean = true,
+    key: String? = null,
+    leadingContent: (@Composable RowScope.() -> Unit)? = null,
 ) {
-    HostActionTarget(labelRes, modifier = modifier) { target ->
+    HostActionTarget(labelRes, key, modifier) { target ->
         androidx.compose.material3.OutlinedButton(onClick = onClick, enabled = enabled, modifier = target) {
+            leadingContent?.invoke(this)
+            Text(hostStringResource(labelRes))
+        }
+    }
+}
+
+/** Text actions use the same whole-control menu, without a second gesture on the label. */
+@Composable
+fun HostTextButton(
+    @StringRes labelRes: Int,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+    key: String? = null,
+) {
+    HostActionTarget(labelRes, key, modifier) { target ->
+        androidx.compose.material3.TextButton(onClick = onClick, enabled = enabled, modifier = target) {
             Text(hostStringResource(labelRes))
         }
     }

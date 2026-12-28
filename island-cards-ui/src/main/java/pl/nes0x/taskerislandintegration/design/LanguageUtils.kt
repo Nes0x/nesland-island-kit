@@ -103,7 +103,7 @@ object LanguageUtils {
             else -> locale.language
         }
         return when (language) {
-            "zh" -> if (locale.script.equals("Hant", true) || locale.country in setOf("TW", "HK", "MO")) {
+            "zh" -> if (locale.script == "Hant" || (locale.script != "Hans" && locale.country in setOf("TW", "HK", "MO"))) {
                 "zh-TW"
             } else {
                 "zh-CN"

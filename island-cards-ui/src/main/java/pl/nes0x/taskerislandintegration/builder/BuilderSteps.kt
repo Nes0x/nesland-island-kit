@@ -1,6 +1,8 @@
 package pl.nes0x.taskerislandintegration.builder
 
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
+import pl.nes0x.taskerislandintegration.design.HostOutlinedButton
+import pl.nes0x.taskerislandintegration.design.HostTextButton
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.material3.*
@@ -82,18 +84,21 @@ fun BuilderBasicsContent(
             }
         }
         modeDescriptionResource(builderState.mode)?.let { HostBuilderLabel(it, BuilderLinkDestination.CONTENT.key, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
-        OutlinedButton(onClick = { onSelect(BuilderDialog.Templates) }, modifier = Modifier.fillMaxWidth()) {
-            DesignIcon("items", Modifier.size(20.dp))
-            Spacer(Modifier.width(8.dp))
-            HostTranslatableText(R.string.inline_start_with_a_template_db97a523)
-        }
+        HostOutlinedButton(
+            R.string.inline_start_with_a_template_db97a523,
+            onClick = { onSelect(BuilderDialog.Templates) },
+            modifier = Modifier.fillMaxWidth(),
+            key = BuilderLinkDestination.CONTENT.key,
+            leadingContent = {
+                DesignIcon("items", Modifier.size(20.dp))
+                Spacer(Modifier.width(8.dp))
+            },
+        )
         ExpandablePanel(stringResource(R.string.inline_more_ways_to_start_025aa8ea), showDivider = false, labelRes = R.string.inline_more_ways_to_start_025aa8ea, linkKey = BuilderLinkDestination.CONTENT.key) {
-            OutlinedButton(onClick = { onSelect(BuilderDialog.Library) }, modifier = Modifier.fillMaxWidth()) {
-                HostTranslatableText(R.string.inline_library_7fbb546c)
-            }
-            OutlinedButton(onClick = { onSelect(BuilderDialog.Import) }, modifier = Modifier.fillMaxWidth()) {
-                HostTranslatableText(R.string.inline_import_json_8fd15d8a)
-            }
+            HostOutlinedButton(R.string.inline_library_7fbb546c, { onSelect(BuilderDialog.Library) },
+                Modifier.fillMaxWidth(), key = BuilderLinkDestination.CONTENT.key)
+            HostOutlinedButton(R.string.inline_import_json_8fd15d8a, { onSelect(BuilderDialog.Import) },
+                Modifier.fillMaxWidth(), key = BuilderLinkDestination.CONTENT.key)
         }
     }
     BuilderGroupSurface {
@@ -103,7 +108,7 @@ fun BuilderBasicsContent(
         }
     }
     if (rules.inputKeys.any { it != "kind" && it != "token" }) {
-        TextButton(onClick = { onSelect(BuilderDialog.Reset) }) { HostTranslatableText(R.string.inline_clear_form_54b7be48) }
+        HostTextButton(R.string.inline_clear_form_54b7be48, { onSelect(BuilderDialog.Reset) }, key = BuilderLinkDestination.CONTENT.key)
     }
 }
 
@@ -143,7 +148,8 @@ fun BuilderExport(
                 " · " + (configuration.keys - "token").joinToString(), labelRes = R.string.inline_configuration_details_6695a488, fieldKey = BuilderLinkDestination.EXPORT.key)
         val pretty = remember(builderState, rules) { builderState.json(configuration).toString(2) }
         SelectionContainer { Text(pretty, style = MaterialTheme.typography.bodySmall) }
-        TextButton(onClick = onJsonCopy, enabled = canExport) { HostTranslatableText(R.string.inline_copy_json_only_a917d7f1) }
+        HostTextButton(R.string.inline_copy_json_only_a917d7f1, onJsonCopy, enabled = canExport,
+            key = BuilderLinkDestination.EXPORT.key)
     }
     extensionContent()
 }

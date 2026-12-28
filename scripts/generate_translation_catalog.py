@@ -30,7 +30,6 @@ def generate(root: Path, keep_name: str = 'island_translation_keep.xml'):
                     '    tools:keep="' + ','.join('@string/' + key for key in sorted(entries)) + '" />\n', encoding='utf-8')
     # Explicit bundled-resource coverage, independent of whether the localized words happen
     # to equal English (e.g. product names). Missing keys use Android's English fallback.
-    ns = {'android': 'http://schemas.android.com/apk/res/android'}
     locales = [item.get('{http://schemas.android.com/apk/res/android}name')
                for item in ET.parse(kit / 'island-cards-core/src/main/res/xml/island_kit_locales_config.xml').getroot().findall('locale')]
     coverage = []
