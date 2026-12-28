@@ -114,6 +114,7 @@ fun HostActionTarget(
     key: String? = null,
     modifier: Modifier = Modifier,
     @StringRes descriptionRes: Int? = null,
+    onContextAction: () -> Unit = {},
     content: @Composable (Modifier) -> Unit,
 ) {
     if (labelRes == null) {
@@ -125,7 +126,7 @@ fun HostActionTarget(
         LocalDescriptionAction.current?.invoke(descriptionRes)
     } else null
     if (actions.isEmpty() && description == null) content(modifier.hostTranslationEditTarget(labelRes))
-    else HostActionMenu(modifier, labelRes, key, if (description == null) actions else actions + description, content)
+    else HostActionMenu(modifier, labelRes, key, if (description == null) actions else actions + description, onContextAction, content)
 }
 
 /** Append these actions to an existing menu, never install a second gesture on the same row. */
@@ -181,14 +182,38 @@ private fun HostActionMenu(
     labelRes: Int,
     key: String?,
     actions: List<HostBuilderContextAction>,
+    onContextAction: () -> Unit,
     content: @Composable (Modifier) -> Unit,
 ) {
     var menu by remember(labelRes, key) { mutableStateOf(false) }
     Box(modifier.contextMenuFocus(menu), propagateMinConstraints = true) {
         content(Modifier.labelLongPress(labelRes, key) { menu = true })
         DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
-            HostBuilderContextMenuItems(actions) { menu = false }
+            HostBuilderContextMenuItems(actions) { menu = false; onContextAction() }
         }
+    }
+}
+
+/** One long-press target for the entire menu row, including its icons and padding. */
+@Composable
+fun HostDropdownMenuItem(
+    @StringRes labelRes: Int?,
+    onClick: () -> Unit,
+    onDismiss: () -> Unit,
+    modifier: Modifier = Modifier,
+    fallbackLabel: String = "",
+    key: String? = null,
+    leadingIcon: (@Composable () -> Unit)? = null,
+    trailingIcon: (@Composable () -> Unit)? = null,
+) {
+    HostActionTarget(labelRes, key, modifier, onContextAction = onDismiss) { target ->
+        DropdownMenuItem(
+            text = { Text(labelRes?.let { hostStringResource(it) } ?: fallbackLabel) },
+            modifier = target,
+            leadingIcon = leadingIcon,
+            trailingIcon = trailingIcon,
+            onClick = onClick,
+        )
     }
 }
 

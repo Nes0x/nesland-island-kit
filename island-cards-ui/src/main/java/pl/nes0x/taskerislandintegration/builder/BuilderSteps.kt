@@ -1,6 +1,8 @@
 package pl.nes0x.taskerislandintegration.builder
 
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
+import pl.nes0x.taskerislandintegration.design.HostActionTarget
+import pl.nes0x.taskerislandintegration.design.HostDropdownMenuItem
 import pl.nes0x.taskerislandintegration.design.HostOutlinedButton
 import pl.nes0x.taskerislandintegration.design.HostTextButton
 import androidx.compose.foundation.layout.*
@@ -63,17 +65,21 @@ fun BuilderBasicsContent(
         } else {
             var showModes by remember { mutableStateOf(false) }
             Box(Modifier.fillMaxWidth()) {
-                OutlinedButton(onClick = { showModes = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
-                    BuilderIcon(builderState.mode)
-                    Spacer(Modifier.width(12.dp))
-                    modeLabelResource(builderState.mode)?.let { HostBuilderLabel(it, BuilderLinkDestination.CONTENT.key, Modifier.weight(1f)) }
-                        ?: Text(builderState.mode, Modifier.weight(1f))
-                    Text("⌄")
+                val selectedLabel = modeLabelResource(builderState.mode)
+                HostActionTarget(selectedLabel, BuilderLinkDestination.CONTENT.key, Modifier.fillMaxWidth()) { target ->
+                    OutlinedButton(onClick = { showModes = true }, modifier = target.heightIn(min = 52.dp)) {
+                        BuilderIcon(builderState.mode)
+                        Spacer(Modifier.width(12.dp))
+                        Text(selectedLabel?.let { stringResource(it) } ?: builderState.mode, Modifier.weight(1f))
+                        Text("⌄")
+                    }
                 }
                 DropdownMenu(expanded = showModes, onDismissRequest = { showModes = false }) {
                     MODES.forEach { (identifier, name) ->
-                        DropdownMenuItem(
-                            text = { HostTranslatableText(name) },
+                        HostDropdownMenuItem(
+                            labelRes = name,
+                            key = BuilderLinkDestination.CONTENT.key,
+                            onDismiss = { showModes = false },
                             leadingIcon = { BuilderIcon(identifier) },
                             onClick = {
                                 showModes = false
