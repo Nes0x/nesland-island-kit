@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.hostTranslationEditTarget
 import pl.nes0x.taskerislandintegration.design.HostTextButton
 import pl.nes0x.taskerislandintegration.design.HostButton
 import androidx.compose.foundation.layout.Arrangement
@@ -57,6 +58,7 @@ fun SharedBuilderOrderEditor(
 
     if (!editing) {
         Button(
+            modifier = Modifier.hostTranslationEditTarget(R.string.builder_change_order),
             onClick = {
                 haptic()
                 order = request.labels.indices.toList()
@@ -65,7 +67,7 @@ fun SharedBuilderOrderEditor(
         ) {
             Icon(painterResource(R.drawable.builder_swap_vert_24), contentDescription = null, modifier = Modifier.size(20.dp))
             Spacer(Modifier.size(8.dp))
-            HostTranslatableText(stringResId = R.string.builder_change_order)
+            Text(stringResource(R.string.builder_change_order))
         }
         return false
     }

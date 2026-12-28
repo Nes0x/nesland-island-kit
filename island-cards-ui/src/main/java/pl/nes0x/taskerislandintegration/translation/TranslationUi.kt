@@ -156,19 +156,19 @@ fun TranslationSettingsSheet(filePrefix: String, repository: String, onDismiss: 
         Column(Modifier.fillMaxWidth().padding(16.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Text(stringResource(R.string.local_translation_title), style = MaterialTheme.typography.headlineSmall)
             Text(stringResource(R.string.local_translation_summary))
-            TranslationSwitch(stringResource(R.string.local_translation_edit_mode), store.editing, store::setEditingEnabled)
-            TranslationSwitch(stringResource(R.string.local_translation_visible), store.showOverrides, store::setOverridesVisible)
+            TranslationSwitch(R.string.local_translation_edit_mode, store.editing, store::setEditingEnabled)
+            TranslationSwitch(R.string.local_translation_visible, store.showOverrides, store::setOverridesVisible)
             Text(stringResource(R.string.local_translation_count, edits.size))
-            Button(modifier = Modifier.fillMaxWidth(), onClick = { sequential = true }) { Text(stringResource(R.string.local_translation_sequential)) }
-            OutlinedButton(modifier = Modifier.fillMaxWidth(), enabled = edits.isNotEmpty(), onClick = { exportLocale = locale; exportLauncher.launch("$filePrefix-translations-$locale.xml") }) {
+            Button(modifier = Modifier.translationEditTarget(R.string.local_translation_sequential).fillMaxWidth(), onClick = { sequential = true }) { Text(stringResource(R.string.local_translation_sequential)) }
+            OutlinedButton(modifier = Modifier.translationEditTarget(R.string.local_translation_export).fillMaxWidth(), enabled = edits.isNotEmpty(), onClick = { exportLocale = locale; exportLauncher.launch("$filePrefix-translations-$locale.xml") }) {
                 Text(stringResource(R.string.local_translation_export))
             }
-            OutlinedButton(modifier = Modifier.fillMaxWidth(), enabled = edits.isNotEmpty(), onClick = {
+            OutlinedButton(modifier = Modifier.translationEditTarget(R.string.local_translation_github).fillMaxWidth(), enabled = edits.isNotEmpty(), onClick = {
                 runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/$repository/fork"))) }
                     .onFailure { Toast.makeText(context, R.string.local_translation_browser_error, Toast.LENGTH_SHORT).show() }
             }) { Text(stringResource(R.string.local_translation_github)) }
             Text(stringResource(R.string.local_translation_github_info), style = MaterialTheme.typography.bodySmall)
-            TextButton(enabled = edits.isNotEmpty(), onClick = { confirmReset = true }) { Text(stringResource(R.string.local_translation_reset_all)) }
+            TextButton(modifier = Modifier.translationEditTarget(R.string.local_translation_reset_all), enabled = edits.isNotEmpty(), onClick = { confirmReset = true }) { Text(stringResource(R.string.local_translation_reset_all)) }
         }
     }
     if (confirmReset) HostDialog(
@@ -183,9 +183,9 @@ fun TranslationSettingsSheet(filePrefix: String, repository: String, onDismiss: 
 }
 
 @Composable
-private fun TranslationSwitch(title: String, checked: Boolean, onChange: (Boolean) -> Unit) {
-    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text(title, Modifier.weight(1f))
+private fun TranslationSwitch(@androidx.annotation.StringRes title: Int, checked: Boolean, onChange: (Boolean) -> Unit) {
+    Row(Modifier.fillMaxWidth().translationEditTarget(title), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        Text(stringResource(title), Modifier.weight(1f))
         LocalTranslationStyle.current.toggle(checked, onChange)
     }
 }

@@ -231,6 +231,25 @@ fun HostButton(
     }
 }
 
+/** Keep a chip's translated label, context actions and press area together. */
+@Composable
+fun HostFilterChip(
+    @StringRes labelRes: Int,
+    selected: Boolean,
+    onClick: () -> Unit,
+    enabled: Boolean = true,
+) {
+    HostActionTarget(labelRes) { target ->
+        androidx.compose.material3.FilterChip(
+            selected = selected,
+            onClick = onClick,
+            enabled = enabled,
+            modifier = target,
+            label = { Text(hostStringResource(labelRes)) },
+        )
+    }
+}
+
 /** A button's whole hit area owns its translation menu, not just its text glyphs. */
 @Composable
 fun HostOutlinedButton(

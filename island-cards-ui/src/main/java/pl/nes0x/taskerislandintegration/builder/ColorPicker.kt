@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostFilterChip
 import pl.nes0x.taskerislandintegration.design.HostTextButton
 import pl.nes0x.taskerislandintegration.design.HostOutlinedButton
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
@@ -148,12 +149,10 @@ private fun FormColorDialog(
                     HostOutlinedButton(R.string.color_tasker_variable, onClick = { dialog = ColorPanel.VARIABLE })
                 }
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    FilterChip(value.isEmpty(), { onChoose("") }, { HostTranslatableText(R.string.form_color_default) })
+                    HostFilterChip(R.string.form_color_default, value.isEmpty(), { onChoose("") })
                     if (backgroundField) {
-                        FilterChip(value.equals("host", true), { onChoose("host") },
-                            { HostTranslatableText(R.string.form_color_host) })
-                        FilterChip(value.equals("transparent", true), { onChoose("transparent") },
-                            { HostTranslatableText(R.string.form_color_transparent) })
+                        HostFilterChip(R.string.form_color_host, value.equals("host", true), { onChoose("host") })
+                        HostFilterChip(R.string.form_color_transparent, value.equals("transparent", true), { onChoose("transparent") })
                     }
                 }
             }

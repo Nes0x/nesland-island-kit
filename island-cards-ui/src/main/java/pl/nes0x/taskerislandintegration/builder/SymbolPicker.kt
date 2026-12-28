@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostFilterChip
 import pl.nes0x.taskerislandintegration.design.HostTextButton
 import pl.nes0x.taskerislandintegration.design.HostButton
 import pl.nes0x.taskerislandintegration.design.HostActionTarget
@@ -205,10 +206,8 @@ private fun SymbolCatalogDialog(
                     HostTextButton(R.string.inline_close_573daf18, onClick = onDismiss)
                 }
                 if (supportsMaterial) FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    FilterChip(tab == SymbolTab.MATERIAL, { tab = SymbolTab.MATERIAL },
-                        { HostTranslatableText(R.string.symbol_material) })
-                    FilterChip(tab == SymbolTab.CUSTOM, { tab = SymbolTab.CUSTOM },
-                        { HostTranslatableText(R.string.symbol_custom_tab) })
+                    HostFilterChip(R.string.symbol_material, tab == SymbolTab.MATERIAL, { tab = SymbolTab.MATERIAL })
+                    HostFilterChip(R.string.symbol_custom_tab, tab == SymbolTab.CUSTOM, { tab = SymbolTab.CUSTOM })
                 }
                 when (tab) {
                     SymbolTab.MATERIAL -> {
@@ -254,10 +253,8 @@ private fun SymbolCatalogDialog(
                     ) {
                         if (supportsMaterial) {
                             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                FilterChip(source == CustomSymbolSource.TEXT, { source = CustomSymbolSource.TEXT },
-                                    { HostTranslatableText(R.string.symbol_source_emoji) })
-                                FilterChip(source == CustomSymbolSource.IMAGE, { source = CustomSymbolSource.IMAGE },
-                                    { HostTranslatableText(R.string.symbol_source_image) })
+                                HostFilterChip(R.string.symbol_source_emoji, source == CustomSymbolSource.TEXT, { source = CustomSymbolSource.TEXT })
+                                HostFilterChip(R.string.symbol_source_image, source == CustomSymbolSource.IMAGE, { source = CustomSymbolSource.IMAGE })
                             }
                         }
                         if (source == CustomSymbolSource.TEXT) {

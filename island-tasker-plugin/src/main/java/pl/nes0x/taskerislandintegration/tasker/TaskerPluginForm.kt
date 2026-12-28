@@ -1,5 +1,7 @@
 package pl.nes0x.taskerislandintegration.tasker
 
+import pl.nes0x.taskerislandintegration.design.HostFilterChip
+import pl.nes0x.taskerislandintegration.design.hostTranslationEditTarget
 import pl.nes0x.taskerislandintegration.design.HostTextButton
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -191,7 +193,7 @@ fun TaskerPluginForm(
                 leading = if (footer != null) ({ PluginIcon(blockIcon(block)) }) else null,
             ) {
                 if (footer == null) {
-                    IconButton(onClick = onCancel) {
+                    IconButton(modifier = Modifier.hostTranslationEditTarget(R.string.inline_close_573daf18), onClick = onCancel) {
                         Icon(
                             painter = androidx.compose.ui.res.painterResource(R.drawable.ic_plugin_dismiss),
                             contentDescription = stringResource(R.string.inline_close_573daf18),
@@ -262,11 +264,11 @@ fun TaskerPluginForm(
                             OutlinedButton(
                                 onClick = { onOpenBuilder(values["json"].orEmpty()) },
                                 shape = CircleShape,
-                                modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
+                                modifier = Modifier.hostTranslationEditTarget(R.string.plugin_open_builder).fillMaxWidth().heightIn(min = 48.dp),
                             ) {
                                 PluginIcon("json")
                                 Spacer(Modifier.width(8.dp))
-                                HostTranslatableText(stringResId = R.string.plugin_open_builder)
+                                Text(stringResource(R.string.plugin_open_builder))
                             }
                         }
                     }
@@ -413,16 +415,13 @@ private fun KindFilter(values: MutableMap<String, String>, kinds: Set<String>) {
     HostTranslatableText(stringResId = R.string.plugin_kind, style = MaterialTheme.typography.labelLarge)
     FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         (listOf("") + kinds + selected).distinct().forEach { kind ->
+            val kindLabel = if (kind.isBlank()) R.string.plugin_all else modeLabelResource(kind)
             FilterChip(
+                modifier = if (kindLabel != null) Modifier.hostTranslationEditTarget(kindLabel) else Modifier,
                 selected = selected == kind,
                 onClick = { if (kind.isEmpty()) values.remove("kind") else values["kind"] = kind },
                 leadingIcon = { PluginIcon(kind.ifBlank { "items" }, Modifier.size(18.dp)) },
-                label = {
-                    Text(
-                        if (kind.isBlank()) stringResource(R.string.plugin_all)
-                        else modeLabelResource(kind)?.let { stringResource(it) } ?: kind,
-                    )
-                },
+                label = { Text(kindLabel?.let { stringResource(it) } ?: kind) },
             )
         }
     }
@@ -575,16 +574,16 @@ private fun HostEventFilters(values: MutableMap<String, String>, option: TaskerE
         val key = values["key"].orEmpty()
         HostTranslatableText(option.keyPrompt, style = MaterialTheme.typography.labelLarge)
         FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            FilterChip(
+            HostFilterChip(
+                labelRes = R.string.plugin_all,
                 selected = key.isBlank(),
                 onClick = { values.remove("key") },
-                label = { HostTranslatableText(stringResId = R.string.plugin_all) },
             )
             option.keyOptions.forEach { choice ->
-                FilterChip(
+                HostFilterChip(
+                    labelRes = choice.label,
                     selected = key == choice.key,
                     onClick = { values["key"] = choice.key },
-                    label = { HostTranslatableText(choice.label) },
                 )
             }
         }
@@ -631,7 +630,7 @@ private fun QueryTypePicker(values: MutableMap<String, String>, availableQueries
             OutlinedButton(
                 onClick = { expanded = true },
                 shape = MaterialTheme.shapes.medium,
-                modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp),
+                modifier = Modifier.hostTranslationEditTarget(selected?.label ?: R.string.plugin_choose_query).fillMaxWidth().heightIn(min = 52.dp),
             ) {
                 PluginIcon(selected?.icon ?: "query")
                 Spacer(Modifier.width(8.dp))

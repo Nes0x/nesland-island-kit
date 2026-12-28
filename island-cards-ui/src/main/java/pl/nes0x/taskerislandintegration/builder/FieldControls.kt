@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostFilterChip
 import pl.nes0x.taskerislandintegration.design.HostTextButton
 import pl.nes0x.taskerislandintegration.design.HostOutlinedButton
 import pl.nes0x.taskerislandintegration.design.HostDropdownMenuItem
@@ -401,9 +402,7 @@ internal fun ActionEditor(actions: String, allowed: List<String>, onChange: (Str
         HostTranslatableText(CoreR.string.inline_remove_all_saved_items_cards_88e2a0cf, color = MaterialTheme.colorScheme.error)
     }
 
-    TextButton(onClick = { rawEditor = !rawEditor }) {
-        HostTranslatableText(if (rawEditor) R.string.action_sequence_hide_text else R.string.action_sequence_edit_text)
-    }
+    HostTextButton(if (rawEditor) R.string.action_sequence_hide_text else R.string.action_sequence_edit_text, onClick = { rawEditor = !rawEditor })
     if (rawEditor) {
         OutlinedTextField(
             value = actions,
@@ -450,19 +449,20 @@ internal fun HapticField(
                 style = MaterialTheme.typography.labelLarge)
         }
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            FilterChip(
+            HostFilterChip(
+                labelRes = R.string.builder_haptic_default,
                 enabled = enabled,
                 selected = config.mode == CardHaptics.DEFAULT,
                 onClick = { onChange(CardHaptics.DEFAULT) },
-                label = { HostTranslatableText(R.string.builder_haptic_default) },
             )
-            FilterChip(
+            HostFilterChip(
+                labelRes = R.string.builder_haptic_off,
                 enabled = enabled,
                 selected = config.mode == CardHaptics.OFF,
                 onClick = { onChange(CardHaptics.OFF) },
-                label = { HostTranslatableText(R.string.builder_haptic_off) },
             )
-            FilterChip(
+            HostFilterChip(
+                labelRes = R.string.builder_haptic_custom,
                 enabled = enabled,
                 selected = config.mode == "custom",
                 onClick = {
@@ -474,7 +474,6 @@ internal fun HapticField(
                         ),
                     )
                 },
-                label = { HostTranslatableText(R.string.builder_haptic_custom) },
             )
         }
         if (config.mode == "custom") {
