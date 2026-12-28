@@ -483,13 +483,16 @@ private fun EventFilterPicker(
                     else option.label,
                 ),
                 description = explanationFor(option)?.let { stringResource(it) },
+                labelRes = if (option == TaskerEventFilter.Any && hostEventOptions != null) hostEventOptions.wildcardLabel else option.label,
+                descriptionRes = explanationFor(option),
             )
         } + hostEventOptions?.choices.orEmpty().map { option ->
-            HostChoiceOption(option.gesture, stringResource(option.label), stringResource(option.explanation))
+            HostChoiceOption(option.gesture, stringResource(option.label), stringResource(option.explanation), labelRes = option.label, descriptionRes = option.explanation)
         }
         hostPicker(HostChoiceRequest(
             scope = HostChoiceScope.ISLAND_EVENT,
             title = stringResource(R.string.plugin_event_type),
+            titleRes = R.string.plugin_event_type,
             selected = gesture,
             choices = choices,
             onSelected = { next -> if (next.isEmpty()) values.remove(eventField) else values[eventField] = next },
@@ -612,12 +615,17 @@ private fun QueryTypePicker(values: MutableMap<String, String>, availableQueries
         hostPicker(HostChoiceRequest(
             scope = HostChoiceScope.ISLAND_QUERY,
             title = stringResource(R.string.plugin_query_prompt),
+            titleRes = R.string.plugin_query_prompt,
             selected = selected?.name.orEmpty(),
             choices = IslandQueryType.entries.filter { it in availableQueries }.map { option ->
                 HostChoiceOption(
                     option.name,
                     stringResource(option.label),
                     stringResource(R.string.plugin_active_entry_description).takeIf {
+                        option == IslandQueryType.Active || option == IslandQueryType.Items
+                    },
+                    labelRes = option.label,
+                    descriptionRes = R.string.plugin_active_entry_description.takeIf {
                         option == IslandQueryType.Active || option == IslandQueryType.Items
                     },
                 )

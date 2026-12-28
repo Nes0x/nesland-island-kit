@@ -53,9 +53,10 @@ fun BuilderBasicsContent(
             hostPicker(HostChoiceRequest(
                 scope = HostChoiceScope.BUILDER_MODE,
                 title = stringResource(R.string.inline_what_would_you_like_to_creat_0fafd524),
+                titleRes = R.string.inline_what_would_you_like_to_creat_0fafd524,
                 selected = builderState.mode,
                 choices = MODES.map { (id, name) ->
-                    HostChoiceOption(id, stringResource(name), modeDescription(id))
+                    HostChoiceOption(id, stringResource(name), modeDescription(id), labelRes = name, descriptionRes = modeDescriptionResource(id))
                 },
                 onSelected = { identifier -> if (identifier != builderState.mode) onChangeMode(identifier) },
             ))

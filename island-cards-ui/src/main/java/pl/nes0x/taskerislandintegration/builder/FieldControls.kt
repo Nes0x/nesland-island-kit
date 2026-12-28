@@ -148,8 +148,9 @@ internal fun ChipsField(
             hostPicker(HostChoiceRequest(
                 scope = HostChoiceScope.BUILDER_COMMAND,
                 title = stringResource(R.string.choose_command),
+                titleRes = R.string.choose_command,
                 selected = value,
-                choices = options.map { option -> HostChoiceOption(option, labelRes(option)?.let { stringResource(it) } ?: option) },
+                choices = options.map { option -> HostChoiceOption(option, labelRes(option)?.let { stringResource(it) } ?: option, labelRes = labelRes(option)) },
                 onSelected = onPick,
             ))
         } else {
