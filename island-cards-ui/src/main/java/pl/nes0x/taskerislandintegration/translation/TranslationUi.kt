@@ -205,7 +205,7 @@ private fun TranslationSequenceSheet(onDismiss: () -> Unit) {
     LocalTranslationStyle.current.sheet(onDismiss) {
         Column(Modifier.fillMaxWidth().padding(16.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Text(stringResource(R.string.local_translation_sequential), style = MaterialTheme.typography.headlineSmall)
-            TranslationSwitch(stringResource(R.string.local_translation_missing_only), onlyMissing) { onlyMissing = it }
+            TranslationSwitch(R.string.local_translation_missing_only, onlyMissing) { onlyMissing = it }
             if (entries == null) {
                 CircularProgressIndicator()
             } else if (entry == null) {
