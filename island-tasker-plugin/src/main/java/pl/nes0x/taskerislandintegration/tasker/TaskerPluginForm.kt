@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.tasker
 
+import pl.nes0x.taskerislandintegration.design.HostTextButton
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -36,7 +37,6 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.getValue
@@ -565,13 +565,11 @@ private fun HostEventFilters(values: MutableMap<String, String>, option: TaskerE
             color = MaterialTheme.colorScheme.error,
             style = MaterialTheme.typography.bodySmall,
         )
-        TextButton(onClick = {
+        HostTextButton(option.clearFiltersLabel, onClick = {
             values.remove("kind")
             values.remove("id")
             if (option.keyOptions.none { it.key == values["key"] }) values.remove("key")
-        }) {
-            HostTranslatableText(option.clearFiltersLabel)
-        }
+        })
     }
     if (option.keyOptions.isNotEmpty()) {
         val key = values["key"].orEmpty()

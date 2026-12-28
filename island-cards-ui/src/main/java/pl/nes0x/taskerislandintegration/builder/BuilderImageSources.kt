@@ -1,5 +1,8 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostTextButton
+import pl.nes0x.taskerislandintegration.design.HostOutlinedButton
+import pl.nes0x.taskerislandintegration.design.HostButton
 import android.content.Intent
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -9,14 +12,11 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.material3.Button
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
@@ -89,7 +89,7 @@ internal fun ImageSourceEditor(current: String, maxSide: Int, onUse: (String) ->
             }
         }
         when (source) {
-            ImageSource.FILE -> OutlinedButton(
+            ImageSource.FILE -> HostOutlinedButton(R.string.image_source_choose_file,
                 enabled = !busy,
                 onClick = {
                     try {
@@ -98,7 +98,7 @@ internal fun ImageSourceEditor(current: String, maxSide: Int, onUse: (String) ->
                         error = R.string.image_source_file_failed
                     }
                 },
-            ) { HostTranslatableText(stringResId = R.string.image_source_choose_file) }
+            )
 
             ImageSource.WEB -> {
                 OutlinedTextField(
@@ -112,16 +112,16 @@ internal fun ImageSourceEditor(current: String, maxSide: Int, onUse: (String) ->
                     shape = IslandInputShape,
                 )
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Button(enabled = link.isNotBlank() && !busy, onClick = {
+                    HostButton(R.string.image_source_use_link, enabled = link.isNotBlank() && !busy, onClick = {
                         val url = imageHttpsUrl(link)
                         if (url == null) error = R.string.image_source_link_invalid
                         else load(R.string.image_source_web_failed) { readOnlineImage(url) }
-                    }) { HostTranslatableText(stringResId = R.string.image_source_use_link) }
-                    TextButton(enabled = !busy, onClick = {
+                    })
+                    HostTextButton(R.string.image_source_search_web, enabled = !busy, onClick = {
                         if (!context.tryOpen(Intent(Intent.ACTION_VIEW, Uri.parse("https://images.google.com/")))) {
                             error = R.string.image_source_no_browser
                         }
-                    }) { HostTranslatableText(stringResId = R.string.image_source_search_web) }
+                    })
                 }
             }
 
@@ -140,11 +140,11 @@ internal fun ImageSourceEditor(current: String, maxSide: Int, onUse: (String) ->
                     modifier = Modifier.fillMaxWidth(),
                     shape = IslandInputShape,
                 )
-                Button(enabled = variable.isNotBlank() && !tooLarge, onClick = {
+                HostButton(R.string.symbol_apply, enabled = variable.isNotBlank() && !tooLarge, onClick = {
                     val value = variable.trim()
                     if (value.dynamic() || decodeEmbeddedImage(value, 64) != null) useImage(value)
                     else error = R.string.symbol_image_invalid
-                }) { HostTranslatableText(stringResId = R.string.symbol_apply) }
+                })
             }
         }
         val notice = if (busy) R.string.image_source_working else error

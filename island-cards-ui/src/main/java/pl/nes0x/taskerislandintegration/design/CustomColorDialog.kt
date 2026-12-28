@@ -96,11 +96,9 @@ fun CustomColorDialog(
             }
         },
         confirmButton = {
-            TextButton(onClick = { parsed?.let(onConfirm) }, enabled = parsed != null) {
-                HostTranslatableText(R.string.color_apply)
-            }
+            HostTextButton(R.string.color_apply, onClick = { parsed?.let(onConfirm) }, enabled = parsed != null)
         },
-        dismissButton = { TextButton(onClick = onDismiss) { HostTranslatableText(R.string.main_cancel) } },
+        dismissButton = { HostTextButton(R.string.main_cancel, onClick = onDismiss) },
     )
 }
 

@@ -1,5 +1,6 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostTextButton
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
@@ -78,7 +79,7 @@ fun TemplateDialog(
             ) {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     HostTranslatableText(R.string.inline_templates_319428a4, Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
-                    TextButton(onClick = onDismiss) { HostTranslatableText(R.string.inline_close_573daf18) }
+                    HostTextButton(R.string.inline_close_573daf18, onClick = onDismiss)
                 }
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     sections.forEachIndexed { index, title ->

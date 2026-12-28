@@ -1,5 +1,7 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostTextButton
+import pl.nes0x.taskerislandintegration.design.HostOutlinedButton
 import pl.nes0x.taskerislandintegration.design.HostDropdownMenuItem
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import androidx.compose.foundation.layout.*
@@ -356,9 +358,7 @@ internal fun ActionEditor(actions: String, allowed: List<String>, onChange: (Str
                     }
                 }
                 if (!hostOrdersLists) FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                    TextButton(onClick = { onChange(removeToken(actions, index)) }) {
-                        HostTranslatableText(R.string.inline_remove_1eefacec)
-                    }
+                    HostTextButton(R.string.inline_remove_1eefacec, onClick = { onChange(removeToken(actions, index)) })
                 }
             }
         }
@@ -367,9 +367,7 @@ internal fun ActionEditor(actions: String, allowed: List<String>, onChange: (Str
     val available = allowed.filterNot { token -> canonical.any { it == canonicalToken(token) } }
     if (hostOrdersLists && available.isNotEmpty()) {
         Box {
-            OutlinedButton(onClick = { addMenu = true }) {
-                HostTranslatableText(R.string.action_sequence_add)
-            }
+            HostOutlinedButton(R.string.action_sequence_add, onClick = { addMenu = true })
             DropdownMenu(expanded = addMenu, onDismissRequest = { addMenu = false }) {
                 available.forEach { token ->
                     HostDropdownMenuItem(
@@ -559,14 +557,14 @@ internal fun ButtonsEditor(builderState: BuilderState, rules: BuilderRules) {
                             inheritedButtonVibration = builderState.values[CardHaptics.BUTTON].orEmpty(),
                         ) { builderState.buttons[index] = button.copy(haptic = it) }
                     }
-                    TextButton(onClick = { builderState.buttons.removeAt(index) }) { HostTranslatableText(R.string.inline_remove_button_c6cfa41e) }
+                    HostTextButton(R.string.inline_remove_button_c6cfa41e, onClick = { builderState.buttons.removeAt(index) })
                 }
             }
         }
-        OutlinedButton(
+        HostOutlinedButton(R.string.inline_add_button_b49ead73,
             onClick = { builderState.buttons.add(SurfaceButton(actions = "callback")) },
             enabled = builderState.buttons.size < SurfaceButton.LIMIT,
-        ) { HostTranslatableText(R.string.inline_add_button_b49ead73) }
+        )
     }
 }
 
@@ -590,8 +588,8 @@ internal fun RowsEditor(builderState: BuilderState) {
                 OutlinedTextField(row.value, { builderState.rows[index] = row.copy(value = it) }, label = { HostTranslatableText(R.string.inline_value_c0a60e09) },
                     supportingText = variableSupport("value", row.value), singleLine = true, modifier = Modifier.weight(1f), shape = IslandInputShape)
             }
-            TextButton(onClick = { builderState.rows.removeAt(index) }) { HostTranslatableText(R.string.inline_remove_row_9ed817e8) }
+            HostTextButton(R.string.inline_remove_row_9ed817e8, onClick = { builderState.rows.removeAt(index) })
         }
-        OutlinedButton(enabled = builderState.rows.size < ConfigurationJson.ROWS_LIMIT, onClick = { builderState.rows.add(SurfaceRow()) }) { HostTranslatableText(R.string.inline_add_row_8184648e) }
+        HostOutlinedButton(R.string.inline_add_row_8184648e, enabled = builderState.rows.size < ConfigurationJson.ROWS_LIMIT, onClick = { builderState.rows.add(SurfaceRow()) })
     }
 }

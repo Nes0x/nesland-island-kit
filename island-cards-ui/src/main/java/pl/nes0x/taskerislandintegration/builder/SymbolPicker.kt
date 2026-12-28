@@ -1,5 +1,7 @@
 package pl.nes0x.taskerislandintegration.builder
 
+import pl.nes0x.taskerislandintegration.design.HostTextButton
+import pl.nes0x.taskerislandintegration.design.HostButton
 import pl.nes0x.taskerislandintegration.design.HostActionTarget
 import pl.nes0x.taskerislandintegration.design.HostTranslatableText
 import android.content.Context
@@ -200,7 +202,7 @@ private fun SymbolCatalogDialog(
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     if (labelRes != null) HostTranslatableText(labelRes, Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
                     else Text(label, Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
-                    TextButton(onClick = onDismiss) { HostTranslatableText(R.string.inline_close_573daf18) }
+                    HostTextButton(R.string.inline_close_573daf18, onClick = onDismiss)
                 }
                 if (supportsMaterial) FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     FilterChip(tab == SymbolTab.MATERIAL, { tab = SymbolTab.MATERIAL },
@@ -265,9 +267,7 @@ private fun SymbolCatalogDialog(
                                 singleLine = true, modifier = Modifier.fillMaxWidth(),
                                 shape = IslandInputShape,
                             )
-                            Button(onClick = { onChoose(custom, "") }, enabled = custom.isNotBlank()) {
-                                HostTranslatableText(R.string.symbol_apply)
-                            }
+                            HostButton(R.string.symbol_apply, onClick = { onChoose(custom, "") }, enabled = custom.isNotBlank())
                         } else {
                             ImageSourceEditor(ownImage, maxSide = if (imageOnly) 512 else 96) {
                                 onChoose("", it)
@@ -275,7 +275,7 @@ private fun SymbolCatalogDialog(
                         }
                     }
                 }
-                if (canClear) TextButton(onClick = { onChoose("", "") }) { HostTranslatableText(R.string.symbol_clear) }
+                if (canClear) HostTextButton(R.string.symbol_clear, onClick = { onChoose("", "") })
             }
         }
     }

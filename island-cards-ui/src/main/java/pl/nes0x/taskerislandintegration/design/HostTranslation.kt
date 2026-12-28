@@ -217,6 +217,20 @@ fun HostDropdownMenuItem(
     }
 }
 
+@Composable
+fun HostButton(
+    @StringRes labelRes: Int,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+) {
+    HostActionTarget(labelRes, modifier = modifier) { target ->
+        androidx.compose.material3.Button(onClick = onClick, enabled = enabled, modifier = target) {
+            Text(hostStringResource(labelRes))
+        }
+    }
+}
+
 /** A button's whole hit area owns its translation menu, not just its text glyphs. */
 @Composable
 fun HostOutlinedButton(

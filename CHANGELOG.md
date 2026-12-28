@@ -2,6 +2,8 @@
 
 ## 1.0.0 (unreleased)
 
+- Extend whole-button translation to image, color, symbol, ordering and confirmation dialogs. Keep runtime package names separate from editable labels.
+
 - Focus the held control when it opens the translation editor directly. Localize the translation menu and Save action across all 41 locales.
 
 - Route plugin state and event queries to Tasker, MacroDroid and Automate with isolated delivery.

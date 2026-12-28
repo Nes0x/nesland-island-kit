@@ -43,7 +43,7 @@ fun HelpButton(title: String, detail: String, adjacent: Boolean = false, titleRe
             }
         },
         confirmButton = {
-            TextButton(onClick = { open = false }) { HostTranslatableText(R.string.inline_close_573daf18) }
+            HostTextButton(R.string.inline_close_573daf18, onClick = { open = false })
         },
     )
 }
