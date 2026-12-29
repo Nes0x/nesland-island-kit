@@ -53,11 +53,17 @@ class TranslationStore private constructor(context: Context) {
         json.keys().asSequence().associateWith { json.getString(it) }
     }.getOrDefault(emptyMap())
 
-    private fun persist(newEdits: Map<String, String>) {
+    private fun persist(newEdits: Map<String, String>, origins: JSONObject = readOrigins()) {
+        // Keep the existing override keys and visibility preferences untouched.
+        origins.keys().asSequence().toList().filterNot(newEdits::containsKey).forEach { origins.remove(it) }
         val json = JSONObject(newEdits)
-        preferences.edit().putString("edits", json.toString()).apply()
+        preferences.edit().putString("edits", json.toString()).putString("contribution_origins", origins.toString()).apply()
         edits.value = groupByLocale(newEdits)
     }
+
+    private fun readOrigins(): JSONObject = runCatching {
+        JSONObject(preferences.getString("contribution_origins", "{}") ?: "{}")
+    }.getOrElse { JSONObject() }
 
     fun resourceKey(context: Context, @StringRes id: Int): String? = runCatching {
         context.resources.getResourceEntryName(id).takeIf { key ->
@@ -111,8 +117,19 @@ class TranslationStore private constructor(context: Context) {
         if (!TranslationFormat.isValid(bundled(context, id, "en"), value)) return false
         val next = flattenedEdits().toMutableMap()
         val storageKey = storageKey(locale, key)
-        if (value == bundled(context, id, locale)) next.remove(storageKey) else next[storageKey] = value
-        persist(next)
+        val origins = readOrigins()
+        val baseline = bundled(context, id, locale)
+        if (value == baseline) {
+            next.remove(storageKey)
+            origins.remove(storageKey)
+        } else {
+            next[storageKey] = value
+            origins.put(storageKey, JSONObject()
+                .put("source", bundled(context, id, "en"))
+                .put("baseline", baseline)
+                .put("path", allowedKeys.getValue(key)))
+        }
+        persist(next, origins)
         return true
     }
 
@@ -130,6 +147,29 @@ class TranslationStore private constructor(context: Context) {
     fun localeEdits(locale: String): Map<String, String> = edits.value[normalize(locale)].orEmpty()
 
     fun exportXml(locale: String): String = TranslationFormat.toXml(localeEdits(locale).filterKeys { it in allowedKeys }, allowedKeys)
+
+    /** Export only edited resource values, never application settings or user-created content. */
+    fun exportContribution(context: Context, locale: String, repository: String): String {
+        val origins = readOrigins()
+        val entries = org.json.JSONArray()
+        localeEdits(locale).toSortedMap().forEach { (key, value) ->
+            val path = allowedKeys[key] ?: return@forEach
+            val id = context.resources.getIdentifier(key, "string", resourcePackage(context))
+            if (id == 0) return@forEach
+            val source = bundled(context, id, "en")
+            val baseline = bundled(context, id, locale)
+            val origin = origins.optJSONObject(storageKey(locale, key))
+            val reviewed = origin != null && origin.optString("source") == source &&
+                origin.optString("baseline") == baseline && origin.optString("path") == path
+            entries.put(JSONObject().put("key", key)
+                .put("repository", if (path.startsWith("nesland-island-kit/")) "Nes0x/nesland-island-kit" else repository)
+                .put("sourcePath", path.removePrefix("nesland-island-kit/"))
+                .put("source", source).put("baseline", baseline)
+                .put("translation", value).put("reviewRequired", !reviewed))
+        }
+        return JSONObject().put("schema", 1).put("app", repository)
+            .put("locale", normalize(locale)).put("entries", entries).toString(2)
+    }
 
     fun resolve(context: Context, @StringRes id: Int, vararg args: Any): String {
         // With several preferred languages Android can silently fill a missing label

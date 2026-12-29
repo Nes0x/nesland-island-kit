@@ -40,7 +40,7 @@
     <string name="local_translation_exported">تم حفظ الترجمات</string>
     <string name="local_translation_export_error">لا يمكن حفظ الملف</string>
     <string name="local_translation_github">ساهم في GitHub</string>
-    <string name="local_translation_github_info">قم بتصدير ملف XML الخاص بك وافتح المشروع على GitHub إذا كان لديك حق الوصول. قم بإنشاء طلب الشوكة والسحب الخاص بك. أنت فقط من يقرر ما يجب تقديمه.</string>
+    <string name="local_translation_github_info">قم بتصدير ملف JSON الخاص بك وافتح المشروع على GitHub إذا كان لديك حق الوصول. قم بإنشاء طلب الشوكة والسحب الخاص بك. أنت فقط من يقرر ما يجب تقديمه.</string>
     <string name="local_translation_browser_error">لا يمكن فتحه GitHub</string>
     <string name="local_translation_missing_only">فقط الترجمات المجمعة المفقودة</string>
     <string name="local_translation_missing_entry">الترجمة مفقودة في التطبيق</string>

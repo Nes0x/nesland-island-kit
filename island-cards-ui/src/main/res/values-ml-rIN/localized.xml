@@ -44,7 +44,7 @@
     <string name="local_translation_exported">പരിഭാഷകൾ സംരക്ഷിച്ചു</string>
     <string name="local_translation_export_error">ഫയല് സംരക്ഷിക്കുവാന് സാധ്യമായില്ല</string>
     <string name="local_translation_github">സംഭാവന ചെയ്യുക GitHub</string>
-    <string name="local_translation_github_info">നിങ്ങളുടെ XML ഫയൽ കയറ്റുമതി ചെയ്യുകയും നിങ്ങൾക്ക് ആക്സസ് ഉണ്ടെങ്കിൽ GitHub ൽ പ്രോജക്റ്റ് തുറക്കുകയും ചെയ്യുക. നിങ്ങളുടെ സ്വന്തം ഫോർക്ക് സൃഷ്ടിച്ച് അഭ്യർത്ഥന പിൻവലിക്കുക. എന്ത് ചെയ്യണമെന്ന് മാത്രം തീരുമാനിക്കുന്നത്.</string>
+    <string name="local_translation_github_info">നിങ്ങളുടെ JSON ഫയൽ കയറ്റുമതി ചെയ്യുകയും നിങ്ങൾക്ക് ആക്സസ് ഉണ്ടെങ്കിൽ GitHub ൽ പ്രോജക്റ്റ് തുറക്കുകയും ചെയ്യുക. നിങ്ങളുടെ സ്വന്തം ഫോർക്ക് സൃഷ്ടിച്ച് അഭ്യർത്ഥന പിൻവലിക്കുക. എന്ത് ചെയ്യണമെന്ന് മാത്രം തീരുമാനിക്കുന്നത്.</string>
     <string name="local_translation_browser_error">തുറക്കാൻ കഴിഞ്ഞില്ല GitHub</string>
     <string name="local_translation_missing_only">നഷ്ടപ്പെട്ട ബണ്ടിൽ വിവർത്തനങ്ങൾ മാത്രം</string>
     <string name="local_translation_missing_entry">അപ്ലിക്കേഷനിൽ വിവർത്തനം കാണാതായി</string>

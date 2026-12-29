@@ -24,7 +24,7 @@
     <string name="local_translation_exported">Zapisano tłumaczenia</string>
     <string name="local_translation_export_error">Nie udało się zapisać pliku</string>
     <string name="local_translation_github">Współtwórz na GitHubie</string>
-    <string name="local_translation_github_info">Wyeksportuj plik XML i otwórz projekt na GitHubie, jeśli masz do niego dostęp. Utwórz własną kopię i pull request. To Ty decydujesz, co wysłać.</string>
+    <string name="local_translation_github_info">Wyeksportuj plik JSON, otwórz Island Kit na GitHubie i dodaj plik do translations/contributions w swoim forku. Utwórz jeden pull request. To Ty decydujesz, co wysłać.</string>
     <string name="local_translation_browser_error">Nie udało się otworzyć GitHuba</string>
     <string name="local_translation_missing_only">Tylko brakujące tłumaczenia</string>
     <string name="local_translation_missing_entry">Brak tłumaczenia w aplikacji</string>

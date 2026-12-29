@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Překlady uložené</string>
     <string name="local_translation_export_error">Nelze uložit soubor</string>
     <string name="local_translation_github">Příspěvek na GitHub</string>
-    <string name="local_translation_github_info">Exportujte svůj XML soubor a otevřete projekt na GitHub, pokud máte přístup. Vytvořte si vlastní požadavek na vidličku a tah. Jen vy rozhodujete, co předložíte.</string>
+    <string name="local_translation_github_info">Exportujte svůj JSON soubor a otevřete projekt na GitHub, pokud máte přístup. Vytvořte si vlastní požadavek na vidličku a tah. Jen vy rozhodujete, co předložíte.</string>
     <string name="local_translation_browser_error">Nemohu otevřít GitHub</string>
     <string name="local_translation_missing_only">Chybí jen sdružené překlady</string>
     <string name="local_translation_missing_entry">Chybějící překlad v aplikaci</string>

@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Übersetzungen gespeichert</string>
     <string name="local_translation_export_error">Die Datei konnte nicht gespeichert werden</string>
     <string name="local_translation_github">Tragen Sie bei GitHub bei</string>
-    <string name="local_translation_github_info">Exportieren Sie Ihre XML-Datei und öffnen Sie das Projekt auf GitHub, wenn Sie Zugriff haben. Erstellen Sie Ihre eigene Fork- und Pull-Anfrage. Nur Sie entscheiden, was Sie einreichen.</string>
+    <string name="local_translation_github_info">Exportieren Sie Ihre JSON-Datei und öffnen Sie das Projekt auf GitHub, wenn Sie Zugriff haben. Erstellen Sie Ihre eigene Fork- und Pull-Anfrage. Nur Sie entscheiden, was Sie einreichen.</string>
     <string name="local_translation_browser_error">Konnte nicht geöffnet werden GitHub</string>
     <string name="local_translation_missing_only">Es fehlen nur gebündelte Übersetzungen</string>
     <string name="local_translation_missing_entry">Fehlende Übersetzung in der App</string>

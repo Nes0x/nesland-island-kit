@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Преводи сачувани</string>
     <string name="local_translation_export_error">Не могу да сачувам датотеку</string>
     <string name="local_translation_github">Допринесите на GitHub</string>
-    <string name="local_translation_github_info">Извезите датотеку XML и отворите пројекат на GitHub ако имате приступ. Креирајте сопствени захтев за виљушку и повлачење. Само ви одлучујете шта да пошаљете.</string>
+    <string name="local_translation_github_info">Извезите датотеку JSON и отворите пројекат на GitHub ако имате приступ. Креирајте сопствени захтев за виљушку и повлачење. Само ви одлучујете шта да пошаљете.</string>
     <string name="local_translation_browser_error">Нисам могао да отворим GitHub</string>
     <string name="local_translation_missing_only">Недостају само преводи у пакету</string>
     <string name="local_translation_missing_entry">Недостаје превод у апликацији</string>

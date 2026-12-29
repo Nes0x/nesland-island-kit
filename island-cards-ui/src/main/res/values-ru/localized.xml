@@ -41,7 +41,7 @@
     <string name="local_translation_exported">Переводы сохранены.</string>
     <string name="local_translation_export_error">Не удалось сохранить файл</string>
     <string name="local_translation_github">Внести свой вклад в GitHub</string>
-    <string name="local_translation_github_info">Экспортируйте файл XML и откройте проект в GitHub, если у вас есть доступ. Создайте свой собственный форк и запрос на извлечение. Только вы решаете, что подать.</string>
+    <string name="local_translation_github_info">Экспортируйте файл JSON и откройте проект в GitHub, если у вас есть доступ. Создайте свой собственный форк и запрос на извлечение. Только вы решаете, что подать.</string>
     <string name="local_translation_browser_error">Не удалось открыть GitHub</string>
     <string name="local_translation_missing_only">Отсутствуют только включенные переводы</string>
     <string name="local_translation_missing_entry">В приложении отсутствует перевод.</string>

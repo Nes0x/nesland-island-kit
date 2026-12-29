@@ -136,12 +136,12 @@ fun TranslationSettingsSheet(filePrefix: String, repository: String, onDismiss: 
     val edits = store.localeEdits(locale)
     var exportLocale by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(locale) }
     val scope = rememberCoroutineScope()
-    val exportLauncher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/xml")) { uri ->
+    val exportLauncher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
         if (uri != null) scope.launch {
-            val xml = store.exportXml(exportLocale)
+            val contribution = store.exportContribution(context, exportLocale, repository)
             val success = withContext(Dispatchers.IO) {
                 runCatching { context.contentResolver.openOutputStream(uri)?.use { out ->
-                    out.write(xml.toByteArray(Charsets.UTF_8))
+                    out.write(contribution.toByteArray(Charsets.UTF_8))
                     true
                 } ?: false }.getOrDefault(false)
             }
@@ -160,11 +160,11 @@ fun TranslationSettingsSheet(filePrefix: String, repository: String, onDismiss: 
             TranslationSwitch(R.string.local_translation_visible, store.showOverrides, store::setOverridesVisible)
             Text(stringResource(R.string.local_translation_count, edits.size))
             Button(modifier = Modifier.translationEditTarget(R.string.local_translation_sequential).fillMaxWidth(), onClick = { sequential = true }) { Text(stringResource(R.string.local_translation_sequential)) }
-            OutlinedButton(modifier = Modifier.translationEditTarget(R.string.local_translation_export).fillMaxWidth(), enabled = edits.isNotEmpty(), onClick = { exportLocale = locale; exportLauncher.launch("$filePrefix-translations-$locale.xml") }) {
+            OutlinedButton(modifier = Modifier.translationEditTarget(R.string.local_translation_export).fillMaxWidth(), enabled = edits.isNotEmpty(), onClick = { exportLocale = locale; exportLauncher.launch("$filePrefix-translations-$locale-${java.util.UUID.randomUUID().toString().take(8)}.json") }) {
                 Text(stringResource(R.string.local_translation_export))
             }
             OutlinedButton(modifier = Modifier.translationEditTarget(R.string.local_translation_github).fillMaxWidth(), enabled = edits.isNotEmpty(), onClick = {
-                runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/$repository/fork"))) }
+                runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/Nes0x/nesland-island-kit/tree/main/translations/contributions"))) }
                     .onFailure { Toast.makeText(context, R.string.local_translation_browser_error, Toast.LENGTH_SHORT).show() }
             }) { Text(stringResource(R.string.local_translation_github)) }
             Text(stringResource(R.string.local_translation_github_info), style = MaterialTheme.typography.bodySmall)

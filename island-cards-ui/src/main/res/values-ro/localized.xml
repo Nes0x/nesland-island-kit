@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Traduceri salvate</string>
     <string name="local_translation_export_error">Nu am putut salva dosarul</string>
     <string name="local_translation_github">Contribuie la GitHub</string>
-    <string name="local_translation_github_info">Exportați fișierul XML și deschideți proiectul pe GitHub dacă aveți acces. Creați-vă furculița proprie și trageți cererea. Doar tu decizi ce să supli.</string>
+    <string name="local_translation_github_info">Exportați fișierul JSON și deschideți proiectul pe GitHub dacă aveți acces. Creați-vă furculița proprie și trageți cererea. Doar tu decizi ce să supli.</string>
     <string name="local_translation_browser_error">Nu s-a putut deschide GitHub</string>
     <string name="local_translation_missing_only">Doar traducerile la pachet lipsă</string>
     <string name="local_translation_missing_entry">Lipsește traducerea în aplicație</string>

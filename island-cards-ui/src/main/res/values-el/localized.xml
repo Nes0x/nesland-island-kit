@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Μεταφράσεις που σώζεται</string>
     <string name="local_translation_export_error">Δεν μπορούσε να σώσει το αρχείο</string>
     <string name="local_translation_github">Συμβολή στο GitHub</string>
-    <string name="local_translation_github_info">Εξαγωγή του αρχείου σας XML και ανοίξτε το έργο σχετικά με το GitHub, εάν έχετε πρόσβαση. Δημιουργήστε το δικό σας πιρούνι και τραβήξτε αίτημα. Μόνο εσείς αποφασίζετε τι θα υποβάλετε.</string>
+    <string name="local_translation_github_info">Εξαγωγή του αρχείου σας JSON και ανοίξτε το έργο σχετικά με το GitHub, εάν έχετε πρόσβαση. Δημιουργήστε το δικό σας πιρούνι και τραβήξτε αίτημα. Μόνο εσείς αποφασίζετε τι θα υποβάλετε.</string>
     <string name="local_translation_browser_error">Δεν μπορούσε να ανοίξει το ’άλωμα GitHub</string>
     <string name="local_translation_missing_only">Μόνο οι χαμένες δεσμοποιημένες μεταφράσεις</string>
     <string name="local_translation_missing_entry">Η χαμένη μετάφραση στην εφαρμογή</string>

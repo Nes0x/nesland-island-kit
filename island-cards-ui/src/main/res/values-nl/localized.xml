@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Vertalingen opgeslagen</string>
     <string name="local_translation_export_error">Kon het bestand niet opslaan</string>
     <string name="local_translation_github">Bijdragen op GitHub</string>
-    <string name="local_translation_github_info">Exporteer uw XML-bestand en open het project op GitHub als u toegang hebt. Maak je eigen vork en trek aanvraag. Alleen jij bepaalt wat je moet indienen.</string>
+    <string name="local_translation_github_info">Exporteer uw JSON-bestand en open het project op GitHub als u toegang hebt. Maak je eigen vork en trek aanvraag. Alleen jij bepaalt wat je moet indienen.</string>
     <string name="local_translation_browser_error">Kon niet openen GitHub</string>
     <string name="local_translation_missing_only">Alleen ontbrekende gebundelde vertalingen</string>
     <string name="local_translation_missing_entry">Vermiste vertaling in de app</string>

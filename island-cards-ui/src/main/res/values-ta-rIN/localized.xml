@@ -44,7 +44,7 @@
     <string name="local_translation_exported">மொழிபெயர்ப்புகள் சேமிக்கப்பட்டன</string>
     <string name="local_translation_export_error">கோப்பை சேமிக்க முடியவில்லை</string>
     <string name="local_translation_github">GitHub இல் பங்களிக்கவும்</string>
-    <string name="local_translation_github_info">உங்கள் XML கோப்பை ஏற்றுமதி செய்து, உங்களுக்கு அணுகல் இருந்தால் GitHub இல் திட்டத்தைத் திறக்கவும். உங்கள் சொந்த முட்கரண்டி மற்றும் இழு கோரிக்கையை உருவாக்கவும். எதை சமர்ப்பிக்க வேண்டும் என்பதை நீங்கள் மட்டுமே தீர்மானிக்கிறீர்கள்.</string>
+    <string name="local_translation_github_info">உங்கள் JSON கோப்பை ஏற்றுமதி செய்து, உங்களுக்கு அணுகல் இருந்தால் GitHub இல் திட்டத்தைத் திறக்கவும். உங்கள் சொந்த முட்கரண்டி மற்றும் இழு கோரிக்கையை உருவாக்கவும். எதை சமர்ப்பிக்க வேண்டும் என்பதை நீங்கள் மட்டுமே தீர்மானிக்கிறீர்கள்.</string>
     <string name="local_translation_browser_error">திறக்க முடியவில்லை GitHub</string>
     <string name="local_translation_missing_only">காணாமல் போன தொகுக்கப்பட்ட மொழிபெயர்ப்புகள் மட்டுமே</string>
     <string name="local_translation_missing_entry">பயன்பாட்டில் மொழிபெயர்ப்பு காணவில்லை</string>

@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Käännökset tallennettu</string>
     <string name="local_translation_export_error">Tiedostoa ei voitu tallentaa</string>
     <string name="local_translation_github">Osallistuminen GitHub</string>
-    <string name="local_translation_github_info">Vie XML -tiedosto ja avaa projekti GitHub, jos sinulla on käyttöoikeus. Luo oma haarukka ja vedä pyyntö. Vain sinä päätät, mitä lähetät.</string>
+    <string name="local_translation_github_info">Vie JSON -tiedosto ja avaa projekti GitHub, jos sinulla on käyttöoikeus. Luo oma haarukka ja vedä pyyntö. Vain sinä päätät, mitä lähetät.</string>
     <string name="local_translation_browser_error">Ei voinut avautua GitHub</string>
     <string name="local_translation_missing_only">Vain puuttuvat niputetut käännökset</string>
     <string name="local_translation_missing_entry">Puuttuva käännös sovelluksessa</string>

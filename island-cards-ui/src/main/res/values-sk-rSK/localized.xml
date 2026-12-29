@@ -44,7 +44,7 @@
     <string name="local_translation_exported">Uložený preklad</string>
     <string name="local_translation_export_error">Nepodarilo sa zachrániť súbor</string>
     <string name="local_translation_github">Príspevok na GitHub</string>
-    <string name="local_translation_github_info">Exportujte súbor XML a otvorte projekt na čísle GitHub, ak máte prístup. Vytvorte si vlastnú vidličku a vytiahnite požiadavku. Len vy sa rozhodnete, čo chcete predložiť.</string>
+    <string name="local_translation_github_info">Exportujte súbor JSON a otvorte projekt na čísle GitHub, ak máte prístup. Vytvorte si vlastnú vidličku a vytiahnite požiadavku. Len vy sa rozhodnete, čo chcete predložiť.</string>
     <string name="local_translation_browser_error">Nemohli sme otvoriť GitHub</string>
     <string name="local_translation_missing_only">Chýbajúce preklady sú len zviazané</string>
     <string name="local_translation_missing_entry">Chýbajúci preklad v aplikácii</string>

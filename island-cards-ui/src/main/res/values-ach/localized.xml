@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Lok ma ki gonyo ma ki gwoko</string>
     <string name="local_translation_export_error">Pe kitwero gwoko karatac ni</string>
     <string name="local_translation_github">Mii kony i GitHub</string>
-    <string name="local_translation_github_info">Cwal XML karatac ni ki yabo yub ni i GitHub ka itye ki twero. Yub fork ki pull ma megi piri keni. In keken aye imoko ngo ma myero i cwalo.</string>
+    <string name="local_translation_github_info">Cwal JSON karatac ni ki yabo yub ni i GitHub ka itye ki twero. Yub fork ki pull ma megi piri keni. In keken aye imoko ngo ma myero i cwalo.</string>
     <string name="local_translation_browser_error">Pe kitwero yabo GitHub</string>
     <string name="local_translation_missing_only">Lok ma ki gonyo ma tye ka rweny keken</string>
     <string name="local_translation_missing_entry">Lok ma kigonyo ma orweny i app ni</string>

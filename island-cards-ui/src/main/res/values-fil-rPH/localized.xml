@@ -44,7 +44,7 @@
     <string name="local_translation_exported">Nai-save ang mga pagsasalin</string>
     <string name="local_translation_export_error">Hindi mai-save ang file</string>
     <string name="local_translation_github">Mag-ambag sa GitHub</string>
-    <string name="local_translation_github_info">I-export ang iyong XML file at buksan ang proyekto sa GitHub kung mayroon kang access. Gumawa ng iyong sariling fork at pull request. Ikaw lang ang magdedesisyon kung ano ang isusumite.</string>
+    <string name="local_translation_github_info">I-export ang iyong JSON file at buksan ang proyekto sa GitHub kung mayroon kang access. Gumawa ng iyong sariling fork at pull request. Ikaw lang ang magdedesisyon kung ano ang isusumite.</string>
     <string name="local_translation_browser_error">Hindi mabuksan GitHub</string>
     <string name="local_translation_missing_only">Tanging nawawalang bundled na mga pagsasalin</string>
     <string name="local_translation_missing_entry">Nawawalang pagsasalin sa app</string>

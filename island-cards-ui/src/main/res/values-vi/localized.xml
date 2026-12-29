@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Bản dịch được lưu</string>
     <string name="local_translation_export_error">Không thể lưu tập tin</string>
     <string name="local_translation_github">Đóng góp vào GitHub</string>
-    <string name="local_translation_github_info">Xuất tệp XML của bạn và mở dự án vào GitHub nếu bạn có quyền truy cập. Tạo ngã ba của riêng bạn và kéo yêu cầu. Chỉ có bạn quyết định những gì để nộp.</string>
+    <string name="local_translation_github_info">Xuất tệp JSON của bạn và mở dự án vào GitHub nếu bạn có quyền truy cập. Tạo ngã ba của riêng bạn và kéo yêu cầu. Chỉ có bạn quyết định những gì để nộp.</string>
     <string name="local_translation_browser_error">Không thể mở GitHub</string>
     <string name="local_translation_missing_only">Chỉ thiếu các bản dịch đi kèm</string>
     <string name="local_translation_missing_entry">Thiếu bản dịch trong ứng dụng</string>

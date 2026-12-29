@@ -41,7 +41,7 @@
     <string name="local_translation_exported">번역 저장</string>
     <string name="local_translation_export_error">파일을 저장할 수 없습니다</string>
     <string name="local_translation_github">에 기여 GitHub</string>
-    <string name="local_translation_github_info">XML 파일을 내보내고 액세스 권한이 있는 경우 GitHub에서 프로젝트를 엽니다. 자신의 포크를 만들고 요청을 당깁니다. 오직 당신만이 무엇을 제출해야 할지 결정한다.</string>
+    <string name="local_translation_github_info">JSON 파일을 내보내고 액세스 권한이 있는 경우 GitHub에서 프로젝트를 엽니다. 자신의 포크를 만들고 요청을 당깁니다. 오직 당신만이 무엇을 제출해야 할지 결정한다.</string>
     <string name="local_translation_browser_error">열 수 없다 GitHub</string>
     <string name="local_translation_missing_only">누락 된 번들 번역 만</string>
     <string name="local_translation_missing_entry">앱에서 번역 누락</string>
