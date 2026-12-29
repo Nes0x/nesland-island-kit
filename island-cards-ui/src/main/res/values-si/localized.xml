@@ -40,7 +40,7 @@
     <string name="local_translation_exported">පරිවර්තන සුරකින ලදී</string>
     <string name="local_translation_export_error">ගොනුව සුරැකීමට නොහැකි විය</string>
     <string name="local_translation_github">GitHub සඳහා දායක වන්න</string>
-    <string name="local_translation_github_info">ඔබගේ XML ගොනුව අපනයනය කර ඔබට ප් රවේශය තිබේ නම් GitHub මත ව් යාපෘතිය විවෘත කරන්න. ඔයාගේම ෆෝක් එකක් හදලා ඉල්ලීමක් කරපන්. ඔයා විතරයි තීරණය කරන්නේ මොනව ඉදිරිපත් කරන්නද කියලා.</string>
+    <string name="local_translation_github_info">ඔබගේ JSON ගොනුව අපනයනය කර ඔබට ප් රවේශය තිබේ නම් GitHub මත ව් යාපෘතිය විවෘත කරන්න. ඔයාගේම ෆෝක් එකක් හදලා ඉල්ලීමක් කරපන්. ඔයා විතරයි තීරණය කරන්නේ මොනව ඉදිරිපත් කරන්නද කියලා.</string>
     <string name="local_translation_browser_error">විවෘත කරන්න බැරිවුණා GitHub</string>
     <string name="local_translation_missing_only">අතුරුදහන් වුනු පරිවර්තන පමණක්</string>
     <string name="local_translation_missing_entry">යෙදුමේ පරිවර්තනය අතුරුදහන්</string>

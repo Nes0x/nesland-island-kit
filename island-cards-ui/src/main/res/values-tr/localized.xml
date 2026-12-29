@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Tercümeler kurtarıldı</string>
     <string name="local_translation_export_error">Dosyayı kurtaramadı</string>
     <string name="local_translation_github">Katkıda Bulunun GitHub</string>
-    <string name="local_translation_github_info">XML dosyanızı dışa aktarın ve erişiminiz varsa GitHub numaralı telefonu açın. Kendi çatalınızı oluşturun ve isteğinizi çekin. Ne teslim edileceğine karar vermelisiniz.</string>
+    <string name="local_translation_github_info">JSON dosyanızı dışa aktarın ve erişiminiz varsa GitHub numaralı telefonu açın. Kendi çatalınızı oluşturun ve isteğinizi çekin. Ne teslim edileceğine karar vermelisiniz.</string>
     <string name="local_translation_browser_error">Açılamadı GitHub</string>
     <string name="local_translation_missing_only">Sadece eksik paketlenmiş çeviriler</string>
     <string name="local_translation_missing_entry">Uygulamada eksik çeviri</string>

@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Сақталған аудармалар</string>
     <string name="local_translation_export_error">Файлды сақтау мүмкін емес</string>
     <string name="local_translation_github">Қорытындылай келе GitHub</string>
-    <string name="local_translation_github_info">Файлыңызды XML экспорттап, жобаны GitHub-де ашыңыз. Өзінің қалқан жасап, сұранысты тарт. Тек сіз ғана не тапсыру керектігін шешесіз.</string>
+    <string name="local_translation_github_info">Файлыңызды JSON экспорттап, жобаны GitHub-де ашыңыз. Өзінің қалқан жасап, сұранысты тарт. Тек сіз ғана не тапсыру керектігін шешесіз.</string>
     <string name="local_translation_browser_error">Ашылмады GitHub</string>
     <string name="local_translation_missing_only">Тек топталған аудармалар ғана жоқ</string>
     <string name="local_translation_missing_entry">Қолданбада аударма жоқ</string>

@@ -44,7 +44,7 @@
     <string name="local_translation_exported">बचत गरिएका अनुवादहरू</string>
     <string name="local_translation_export_error">फाइल बचत गर्न सकिएन</string>
     <string name="local_translation_github">योगदान गर्ने GitHub</string>
-    <string name="local_translation_github_info">आफ्नो XML फाइल निर्यात र परियोजना GitHub मा खोल्न यदि तपाईं पहुँच छ। आफ्नो फोर्क सिर्जना गर्नुहोस् र अनुरोध पुल गर्नुहोस्। के गर्नु पर्ने भन्ने निर्णय तपाईं मात्र गर्नुहुन्छ।</string>
+    <string name="local_translation_github_info">आफ्नो JSON फाइल निर्यात र परियोजना GitHub मा खोल्न यदि तपाईं पहुँच छ। आफ्नो फोर्क सिर्जना गर्नुहोस् र अनुरोध पुल गर्नुहोस्। के गर्नु पर्ने भन्ने निर्णय तपाईं मात्र गर्नुहुन्छ।</string>
     <string name="local_translation_browser_error">खोल्न सकिएन GitHub</string>
     <string name="local_translation_missing_only">केवल बंडल अनुवादहरू हराइरहेका छन्</string>
     <string name="local_translation_missing_entry">अनुप्रयोगमा अनुवाद हराइरहेको छ</string>

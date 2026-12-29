@@ -44,7 +44,7 @@
     <string name="local_translation_exported">תרגומים נשמרים</string>
     <string name="local_translation_export_error">לא ניתן לשמור את הקובץ</string>
     <string name="local_translation_github">תרומה בGitHub</string>
-    <string name="local_translation_github_info">ייצא את הקובץ שלך XML ופתח את הפרויקט ב- GitHub אם יש לך גישה. צור בקשה משלך ומשיכת מזלג משלך. רק אתה מחליט מה להגיש.</string>
+    <string name="local_translation_github_info">ייצא את הקובץ שלך JSON ופתח את הפרויקט ב- GitHub אם יש לך גישה. צור בקשה משלך ומשיכת מזלג משלך. רק אתה מחליט מה להגיש.</string>
     <string name="local_translation_browser_error">לא ניתן לפתוח GitHub</string>
     <string name="local_translation_missing_only">רק תרגומים חסרים חסרים</string>
     <string name="local_translation_missing_entry">תרגום חסר באפליקציה</string>

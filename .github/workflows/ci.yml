@@ -56,6 +56,26 @@ jobs:
         run: |
           python3 scripts/check_release_hygiene.py
           python3 scripts/check_locales.py
+          python3 -m unittest discover -s scripts -p test_translation_contributions.py
+
+      - name: Validate translation inbox submissions
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        shell: bash
+        run: |
+          git fetch --no-tags --depth=1 origin "$BASE_SHA"
+          diff=$(git diff --no-renames --name-status "$BASE_SHA" HEAD)
+          mapfile -t changes <<< "$diff"
+          if printf '%s\n' "${changes[@]}" | grep -q 'translations/contributions/.*\.json$'; then
+            [[ ${#changes[@]} == 1 ]]
+            IFS=$'\t' read -r status bundle <<< "${changes[0]}"
+            [[ "$status" == A && "$bundle" =~ ^translations/contributions/[A-Za-z0-9._-]+\.json$ ]]
+            git clone --depth 1 https://github.com/Nes0x/Nesland.git "$RUNNER_TEMP/nesland"
+            git clone --depth 1 https://github.com/Nes0x/TaskerIslandIntegration.git "$RUNNER_TEMP/tasker"
+            python3 scripts/translation_contributions.py "$bundle" --kit . \
+              --nesland "$RUNNER_TEMP/nesland" --tasker "$RUNNER_TEMP/tasker"
+          fi
 
       - name: Run unit tests and assemble Debug libraries
         env:

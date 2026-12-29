@@ -40,7 +40,7 @@
     <string name="local_translation_exported">翻譯已儲存</string>
     <string name="local_translation_export_error">無法儲存檔案</string>
     <string name="local_translation_github">在 GitHub 上做出貢獻</string>
-    <string name="local_translation_github_info">匯出您的 XML 檔案,並在 GitHub 上開啟專案,以存取您的權限。 建立您自己的分叉並提取請求。 只有你決定提交什麼。</string>
+    <string name="local_translation_github_info">匯出您的 JSON 檔案,並在 GitHub 上開啟專案,以存取您的權限。 建立您自己的分叉並提取請求。 只有你決定提交什麼。</string>
     <string name="local_translation_browser_error">無法開啟 GitHub</string>
     <string name="local_translation_missing_only">僅缺少的捆綁式翻譯</string>
     <string name="local_translation_missing_entry">應用程式中缺少翻譯</string>

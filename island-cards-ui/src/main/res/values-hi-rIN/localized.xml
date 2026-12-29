@@ -44,7 +44,7 @@
     <string name="local_translation_exported">अनुवाद सहेजे गए</string>
     <string name="local_translation_export_error">फ़ाइल को सहेज नहीं सका</string>
     <string name="local_translation_github">पर योगदान GitHub</string>
-    <string name="local_translation_github_info">अपनी XML फ़ाइल निर्यात करें और परियोजना को GitHub पर खोलें यदि आपके पास पहुंच है। अपना खुद का कांटा बनाएं और अनुरोध खींचें। केवल आप ही तय करते हैं कि क्या प्रस्तुत करना है।</string>
+    <string name="local_translation_github_info">अपनी JSON फ़ाइल निर्यात करें और परियोजना को GitHub पर खोलें यदि आपके पास पहुंच है। अपना खुद का कांटा बनाएं और अनुरोध खींचें। केवल आप ही तय करते हैं कि क्या प्रस्तुत करना है।</string>
     <string name="local_translation_browser_error">खोल नहीं सका GitHub</string>
     <string name="local_translation_missing_only">केवल लापता बंडल अनुवाद</string>
     <string name="local_translation_missing_entry">ऐप में लापता अनुवाद</string>

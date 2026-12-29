@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Переклади збережені</string>
     <string name="local_translation_export_error">Не вдалося зберегти файл</string>
     <string name="local_translation_github">Внесок на GitHub</string>
-    <string name="local_translation_github_info">Експортуйте свій файл XML і відкрийте проект на GitHub, якщо у вас є доступ. Створіть свій власний запит на розельку та тягу. Тільки ви вирішуєте, що подавати.</string>
+    <string name="local_translation_github_info">Експортуйте свій файл JSON і відкрийте проект на GitHub, якщо у вас є доступ. Створіть свій власний запит на розельку та тягу. Тільки ви вирішуєте, що подавати.</string>
     <string name="local_translation_browser_error">Не вдалося відкрити GitHub</string>
     <string name="local_translation_missing_only">Тільки відсутні пакетні переклади</string>
     <string name="local_translation_missing_entry">Відсутній переклад в додатку</string>

@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Översättningar sparade</string>
     <string name="local_translation_export_error">Kunde inte spara filen</string>
     <string name="local_translation_github">Bidra till GitHub</string>
-    <string name="local_translation_github_info">Exportera din XML-fil och öppna projektet på GitHub om du har tillgång. Skapa din egen gaffel och dra begäran. Endast du bestämmer vad du ska skicka in.</string>
+    <string name="local_translation_github_info">Exportera din JSON-fil och öppna projektet på GitHub om du har tillgång. Skapa din egen gaffel och dra begäran. Endast du bestämmer vad du ska skicka in.</string>
     <string name="local_translation_browser_error">Kunde inte öppna GitHub</string>
     <string name="local_translation_missing_only">Endast saknade buntade översättningar</string>
     <string name="local_translation_missing_entry">Saknas översättning i appen</string>

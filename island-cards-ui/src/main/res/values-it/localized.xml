@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Traduzioni salvate</string>
     <string name="local_translation_export_error">Impossibile salvare il file</string>
     <string name="local_translation_github">Contribuisci su GitHub</string>
-    <string name="local_translation_github_info">Esporta il tuo file XML e apri il progetto su GitHub se hai accesso. Crea la tua richiesta fork e pull. Solo tu decidi cosa inviare.</string>
+    <string name="local_translation_github_info">Esporta il tuo file JSON e apri il progetto su GitHub se hai accesso. Crea la tua richiesta fork e pull. Solo tu decidi cosa inviare.</string>
     <string name="local_translation_browser_error">Impossibile aprire GitHub</string>
     <string name="local_translation_missing_only">Mancano solo le traduzioni raggruppate</string>
     <string name="local_translation_missing_entry">Traduzione mancante nell\'app</string>

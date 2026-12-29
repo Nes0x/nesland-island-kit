@@ -44,7 +44,7 @@
     <string name="local_translation_exported">Terjemahan yang disimpan</string>
     <string name="local_translation_export_error">Tidak bisa menyimpan file</string>
     <string name="local_translation_github">Berkontribusi pada GitHub</string>
-    <string name="local_translation_github_info">Ekspor file Anda XML dan buka proyek pada GitHub jika Anda memiliki akses. Buat fork Anda sendiri dan menarik permintaan. Hanya Anda yang memutuskan apa yang harus diserahkan.</string>
+    <string name="local_translation_github_info">Ekspor file Anda JSON dan buka proyek pada GitHub jika Anda memiliki akses. Buat fork Anda sendiri dan menarik permintaan. Hanya Anda yang memutuskan apa yang harus diserahkan.</string>
     <string name="local_translation_browser_error">Tidak bisa dibuka GitHub</string>
     <string name="local_translation_missing_only">Hanya terjemahan yang dibundel yang hilang</string>
     <string name="local_translation_missing_entry">Terjemahan yang hilang di aplikasi</string>

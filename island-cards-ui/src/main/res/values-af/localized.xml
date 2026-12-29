@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Vertalings gestoor</string>
     <string name="local_translation_export_error">Kon nie die lêer stoor nie</string>
     <string name="local_translation_github">Dra by op GitHub</string>
-    <string name="local_translation_github_info">Voer u XML lêer uit en maak die projek oop op GitHub as u toegang het. Skep jou eie vurk en trek versoek. Net jy besluit wat om in te dien.</string>
+    <string name="local_translation_github_info">Voer u JSON lêer uit en maak die projek oop op GitHub as u toegang het. Skep jou eie vurk en trek versoek. Net jy besluit wat om in te dien.</string>
     <string name="local_translation_browser_error">Kon nie oopmaak nie GitHub</string>
     <string name="local_translation_missing_only">Slegs ontbrekende gebundelde vertalings</string>
     <string name="local_translation_missing_entry">Ontbrekende vertaling in die app</string>

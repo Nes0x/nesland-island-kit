@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Elmentett fordítások</string>
     <string name="local_translation_export_error">Nem sikerült menteni a fájlt</string>
     <string name="local_translation_github">Hozzájárulás GitHub</string>
-    <string name="local_translation_github_info">Exportálja a XML fájlt, és nyissa meg a projektet a GitHub -en, ha van hozzáférése. Hozzon létre saját villát és húzókérést. Csak te döntöd el, hogy mit nyújts be.</string>
+    <string name="local_translation_github_info">Exportálja a JSON fájlt, és nyissa meg a projektet a GitHub -en, ha van hozzáférése. Hozzon létre saját villát és húzókérést. Csak te döntöd el, hogy mit nyújts be.</string>
     <string name="local_translation_browser_error">Nem sikerült kinyitni GitHub</string>
     <string name="local_translation_missing_only">Csak hiányzó csomagban lévő fordítások</string>
     <string name="local_translation_missing_entry">Hiányzó fordítás az alkalmazásban</string>

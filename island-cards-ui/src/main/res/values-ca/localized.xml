@@ -40,7 +40,7 @@
     <string name="local_translation_exported">Traduccions desades</string>
     <string name="local_translation_export_error">No s\' ha pogut desar el fitxer</string>
     <string name="local_translation_github">Contribuir a GitHub</string>
-    <string name="local_translation_github_info">Exporta el teu arxiu XML i obre el projecte a GitHub si tens accés. Creeu la vostra pròpia sol·licitud de forquilla i tracció. Només tu decideixes què presentar.</string>
+    <string name="local_translation_github_info">Exporta el teu arxiu JSON i obre el projecte a GitHub si tens accés. Creeu la vostra pròpia sol·licitud de forquilla i tracció. Només tu decideixes què presentar.</string>
     <string name="local_translation_browser_error">No s\' ha pogut obrir GitHub</string>
     <string name="local_translation_missing_only">Només falten traduccions agrupades</string>
     <string name="local_translation_missing_entry">Falta la traducció a l\'app</string>

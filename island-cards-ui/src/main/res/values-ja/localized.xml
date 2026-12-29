@@ -40,7 +40,7 @@
     <string name="local_translation_exported">翻訳が保存されました</string>
     <string name="local_translation_export_error">ファイルを保存できませんでした</string>
     <string name="local_translation_github">GitHub に投稿する</string>
-    <string name="local_translation_github_info">XML ファイルをエクスポートし、アクセス権がある場合は GitHub でプロジェクトを開きます。独自のフォークとプルリクエストを作成します。何を提出するかを決めるのはあなただけです。</string>
+    <string name="local_translation_github_info">JSON ファイルをエクスポートし、アクセス権がある場合は GitHub でプロジェクトを開きます。独自のフォークとプルリクエストを作成します。何を提出するかを決めるのはあなただけです。</string>
     <string name="local_translation_browser_error">GitHubを開けませんでした</string>
     <string name="local_translation_missing_only">バンドルされた翻訳のみが欠落している</string>
     <string name="local_translation_missing_entry">アプリに翻訳がありません</string>
