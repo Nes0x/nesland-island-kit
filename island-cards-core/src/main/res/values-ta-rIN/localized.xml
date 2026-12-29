@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">ஒரு JSON பொருள் ஒரே புலத்தை இரண்டு முறை கொண்டுள்ளது. ஒவ்வொரு புலத்திற்கும் ஒரு மதிப்பை வைத்திருங்கள்.</string>
+    <string name="document_invalid">JSON அமைப்பு மற்றும் கூடு கட்டுதலை சரிபார்க்கவும்.</string>
+    <string name="stored_list_unreadable">சேமிக்கப்பட்ட பட்டியலைப் படிக்க முடியவில்லை. மாறாமல் இருந்தது.</string>
+    <string name="invalid_action_target">மாறி மாற்றீட்டிற்குப் பிறகு செயல், உறுப்பு வகை மற்றும் ஐடியை சரிபார்க்கவும்.</string>
+    <string name="list_limit">%1$s · %2$d உள்ளீடுகள் வரை பயன்படுத்தவும்.</string>
+    <string name="list_invalid_entry">%1$s · நுழைவு சரிபார்க்கவும் %2$d.</string>
+    <string name="list_token">%1$s · நுழைவிலிருந்து அணுகல் டோக்கனை அகற்றவும் %2$d.</string>
+    <string name="list_missing_label">%1$s · உள்ளீட்டில் ஒரு லேபிளைச் சேர்க்கவும் %2$d.</string>
+    <string name="list_nested_command">கட்டளை அல்லது உள்ளமைக்கப்பட்ட குழுவை உள்ளீட்டிலிருந்து அகற்றவும் %1$d.</string>
+    <string name="document_too_large">கோப்பு மிகப் பெரியது. ஒரே நேரத்தில் குறைவான கூறுகளை இறக்குமதி செய்யவும்.</string>
+    <string name="document_missing">முதலில் JSON ஐ உள்ளிடவும் அல்லது ஒட்டவும்.</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">ஒரு காப்ஸ்யூலில் காட்டு</string>
+    <string name="native_element_presentation_help">மூல அமைப்பைப் பயன்படுத்தவும், இந்த விருப்பத்தை இயக்கவும் அல்லது அணைக்கவும் அல்லது மாறியை உள்ளிடவும் (inherit, on, off, true, false, 1 or 0). முக்கிய தீவு அமைப்பு இருக்க வேண்டும்.</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">நிகழ்வை அனுப்பவும்</string>
+    <string name="builder_action_collapse">இடிந்து விழுதல்</string>
+    <string name="builder_action_ignore">புறக்கணிக்கவும்</string>
+    <string name="builder_action_default">Essentials நடத்தை</string>
+    <string name="builder_action_expand">விரிவு</string>
+    <string name="builder_action_dismiss">பதவி நீக்கம்</string>
+    <string name="builder_action_remove">உறுப்பை நீக்கு</string>
+    <string name="builder_action_peek">வரியைக் காட்டு</string>
+    <string name="builder_action_keep_alive">பேனலை நீண்ட நேரம் திறந்து வைத்திருங்கள்</string>
+    <string name="builder_action_clear">அனைத்தையும் நீக்கு</string>
+    <string name="builder_action_open_app">பயன்பாட்டைத் திறக்கவும்</string>
+    <string name="builder_action_republish">சேமித்த கூறுகளை மீண்டும் அனுப்பு</string>
+    <string name="builder_action_batch">கூறுகளை ஒன்றாக அனுப்புங்கள்</string>
+    <string name="invalid_button_action">பொத்தானைச் சரிபார்ப்பதற்கான செயல்களைச் சரிபார்க்கவும் %1$d.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">நிகழ்வு, உறுப்பு வகை, ஐடி மற்றும் கூடுதல் தரவை அனுப்பவும் Tasker.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">உறுப்பு நீக்காமல் விரிவாக்கப்பட்ட பார்வை அல்லது மேலோட்டப் பக்கத்தை மூடு.</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">ஒரு செயலையும் நடத்த வேண்டாம். சொந்தமாக, ஸ்கிப் இயல்புநிலை Essentials செயலைப் பயன்படுத்தாது.</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Essentials இயல்புநிலைகளைப் பயன்படுத்தவும். ஒரு பார்வையுடன் ஒரு சிறிய பட்டியை விரிவுபடுத்துங்கள் அல்லது மேலோட்ட அட்டையைத் திறக்கவும்.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">இந்த உறுப்பை விரிவாக்குங்கள். வேறு உறுப்புக்கு expand:key ஐப் பயன்படுத்தவும். ஒரு சிறிய பட்டியில் இருந்து, expand:brief மட்டும் தினசரி கண்ணோட்டத்தைத் திறக்கிறது.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">தற்போதைய பார்வை அல்லது கண்ணோட்டம் பக்கத்தை மூடு. சேமிக்கப்பட்ட உறுப்பு மீண்டும் தோன்றக்கூடும்.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">இந்த உறுப்பை அகற்றி புதுப்பிக்கவும் Essentials.</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">வரியை சுருக்கமாகக் காட்டு. மீண்டும் முயற்சிப்பதற்கு 10 வினாடிகள் காத்திருக்கவும்.</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">தற்போதைய பேனலை இன்னும் சிறிது நேரம் திறந்து வைத்திருங்கள்.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">சேமிக்கப்பட்ட அனைத்து கூறுகள், அட்டைகள், இணைப்புகள் மற்றும் விருப்பங்களை அகற்றவும்.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">அனுமதித்தால் Tasker Island Integration ஐத் திறக்கவும். இல்லையெனில், ஒரு நிகழ்வை Tasker க்கு அனுப்பவும்.</string>
+    <string name="inline_pill_4b10a36b" formatted="false">சிறிய பட்டை</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">கண்ணோட்டம் அட்டை</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">ஆடியோ இணைப்பு</string>
+    <string name="inline_switch_b512e941" formatted="false">ஸ்விட்ச்</string>
+    <string name="inline_command_58bbd39f" formatted="false">கட்டளை</string>
+    <string name="inline_action_e2921b20" formatted="false">நடவடிக்கை</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">ஒரு சிறிய பட்டியை விரிவுபடுத்துவது அல்லது ஒரு அட்டையை அகற்றுவது போன்ற தீவு கூறுகளுடன் என்ன செய்ய வேண்டும் என்பதைத் தேர்வுசெய்க.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">உறுப்பு வகை</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">கட்டுப்படுத்த உறுப்பு வகையைத் தேர்ந்தெடுக்கவும். அனைத்தையும் அகற்ற, ஒவ்வொரு வகையையும் சேர்க்க காலியாக விடவும்.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">உறுப்பு ஐடி</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">நீங்கள் கட்டுப்படுத்த விரும்பும் உறுப்பின் ஐடியை உள்ளிடவும்.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">அனுப்ப வேண்டிய கூறுகள்</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">1 முதல் 23 கூறுகளைச் சேர்த்து ஒன்றாக அனுப்பவும்.</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">வரி காலம் (ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">1000 முதல் 8000 வரை உள்ளிடவும் ms (1 முதல் 8 வினாடிகள் வரை). 5 விநாடிகளுக்கு காலியாக விடவும் அல்லது Essentials அமைப்பைப் பயன்படுத்த 0 ஐ உள்ளிடவும்.</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">அணுகல் டோக்கன்</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent ஒன்று இல்லாமல் கட்டளைகளை அனுமதிக்காவிட்டால் ஒரு டோக்கன் தேவை.</string>
+    <string name="inline_general_4847f71b" formatted="false">பொது</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">உறுப்புக்கு பேட்டரி போன்ற ஐடியைக் கொடுங்கள். இந்த ஐடியை புதுப்பிக்க மீண்டும் பயன்படுத்தவும்.</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">கூடுதல் தரவு Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker இந்த உரையை %ti_data நிகழ்வில் பெறுகிறது.</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">தானியங்கி அகற்றுதல்</string>
+    <string name="builder_update_item">ஒரு உறுப்பைப் புதுப்பித்தல்</string>
+    <string name="builder_pill_position_priority">பதவி மற்றும் ஒழுங்கு</string>
+    <string name="builder_brief_page">கண்ணோட்டம் அட்டை பக்கம்</string>
+    <string name="builder_view_pages">பக்கங்களைக் காண்க</string>
+    <string name="builder_view_input">உரை உள்ளீடு</string>
+    <string name="builder_view_events">நிகழ்வுகளைக் காண்க</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">(கள்) பிறகு அகற்றவும்</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">தானியங்கி அகற்றலை அணைக்க 0 ஐ உள்ளிடவும். ஒரு வெற்று புலம் டைமரை பகுதி புதுப்பிப்புகளில் வைத்திருக்கிறது மற்றும் அதை மாற்றுவதில் அழிக்கிறது.</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">நீங்கள் நிரப்பும் புலங்களை மட்டுமே புதுப்பிக்கவும்</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">நீங்கள் மாற்றாத புலங்களை வைத்திருங்கள். முழு உறுப்புக்கு பதிலாக இதை அணைக்கவும்.</string>
+    <string name="inline_emoji_icon_85c7ffb2">ஐகான்</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">கச்சிதமான பட்டிக்கு ஒரு ஐகானைத் தேர்வுசெய்க. ஒரு புள்ளி முன்னோட்டத்தில் மட்டுமே வெற்று கச்சிதமான பட்டியைக் குறிக்கிறது.</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">தனிப்பயன் ஐகான்</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">கச்சிதமான பட்டி ஈமோஜியை மாற்ற Base64-குறியிடப்பட்ட PNG ஐ ஒட்டவும்.</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">கச்சிதமான பட்டை உரை</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">85 % அல்லது Tasker மாறி %BATT போன்ற கேமராவின் உரை. ஒரு ஐகான் கச்சிதமான பட்டியில் உள்ள இரண்டு இடங்களில் ஒன்றை எடுக்கிறது.</string>
+    <string name="inline_second_text_d894398a" formatted="false">இரண்டாவது உரை</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">கூடுதல் சிறிய பார் உரை. ஐகான் மற்றும் முதல் உரை ஏற்கனவே இரண்டு செல்களையும் நிரப்பாதபோது கிடைக்கும்.</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">வரி மற்றும் தனிப்பயன் தளவமைப்பிற்கான இயல்புநிலை ஐகான் நிறம்</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">வரி மற்றும் தனிப்பயன் தளவமைப்பு சின்னங்களுக்கு அவற்றின் சொந்த நிறம் இல்லாமல் பயன்படுத்தப்படுகிறது. கச்சிதமான பார் ஐகான் ஒரு தனி அமைப்பைக் கொண்டுள்ளது.</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">முதல் உரை நிறம்</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Essentials இன் சில பதிப்புகள் எப்போதும் தீம் உரை நிறத்தைப் பயன்படுத்துகின்றன.</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">இரண்டாவது உரை நிறம்</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">கச்சிதமான பார் ஐகான் நிறம்</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">பொருள் சின்னங்கள் இயல்புநிலையாக தீவு உச்சரிப்பைப் பயன்படுத்துகின்றன. ஈமோஜி மற்றும் ஒட்டப்பட்ட படங்கள் அவற்றின் அசல் வண்ணங்களை வைத்திருக்கின்றன.</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">தனியாக இருக்கும்போது மட்டுமே முதல் உரை</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">இந்த உறுப்பு தீவில் தனியாக காட்டப்படும் போது மட்டுமே முதல் உரையைக் காட்டு.</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">தனியாக இருக்கும்போது மட்டுமே இரண்டாவது உரை</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">இந்த உறுப்பு தீவில் தனியாக காட்டப்படும் போது மட்டுமே இரண்டாவது உரையைக் காட்டு.</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">தனியாக இருக்கும் போது மட்டுமே ஐகான்</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">இந்த உறுப்பு தீவில் தனியாக காட்டப்படும் போது மட்டுமே ஐகானைக் காட்டு.</string>
+    <string name="inline_show_pill_809940d5" formatted="false">கச்சிதமான பட்டியைக் காட்டு</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">கச்சிதமான பட்டியை கேமரா மூலம் மறைக்கவும். அதன் வரியைக் காட்ட அல்லது அதன் பேனலைத் திறக்க நீங்கள் இன்னும் Essentials கேட்கலாம்.</string>
+    <string name="inline_placement_33536f11" formatted="false">இடம்</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">பின் செய்யப்பட்ட கச்சிதமான பார்கள் கேமராவுக்கு அருகில் இருக்கும். டைனமிக் கச்சிதமான பார்கள் கிடைக்கக்கூடிய இடத்தைப் பயன்படுத்துகின்றன.</string>
+    <string name="inline_priority_b6bcf758" formatted="false">முன்னுரிமை</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">11 முதல் 100 வரை (இயல்புநிலை 30) ஐ உள்ளிடவும். நீங்கள் ஒரு ஆர்டரை அமைக்காவிட்டால் குறைந்த எண்கள் முதலில் வருகின்றன Essentials.</string>
+    <string name="inline_override_priority_87440d88" formatted="false">முன்னுரிமையை மீறுங்கள்</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">உங்கள் ஆர்டரை மீறுவதற்கு 11 முதல் 100 வரை முன்னுரிமை உள்ளிடவும் Essentials. குறைந்த எண்ணிக்கைகள் முதலில் வருகின்றன.</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">ஸ்வைப் செய்வதன் மூலம் மூடு</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">பேனலை மூட ஸ்வைப் செய்யவும். நீங்கள் ஒரு அகற்று உறுப்பு செயலை அமைக்காவிட்டால் உறுப்பு சேமிக்கப்படும்.</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">தனிப்பயன் கச்சிதமான பார் தளவமைப்பு</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">கச்சிதமான பட்டி உள்ளடக்கங்கள்</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">உரை, ஒரு ஐகான் அல்லது இரண்டையும் சேர்த்து ஒன்று அல்லது இரண்டு புலங்களைச் சேர்க்கவும். இது வழக்கமான கச்சிதமான பார் உரை மற்றும் ஐகானை மாற்றுகிறது.</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">வரி அமைப்புகள்</string>
+    <string name="inline_show_line_475147c5" formatted="false">வரியை அனுமதியுங்கள்</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">இந்த வரி கேமராவுக்கு அடுத்ததாக ஒரு சுருக்கமான, பரந்த முன்னோட்டமாகும். அதை அனுமதிப்பது தானாகவே திறக்கப்படாது.</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">வரி ஐகான் நிறம்</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">பரந்த பட்டியில் ஐகான் நிறத்தை மாற்றவும். ஒரு மேலடுக்கு இல்லாமல், இயல்புநிலை ஐகான் நிறம் பயன்படுத்தப்படுகிறது.</string>
+    <string name="inline_line_emoji_abc35213">வரி ஐகான்</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">கச்சிதமான பார் ஐகானைப் பயன்படுத்த காலியாக விடவும்.</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">தனிப்பயன் வரி ஐகான்</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">ஒரு வழக்கம் Base64 PNG வரி ஈமோஜியை மாற்றுகிறது. அது இல்லாமல், வரி ஈமோஜி அல்லது கச்சிதமான பார் ஐகான் பயன்படுத்தப்படுகிறது.</string>
+    <string name="inline_line_start_34fe97da" formatted="false">இடதுபுறத்தில் உரை</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">வரியின் இடதுபுறத்தில் உரை. கச்சிதமான பார் உரையைப் பயன்படுத்த காலியாக விடவும்.</string>
+    <string name="inline_line_end_1df16211" formatted="false">வலதுபுறத்தில் உரை</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">வரியின் வலதுபுறத்தில் கூடுதல் தகவல்கள்.</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">அனுப்பிய பிறகு வரியைக் காட்டு</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">அனுப்பிய பிறகு வரியைக் காட்ட Essentials கேளுங்கள். கோரிக்கைகளுக்கு இடையில் 10 வினாடிகள் காத்திருங்கள். விரிவாக்கம் முன்னுரிமை பெறுகிறது.</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">அனுப்பிய பிறகு விரிவாக்குங்கள்</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">அனுப்பிய பிறகு குழுவைத் திறக்க Essentials கேளுங்கள். முதலில் விரிவாக்கப்பட்ட பார்வையை இயக்கவும், முயற்சிகளுக்கு இடையில் 30 வினாடிகள் காத்திருக்கவும்.</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">அட்டை தலைப்பு</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">அட்டை வரிசையில் காட்டப்பட்டுள்ள தலைப்பு.</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">துணை தலைப்பு</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">அட்டையில் கூடுதல் உரை. அதன் நிலை அட்டை வடிவத்தைப் பொறுத்தது.</string>
+    <string name="inline_card_shape_sdk">அட்டை வடிவம்</string>
+    <string name="inline_card_shape_help_sdk">ஒவ்வொரு அட்டைக்கும் ஒரு தனித்துவமான அடையாள அட்டை கொடுங்கள். Essentials → தீவு → கண்ணோட்டம் → பிரிவுகளில் அமைக்கப்பட்ட வடிவம் → இந்த துணை நிரலில் இருந்து அனைத்து அட்டைகளுக்கும் திருத்த பொருந்தும்.</string>
+    <string name="inline_draw_card_content">தனிப்பயன் அட்டை உள்ளடக்கம்</string>
+    <string name="inline_draw_card_content_help">ஒரு பக்கம் இல்லாமல் கூட தலைப்பு, விளக்கம், படம் அல்லது முன்னேற்றப் பட்டியைச் சேர்க்கவும். அட்டை வடிவங்களுக்கு ஆதரவு தேவை.</string>
+    <string name="inline_card_tap_action_sdk">அட்டைப் பக்கத்தைத் திறப்பதற்குப் பதிலாக</string>
+    <string name="inline_card_tap_action_help_sdk">அட்டை வடிவங்களை ஆதரிக்கும் Essentials பதிப்புகளில், இது பக்கத்தைத் திறப்பதை மாற்றுகிறது. “நிகழ்வை அனுப்பு” Tasker ஐ அறிவிக்கிறது மற்றும் கண்ணோட்டத்தை மூடுகிறது.</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">கண்ணோட்டம் அட்டை தோற்றம்</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">அட்டையின் இடதுபுறத்தில் ஈமோஜி, அதாவது 📅.</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">அட்டையின் இடதுபுறத்தில் உள்ள ஈமோஜியை மாற்ற Base64-குறியிடப்பட்ட PNG ஐ ஒட்டவும்.</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">வலது பக்க உரை</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">அட்டையின் வலதுபுறத்தில் காட்டப்பட்டுள்ள உரை.</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">வலது ஐகான்</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">வலது ஐகான்.</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">தனிப்பயன் வலது ஐகான்</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 வலது ஐகான்.</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">இடது ஐகான் நிறம்</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">அட்டையின் இடது ஐகானின் நிறத்தை மாற்றவும். உரை இன்னும் Essentials கருப்பொருளைப் பின்பற்றுகிறது.</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">வலது ஐகான் நிறம்</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">வலது ஐகான் நிறம். உரை Essentials வண்ணங்களைப் பயன்படுத்துகிறது.</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">மாற்று தலைப்பு</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">அட்டை தலைப்பு காலியாக இருக்கும்போது பயன்படுத்தப்படுகிறது.</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">மேலோட்ட அட்டையைத் திறக்கிறது</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">தட்டும்போது ஒரு பக்கத்தைத் திறக்கவும்</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">பொத்தான்கள், உள்ளீடு மற்றும் கூடுதல் விவரங்களுக்கு இடத்துடன் ஒரு பக்கத்தைச் சேர்க்கவும். பக்கத்தை அணைப்பது அட்டையைத் தெரியும்.</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">அட்டைப் பக்கம் திறக்கும் போது</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">பக்கம் திறக்கும் போது Tasker அறிவிக்க வேண்டுமா என்பதைத் தேர்வுசெய்க. பொத்தான்களைப் பயன்படுத்த அல்லது உரையை உள்ளிட, பக்கத்தைத் திறந்து வைத்திருங்கள்.</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">அட்டை தலைப்பைப் பயன்படுத்தவும்</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">ஒரு பக்கத்திற்கு தலைப்பு அல்லது விளக்கம் இல்லாதபோது அட்டை தலைப்பு அல்லது வசனத்தைப் பயன்படுத்தவும்.</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">தொடக்க பக்க உயரம்</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">80 முதல் 640 வரை உள்ளிடவும் dp. பக்கம் 240 dp இல் தனிப்பயன் உள்ளடக்கத்துடன் அல்லது 96 dp இல் தொடங்குகிறது. Essentials அதை மறுஅளவிடலாம்.</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">பிளேயருக்கு கீழே இணைப்பு</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">டிராக் தலைப்பு</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">முழு தலைப்பை உள்ளிடவும். இரு முனைகளிலும் உள்ள வழக்கு மற்றும் இடைவெளிகள் ஒரு பொருட்டல்ல. வேறு யாரும் பொருந்தாதபோது இந்த பேனலைப் பயன்படுத்த காலியாக விடவும்.</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">பருப்பு வகைகளுக்கு இடையிலான நேரம் (ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">250-2000 ஐ உள்ளிடவும் ms. குறுகிய இடைவெளிகள் ஒளிரும் துடிப்பை வேகமாக உருவாக்குகின்றன.</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">துடிப்பு ஆஃப்செட் (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">துடிப்பு இடைவெளியை முதலில் அமைக்கவும். துடிப்பை மாற்ற, Essentials பின்னணி நிலை தேவை.</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">நகரும் விளக்குகள்</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">ஒளியின் நகரும் புள்ளிகளை அணைக்கவும். பளபளப்பு இன்னும் துடிப்புக்கு துடிப்பு ஏற்படலாம்.</string>
+    <string name="inline_option_16dc3084">அமைதியான பயன்முறை சுவிட்ச்</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">ஸ்விட்ச் லேபிள்</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">சுவிட்ச் அருகே காட்டப்பட்டுள்ள உரை.</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">மாற்றுப் பெயர்</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">சுவிட்ச் லேபிள் எப்போது காணவில்லை என்பதைக் காட்டுகிறது. இரண்டு புலங்களும் காலியாக இருந்தால், அடையாளங்காட்டி பயன்படுத்தப்படுகிறது.</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">ஆரம்ப நிலை</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">ஆரம்ப நிலையை தேர்வு செய்யவும். ஒவ்வொரு மாற்றமும் Tasker க்கு ஒரு நிகழ்வை அனுப்புகிறது.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">உறுப்பு பார்வை</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">விரிவாக்கப்பட்ட பார்வை</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">ஒரு சிறிய பட்டி குழாய் அல்லது கட்டளையில் திறக்கக்கூடிய ஒரு பெரிய பேனலை இயக்கவும். உரை, படங்கள், முன்னேற்றம் மற்றும் பொத்தான்களைச் சேர்க்கவும்.</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">குழு எவ்வளவு காலம் திறந்திருக்கும்</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">விரிவாக்கப்பட்ட பார்வை டைமர் (கள்)</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">1 முதல் 86400 வினாடிகள் வரை உள்ளிடவும், Essentials டைமருக்கு காலியாக விடவும் அல்லது அதை அணைக்க 0 ஐ உள்ளிடவும். நீங்கள் மற்றொரு செயலை அமைக்காவிட்டால் நேரம் இயங்கும் போது குழு மூடுகிறது.</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">டைமர் முடிவடையும் போது</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">நேரம் முடிந்தவுடன் என்ன நடக்கும் என்பதைத் தேர்ந்தெடுக்கவும். நீங்கள் ஒரு செயலைத் தேர்ந்தெடுக்கவில்லை என்றால், குழு சரிகிறது.</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">உள்ளடக்கத்தைக் காண்க</string>
+    <string name="inline_large_emoji_icon_7f0e846f">தலைப்பு ஐகான்</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">குழு உள்ளடக்கத்திற்கு மேலே உள்ள ஐகான்.</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">தலைப்பைக் காண்க</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">குழுவின் மேலே உள்ள உரை.</string>
+    <string name="inline_view_description_91892d02" formatted="false">விளக்கத்தைக் காண்க</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">ஒரு விளக்கத்தை உள்ளிடவும் அல்லது தற்போதைய வெப்பநிலை போன்ற Tasker மாறியைப் பயன்படுத்தவும்.</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">குழு படம்</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">விரிவாக்கப்பட்ட பார்வைக்கு படம். ஒரு கோப்பைத் தேர்வுசெய்து, வலை இணைப்பைப் பயன்படுத்தவும் அல்லது Tasker மாறியை Base64 படத் தரவுக்கு அமைக்கவும்.</string>
+    <string name="inline_progress_118079a6" formatted="false">முன்னேற்றம் (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">0 முதல் 100 வரை முன்னேற்ற பட்டை மதிப்பு, எ.கா. பேட்டரி நிலை அல்லது பணி முன்னேற்றம்.</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">முன்னேற்ற லேபிள்</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">இந்த லேபிள் முன்னேற்றத்தைக் காட்டும் பக்கங்களில் பட்டிக்கு மேலே தோன்றும்.</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">தகவல் வரிசைகள்</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">ஒரு லேபிள் மற்றும் ஒரு மதிப்பைச் சேர்க்கவும், எடுத்துக்காட்டாக வெப்பநிலை: 21 ° C.</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">உள்ளடக்க பக்கங்கள்</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">பொத்தான்களுடன் எட்டு பக்கங்கள் வரை செல்லவும். ஒவ்வொன்றும் அதன் சொந்த தலைப்பு, உரை, படம், முன்னேற்றம், ஈமோஜி மற்றும் வரிசைகளைக் கொண்டிருக்கலாம்.</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">பக்க மாற்றத்தில்</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker பக்க எண்ணை %ti_value இல் பெறுகிறது, இது 1 இல் தொடங்குகிறது. “நிகழ்வை அனுப்பு” %value வழியாகவும் அதை அனுப்புகிறது TAPPED.</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">உரை உள்ளீடு குறிப்பு</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">உரை புலத்தைக் காட்ட ஒரு குறிப்பைச் சேர் போன்ற குறிப்பை உள்ளிடவும். Tasker சொருகி சமர்ப்பிக்கப்பட்ட உரையை %ti_value இல் பெறுகிறது.</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">உரை உள்ளீடு பொத்தான் லேபிள்</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">“சரி” பயன்படுத்த காலியாக விடவும். பொத்தான் மற்றும் முடிந்தது விசை இரண்டும் உரையை சமர்ப்பிக்கின்றன.</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">அனுப்பிய பிறகு அழிக்கவும்</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">சமர்ப்பித்த பிறகு உரையை அழிக்க வேண்டுமா என்பதைத் தேர்வுசெய்க.</string>
+    <string name="inline_buttons_b1d42693" formatted="false">பொத்தான்கள்</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">பொத்தான்களைக் காண்க</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">ஒரு வரிசைக்கு பொத்தான்கள்</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">ஒரு வரிசைக்கு அதிகபட்ச பொத்தான்களின் எண்ணிக்கையைத் தேர்வுசெய்க. இயல்புநிலை கண்ணோட்டம் பக்கங்களில் இரண்டு மற்றும் மற்ற பேனல்களில் நான்கு ஆகும்.</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">தோற்றம் மற்றும் அளவு</string>
+    <string name="inline_height_dp_84464c55" formatted="false">உயரம் (dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">ஆடியோ துணை நிரலுக்கு 80-640 dp, அல்லது 40-240 dp க்கு உயரத்தை அமைக்கவும். ஒரு தனி கண்ணோட்டம் பக்க உயரம் முன்னுரிமை பெறுகிறது.</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">பின்னணி நிறத்தைக் காண்க</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">ஒரு வண்ணத்தைத் தேர்ந்தெடுங்கள் அல்லது #101820 போன்ற குறியீட்டை உள்ளிடவும். Essentials பின்னணி தீவு வண்ணங்களைப் பயன்படுத்துகிறது.</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">உரை நிறத்தைக் காண்க</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">தானியங்கி மாறுபாட்டிற்கு காலியாக விடவும் அல்லது #FFFFFF போன்ற வண்ணத்தைத் தேர்வு செய்யவும்.</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">உச்சரிப்பு நிறம்</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">உறுப்பு, முன்னேற்றம் மற்றும் பொத்தான் நிறம், எ.கா. #FF5722.</string>
+    <string name="inline_gestures_fb680a14" formatted="false">தீவு சைகைகள்</string>
+    <string name="inline_tap_1b5e4516" formatted="false">கச்சிதமான பட்டியைத் தட்டவும்</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">நீங்கள் கச்சிதமான பட்டியைத் தட்டும்போது என்ன நடக்கிறது என்பதைத் தேர்வுசெய்க. இது வரியைத் தட்டுவது என்ன செய்கிறது என்பதை மாற்றாது.</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">அழுத்திப் பிடிக்கவும்</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">நீங்கள் உறுப்பு வைத்திருக்கும் போது என்ன நடக்கும் என்பதைத் தேர்ந்தெடுக்கவும். கச்சிதமான பட்டியில், Essentials இல் அமைக்கப்பட்ட ஒரு நீண்ட பத்திரிகை நடவடிக்கை முன்னுரிமை பெறுகிறது.</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">பின்னணி குழாய்</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">விரிவாக்கப்பட்ட பேனல் பின்னணி தட்டப்படும் போது என்ன நடக்கிறது என்பதைத் தேர்வுசெய்க.</string>
+    <string name="inline_on_open_f551468d" formatted="false">திறந்த நிலையில்</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Essentials உறுப்பு திறக்கும் என்று கோரும்போது என்ன நடக்கிறது என்பதைத் தேர்வுசெய்க. இது தோன்றும் பார்வையில் இருந்து வேறுபட்டது.</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">மூடுவதற்கு ஸ்வைப் செய்த பிறகு</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">ஸ்வைப்பிங் பார்வையை மூடுகிறது. நீங்கள் \"உறுப்பை அகற்று\" என்பதையும் தேர்வு செய்யாவிட்டால் உறுப்பு சேமிக்கப்படுகிறது.</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">குழு திறக்கும் போது</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">விரிவாக்கப்பட்ட குழு தோன்றும் போது ஒரு செயலை இயக்கவும், எ.கா. தரவை புதுப்பிக்க Tasker ஐ அறிவிக்கவும்.</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">குழு மூடப்படும் போது</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">விரிவாக்கப்பட்ட குழு மறைந்து போகும் போது ஒரு செயலை இயக்கவும். சேமிக்கப்பட்ட உறுப்பு நீக்கப்பட்டது என்று இது அர்த்தப்படுத்துவதில்லை.</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">தானியங்கி அகற்றுதலுக்குப் பிறகு</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">டைமர் அறிவிக்கும் Tasker போன்ற உறுப்பை அகற்றும் போது என்ன செய்ய வேண்டும் என்பதைத் தேர்வுசெய்க.</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">உரை சமர்ப்பிப்பில்</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker உரையை %ti_value இல் பெறுகிறது. “நிகழ்வை அனுப்பு” %value வழியாகவும் அதை அனுப்புகிறது TAPPED.</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">பேனல் பின்னணி தட்டப்படும் போது என்ன நடக்கிறது என்பதைத் தேர்வுசெய்க.</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">பேனல் ஏற்றும்போது ஒரு செயலை இயக்கவும். Essentials பார்வையை மீண்டும் உருவாக்கினால் அது மீண்டும் இயங்கக்கூடும்.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">குழு மறைந்து போகும் போது ஒரு செயலை இயக்கவும். சேமிக்கப்பட்ட உறுப்பு நீக்கப்பட்டது என்று இது அர்த்தப்படுத்துவதில்லை.</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">சுவிட்ச் அகற்றப்படும்போது ஒரு செயலைத் தேர்வுசெய்க, ஏனெனில் அதன் வாழ்நாள் காலாவதியானது.</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">ஆதரிக்கப்படாத துறைகள்</string>
+    <string name="inline_check_field_1_s_7c59a4e9">“%1$s” என்பதைச் சரிபார்க்கவும்.</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">பட்டியல் உள்ளீடுகளை சரிபார்க்கவும்.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">அதிக தரவு. சிறிய படங்களைப் பயன்படுத்தவும் அல்லது குழுவைப் பிரிக்கவும்.</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">அனுப்புவதற்கு பல துறைகள்.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">செல்லாத டோக்கன்.</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">ஆதரிக்கப்படாத துறைகள்: %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">தெரியாத வகை: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">ஒரு சிறிய பட்டியின் ஐடி brief. அல்லது attach. உடன் தொடங்க முடியாது.</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">ஒரு சுவிட்ச் ஐடியில் = இருக்க முடியாது.</string>
+    <string name="builder_shared_colors">பகிரப்பட்ட நிறங்கள்</string>
+    <string name="builder_panel_gestures">சைகைகளைக் காண்க</string>
+    <string name="builder_haptics_item">உறுப்பு அதிர்வுகள்</string>
+    <string name="builder_haptics_brief">அட்டை அதிர்வுகள்</string>
+    <string name="builder_haptics_attach">குழு அதிர்வுகள்</string>
+    <string name="builder_haptics_option">அதிர்வுகளை மாற்று</string>
+    <string name="builder_haptic_pill">கச்சிதமான பட்டை குழாய்</string>
+    <string name="builder_haptic_line">வரி குழாய்</string>
+    <string name="builder_haptic_card">அட்டை குழாய்</string>
+    <string name="builder_haptic_long">அழுத்திப் பிடிக்கவும்</string>
+    <string name="builder_haptic_background">பின்னணி குழாய்</string>
+    <string name="builder_haptic_button">பொத்தான் அதிர்வு</string>
+    <string name="builder_haptic_switch">மாறி மாறவும்</string>
+    <string name="builder_haptic_pill_help">தீவு அதிர்வு அமைப்புகளைப் பயன்படுத்தவும், அதிர்வு அணைக்கவும் அல்லது உங்கள் சொந்த வடிவத்தைத் தேர்வு செய்யவும்.</string>
+    <string name="builder_haptic_line_help">லைன் பீக் தட்டப்படும் போது அதிர்வு.</string>
+    <string name="builder_haptic_card_help">இந்த மேலோட்ட அட்டை தட்டப்படும் போது அதிர்வு.</string>
+    <string name="builder_haptic_long_help">இந்த உறுப்பு நடைபெறும் போது அதிர்வு.</string>
+    <string name="builder_haptic_background_help">விரிவாக்கப்பட்ட பின்னணி தட்டப்படும் போது அதிர்வு.</string>
+    <string name="builder_haptic_button_help">அனைத்து பொத்தான்களுக்கும் அதிர்வு அமைக்கவும். ஒவ்வொரு பொத்தானுக்கும் தனித்தனியாக மாற்றலாம்.</string>
+    <string name="builder_haptic_switch_help">சுவிட்ச் மாறும் போது அதிர்வு நிலை.</string>
+</resources>

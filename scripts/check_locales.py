@@ -11,10 +11,10 @@ LOCALES = [e.get("{http://schemas.android.com/apk/res/android}name")
            for e in ET.parse(KIT / "island-cards-core/src/main/res/xml/island_kit_locales_config.xml").getroot()]
 
 
-def read_strings(folder):
+def read_strings(folder, kind="string"):
     result = {}
     for path in folder.glob("*.xml"):
-        for node in ET.parse(path).getroot().findall("string"):
+        for node in ET.parse(path).getroot().findall(kind):
             name = node.attrib["name"]
             if name in result:
                 raise ValueError(f"{path}: duplicate {name}")
@@ -33,7 +33,10 @@ def check(res):
     default = read_strings(res / "values")
     if not default:
         return
-    localizable = {key for key, node in default.items() if node.get("translatable") != "false"}
+    # Match the translation catalog's exclusion of literal Tasker payloads.
+    localizable = {key for key, node in default.items() if node.get("translatable") != "false"
+                   and not (key.startswith("template_") and key.endswith("_json"))}
+    plurals = read_strings(res / "values", "plurals")
     missing_pl = localizable - read_strings(res / "values-pl").keys()
     if missing_pl:
         print(f"{res}: PL fallback {len(missing_pl)}", sorted(missing_pl)[:10])
@@ -46,7 +49,17 @@ def check(res):
                 raise ValueError(f"{res}/{lang}: obsolete {key}")
             if default[key].get("formatted") != "false" and formats(value) != formats(default[key]):
                 raise ValueError(f"{res}/{lang}: check placeholders for {key}")
-        covered.append((tag, len(localizable & strings.keys()), len(localizable)))
+        counts = read_strings(res / lang, "plurals")
+        for key, value in counts.items():
+            if key not in plurals:
+                raise ValueError(f"{res}/{lang}: obsolete plural {key}")
+            quantities = [item.attrib["quantity"] for item in value.findall("item")]
+            if "other" not in quantities or len(set(quantities)) != len(quantities):
+                raise ValueError(f"{res}/{lang}: check quantities for {key}")
+            expected = formats(plurals[key].find("item[@quantity='other']"))
+            if any(formats(item) != expected for item in value.findall("item")):
+                raise ValueError(f"{res}/{lang}: check plural placeholders for {key}")
+        covered.append((tag, len(localizable & strings.keys()) + len(counts), len(localizable) + len(plurals)))
     return covered
 
 
@@ -62,6 +75,9 @@ def main():
             coverage = check(folder)
             if coverage:
                 print(f"{root.name}/{folder.parents[2].name}: checked {len(coverage)+1} locales")
+                for tag, count, total in coverage:
+                    if count < total:
+                        print(f"  {tag}: {count}/{total} strings and plurals")
 
 
 if __name__ == "__main__":

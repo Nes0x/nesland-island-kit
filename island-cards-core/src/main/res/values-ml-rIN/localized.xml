@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">A JSON ഒബ്ജക്റ്റിൽ ഒരേ ഫീൽഡ് രണ്ടുതവണ അടങ്ങിയിരിക്കുന്നു. ഓരോ ഫീൽഡിനും ഒരു മൂല്യം നിലനിർത്തുക.</string>
+    <string name="document_invalid">JSON ഘടനയും നെസ്റ്റിംഗും പരിശോധിക്കുക.</string>
+    <string name="stored_list_unreadable">സംരക്ഷിച്ച പട്ടിക വായിക്കാൻ കഴിഞ്ഞില്ല. അത് മാറ്റമില്ലാതെ തുടർന്നു.</string>
+    <string name="invalid_action_target">വേരിയബിൾ പകരത്തിന് ശേഷം പ്രവർത്തനം, മൂലക തരം, ഐഡി എന്നിവ പരിശോധിക്കുക.</string>
+    <string name="list_limit">%1$s · %2$d എൻട്രികൾ വരെ ഉപയോഗിക്കുക.</string>
+    <string name="list_invalid_entry">%1$s · പ്രവേശനം പരിശോധിക്കുക %2$d.</string>
+    <string name="list_token">%1$s · പ്രവേശന ടോക്കൺ നീക്കം ചെയ്യുക %2$d.</string>
+    <string name="list_missing_label">%1$s · പ്രവേശനത്തിലേക്ക് ഒരു ലേബൽ ചേർക്കുക %2$d.</string>
+    <string name="list_nested_command">പ്രവേശനത്തിൽ നിന്ന് കമാൻഡ് അല്ലെങ്കിൽ നെസ്റ്റഡ് ഗ്രൂപ്പ് നീക്കംചെയ്യുക %1$d.</string>
+    <string name="document_too_large">ഫയൽ വളരെ വലുതാണ്. ഒരു സമയത്ത് കുറച്ച് ഘടകങ്ങൾ ഇറക്കുമതി ചെയ്യുക.</string>
+    <string name="document_missing">ആദ്യം പ്രവേശിക്കുക അല്ലെങ്കിൽ ഒട്ടിക്കുക JSON.</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">ഒരു കാപ്സ്യൂളിൽ കാണിക്കുക</string>
+    <string name="native_element_presentation_help">ഉറവിട ക്രമീകരണം ഉപയോഗിക്കുക, ഈ ഓപ്ഷൻ ഓണാക്കുകയോ ഓഫാക്കുകയോ ചെയ്യുക, അല്ലെങ്കിൽ ഒരു വേരിയബിൾ നൽകുക (inherit, on, off, true, false, 1 or 0. പ്രധാന ദ്വീപിന്റെ സ്ഥാനം നിലനിർത്തണം.</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">ഇവന്റ് അയയ്ക്കുക</string>
+    <string name="builder_action_collapse">തകര് ച്ച</string>
+    <string name="builder_action_ignore">അവഗണിക്കുക</string>
+    <string name="builder_action_default">Essentials പെരുമാറ്റം</string>
+    <string name="builder_action_expand">വിപുലീകരിക്കുക</string>
+    <string name="builder_action_dismiss">പിരിച്ചുവിടൽ</string>
+    <string name="builder_action_remove">ഘടകം നീക്കം ചെയ്യുക</string>
+    <string name="builder_action_peek">ഷോ ലൈൻ</string>
+    <string name="builder_action_keep_alive">പാനൽ കൂടുതൽ നേരം തുറന്നിടുക</string>
+    <string name="builder_action_clear">എല്ലാം നീക്കം ചെയ്യുക</string>
+    <string name="builder_action_open_app">അപ്ലിക്കേഷൻ തുറക്കുക</string>
+    <string name="builder_action_republish">സംരക്ഷിച്ച ഘടകങ്ങൾ വീണ്ടും അയയ്ക്കുക</string>
+    <string name="builder_action_batch">ഘടകങ്ങൾ ഒരുമിച്ച് അയയ്ക്കുക</string>
+    <string name="invalid_button_action">ബട്ടണിനുള്ള പ്രവർത്തനങ്ങൾ പരിശോധിക്കുക %1$d.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Tasker ഇവന്റ്, എലമെന്റ് തരം, ഐഡി, അധിക ഡാറ്റ എന്നിവ അയയ്ക്കുക.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">ഘടകം നീക്കം ചെയ്യാതെ വിപുലീകരിച്ച കാഴ്ച അല്ലെങ്കിൽ അവലോകന പേജ് അടയ്ക്കുക.</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">ഒരു നടപടിയും നടത്തരുത്. സ്വയം, സ്കിപ്പ് സ്ഥിരസ്ഥിതി പ്രവർത്തനം ഉപയോഗിക്കുന്നില്ല Essentials.</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Essentials പരാജയങ്ങൾ ഉപയോഗിക്കുക. ഒരു കാഴ്ച ഉപയോഗിച്ച് ഒരു കോംപാക്റ്റ് ബാർ വിപുലീകരിക്കുക അല്ലെങ്കിൽ ഒരു അവലോകന കാർഡ് തുറക്കുക.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">ഈ ഘടകം വിപുലീകരിക്കുക. expand:key മറ്റൊരു ഘടകത്തിനായി ഉപയോഗിക്കുക. ഒരു കോംപാക്റ്റ് ബാറിൽ നിന്ന്, expand:brief മാത്രം ദൈനംദിന അവലോകനം തുറക്കുന്നു.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">നിലവിലെ കാഴ്ച അല്ലെങ്കിൽ അവലോകന പേജ് അടയ്ക്കുക. സംരക്ഷിച്ച ഘടകം വീണ്ടും പ്രത്യക്ഷപ്പെടാം.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">ഈ ഘടകം നീക്കം ചെയ്ത് അപ്ഡേറ്റ് ചെയ്യുക Essentials.</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">ലൈൻ ഹ്രസ്വമായി കാണിക്കുക. വീണ്ടും ശ്രമിക്കുന്നതിന് മുമ്പ് 10 സെക്കൻഡ് കാത്തിരിക്കുക.</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">നിലവിലെ പാനൽ കുറച്ച് നേരം കൂടി തുറക്കുക.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">സംരക്ഷിച്ച എല്ലാ ഘടകങ്ങളും, കാർഡുകൾ, അറ്റാച്ചുമെന്റുകൾ, ഓപ്ഷനുകൾ എന്നിവ നീക്കംചെയ്യുക.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">അനുവദിച്ചാൽ Tasker Island Integration തുറക്കുക. അല്ലെങ്കിൽ, ഒരു ഇവന്റ് അയയ്ക്കുക Tasker.</string>
+    <string name="inline_pill_4b10a36b" formatted="false">ചെറിയ ബാർ</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">അവലോകനം കാർഡ്</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">ഓഡിയോ അറ്റാച്ചുമെന്റ്</string>
+    <string name="inline_switch_b512e941" formatted="false">മാറുക</string>
+    <string name="inline_command_58bbd39f" formatted="false">കമാൻഡ്</string>
+    <string name="inline_action_e2921b20" formatted="false">നടപടി</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">ഒരു കോംപാക്റ്റ് ബാർ വിപുലീകരിക്കുക അല്ലെങ്കിൽ ഒരു കാർഡ് നീക്കം ചെയ്യുക പോലുള്ള ദ്വീപ് ഘടകങ്ങളുമായി എന്തുചെയ്യണമെന്ന് തിരഞ്ഞെടുക്കുക.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">മൂലക തരം</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">നിയന്ത്രിക്കേണ്ട മൂലകത്തിന്റെ തരം തിരഞ്ഞെടുക്കുക. എല്ലാം നീക്കം ചെയ്യുന്നതിനായി, എല്ലാ തരവും ഉൾപ്പെടുത്തുന്നതിന് ശൂന്യമായി വിടുക.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">എലമെന്റ് ഐഡി</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">നിങ്ങൾ നിയന്ത്രിക്കാൻ ആഗ്രഹിക്കുന്ന ഘടകത്തിന്റെ ഐഡി നൽകുക.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">അയയ്ക്കേണ്ട ഘടകങ്ങൾ</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">സംരക്ഷിക്കാനും അയയ്ക്കാനും 1 മുതൽ 23 വരെ ഘടകങ്ങൾ ചേർക്കുക.</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">ലൈൻ ദൈർഘ്യം (ms</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">1000 മുതൽ 8000 വരെ ms (1 മുതൽ 8 സെക്കൻഡ് വരെ) നൽകുക. Essentials ക്രമീകരണം ഉപയോഗിക്കുന്നതിന് 5 സെക്കൻഡ് ശൂന്യമായി വിടുക അല്ലെങ്കിൽ 0 നൽകുക.</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">ആക്സസ് ടോക്കൺ</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent ഒന്നില്ലാതെ കമാൻഡുകൾ അനുവദിക്കുന്നില്ലെങ്കിൽ ഒരു ടോക്കൺ ആവശ്യമാണ്.</string>
+    <string name="inline_general_4847f71b" formatted="false">ജനറൽ</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">ബാറ്ററി പോലുള്ള ഒരു ഐഡി നൽകുക. അപ്ഡേറ്റ് ചെയ്യുന്നതിന് ഈ ഐഡി വീണ്ടും ഉപയോഗിക്കുക.</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">അധിക ഡാറ്റ Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker ഈ വാചകം ഇവന്റിനൊപ്പം %ti_data ലഭിക്കുന്നു.</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">ഓട്ടോമാറ്റിക് നീക്കം</string>
+    <string name="builder_update_item">ഒരു ഘടകം അപ്ഡേറ്റുചെയ്യുന്നു</string>
+    <string name="builder_pill_position_priority">സ്ഥാനവും ഓർഡറും</string>
+    <string name="builder_brief_page">കാർഡ് പേജ് അവലോകനം ചെയ്യുക</string>
+    <string name="builder_view_pages">പേജുകൾ കാണുക</string>
+    <string name="builder_view_input">ടെക്സ്റ്റ് ഇൻപുട്ട്</string>
+    <string name="builder_view_events">ഇവന്റുകൾ കാണുക</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">നീക്കം ചെയ്യുക (കൾ)</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">ഓട്ടോമാറ്റിക് നീക്കംചെയ്യൽ ഓഫാക്കാൻ 0 നൽകുക. ഒരു ശൂന്യമായ ഫീൽഡ് ഭാഗിക അപ്ഡേറ്റുകളിൽ ടൈമർ നിലനിർത്തുകയും പകരം അത് മായ്ക്കുകയും ചെയ്യുന്നു.</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">നിങ്ങൾ പൂരിപ്പിക്കുന്ന ഫീൽഡുകൾ മാത്രം അപ്ഡേറ്റ് ചെയ്യുക</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">നിങ്ങൾക്ക് മാറ്റമില്ലാത്ത ഫീൽഡുകൾ സൂക്ഷിക്കുക. മുഴുവൻ ഘടകവും മാറ്റിസ്ഥാപിക്കുന്നതിന് ഇത് ഓഫാക്കുക.</string>
+    <string name="inline_emoji_icon_85c7ffb2">ഐക്കൺ</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">കോംപാക്ട് ബാറിനായി ഒരു ഐക്കൺ തിരഞ്ഞെടുക്കുക. ഒരു ഡോട്ട് പ്രിവ്യൂവിൽ മാത്രം ഒരു ശൂന്യമായ കോംപാക്റ്റ് ബാർ അടയാളപ്പെടുത്തുന്നു.</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">കസ്റ്റം ഐക്കണ്</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">കോംപാക്റ്റ് ബാർ ഇമോജി മാറ്റിസ്ഥാപിക്കുന്നതിന് Base64-എൻകോഡ് ചെയ്ത PNG പേസ്റ്റ് ചെയ്യുക.</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">കോംപാക്റ്റ് ബാർ ടെക്സ്റ്റ്</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">ക്യാമറയുടെ വാചകം, 85 % അല്ലെങ്കിൽ Tasker വേരിയബിൾ %BATT പോലുള്ളവ. കോംപാക്ട് ബാറിലെ രണ്ട് സ്ഥലങ്ങളിൽ ഒന്ന് ഐക്കൺ എടുക്കുന്നു.</string>
+    <string name="inline_second_text_d894398a" formatted="false">രണ്ടാമത്തെ വാചകം</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">അധിക കോംപാക്റ്റ് ബാർ ടെക്സ്റ്റ്. ഐക്കണും ആദ്യ വാചകവും ഇതിനകം രണ്ട് സെല്ലുകളും പൂരിപ്പിക്കാത്തപ്പോൾ ലഭ്യമാണ്.</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">ലൈനിനും കസ്റ്റം ലേഔട്ടിനുമുള്ള സ്ഥിരസ്ഥിതി ഐക്കൺ നിറം</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">സ്വന്തം നിറമില്ലാതെ ലൈൻ, കസ്റ്റം ലേഔട്ട് ഐക്കണുകൾക്കായി ഉപയോഗിക്കുന്നു. കോംപാക്റ്റ് ബാർ ഐക്കണിന് ഒരു പ്രത്യേക ക്രമീകരണം ഉണ്ട്.</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">ആദ്യ ടെക്സ്റ്റ് ടിന്റ്</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Essentials ന്റെ ചില പതിപ്പുകൾ എല്ലായ്പ്പോഴും തീം ടെക്സ്റ്റ് നിറം ഉപയോഗിക്കുന്നു.</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">രണ്ടാമത്തെ ടെക്സ്റ്റ് ടിന്റ്</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">കോംപാക്റ്റ് ബാർ ഐക്കൺ ടിന്റ്</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">മെറ്റീരിയൽ ഐക്കണുകൾ സ്ഥിരസ്ഥിതിയായി ദ്വീപ് ഉച്ചാരണം ഉപയോഗിക്കുന്നു. ഇമോജിയും ഒട്ടിച്ച ചിത്രങ്ങളും അവയുടെ യഥാർത്ഥ നിറങ്ങൾ നിലനിർത്തുന്നു.</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">ഒറ്റയ്ക്കിരിക്കുമ്പോൾ മാത്രം ആദ്യ വാചകം</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">ദ്വീപിൽ ഈ ഘടകം മാത്രം പ്രദർശിപ്പിക്കുമ്പോൾ മാത്രമേ ആദ്യ വാചകം കാണിക്കൂ.</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">ഒറ്റപ്പെടുമ്പോൾ മാത്രം രണ്ടാമത്തെ വാചകം</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">ദ്വീപിൽ ഈ ഘടകം മാത്രം പ്രദർശിപ്പിക്കുമ്പോൾ മാത്രമേ രണ്ടാമത്തെ വാചകം കാണിക്കൂ.</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">ഒറ്റയ്ക്കിരിക്കുമ്പോൾ മാത്രം ഐക്കൺ</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">ദ്വീപിൽ ഈ ഘടകം മാത്രം പ്രദർശിപ്പിക്കുമ്പോൾ മാത്രമേ ഐക്കൺ കാണിക്കൂ.</string>
+    <string name="inline_show_pill_809940d5" formatted="false">കോംപാക്ട് ബാർ കാണിക്കുക</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">ക്യാമറയിൽ നിന്ന് കോംപാക്റ്റ് ബാർ മറയ്ക്കുക. നിങ്ങൾക്ക് ഇപ്പോഴും അതിന്റെ ലൈൻ കാണിക്കാനോ അതിന്റെ പാനൽ തുറക്കാനോ ആവശ്യപ്പെടാം Essentials.</string>
+    <string name="inline_placement_33536f11" formatted="false">സ്ഥാനം</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">പിൻ ചെയ്ത കോംപാക്ട് ബാറുകൾ ക്യാമറയ്ക്ക് സമീപം നിൽക്കുന്നു. ഡൈനാമിക് കോംപാക്ട് ബാറുകൾ ലഭ്യമായ സ്ഥലം ഉപയോഗിക്കുന്നു.</string>
+    <string name="inline_priority_b6bcf758" formatted="false">മുന് ഗണന</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">11 മുതൽ 100 വരെ പ്രവേശിക്കുക (നിശ്ചിതത്വം 30). നിങ്ങൾ ഒരു ഓർഡർ സജ്ജമാക്കിയില്ലെങ്കിൽ കുറഞ്ഞ സംഖ്യകൾ ആദ്യം വരുന്നു Essentials.</string>
+    <string name="inline_override_priority_87440d88" formatted="false">മുൻഗണന അസാധുവാക്കൽ</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">നിങ്ങളുടെ ഓർഡർ അസാധുവാക്കാൻ 11 മുതൽ 100 വരെ മുൻഗണന നൽകുക Essentials. താഴ്ന്ന സംഖ്യകളാണ് ആദ്യം വരുന്നത്.</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">സ്വൈപ്പുചെയ്യുന്നതിലൂടെ അടയ്ക്കുക</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">ഗ്രൂപ്പ് അടയ്ക്കാൻ ശ്രമിക്കുക. നിങ്ങൾ ഒരു നീക്കംചെയ്യൽ ഘടക പ്രവർത്തനം സജ്ജമാക്കുന്നില്ലെങ്കിൽ ഘടകം സംരക്ഷിക്കുന്നു.</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">കസ്റ്റം കോംപാക്റ്റ് ബാർ ലേഔട്ട്</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">കോംപാക്റ്റ് ബാർ ഉള്ളടക്കങ്ങൾ</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">ടെക്സ്റ്റ്, ഒരു ഐക്കൺ അല്ലെങ്കിൽ രണ്ടും ഉപയോഗിച്ച് ഒന്നോ രണ്ടോ ഫീൽഡുകൾ ചേർക്കുക. ഇത് സാധാരണ കോംപാക്റ്റ് ബാർ ടെക്സ്റ്റും ഐക്കണും മാറ്റിസ്ഥാപിക്കുന്നു.</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">ലൈൻ ക്രമീകരണങ്ങൾ</string>
+    <string name="inline_show_line_475147c5" formatted="false">ലൈൻ അനുവദിക്കുക</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">ക്യാമറയ്ക്ക് അടുത്തുള്ള ഹ്രസ്വവും വിശാലവുമായ ഒരു പ്രിവ്യൂ ആണ് ലൈൻ. ഇത് അനുവദിക്കുന്നത് യാന്ത്രികമായി തുറക്കില്ല.</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">ലൈൻ ഐക്കൺ ടിന്റ്</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">വിശാലമായ ബാറിലെ ഐക്കൺ ടിന്റ് മാറ്റുക. ഒരു ഓവർറൈഡ് ഇല്ലാതെ, സ്ഥിരസ്ഥിതി ഐക്കൺ ടിന്റ് ഉപയോഗിക്കുന്നു.</string>
+    <string name="inline_line_emoji_abc35213">ലൈൻ ഐക്കൺ</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">കോംപാക്റ്റ് ബാർ ഐക്കൺ ഉപയോഗിക്കാൻ ശൂന്യമായി വിടുക.</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">കസ്റ്റം ലൈൻ ഐക്കൺ</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">ഒരു കസ്റ്റം Base64 PNG ലൈൻ ഇമോജി മാറ്റിസ്ഥാപിക്കുന്നു. ഇത് കൂടാതെ, ലൈൻ ഇമോജി അല്ലെങ്കിൽ കോംപാക്റ്റ് ബാർ ഐക്കൺ ഉപയോഗിക്കുന്നു.</string>
+    <string name="inline_line_start_34fe97da" formatted="false">ഇടതുവശത്തുള്ള വാചകം</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">ലൈനിന്റെ ഇടതുവശത്ത് ടെക്സ്റ്റ്. കോംപാക്റ്റ് ബാർ ടെക്സ്റ്റ് ഉപയോഗിക്കുന്നതിന് ശൂന്യമായി വിടുക.</string>
+    <string name="inline_line_end_1df16211" formatted="false">വലതുവശത്തുള്ള വാചകം</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">ലൈനിന്റെ വലതുവശത്തുള്ള കൂടുതൽ വിവരങ്ങൾ.</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">അയച്ചതിന് ശേഷം ഷോ ലൈൻ</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Essentials അയച്ചതിനുശേഷം ലൈൻ കാണിക്കാൻ ആവശ്യപ്പെടുക. അഭ്യർത്ഥനകൾക്കിടയിൽ 10 സെക്കൻഡ് കാത്തിരിക്കുക. വിപുലീകരണത്തിന് മുൻഗണന നൽകുന്നു.</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">അയച്ച ശേഷം വിപുലീകരിക്കുക</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">Essentials അയച്ചതിനുശേഷം പാനൽ തുറക്കാൻ ആവശ്യപ്പെടുക. ആദ്യം വിപുലീകരിച്ച കാഴ്ച ഓണാക്കുക, ശ്രമങ്ങൾക്കിടയിൽ 30 സെക്കൻഡ് കാത്തിരിക്കുക.</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">കാർഡ് ശീർഷകം</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">കാർഡ് നിരയിൽ കാണിച്ചിരിക്കുന്ന ശീർഷകം.</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">സബ്ടൈറ്റില്</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">കാർഡിലെ അധിക ടെക്സ്റ്റ്. അതിന്റെ സ്ഥാനം കാർഡ് രൂപത്തെ ആശ്രയിച്ചിരിക്കുന്നു.</string>
+    <string name="inline_card_shape_sdk">കാർഡ് ആകൃതി</string>
+    <string name="inline_card_shape_help_sdk">ഓരോ കാർഡിനും ഒരു അദ്വിതീയ ഐഡി നൽകുക. Essentials → ദ്വീപ് → അവലോകനം → വിഭാഗങ്ങൾ → ഈ ആഡ്-ഓൺ മുതൽ എല്ലാ കാർഡുകൾക്കും എഡിറ്റ് ബാധകമാണ്.</string>
+    <string name="inline_draw_card_content">കസ്റ്റം കാർഡ് ഉള്ളടക്കം</string>
+    <string name="inline_draw_card_content_help">ഒരു പേജ് ഇല്ലാതെ പോലും ഒരു ശീർഷകം, വിവരണം, ഇമേജ് അല്ലെങ്കിൽ പുരോഗതി ബാർ ചേർക്കുക. കാർഡ് രൂപങ്ങൾക്ക് പിന്തുണ ആവശ്യമാണ്.</string>
+    <string name="inline_card_tap_action_sdk">കാർഡ് പേജ് തുറക്കുന്നതിനു പകരം</string>
+    <string name="inline_card_tap_action_help_sdk">കാർഡ് ആകൃതികളെ പിന്തുണയ്ക്കുന്ന Essentials പതിപ്പുകളിൽ, ഇത് പേജ് തുറക്കുന്നതിന് പകരം വയ്ക്കുന്നു. “ഇവന്റ് അയയ്ക്കുക” Tasker അറിയിക്കുകയും അവലോകനം അവസാനിപ്പിക്കുകയും ചെയ്യുന്നു.</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">കാർഡ് രൂപം അവലോകനം</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">കാർഡിന്റെ ഇടതുവശത്ത് ഇമോജി, ഉദാഹരണത്തിന് 📅 .</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">കാർഡിന്റെ ഇടതുവശത്തുള്ള ഇമോജി മാറ്റിസ്ഥാപിക്കുന്നതിന് Base64-എൻകോഡ് ചെയ്ത PNG ഒട്ടിക്കുക.</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">വലത് വശത്ത് വാചകം</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">കാർഡിന്റെ വലതു ഭാഗത്ത് കാണിച്ചിരിക്കുന്ന ടെക്സ്റ്റ്.</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">വലത് ചിഹ്നം</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">ശരിയായ ഐക്കൺ.</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">കസ്റ്റം റൈറ്റ് ഐക്കൺ</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 ശരിയായ ഐക്കൺ.</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">ഇടത് ഐക്കൺ ടിന്റ്</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">കാർഡിന്റെ ഇടത് ഐക്കണിന്റെ ടിന്റ് മാറ്റുക. ടെക്സ്റ്റ് ഇപ്പോഴും Essentials വിഷയം പിന്തുടരുന്നു.</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">വലത് ഐക്കൺ ടിന്റ്</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">ശരിയായ ഐക്കൺ ടിന്റ്. ടെക്സ്റ്റ് ഉപയോഗിക്കുന്നു Essentials നിറങ്ങൾ.</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">ഇതര ശീർഷകം</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">കാർഡ് ശീർഷകം ശൂന്യമാകുമ്പോൾ ഉപയോഗിക്കുക.</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">അവലോകന കാർഡ് തുറക്കുന്നു</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">ടാപ്പുചെയ്യുമ്പോൾ ഒരു പേജ് തുറക്കുക</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">ബട്ടണുകൾ, ഇൻപുട്ട്, കൂടുതൽ വിശദാംശങ്ങൾ എന്നിവയ്ക്കായി ഒരു പേജ് ചേർക്കുക. പേജ് ഓഫാക്കുന്നത് കാർഡ് ദൃശ്യമായി നിലനിർത്തുന്നു.</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">കാർഡ് പേജ് തുറക്കുമ്പോൾ</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">പേജ് തുറക്കുമ്പോൾ Tasker അറിയിക്കണോ എന്ന് തിരഞ്ഞെടുക്കുക. ബട്ടണുകൾ ഉപയോഗിക്കുന്നതിനോ വാചകം നൽകുന്നതിനോ, പേജ് തുറന്നിടുക.</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">കാർഡ് ഹെഡ്ഡർ ഉപയോഗിക്കുക</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">ഒരു പേജിന് ശീർഷകമോ വിവരണമോ ഇല്ലാത്തപ്പോൾ കാർഡ് ശീർഷകം അല്ലെങ്കിൽ സബ്ടൈറ്റിൽ ഉപയോഗിക്കുക.</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">ആരംഭിക്കുന്ന പേജ് ഉയരം</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">80 മുതൽ 640 വരെ പ്രവേശിക്കുക dp. ഇഷ്ടാനുസൃത ഉള്ളടക്കത്തോടെ 240 dp അല്ലെങ്കിൽ 96 dp ഇല്ലാതെ പേജ് ആരംഭിക്കുന്നു. Essentials അത് വലുപ്പം മാറ്റാം.</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">താഴെ അറ്റാച്ച്മെന്റ് പ്ലെയർ</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">ട്രാക്ക് ശീർഷകം</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">മുഴുവൻ ശീർഷകവും നൽകുക. കേസും സ്പേസും ഒരു വിഷയവും അവസാനത്തിൽ പ്രശ്നമല്ല. ഈ പാനൽ ഉപയോഗിക്കാൻ ശൂന്യമായി വിടുക, ആരും പൊരുത്തപ്പെടാത്തപ്പോൾ.</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">പൾസുകൾ തമ്മിലുള്ള സമയം (ms</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">250-2000 നൽകുക ms. ചെറിയ ഇടവേളകൾ തിളക്കം പൾസ് വേഗത്തിലാക്കുന്നു.</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">പൾസ് ഓഫ്സെറ്റ് (ms</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">ആദ്യം പൾസ് ഇടവേള സജ്ജമാക്കുക. പൾസ് മാറ്റുന്നതിന്, Essentials പ്ലേബാക്ക് സ്ഥാനം ആവശ്യമാണ്.</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">ചലിക്കുന്ന വിളക്കുകൾ</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">പ്രകാശത്തിന്റെ ചലിക്കുന്ന സ്ഥലങ്ങൾ നീക്കം ചെയ്യുക. ആ തിളക്കം ഇപ്പോഴും ഊഞ്ഞാലാട്ടത്തിന് കഴിയും.</string>
+    <string name="inline_option_16dc3084">നിശബ്ദ മോഡ് സ്വിച്ച്</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">ലേബൽ മാറ്റുക</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">സ്വിച്ച് ഔട്ടിനൊപ്പം കാണിച്ചിരിക്കുന്ന ടെക്സ്റ്റ്.</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">ഇതര പേര്</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">സ്വിച്ച് ലേബൽ നഷ്ടപ്പെടുമ്പോൾ ഇത് കാണിക്കുന്നു. രണ്ട് ഫീൽഡുകളും ശൂന്യമാണെങ്കിൽ, ഐഡന്റിഫയർ ഉപയോഗിക്കുന്നു.</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">പ്രാരംഭ സംസ്ഥാനം</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">ആദ്യ സംസ്ഥാനം തിരഞ്ഞെടുക്കുക. ഓരോ മാറ്റവും ഒരു ഇവന്റ് അയയ്ക്കുന്നു Tasker.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">മൂലക കാഴ്ച</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">വിപുലീകരിച്ച കാഴ്ച</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">ഒരു കോംപാക്റ്റ് ബാർ ടാപ്പിൽ അല്ലെങ്കിൽ കമാൻഡിൽ തുറക്കാൻ കഴിയുന്ന ഒരു വലിയ പാനൽ പ്രാപ്തമാക്കുക. ടെക്സ്റ്റ്, ഇമേജുകൾ, പുരോഗതി, ബട്ടണുകൾ എന്നിവ ചേർക്കുക.</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">എത്രകാലം ഈ ഗ്രൂപ്പ് തുറന്നു നിൽക്കുന്നു?</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">വിപുലീകരിച്ച കാഴ്ച സമയം (കൾ)</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">1 മുതൽ 86400 സെക്കൻഡ് വരെ നൽകുക, Essentials ടിയറിനായി ശൂന്യമായി വിടുക അല്ലെങ്കിൽ അത് ഓഫാക്കാൻ 0 നൽകുക. നിങ്ങൾ മറ്റൊരു പ്രവർത്തനം സജ്ജമാക്കാതെ സമയം അവസാനിക്കുമ്പോൾ പാനൽ അടയ്ക്കുന്നു.</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">ടൈമര് അവസാനിക്കുമ്പോള്</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">സമയം കടന്നുപോകുമ്പോൾ എന്ത് സംഭവിക്കുമെന്ന് തിരഞ്ഞെടുക്കുക. നിങ്ങൾ ഒരു നടപടി തിരഞ്ഞെടുത്തില്ലെങ്കിൽ, പാനൽ തകരുന്നു.</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">ഉള്ളടക്കം കാണുക</string>
+    <string name="inline_large_emoji_icon_7f0e846f">ഹെഡ്ഡർ ഐക്കൺ</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">പാനൽ ഉള്ളടക്കത്തിന് മുകളിലുള്ള ഐക്കൺ.</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">ശീർഷകം കാണുക</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">പാനലിന്റെ മുകളിൽ ടെക്സ്റ്റ്.</string>
+    <string name="inline_view_description_91892d02" formatted="false">വിവരണം കാണുക</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">ഒരു വിവരണം നൽകുക അല്ലെങ്കിൽ നിലവിലെ താപനില പോലുള്ള ഒരു Tasker വേരിയബിൾ ഉപയോഗിക്കുക.</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">പാനൽ ചിത്രം</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">വിപുലീകരിച്ച കാഴ്ചയ്ക്കായി ചിത്രം. ഒരു ഫയൽ തിരഞ്ഞെടുക്കുക, ഒരു വെബ് ലിങ്ക് ഉപയോഗിക്കുക അല്ലെങ്കിൽ Base64 ഇമേജ് ഡാറ്റയിലേക്ക് Tasker വേരിയബിൾ സജ്ജമാക്കുക.</string>
+    <string name="inline_progress_118079a6" formatted="false">പുരോഗതി (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">0 മുതൽ 100 വരെ പ്രോഗ്രസ് ബാർ മൂല്യം, ഉദാഹരണത്തിന് ബാറ്ററി നില അല്ലെങ്കിൽ ടാസ്ക് പുരോഗതി.</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">പുരോഗതി ലേബൽ</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">പുരോഗതി കാണിക്കുന്ന പേജുകളിലെ ബാറിന് മുകളിൽ ഈ ലേബൽ ദൃശ്യമാകുന്നു.</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">വിവര നിരകൾ</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">ഉദാഹരണത്തിന്, ഒരു ലേബലും മൂല്യവും ചേർക്കുക, ഉദാഹരണത്തിന് താപനിലഃ 21 ° C.</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">ഉള്ളടക്ക പേജുകൾ</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">ബട്ടണുകൾ ഉപയോഗിച്ച് നാവിഗേറ്റുചെയ്ത എട്ട് പേജുകൾ വരെ ചേർക്കുക. ഓരോരുത്തർക്കും സ്വന്തം ശീർഷകം, വാചകം, ഇമേജ്, പുരോഗതി, ഇമോജി, വരികൾ എന്നിവ ഉണ്ടായിരിക്കാം.</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">പേജ് മാറ്റം</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker പേജ് നമ്പർ %ti_value ൽ ആരംഭിക്കുന്നു, 1 മുതൽ ആരംഭിക്കുന്നു. “ഇവന്റ് അയയ്ക്കുക” %value വഴി അയയ്ക്കുകയും ചെയ്യുന്നു TAPPED.</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">ടെക്സ്റ്റ് ഇൻപുട്ട് സൂചന</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">ഒരു ടെക്സ്റ്റ് ഫീൽഡ് കാണിക്കുന്നതിന് ഒരു കുറിപ്പ് ചേർക്കുന്നത് പോലുള്ള ഒരു സൂചന നൽകുക. Tasker പ്ലഗിന് സമർപ്പിച്ച വാചകം %ti_value ലഭിക്കുന്നു.</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">ടെക്സ്റ്റ് ഇൻപുട്ട് ബട്ടൺ ലേബൽ</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">“ശരി” ഉപയോഗിക്കാൻ ശൂന്യമായി വിടുക. ബട്ടണും ചെയ്ത കീയും രണ്ടും ടെക്സ്റ്റ് സമർപ്പിക്കുക.</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">അയച്ച ശേഷം വ്യക്തമാക്കുക</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">സമർപ്പിച്ച ശേഷം ടെക്സ്റ്റ് ക്ലിയർ ചെയ്യണോ എന്ന് തിരഞ്ഞെടുക്കുക.</string>
+    <string name="inline_buttons_b1d42693" formatted="false">ബട്ടണുകൾ</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">ബട്ടണുകള് കാണുക</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">ഓരോ വരിയിലും ബട്ടണുകൾ</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">ഒരു വരിയിൽ പരമാവധി ബട്ടണുകൾ തിരഞ്ഞെടുക്കുക. അവലോകനം പേജുകളിൽ രണ്ട്, മറ്റ് പാനലുകളിൽ നാല് എന്നിവയാണ് സ്ഥിരസ്ഥിതി.</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">കാഴ്ചയും വലുപ്പവും</string>
+    <string name="inline_height_dp_84464c55" formatted="false">ഉയരം (dp</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">ഒരു ഓഡിയോ ആഡ്-ഓൺ വേണ്ടി ഉയരം 80-640 dp അല്ലെങ്കിൽ 40-240 dp വരെ സജ്ജമാക്കുക. ഒരു പ്രത്യേക അവലോകന പേജ് ഉയരം മുൻഗണന നൽകുന്നു.</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">പശ്ചാത്തല നിറം കാണുക</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">ഒരു നിറം തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ #101820 പോലുള്ള ഒരു കോഡ് നൽകുക. Essentials പശ്ചാത്തലം ദ്വീപിന്റെ നിറങ്ങൾ ഉപയോഗിക്കുന്നു.</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">ടെക്സ്റ്റ് നിറം കാണുക</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">ഓട്ടോമാറ്റിക് കോൺട്രാസ്റ്റിനായി ശൂന്യമായി വിടുക അല്ലെങ്കിൽ #FFFFFF പോലുള്ള ഒരു നിറം തിരഞ്ഞെടുക്കുക.</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">ആക്സന്റ് നിറം</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">ഘടകം, പുരോഗതി, ബട്ടൺ നിറം, ഉദാ. #FF5722</string>
+    <string name="inline_gestures_fb680a14" formatted="false">ദ്വീപ് ആംഗ്യങ്ങൾ</string>
+    <string name="inline_tap_1b5e4516" formatted="false">കോംപാക്ട് ബാർ ടാപ്പുചെയ്യുക</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">നിങ്ങൾ കോംപാക്റ്റ് ബാർ ടാപ്പുചെയ്യുമ്പോൾ എന്ത് സംഭവിക്കുമെന്ന് തിരഞ്ഞെടുക്കുക. ഇത് ലൈൻ ടാപ്പുചെയ്യുന്നത് മാറ്റുന്നില്ല.</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">അമർത്തിപ്പിടിക്കുക</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">നിങ്ങൾ ഘടകം പിടിക്കുമ്പോൾ എന്ത് സംഭവിക്കുമെന്ന് തിരഞ്ഞെടുക്കുക. കോംപാക്റ്റ് ബാറിൽ, Essentials ൽ സജ്ജീകരിച്ചിരിക്കുന്ന ഒരു ദീർഘകാല പ്രസ് ആക്ഷൻ മുൻഗണന നൽകുന്നു.</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">പശ്ചാത്തല ടാപ്പ്</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">വിപുലീകരിച്ച പാനൽ പശ്ചാത്തലം ടാപ്പുചെയ്യുമ്പോൾ എന്ത് സംഭവിക്കുമെന്ന് തിരഞ്ഞെടുക്കുക.</string>
+    <string name="inline_on_open_f551468d" formatted="false">തുറന്ന</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Essentials മൂലകം തുറക്കണമെന്ന് അഭ്യർത്ഥിക്കുമ്പോൾ എന്താണ് സംഭവിക്കുന്നതെന്ന് തിരഞ്ഞെടുക്കുക. ഇത് പ്രത്യക്ഷപ്പെടുന്ന കാഴ്ചയിൽ നിന്ന് വ്യത്യസ്തമാണ്.</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">അടയ്ക്കാൻ സ്വൈപ്പുചെയ്ത ശേഷം</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">സ്വൈപ്പിംഗ് കാഴ്ച അടയ്ക്കുന്നു. നിങ്ങൾ “മൂലകം നീക്കം ചെയ്യുക” തിരഞ്ഞെടുത്തില്ലെങ്കിൽ ഘടകം സംരക്ഷിക്കപ്പെടുന്നു.</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">പാനൽ തുറക്കുമ്പോൾ</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">വിപുലീകരിച്ച പാനൽ പ്രത്യക്ഷപ്പെടുമ്പോൾ ഒരു പ്രവർത്തനം നടത്തുക, ഉദാ. ഡാറ്റ പുതുക്കുന്നതിന് Tasker അറിയിക്കുക.</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">പാനൽ അടയ്ക്കുമ്പോൾ</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">വിപുലീകരിച്ച പാനൽ അപ്രത്യക്ഷമാകുമ്പോൾ ഒരു പ്രവർത്തനം നടത്തുക. സംരക്ഷിച്ച ഘടകം ഇല്ലാതാക്കി എന്ന് ഇതിനർത്ഥമില്ല.</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">ഓട്ടോമാറ്റിക് നീക്കം ശേഷം</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">അറിയിക്കൽ പോലുള്ള ഘടകം ടൈമർ നീക്കം ചെയ്യുമ്പോൾ എന്തുചെയ്യണമെന്ന് തിരഞ്ഞെടുക്കുക Tasker.</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">ടെക്സ്റ്റ് സമർപ്പിക്കൽ</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker വാചകം ലഭിക്കുന്നു %ti_value. “ഇവന്റ് അയയ്ക്കുക” %value വഴി അയയ്ക്കുകയും ചെയ്യുന്നു TAPPED.</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">പാനൽ പശ്ചാത്തലം ടാപ്പുചെയ്യുമ്പോൾ എന്ത് സംഭവിക്കുമെന്ന് തിരഞ്ഞെടുക്കുക.</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">പാനൽ ലോഡ് ചെയ്യുമ്പോൾ ഒരു പ്രവർത്തനം നടത്തുക. Essentials കാഴ്ച പുനഃസൃഷ്ടിച്ചാൽ ഇത് വീണ്ടും പ്രവർത്തിക്കാം.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">ഗ്രൂപ്പ് അപ്രത്യക്ഷമാകുമ്പോൾ ഒരു പ്രവർത്തനം നടത്തുക. സംരക്ഷിച്ച ഘടകം ഇല്ലാതാക്കി എന്ന് ഇതിനർത്ഥമില്ല.</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">സ്വിച്ച് നീക്കം ചെയ്യുമ്പോൾ ഒരു പ്രവർത്തനം തിരഞ്ഞെടുക്കുക, കാരണം അതിന്റെ ആയുസ്സ് കാലഹരണപ്പെട്ടു.</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">പിന്തുണയില്ലാത്ത ഫീൽഡുകൾ</string>
+    <string name="inline_check_field_1_s_7c59a4e9">പരിശോധിക്കുക “%1$s”.</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">ലിസ്റ്റ് എൻട്രികൾ പരിശോധിക്കുക.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">ഡാറ്റ വളരെ കൂടുതലാണ്. ചെറിയ ചിത്രങ്ങൾ ഉപയോഗിക്കുക അല്ലെങ്കിൽ ഗ്രൂപ്പിനെ വിഭജിക്കുക.</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">അയയ്ക്കാൻ ധാരാളം ഫീൽഡുകൾ ഉണ്ട്.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">ഇൻവെല്ലഡ് ടോക്കൺ.</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">പിന്തുണയില്ലാത്ത ഫീൽഡുകൾഃ %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">അജ്ഞാത തരം: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">ഒരു കോംപാക്റ്റ് ബാറിന്റെ ഐഡി brief. അല്ലെങ്കിൽ attach. ഉപയോഗിച്ച് ആരംഭിക്കാൻ കഴിയില്ല.</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">ഒരു സ്വിച്ച് ഐഡി അടങ്ങിയിരിക്കാൻ കഴിയില്ല =.</string>
+    <string name="builder_shared_colors">പങ്കിട്ട നിറങ്ങൾ</string>
+    <string name="builder_panel_gestures">ആംഗ്യങ്ങൾ കാണുക</string>
+    <string name="builder_haptics_item">മൂലക വൈബ്രേഷനുകൾ</string>
+    <string name="builder_haptics_brief">കാർഡ് വൈബ്രേഷനുകൾ</string>
+    <string name="builder_haptics_attach">പാനൽ വൈബ്രേഷനുകൾ</string>
+    <string name="builder_haptics_option">വൈബ്രേഷൻ മാറ്റുക</string>
+    <string name="builder_haptic_pill">കോംപാക്റ്റ് ബാർ ടാപ്പ്</string>
+    <string name="builder_haptic_line">ലൈൻ ടാപ്പ്</string>
+    <string name="builder_haptic_card">കാർഡ് ടാപ്പ്</string>
+    <string name="builder_haptic_long">അമർത്തിപ്പിടിക്കുക</string>
+    <string name="builder_haptic_background">പശ്ചാത്തല ടാപ്പ്</string>
+    <string name="builder_haptic_button">ബട്ടൺ വൈബ്രേഷൻ</string>
+    <string name="builder_haptic_switch">ടോഗിൾ മാറ്റുക</string>
+    <string name="builder_haptic_pill_help">ദ്വീപ് വൈബ്രേഷൻ ക്രമീകരണങ്ങൾ ഉപയോഗിക്കുക, വൈബ്രേഷൻ ഓഫ് ചെയ്യുക അല്ലെങ്കിൽ നിങ്ങളുടെ സ്വന്തം പാറ്റേൺ തിരഞ്ഞെടുക്കുക.</string>
+    <string name="builder_haptic_line_help">ലൈൻ പീക്ക് ടാപ്പുചെയ്യുമ്പോൾ വൈബ്രേഷൻ.</string>
+    <string name="builder_haptic_card_help">ഈ ഓവർവ്യൂ കാർഡ് ടാപ്പുചെയ്യുമ്പോൾ വൈബ്രേഷൻ.</string>
+    <string name="builder_haptic_long_help">ഈ ഘടകം നടപ്പിലാക്കുമ്പോൾ വൈബ്രേഷൻ.</string>
+    <string name="builder_haptic_background_help">വിപുലീകരിച്ച പശ്ചാത്തലം ടാപ്പുചെയ്യുമ്പോൾ വൈബ്രേഷൻ.</string>
+    <string name="builder_haptic_button_help">എല്ലാ ബട്ടണുകൾക്കും വൈബ്രേഷൻ സജ്ജമാക്കുക. ഓരോ ബട്ടണിനും ഇത് പ്രത്യേകം മാറ്റാൻ കഴിയും.</string>
+    <string name="builder_haptic_switch_help">മാറ്റം മാറുമ്പോൾ വൈബ്രേഷൻ അവസ്ഥ.</string>
+</resources>

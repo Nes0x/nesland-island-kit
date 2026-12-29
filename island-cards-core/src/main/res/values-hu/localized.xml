@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">A JSON objektum kétszer tartalmazza ugyanazt a mezőt. Tartson meg egy értéket minden mezőhöz.</string>
+    <string name="document_invalid">Ellenőrizze az JSON szerkezetet és a fészkelést.</string>
+    <string name="stored_list_unreadable">A mentett listát nem lehetett elolvasni. Nem változott.</string>
+    <string name="invalid_action_target">Ellenőrizze a műveletet, az elem típusát és az azonosítót a változó helyettesítése után.</string>
+    <string name="list_limit">%1$s · Használja a %2$d bejegyzéseket.</string>
+    <string name="list_invalid_entry">%1$s · Bejelentkezés ellenőrzése %2$d.</string>
+    <string name="list_token">%1$s · Távolítsa el a hozzáférési jogkivonatot a bejegyzésből %2$d.</string>
+    <string name="list_missing_label">%1$s · Címke hozzáadása a bejegyzéshez %2$d.</string>
+    <string name="list_nested_command">Távolítsa el a parancsot vagy a beágyazott csoportot a bejegyzésből %1$d.</string>
+    <string name="document_too_large">A fájl túl nagy. Időnként kevesebb elemet importál.</string>
+    <string name="document_missing">Először írja be vagy illessze be JSON.</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">Mutasd egy kapszulában</string>
+    <string name="native_element_presentation_help">Használja a forrásbeállítást, kapcsolja be vagy ki ezt a beállítást, vagy adjon meg egy változót (inherit, on, off, true, false, 1 or 0). A fő szigeti helyszínnek be kell kapcsolnia.</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">Esemény küldése</string>
+    <string name="builder_action_ignore">Figyelmen Kívül Hagyva</string>
+    <string name="builder_action_default">Essentials viselkedés</string>
+    <string name="builder_action_remove">Elem eltávolítása</string>
+    <string name="builder_action_peek">Show vonal</string>
+    <string name="builder_action_keep_alive">Tartsa a panelt hosszabb ideig nyitva</string>
+    <string name="builder_action_clear">Távolítsa el az összeset</string>
+    <string name="builder_action_open_app">Alkalmazás megnyitása</string>
+    <string name="builder_action_republish">Mentett elemek újraküldése</string>
+    <string name="builder_action_batch">Elemek együtt küldése</string>
+    <string name="invalid_button_action">Ellenőrizze a műveleteket a gomb %1$d.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Küldje el Tasker az eseményt, az elem típusát, az azonosítót és az extra adatokat.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">Zárja be a kibővített nézet vagy áttekintő oldalt az elem eltávolítása nélkül.</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">Ne folytasson akciót. Önmagában a Skip nem használja az alapértelmezett Essentials műveletet.</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Használja a Essentials alapértelmezéseket. Bontson ki egy kompakt sávot nézetben, vagy nyisson meg egy áttekintő kártyát.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">Bővítse ezt az elemet. Használja a expand:key-et egy másik elemhez. Egy kompakt sávból a expand:brief önmagában megnyitja a napi áttekintést.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">Zárja be az aktuális nézet vagy áttekintési oldalt. A mentett elem újra megjelenhet.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">Távolítsa el ezt az elemet, és frissítse Essentials.</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">Röviden mutasd a vonalat. Várjon 10 másodpercet, mielőtt újra próbálkozna.</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">Tartsa nyitva az aktuális panelt egy kicsit tovább.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">Távolítsa el az összes mentett elemet, kártyát, mellékletet és opciót.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">Nyissa meg Tasker Island Integration, ha engedélyezi. Ellenkező esetben küldjön egy eseményt a Tasker címre.</string>
+    <string name="inline_pill_4b10a36b" formatted="false">Kompakt sáv</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">Áttekintő kártya</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">Audio melléklet</string>
+    <string name="inline_switch_b512e941" formatted="false">Váltás</string>
+    <string name="inline_command_58bbd39f" formatted="false">Parancsnokság</string>
+    <string name="inline_action_e2921b20" formatted="false">Akció</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">Válassza ki, hogy mit tegyen a sziget elemeivel, például egy kompakt sáv bővítésével vagy egy kártya eltávolításával.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">Elem típusa</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">Válassza ki a vezérelni kívánt elem típusát. Az Eltávolításhoz hagyja üresen, hogy minden típust tartalmazzon.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">Elemazonosító</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">Adja meg a vezérelni kívánt elem azonosítóját.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">Küldendő elemek</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">Adjon hozzá 1-23 elemet a mentéshez és az együttküldéshez.</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">Vonal időtartama (ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">Adja meg az 1000-8000-et ms (1-8 másodperc). Hagyja üresen 5 másodpercig, vagy írja be a 0 értéket a Essentials beállítás használatához.</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">Hozzáférési token</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent szüksége van egy tokenre, hacsak nem engedélyezi a parancsokat anélkül.</string>
+    <string name="inline_general_4847f71b" formatted="false">Általános</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">Adjon az elemnek azonosítót, például akkumulátort. Használja újra ezt az azonosítót a frissítéshez.</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">Extra adatok Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker ezt a szöveget %ti_data kapja az eseményhez.</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">Automatikus eltávolítás</string>
+    <string name="builder_update_item">Egy elem frissítése</string>
+    <string name="builder_pill_position_priority">Pozíció és sorrend</string>
+    <string name="builder_brief_page">Áttekintő kártya oldal</string>
+    <string name="builder_view_pages">Oldalak megtekintése</string>
+    <string name="builder_view_input">Szövegbevitel</string>
+    <string name="builder_view_events">Események megtekintése</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">Eltávolítás után (s)</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">Írja be a 0 értéket az automatikus eltávolítás kikapcsolásához. Az üres mező megtartja az időzítőt a részleges frissítéseken, és törli a csere során.</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">Csak a kitöltött mezőket frissítse</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">Tartsa a mezőket, amelyeket nem változtat. Kapcsolja ki a teljes elem cseréjéhez.</string>
+    <string name="inline_emoji_icon_85c7ffb2">Ikon</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">Válasszon egy ikont a kompakt sávhoz. A pont csak az előnézetben jelöl egy üres kompakt sávot.</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">Egyéni ikon</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">Illessz be egy Base64 kódolású PNG-t a kompakt sáv emojijának lecseréléséhez.</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">Kompakt sáv szövege</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">Szöveg a fényképezőgép által, például 85% vagy a Tasker változó %BATT. Egy ikon veszi az egyik helyet a kompakt sávban.</string>
+    <string name="inline_second_text_d894398a" formatted="false">Második szöveg</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">További kompakt sáv szöveg. Akkor érhető el, ha az ikon és az első szöveg még nem tölti ki mindkét cellát.</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">Alapértelmezett ikonszín a vonal és az egyéni elrendezéshez</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">Sor- és egyéni elrendezési ikonokhoz használják saját szín nélkül. A kompakt sáv ikon külön beállítással rendelkezik.</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">Első szöveg árnyalat</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Az Essentials egyes verziói mindig a téma szövegszínét használják.</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">Második szöveg árnyalat</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">Kompakt rúd ikon árnyalat</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">Az anyagikonok alapértelmezés szerint a sziget akcentusát használják. Az emoji és a beillesztett képek megtartják eredeti színeiket.</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">Az első szöveg csak akkor, ha egyedül van</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">Csak akkor jelenje meg az első szöveget, ha ez az elem egyedül jelenik meg a szigeten.</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">A második szöveg csak akkor, ha egyedül van</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">A második szöveget csak akkor jelenítse meg, ha ez az elem egyedül jelenik meg a szigeten.</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">Ikon csak akkor, ha egyedül van</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">Csak akkor jelenjen meg az ikon, ha ez az elem egyedül jelenik meg a szigeten.</string>
+    <string name="inline_show_pill_809940d5" formatted="false">Kompakt sáv megjelenítése</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">Rejtsd el a kompakt sávot a fényképezőgéppel. Továbbra is kérheti a Essentials sor megjelenítését, vagy nyissa meg a panelt.</string>
+    <string name="inline_placement_33536f11" formatted="false">Elhelyezés</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">A rögzített kompakt rudak a kamera közelében maradnak. A dinamikus kompakt rudak a rendelkezésre álló helyet használják.</string>
+    <string name="inline_priority_b6bcf758" formatted="false">Prioritás</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">Adja meg a 11-100-at (alapértelmezett 30). Az alacsonyabb számok az elsők, kivéve, ha a sorrendet Essentials-ben állítja be.</string>
+    <string name="inline_override_priority_87440d88" formatted="false">Felügyeleti prioritás</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">Adjon meg egy prioritást 11-től 100-ig, hogy felülbírálja megrendelését Essentials-ben. Az alacsonyabb számok az elsők.</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">Közel a swiping</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">Pöccintsen a panel bezárásához. Az elem mentés alatt marad, hacsak nem állít be egy Elem eltávolítása műveletet is.</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">Egyedi kompakt sáv elrendezés</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">Kompakt bártartalom</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">Adjon hozzá egy vagy két mezőt szöveggel, ikonnal vagy mindkettővel. Ez helyettesíti a szokásos kompakt sáv szövegét és ikonját.</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">Vonalbeállítások</string>
+    <string name="inline_show_line_475147c5" formatted="false">Engedélyezze a vonalat</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">A sor egy rövid, szélesebb előnézet a kamera mellett. Ha engedélyezi, nem nyitja meg automatikusan.</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">Vonal ikon árnyalat</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">Változtassa meg az ikon árnyalatát a szélesebb sávban. Felülbírálás nélkül az alapértelmezett ikonfestéket használja.</string>
+    <string name="inline_line_emoji_abc35213">Vonal ikon</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">Hagyja üresen a kompakt sáv ikonjának használatához.</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">Egyéni vonal ikon</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">Az egyéni Base64 PNG helyettesíti a vonali hangulatjeleket. Enélkül a vonal emoji vagy a kompakt sáv ikont használja.</string>
+    <string name="inline_line_start_34fe97da" formatted="false">Szöveg a bal oldalon</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">Szöveg a sor bal oldalán. Hagyja üresen a kompakt sáv szövegének használatát.</string>
+    <string name="inline_line_end_1df16211" formatted="false">Szöveg a jobb oldalon</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">Extra információ a vonal jobb oldalán.</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">Show line a küldés után</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Kérje meg a Essentials-et, hogy a küldés után mutassa meg a sort. Várjon 10 másodpercet a kérések között. A terjeszkedés elsőbbséget élvez.</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">Kibővítés a küldés után</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">Kérje meg a Essentials gombot, hogy a küldés után nyissa meg a panelt. Először kapcsolja be a Kibővített nézetet, és várjon 30 másodpercet a kísérletek között.</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">Kártya címe</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">A cím a kártyasorban látható.</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">Felirat</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">Extra szöveg a kártyán. A pozíciója a kártya alakjától függ.</string>
+    <string name="inline_card_shape_sdk">Kártya alakja</string>
+    <string name="inline_card_shape_help_sdk">Adjon minden kártyának egyedi azonosítót. Az alakzat beállítása Essentials → Sziget → Áttekintés → Szakaszok → Szerkesztés vonatkozik a bővítmény összes kártyájára.</string>
+    <string name="inline_draw_card_content">Egyedi kártyatartalom</string>
+    <string name="inline_draw_card_content_help">Cím, leírás, kép vagy előrehaladási sáv hozzáadása még oldal nélkül is. A kártyaformák támogatása szükséges.</string>
+    <string name="inline_card_tap_action_sdk">A kártyaoldal megnyitása helyett</string>
+    <string name="inline_card_tap_action_help_sdk">A kártyaalakzatokat támogató Essentials verzióinál ez helyettesíti az oldal megnyitását. Az „Esemény küldése” értesíti a Tasker-et, és bezárja az Áttekintést.</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">Áttekintés kártya megjelenése</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">Emoji a kártya bal oldalán, például 📅.</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">Illesszen be egy Base64 kódolású PNG-t a kártya bal oldalán található hangulatjelek cseréjéhez.</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">Jobb oldali szöveg</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">A kártya jobb oldalán látható szöveg.</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">Jobb ikon</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">Jobb ikon.</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">Egyéni jobb ikon</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 jobb ikon.</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">Bal oldali ikon árnyalat</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">Változtassa meg a kártya bal ikonjának árnyalatát. A szöveg továbbra is az Essentials témát követi.</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">Jobb ikon árnyalat</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">Jobb ikon árnyalat. A szöveg Essentials színeket használ.</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">Alternatív cím</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">Akkor használják, ha a kártya címe üres.</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">Az áttekintő kártya megnyitása</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">Nyisson meg egy oldalt, ha megérinti</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">Adjon hozzá egy oldalt a gombok, a bemenet és a további részletek helyével. Az oldal kikapcsolása láthatóvá teszi a kártyát.</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">Amikor megnyílik a kártyaoldal</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">Válassza ki, hogy értesítse-e Tasker, amikor az oldal megnyílik. A gombok használatához vagy a szöveg beírásához tartsa nyitva az oldalt.</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">Használjon kártyafejlécet</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">Használja a kártya címét vagy feliratát, ha egy oldalnak nincs címe vagy leírása.</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">Kezdőoldal magassága</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">Adja meg a 80-tól 640-ig dp. Az oldal 240-től dp kezdődik egyéni tartalommal vagy 96-tól dp anélkül. Essentials átméretezheti.</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">Melléklet a játékos alatt</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">Pálya címe</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">Adja meg a teljes címet. A tok és a szóközök mindkét végén nem számítanak. Hagyja üresen használni ezt a panelt, ha senki más nem egyezik.</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">Az impulzusok közötti idő (ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">Írja be a 250-2000 ms értéket. A rövidebb intervallumok gyorsabbá teszik a ragyogást.</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">Impulzuseltolás (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">Először állítsa be a pulzus intervallumot. Az impulzus elmozdításához Essentials a lejátszási pozícióra van szüksége.</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">Mozgó fények</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">Kapcsolja ki a mozgó fényfoltokat. A ragyogás még mindig pulzálhat az ütemre.</string>
+    <string name="inline_option_16dc3084">Csendes üzemmód kapcsoló</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">Kapcsoló címke</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">A kapcsoló mellett megjelenő szöveg.</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">Alternatív név</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">Megjelenik, ha a kapcsoló címkéje hiányzik. Ha mindkét mező üres, az azonosítót használja.</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">Kezdeti állapot</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">Válassza ki a kezdeti állapotot. Minden módosítás egy eseményt küld Tasker-re.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">Elem nézet</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">Kibővített nézet</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">Nagyobb panel engedélyezése, amely megnyílhat egy kompakt sávon vagy parancson. Szöveg, képek, előrehaladás és gombok hozzáadása.</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">Meddig marad nyitva a panel</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">Kibővített nézet időzítő (ek)</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">Adjon meg 1-86400 másodpercet, hagyja üresen az Essentials időzítőt, vagy adja meg a 0-t a kikapcsoláshoz. A panel bezárul, amikor lejár az idő, hacsak nem állít be egy másik műveletet.</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">Amikor az időzítő véget ér</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">Válassza ki, mi történik, ha lejár az idő. Ha nem választ ki műveletet, a panel összeomlik.</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">Tartalom megtekintése</string>
+    <string name="inline_large_emoji_icon_7f0e846f">Fejléc ikon</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">Ikon a panel tartalma felett.</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">Cím megtekintése</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">Szöveg a panel tetején.</string>
+    <string name="inline_view_description_91892d02" formatted="false">Leírás megtekintése</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">Adjon meg egy leírást, vagy használjon Tasker változót, például az aktuális hőmérsékletet.</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">Panelkép</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">Kép a kibővített nézethez. Válasszon ki egy fájlt, használjon webes hivatkozást, vagy állítson be egy Tasker változót Base64 képadatra.</string>
+    <string name="inline_progress_118079a6" formatted="false">Haladás (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">A folyamatsáv értéke 0 és 100 között, pl. az akkumulátor töltöttségi szintje vagy a feladat előrehaladása.</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">Progress címke</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">Ez a címke a haladást megjelenítő oldalakon a sáv felett jelenik meg.</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">Információs sorok</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">Adjon hozzá egy címkét és egy értéket, például Hőmérséklet: 21°C.</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">Tartalomoldalak</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">Adjon hozzá legfeljebb nyolc oldalt a gombokkal. Mindegyiknek saját címe, szövege, képe, előrehaladása, hangulatjelei és sorai lehetnek.</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">Oldalváltozás</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker az oldalszámot %ti_value-ben kapja meg, 1-től kezdve. A „Küldési esemény” %value-ban is elküldi TAPPED-en keresztül.</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">Szöveges bemeneti tipp</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">Adjon meg egy tippet, például Jegyzet hozzáadása egy szövegmező megjelenítéséhez. A Tasker plugin megkapja a beküldött szöveget %ti_value-ben.</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">Szöveges bemenet gomb címke</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">Hagyja üresen az „OK” használatát. A gomb és a Kész gomb egyaránt elküldi a szöveget.</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">Küldés után tiszta</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">Válassza ki, hogy törölje-e a szöveget a beküldés után.</string>
+    <string name="inline_buttons_b1d42693" formatted="false">Gombok</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">Gombok megtekintése</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">Gombok soronként</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">Válassza ki a soronkénti gombok maximális számát. Az alapértelmezett érték két az áttekintő oldalakon, és négy a többi panelen.</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">Megjelenés és méret</string>
+    <string name="inline_height_dp_84464c55" formatted="false">Magasság (dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">Állítsa a magasságot 80-640 dp, vagy 40-240 dp a hangbővegyhez. A külön áttekintő oldalmagasság elsőbbséget élvez.</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">Háttérszín megtekintése</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">Válasszon ki egy színt, vagy adjon meg egy kódot, például #101820. Essentials háttér használja a sziget színek.</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">Szövegszín megtekintése</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">Hagyja üresen az automatikus kontrasztot, vagy válasszon egy színt, például #FFFFFF.</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">Akcentus színe</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">Elem, haladás és gomb színe, pl. #FF5722</string>
+    <string name="inline_gestures_fb680a14" formatted="false">Sziget gesztusok</string>
+    <string name="inline_tap_1b5e4516" formatted="false">Érintse meg a kompakt sávot</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">Válassza ki, hogy mi történik, ha megérinti a kompakt sávot. Ez nem változtatja meg, hogy a vonal megérintése mit tesz.</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">Hosszú érintés</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">Válassza ki, hogy mi történik, ha lenyomva tartja az elemet. A kompakt sávon a Essentials hosszúnyomású művelet elsőbbséget élvez.</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">Háttércsapás</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">Válassza ki, hogy mi történik, ha a kibővített panel hátterére koppint.</string>
+    <string name="inline_on_open_f551468d" formatted="false">Nyitva</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Válassza ki, hogy mi történik, ha Essentials kéri, hogy az elem megnyíljon. Ez elkülönül a megjelenő nézettől.</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">Miután csúsztatott, hogy bezárja</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">A swiping bezárja a kilátást. Az elem mentésre kerül, kivéve, ha az „Elem eltávolítása” lehetőséget is választja.</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">Amikor megnyílik a panel</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">Futtasson egy műveletet, amikor megjelenik a kibővített panel, pl. értesíti Tasker az adatok frissítéséhez.</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">Amikor a panel bezárul</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">Futtasson egy műveletet, amikor a kibővített panel eltűnik. Ez nem jelenti azt, hogy a mentett elemet törölték.</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">Automatikus eltávolítás után</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">Válassza ki, hogy mit kell tennie, amikor az időzítő eltávolítja az elemet, például értesítés Tasker.</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">A szöveg beküldéséről</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker megkapja a szöveget %ti_value. A „Küldési esemény” %value-ban is elküldi TAPPED-en keresztül.</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">Válassza ki, hogy mi történik, ha a panel hátterére koppint.</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">Futtasson egy műveletet, amikor a panel betöltődik. Újra futhat, ha Essentials újrateremti a nézetet.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">Futtasson egy műveletet, amikor a panel eltűnik. Ez nem jelenti azt, hogy a mentett elemet törölték.</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">Válasszon egy műveletet, amikor a kapcsolót eltávolítják, mert élettartama lejárt.</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">Nem támogatott mezők</string>
+    <string name="inline_check_field_1_s_7c59a4e9">Ellenőrizze a „%1$s” értéket.</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">Ellenőrizze a listabejegyzéseket.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">Túl sok adat. Használjon kisebb képeket, vagy ossza meg a csoportot.</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">Túl sok mezőt kell küldeni.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">Értéktelen token.</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">Nem támogatott mezők: %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">Ismeretlen típus: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">A kompakt sáv azonosítója nem kezdődhet brief. vagy attach. gombbal.</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">A kapcsoló azonosítója nem tartalmazhat =.</string>
+    <string name="builder_shared_colors">Megosztott színek</string>
+    <string name="builder_panel_gestures">Kézmozdulatok megtekintése</string>
+    <string name="builder_haptics_item">Elem rezgések</string>
+    <string name="builder_haptics_brief">Kártya rezgések</string>
+    <string name="builder_haptics_attach">Panel rezgések</string>
+    <string name="builder_haptics_option">Kapcsoló rezgés</string>
+    <string name="builder_haptic_pill">Kompakt rúd</string>
+    <string name="builder_haptic_line">Vonal csap</string>
+    <string name="builder_haptic_card">Kártyacsap</string>
+    <string name="builder_haptic_long">Hosszú érintés</string>
+    <string name="builder_haptic_background">Háttércsapás</string>
+    <string name="builder_haptic_button">Gomb rezgés</string>
+    <string name="builder_haptic_switch">Váltás kapcsoló</string>
+    <string name="builder_haptic_pill_help">Használja a Sziget rezgési beállításait, kapcsolja ki a rezgést, vagy válassza ki a saját mintáját.</string>
+    <string name="builder_haptic_line_help">Rezgés, amikor a vonal bepillantása megérinti.</string>
+    <string name="builder_haptic_card_help">Rezgés, ha ez az áttekintő kártya megérinti.</string>
+    <string name="builder_haptic_long_help">Rezgés, amikor ezt az elemet tartják.</string>
+    <string name="builder_haptic_background_help">Rezgés, ha a kibővített háttér megérinti.</string>
+    <string name="builder_haptic_button_help">Állítsa be a rezgést az összes gombhoz. Minden gombhoz külön-külön módosíthatja.</string>
+    <string name="builder_haptic_switch_help">Rezgés, amikor a kapcsoló állapota megváltozik.</string>
+</resources>

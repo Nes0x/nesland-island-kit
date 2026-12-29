@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">Ang isang JSON bagay ay naglalaman ng parehong patlang ng dalawang beses. Panatilihin ang isang halaga para sa bawat larangan.</string>
+    <string name="document_invalid">Suriin ang JSON istraktura at nesting.</string>
+    <string name="stored_list_unreadable">Ang naka-save na listahan ay hindi maaaring basahin. Naiwan itong hindi nagbabago.</string>
+    <string name="invalid_action_target">Suriin ang pagkilos, uri ng elemento at ID pagkatapos ng variable na pagpapalit.</string>
+    <string name="list_limit">%1$s · Gumamit ng hanggang sa %2$d mga entry.</string>
+    <string name="list_invalid_entry">%1$s · Suriin ang entry %2$d.</string>
+    <string name="list_token">%1$s · Alisin ang token ng pag-access mula sa entry %2$d.</string>
+    <string name="list_missing_label">%1$s · Magdagdag ng label sa entry %2$d.</string>
+    <string name="list_nested_command">Alisin ang utos o nested group mula sa entry %1$d.</string>
+    <string name="document_too_large">Masyadong malaki ang file. Mag-import ng mas kaunting mga elemento sa isang pagkakataon.</string>
+    <string name="document_missing">Ipasok o i-paste muna JSON.</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">Ipakita sa isang kapsula</string>
+    <string name="native_element_presentation_help">Gamitin ang setting ng pinagmulan, i-on o i-off ang pagpipiliang ito, o magpasok ng isang variable (inherit, on, off, true, false, 1 or 0). Ang pangunahing setting ng isla ay dapat na nasa.</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">Magpadala ng kaganapan</string>
+    <string name="builder_action_collapse">Pagbagsak</string>
+    <string name="builder_action_ignore">Huwag Pansinin</string>
+    <string name="builder_action_default">Essentials pag-uugali</string>
+    <string name="builder_action_expand">Palawakin</string>
+    <string name="builder_action_dismiss">Iwaksi</string>
+    <string name="builder_action_remove">Alisin ang elemento</string>
+    <string name="builder_action_peek">Ipakita ang linya</string>
+    <string name="builder_action_keep_alive">Panatilihing bukas ang panel nang mas matagal</string>
+    <string name="builder_action_clear">Alisin ang lahat</string>
+    <string name="builder_action_open_app">Buksan ang app</string>
+    <string name="builder_action_republish">I-resend ang mga naka-save na elemento</string>
+    <string name="builder_action_batch">Magpadala ng mga elemento nang magkasama</string>
+    <string name="invalid_button_action">Suriin ang mga aksyon para sa button %1$d.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Ipadala Tasker ang kaganapan, uri ng elemento, ID at dagdag na data.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">Isara ang pinalawak na pahina ng view o pangkalahatang-ideya nang hindi inaalis ang elemento.</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">Huwag magpatakbo ng isang aksyon. Sa sarili nitong, hindi ginagamit ng Skip ang default na Essentials pagkilos.</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Gumamit ng Essentials mga default. Palawakin ang isang compact bar na may tanawin o magbukas ng isang pangkalahatang-ideya card.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">Palawakin ang elementong ito. Gamitin expand:key para sa ibang elemento. Mula sa isang compact bar, expand:brief nag-iisa ay bubukas ang pang-araw-araw na pangkalahatang-ideya.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">Isara ang kasalukuyang pahina ng view o pangkalahatang-ideya. Ang naka-save na elemento ay maaaring lumitaw muli.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">Alisin ang elementong ito at i-update Essentials.</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">Ipakita ang linya sa madaling sabi. Maghintay ng 10 segundo bago subukang muli.</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">Panatilihing bukas ang kasalukuyang panel nang kaunti pa.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">Alisin ang lahat ng naka-save na elemento, card, attachment at mga opsyon.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">Buksan Tasker Island Integration kung pinapayagan. Kung hindi, magpadala ng isang kaganapan sa Tasker.</string>
+    <string name="inline_pill_4b10a36b" formatted="false">Maliit na bar</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">Pangkalahatang-ideya ng card</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">Pagkakabit ng audio</string>
+    <string name="inline_switch_b512e941" formatted="false">Lumipat</string>
+    <string name="inline_command_58bbd39f" formatted="false">Utos</string>
+    <string name="inline_action_e2921b20" formatted="false">Pagkilos</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">Piliin kung ano ang gagawin sa mga elemento ng Island, tulad ng pagpapalawak ng isang compact bar o pag-alis ng isang card.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">Uri ng elemento</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">Piliin ang uri ng elemento upang makontrol. Para sa Alisin ang lahat, mag-iwan ng blangko upang isama ang bawat uri.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">Elemento ID</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">Ipasok ang ID ng elemento na nais mong kontrolin.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">Mga elementong ipapadala</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">Magdagdag ng 1 hanggang 23 elemento upang i-save at ipadala nang magkasama.</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">Tagal ng linya (ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">Ipasok ang 1000 hanggang 8000 ms (1 hanggang 8 segundo). Mag-iwan ng blangko para sa 5 segundo o ipasok ang 0 upang gamitin ang Essentials setting.</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">Mag-access ng token</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent ay nangangailangan ng isang token maliban kung pinapayagan mo ang mga utos na walang isa.</string>
+    <string name="inline_general_4847f71b" formatted="false">Pangkalahatan</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">Bigyan ang elemento ng isang ID tulad ng baterya. Gamitin muli ang ID na ito upang i-update ito.</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">Dagdag na data para sa Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker natatanggap ang tekstong ito sa %ti_data kasama ang kaganapan.</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">Awtomatikong pag-alis</string>
+    <string name="builder_update_item">Pag-update ng isang elemento</string>
+    <string name="builder_pill_position_priority">Posisyon at kaayusan</string>
+    <string name="builder_brief_page">Pangkalahatang pahina ng card</string>
+    <string name="builder_view_pages">Tingnan ang mga pahina</string>
+    <string name="builder_view_input">Input ng teksto</string>
+    <string name="builder_view_events">Tingnan ang mga kaganapan</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">Alisin pagkatapos (s)</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">Ipasok ang 0 upang i-off ang awtomatikong pag-alis. Ang isang blangko na patlang ay nagpapanatili ng timer sa bahagyang mga pag-update at nililimas ito sa kapalit.</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">I-update lamang ang mga patlang na iyong pinupunan</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">Panatilihin ang mga patlang na hindi ka nagbabago. I-off ito upang palitan ang buong elemento.</string>
+    <string name="inline_emoji_icon_85c7ffb2">Icon</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">Pumili ng isang icon para sa compact bar. Ang isang tuldok ay nagmamarka ng isang walang laman na compact bar lamang sa preview.</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">Pasadyang icon</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">I-paste ang isang Base64-naka-encode PNG upang palitan ang compact bar emoji.</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">Compact na teksto ng bar</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">Teksto sa pamamagitan ng camera, tulad ng 85% o ang Tasker variable %BATT. Ang isang icon ay tumatagal ng isa sa dalawang mga spot sa compact bar.</string>
+    <string name="inline_second_text_d894398a" formatted="false">Pangalawang teksto</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">Karagdagang teksto ng compact bar. Magagamit kapag ang icon at unang teksto ay hindi pa napupuno ang parehong mga cell.</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">Default na kulay ng icon para sa linya at pasadyang layout</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">Ginagamit para sa mga icon ng linya at pasadyang layout nang walang kanilang sariling kulay. Ang icon ng compact bar ay may hiwalay na setting.</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">Unang text tint</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Ang ilang mga bersyon ng Essentials ay palaging gumagamit ng kulay ng teksto ng tema.</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">Pangalawang text tint</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">Compact na icon ng bar na tint</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">Ginagamit ng mga icon ng materyal ang accent ng Island bilang default. Ang Emoji at mga na-paste na imahe ay nagpapanatili ng kanilang mga orihinal na kulay.</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">Unang text lang kapag nag-iisa</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">Ipakita lamang ang unang teksto kapag ang elementong ito ay ipinapakita nang mag-isa sa Isla.</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">Pangalawang teksto lamang kapag nag-iisa</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">Ipakita lamang ang pangalawang teksto kapag ang elementong ito ay ipinapakita nang mag-isa sa Isla.</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">Icon lang kapag nag-iisa</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">Ipakita lamang ang icon kapag ang elementong ito ay ipinapakita nang mag-isa sa Isla.</string>
+    <string name="inline_show_pill_809940d5" formatted="false">Ipakita ang compact bar</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">Itago ang compact bar sa pamamagitan ng camera. Maaari mo pa ring hilingin Essentials na ipakita ang linya nito o buksan ang panel nito.</string>
+    <string name="inline_placement_33536f11" formatted="false">Paglalagay</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">Ang mga naka-pin na compact bar ay mananatili malapit sa camera. Ginagamit ng mga dynamic na compact bar ang magagamit na espasyo.</string>
+    <string name="inline_priority_b6bcf758" formatted="false">Priyoridad</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">Ipasok ang 11 hanggang 100 (default 30). Ang mga mas mababang numero ay nauuna maliban kung nagtakda ka ng isang order sa Essentials.</string>
+    <string name="inline_override_priority_87440d88" formatted="false">I-override ang priyoridad</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">Magpasok ng isang priyoridad mula 11 hanggang 100 upang i-override ang iyong order sa Essentials. Ang mga mas mababang numero ay nauuna.</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">Malapit sa pag-swipe</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">Mag-swipe upang isara ang panel. Ang elemento ay mananatiling naka-save maliban kung nagtakda ka rin ng isang pagkilos ng elemento ng Alisin.</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">Custom na compact bar layout</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">Mga nilalaman ng compact bar</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">Magdagdag ng isa o dalawang mga patlang na may teksto, isang icon, o pareho. Pinapalitan nito ang regular na compact bar text at icon.</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">Mga setting ng linya</string>
+    <string name="inline_show_line_475147c5" formatted="false">Pahintulutan ang linya</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">Ang linya ay isang maikli, mas malawak na preview sa tabi ng camera. Ang pagpapahintulot dito ay hindi awtomatikong buksan ito.</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">- Icon ng linya tint</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">Baguhin ang icon tint sa mas malawak na bar. Nang walang isang override, ang default na icon tint ay ginagamit.</string>
+    <string name="inline_line_emoji_abc35213">Icon ng linya</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">Mag-iwan ng blangko upang magamit ang icon ng compact bar.</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">Custom na icon ng linya</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">Ang isang pasadyang Base64 PNG ay pumapalit sa emoji ng linya. Kung wala ito, ginagamit ang line emoji o compact bar icon.</string>
+    <string name="inline_line_start_34fe97da" formatted="false">Teksto sa kaliwa</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">Text sa kaliwa ng linya. Mag-iwan ng blangko upang gamitin ang compact bar text.</string>
+    <string name="inline_line_end_1df16211" formatted="false">Teksto sa kanan</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">Dagdag na impormasyon sa kanan ng linya.</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">Ipakita ang linya pagkatapos magpadala</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Hilingin Essentials na ipakita ang linya pagkatapos magpadala. Maghintay ng 10 segundo sa pagitan ng mga kahilingan. Ang pagpapalawak ay tumatagal ng priyoridad.</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">Palawakin pagkatapos ipadala</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">Hilingin Essentials na buksan ang panel pagkatapos magpadala. I-on muna ang Expanded view, at maghintay ng 30 segundo sa pagitan ng mga pagtatangka.</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">Pamagat ng card</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">Pamagat na ipinapakita sa hilera ng card.</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">Subtitle</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">Dagdag na teksto sa card. Ang posisyon nito ay depende sa hugis ng card.</string>
+    <string name="inline_card_shape_sdk">Hugis ng card</string>
+    <string name="inline_card_shape_help_sdk">Bigyan ang bawat card ng isang natatanging ID. Ang hugis na itinakda sa Essentials → Island → Pangkalahatang-ideya → Mga Seksyon → I-edit ang naaangkop sa lahat ng card mula sa add-on na ito.</string>
+    <string name="inline_draw_card_content">Custom na nilalaman ng card</string>
+    <string name="inline_draw_card_content_help">Magdagdag ng pamagat, paglalarawan, imahe o progress bar kahit na walang pahina. Nangangailangan ng suporta para sa mga hugis ng card.</string>
+    <string name="inline_card_tap_action_sdk">Sa halip na buksan ang pahina ng card</string>
+    <string name="inline_card_tap_action_help_sdk">Sa mga bersyon ng Essentials na sumusuporta sa mga hugis ng card, pinapalitan nito ang pagbubukas ng pahina. “Magpadala ng kaganapan” ay nag-aabisuhan Tasker at isinasara ang Pangkalahatang-ideya.</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">Pangkalahatang hitsura ng card</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">Emoji sa kaliwa ng card, tulad ng 📅.</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">I-paste ang isang Base64-naka-encode PNG upang palitan ang emoji sa kaliwa ng card.</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">Kanang-side na teksto</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">Text na ipinapakita sa kanan ng card.</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">Tamang icon</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">Tamang icon.</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">Pasadyang kanang icon</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 tamang icon.</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">Kaliwang icon na tint</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">Baguhin ang tint ng kaliwang icon ng card. Sumusunod pa rin ang teksto sa Essentials tema.</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">Tamang icon na tint</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">Tamang icon tint. Gumagamit ang teksto ng Essentials mga kulay.</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">Alternatibong pamagat</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">Ginamit kapag blangko ang pamagat ng card.</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">Pagbubukas ng pangkalahatang-ideya card</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">Buksan ang isang pahina kapag na-tap</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">Magdagdag ng isang pahina na may puwang para sa mga pindutan, input at higit pang mga detalye. Ang pag-off ng pahina ay nagpapanatili sa nakikita ng card.</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">Kapag nagbukas ang pahina ng card</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">Piliin kung aabisuhan Tasker kapag nagbukas ang pahina. Upang magamit ang mga pindutan o magpasok ng teksto, panatilihing bukas ang pahina.</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">Gumamit ng card header</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">Gamitin ang card title o subtitle kapag walang title o description ang isang pahina.</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">Panimulang taas ng pahina</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">Ipasok ang 80 hanggang 640 dp. Ang pahina ay nagsisimula sa 240 dp na may pasadyang nilalaman o 96 dp nang wala ito. Essentials ay maaaring baguhin ang laki nito.</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">Attachment sa ibaba ng manlalaro</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">Subaybayan ang pamagat</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">Ipasok ang buong pamagat. Ang kaso at mga puwang sa alinman sa dulo ay hindi mahalaga. Mag-iwan ng blangko upang gamitin ang panel na ito kapag walang ibang tumutugma.</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">Oras sa pagitan ng pulses (ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">Ipasok ang 250-2000 ms. Ang mas maiikling agwat ay ginagawang mas mabilis ang glow pulse.</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">Pagkaantala ng pulso (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">Itakda muna ang agwat ng pulso. Upang ilipat ang pulso, Essentials ay nangangailangan ng posisyon sa pag-playback.</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">Paglipat ng mga ilaw</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">Patayin ang mga gumagalaw na spot ng liwanag. Ang glow ay maaari pa ring pulso sa matalo.</string>
+    <string name="inline_option_16dc3084">Tahimik na switch ng mode</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">Magpalit ng label</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">Teksto na ipinapakita sa tabi ng switch.</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">Alternatibong pangalan</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">Ipinapakita kung kailan nawawala ang label ng switch. Kung ang parehong mga patlang ay blangko, ang identifier ay ginagamit.</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">Paunang estado</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">Piliin ang unang estado. Ang bawat pagbabago ay nagpapadala ng isang kaganapan sa Tasker.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">Elemento tingnan</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">Pinalawak na view</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">Paganahin ang isang mas malaking panel na maaaring magbukas sa isang compact bar tap o command. Magdagdag ng teksto, mga imahe, pag-unlad at mga pindutan.</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">Gaano katagal mananatiling bukas ang panel</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">Pinalawak na pagtingin sa timer (mga)</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">Ipasok ang 1 hanggang 86400 segundo, mag-iwan ng blangko para sa Essentials timer o ipasok ang 0 upang i-off ito. Isinasara ng panel kapag naubos ang oras maliban kung nagtakda ka ng isa pang aksyon.</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">Kapag natapos na ang timer</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">Piliin kung ano ang mangyayari kapag naubos ang oras. Kung hindi ka pumili ng isang aksyon, ang panel ay bumagsak.</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">Tingnan ang nilalaman</string>
+    <string name="inline_large_emoji_icon_7f0e846f">Icon ng header</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">Icon sa itaas ng nilalaman ng panel.</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">Tingnan ang pamagat</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">Text sa ibabaw ng panel.</string>
+    <string name="inline_view_description_91892d02" formatted="false">Tingnan ang paglalarawan</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">Magpasok ng isang paglalarawan o gumamit ng isang Tasker variable, tulad ng kasalukuyang temperatura.</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">Larawan ng panel</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">Larawan para sa pinalawak na view. Pumili ng isang file, gumamit ng isang web link o magtakda ng isang Tasker variable sa Base64 data ng imahe.</string>
+    <string name="inline_progress_118079a6" formatted="false">Pag-unlad (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">Halaga ng progress bar mula 0 hanggang 100, antas ng baterya o pag-unlad ng gawain.</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">Label ng pag-unlad</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">Lumilitaw ang label na ito sa itaas ng bar sa mga pahina na nagpapakita ng pag-unlad.</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">Mga hanay ng impormasyon</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">Magdagdag ng label at halaga, halimbawa Temperature: 21°C.</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">Mga pahina ng nilalaman</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">Magdagdag ng hanggang walong pahina na na-navigate gamit ang mga pindutan. Ang bawat isa ay maaaring magkaroon ng sarili nitong pamagat, teksto, imahe, pag-unlad, emoji at mga hilera.</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">Sa pagbabago ng pahina</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker ay makakakuha ng numero ng pahina sa %ti_value, simula sa 1. “Magpadala rin ng kaganapan” sa pamamagitan ng %value sa pamamagitan ng TAPPED.</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">Pahiwatig ng input ng teksto</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">Magpasok ng isang pahiwatig, tulad ng Magdagdag ng isang tala, upang ipakita ang isang patlang ng teksto. Ang Tasker plugin ay tumatanggap ng isinumiteng teksto sa %ti_value.</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">Label ng pindutan ng input ng teksto</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">Mag-iwan ng blangko upang gamitin ang “OK”. Ang pindutan at ang Tapos na key ay parehong nagsumite ng teksto.</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">Malinaw pagkatapos magpadala</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">Piliin kung i-clear ang teksto pagkatapos ng pagsusumite.</string>
+    <string name="inline_buttons_b1d42693" formatted="false">Mga Pindutan</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">Tingnan ang mga pindutan</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">Mga pindutan sa bawat hilera</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">Piliin ang maximum na bilang ng mga pindutan sa bawat hilera. Ang default ay dalawa sa mga pahina ng pangkalahatang-ideya at apat sa iba pang mga panel.</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">Hitsura at laki</string>
+    <string name="inline_height_dp_84464c55" formatted="false">Taas (dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">Itakda ang taas sa 80-640 dp, o 40-240 dp para sa isang audio add-on. Ang isang hiwalay na pangkalahatang-ideya na taas ng pahina ay tumatagal ng priyoridad.</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">Tingnan ang kulay ng background</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">Pumili ng isang kulay o magpasok ng isang code tulad ng #101820. Essentials background ay gumagamit ng mga kulay Island.</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">Tingnan ang kulay ng teksto</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">Mag-iwan ng blangko para sa awtomatikong kaibahan o pumili ng isang kulay, tulad ng #FFFFFF.</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">Kulay ng accent</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">Elemento, pag-unlad at kulay ng pindutan, hal. #FF5722.</string>
+    <string name="inline_gestures_fb680a14" formatted="false">Mga kilos ng isla</string>
+    <string name="inline_tap_1b5e4516" formatted="false">I-tap ang compact bar</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">Piliin kung ano ang mangyayari kapag na-tap mo ang compact bar. Hindi nito binabago kung ano ang ginagawa ng pag-tap sa linya.</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">Pindutin nang matagal</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">Piliin kung ano ang mangyayari kapag hawak mo ang elemento. Sa compact bar, ang isang long-press action na itinakda sa Essentials ay tumatagal ng priyoridad.</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">I-background ang tap</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">Piliin kung ano ang mangyayari kapag na-tap ang pinalawak na background ng panel.</string>
+    <string name="inline_on_open_f551468d" formatted="false">Sa bukas</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Piliin kung ano ang mangyayari kapag Essentials humiling na buksan ang elemento. Ito ay hiwalay sa hitsura na lumilitaw.</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">Pagkatapos mag-swipe upang isara</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">Ang pag-swipe ay nagsasara ng tanawin. Ang elemento ay mananatiling naka-save maliban kung pipiliin mo rin ang \"alisin ang elemento\".</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">Kapag nagbukas ang panel</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">Magpatakbo ng isang aksyon kapag lumitaw ang pinalawak na panel, hal. abisuhan Tasker upang i-refresh ang data.</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">Kapag nagsara ang panel</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">Magpatakbo ng isang aksyon kapag nawala ang pinalawak na panel. Hindi ito nangangahulugan na ang nai-save na elemento ay tinanggal.</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">Pagkatapos ng awtomatikong pag-alis</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">Piliin kung ano ang gagawin kapag tinanggal ng timer ang elemento, tulad ng pag-abiso Tasker.</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">Sa pagsusumite ng teksto</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker ay makakakuha ng teksto sa %ti_value. “Magpadala rin ng kaganapan” sa pamamagitan ng %value sa pamamagitan ng TAPPED.</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">Piliin kung ano ang mangyayari kapag na-tap ang background ng panel.</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">Magpatakbo ng isang aksyon kapag naglo-load ang panel. Maaari itong tumakbo muli kung Essentials muling nilikha ang pananaw.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">Magpatakbo ng isang aksyon kapag nawala ang panel. Hindi ito nangangahulugan na ang nai-save na elemento ay tinanggal.</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">Pumili ng isang aksyon kapag tinanggal ang switch dahil nag-expire ang buhay nito.</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">Hindi sinusuportahang mga patlang</string>
+    <string name="inline_check_field_1_s_7c59a4e9">Suriin ang “%1$s”.</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">Suriin ang mga entry sa listahan.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">Masyadong maraming data. Gumamit ng mas maliliit na larawan o hatiin ang grupo.</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">Masyadong maraming mga patlang upang ipadala.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">Hindi wastong token.</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">Hindi sinusuportahang mga patlang: %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">Hindi kilalang uri: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">Ang ID ng isang compact bar ay hindi maaaring magsimula sa brief. o attach..</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">Ang isang switch ID ay hindi maaaring maglaman =.</string>
+    <string name="builder_shared_colors">Mga nakabahaging kulay</string>
+    <string name="builder_panel_gestures">Tingnan ang mga kilos</string>
+    <string name="builder_haptics_item">Mga vibration ng elemento</string>
+    <string name="builder_haptics_brief">Mga vibration ng card</string>
+    <string name="builder_haptics_attach">Mga vibrations ng panel</string>
+    <string name="builder_haptics_option">Lumipat ng panginginig ng boses</string>
+    <string name="builder_haptic_pill">Compact na pag-tap ng bar</string>
+    <string name="builder_haptic_line">I-tap ang linya</string>
+    <string name="builder_haptic_card">I-tap ang card</string>
+    <string name="builder_haptic_long">Pindutin nang matagal</string>
+    <string name="builder_haptic_background">I-background ang tap</string>
+    <string name="builder_haptic_button">Vibration ng pindutan</string>
+    <string name="builder_haptic_switch">Lumipat ng toggle</string>
+    <string name="builder_haptic_pill_help">Gamitin ang mga setting ng vibration ng Island, i-off ang vibration o piliin ang iyong sariling pattern.</string>
+    <string name="builder_haptic_line_help">Vibration kapag na-tap ang line peek.</string>
+    <string name="builder_haptic_card_help">Vibration kapag na-tap ang overview card na ito.</string>
+    <string name="builder_haptic_long_help">Vibration kapag ang elementong ito ay gaganapin.</string>
+    <string name="builder_haptic_background_help">Pangingin kapag na-tap ang pinalawak na background.</string>
+    <string name="builder_haptic_button_help">Magtakda ng panginginig ng boses para sa lahat ng mga pindutan. Maaari mong baguhin ito para sa bawat pindutan nang hiwalay.</string>
+    <string name="builder_haptic_switch_help">Ang panginginig ng boses kapag nagbago ang switch ay nagbabago ng estado.</string>
+</resources>

@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">Et JSON objekt inneholder samme felt to ganger. Hold en verdi for hvert felt.</string>
+    <string name="document_invalid">Sjekk strukturen JSON og hekke.</string>
+    <string name="stored_list_unreadable">Den lagrede listen kunne ikke leses. Den ble stående uendret.</string>
+    <string name="invalid_action_target">Kontroller handlingen, elementtypen og ID etter variabel substitusjon.</string>
+    <string name="list_limit">%1$s · Bruk opp til %2$d oppføringer.</string>
+    <string name="list_invalid_entry">%1$s · Sjekk oppføring %2$d.</string>
+    <string name="list_token">%1$s · Fjern tilgangstoken fra oppføring %2$d.</string>
+    <string name="list_missing_label">%1$s · Legg til en etikett til oppføring %2$d.</string>
+    <string name="list_nested_command">Fjern kommandoen eller den nestede gruppen fra oppføring %1$d.</string>
+    <string name="document_too_large">Filen er for stor. Importer færre elementer av gangen.</string>
+    <string name="document_missing">Skriv inn eller lim inn JSON først.</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">Vis i kapsel</string>
+    <string name="native_element_presentation_help">Bruk kildeinnstillingen, vri dette alternativet på eller av, eller skriv inn en variabel (inherit, on, off, true, false, 1 or 0). Hovedøya-innstillingen må være på.</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">Send hendelse</string>
+    <string name="builder_action_ignore">Ignorer</string>
+    <string name="builder_action_default">Essentials Oppførsel</string>
+    <string name="builder_action_remove">Fjern element</string>
+    <string name="builder_action_peek">Vis linje</string>
+    <string name="builder_action_keep_alive">Hold panelet åpent lenger</string>
+    <string name="builder_action_clear">Fjern alle</string>
+    <string name="builder_action_open_app">Åpne app</string>
+    <string name="builder_action_republish">Sende lagrede elementer</string>
+    <string name="builder_action_batch">Send elementer sammen</string>
+    <string name="invalid_button_action">Sjekk handlingene for knapp %1$d.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Send Tasker hendelse, elementtype, ID og ekstra data.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">Lukk den utvidede visningen eller oversiktssiden uten å fjerne elementet.</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">Ikke gjør noe. På egen hånd bruker Skip ikke standard Essentials-handlingen.</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Bruk Essentials standardinnstillinger. Utvid en kompakt bar med en visning eller åpne et oversiktskort.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">Utvid dette elementet. Bruk expand:key for et annet element. Fra en kompakt bar åpner expand:brief alene den daglige oversikten.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">Lukk gjeldende visnings- eller oversiktsside. Det lagrede elementet kan vises igjen.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">Fjern dette elementet og oppdatere Essentials.</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">Vis linjen kort. Vent 10 sekunder før du prøver igjen.</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">Hold det nåværende panelet åpne litt lenger.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">Fjern alle lagrede elementer, kort, vedlegg og alternativer.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">Åpne Tasker Island Integration hvis det er tillatt. Ellers, send en hendelse til Tasker.</string>
+    <string name="inline_pill_4b10a36b" formatted="false">Kompakt felt</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">Oversikt kort</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">Lydvedlegg</string>
+    <string name="inline_switch_b512e941" formatted="false">Switch-prosjektet</string>
+    <string name="inline_command_58bbd39f" formatted="false">Kommando</string>
+    <string name="inline_action_e2921b20" formatted="false">Action</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">Velg hva du skal gjøre med øyelementer, for eksempel å utvide en kompakt bar eller fjerne et kort.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">Elementtype</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">Velg typen element for å kontrollere. For Fjern alle, la det være tomt for å inkludere alle typer.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">Element-ID-en</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">Skriv inn ID-en til elementet du vil kontrollere.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">Elementer å sende</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">Legg til 1 til 23 elementer for å lagre og sende sammen.</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">Linje varighet (ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">Skriv inn 1000 til 800 ms (1 til 8 sekunder). La det stå tomt i 5 sekunder eller skriv inn 0 for å bruke Essentials-innstillingen.</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">Tilgang token</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent trenger et symbol med mindre du tillater kommandoer uten en.</string>
+    <string name="inline_general_4847f71b" formatted="false">General</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">Gi elementet en ID som batteri. Gjenbruk denne ID-en til å oppdatere den.</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">Ekstra data for Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker mottar denne teksten i %ti_data med hendelsen.</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">Automatisk fjerning</string>
+    <string name="builder_update_item">Oppdatering av et element</string>
+    <string name="builder_pill_position_priority">Posisjon og rekkefølge</string>
+    <string name="builder_brief_page">Oversikt kortside</string>
+    <string name="builder_view_pages">Vise sider</string>
+    <string name="builder_view_input">Tekst inndata</string>
+    <string name="builder_view_events">Se hendelser</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">Fjern etter (s)</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">Skriv inn 0 for å slå av automatisk fjerning. Et tomt felt holder tidtakeren på delvise oppdateringer og fjerner det på utskifting.</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">Oppdater bare feltene du fyller ut</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">Hold feltene du ikke forandrer deg. Slå av dette for å erstatte hele elementet.</string>
+    <string name="inline_emoji_icon_85c7ffb2">Ikon</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">Velg et ikon for den kompakte linjen. En prikk markerer bare en tom kompakt bar i forhåndsvisningen.</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">Custom ikon</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">Lim inn en Base64-kodet PNG for å erstatte den kompakte stangen emoji.</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">Kompakt bartekst</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">Tekst av kameraet, for eksempel 85% eller Tasker variabelen %BATT. Et ikon tar ett av de to stedene i den kompakte linjen.</string>
+    <string name="inline_second_text_d894398a" formatted="false">Andre tekst</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">Ekstra kompakt bartekst. Tilgjengelig når ikonet og første tekst ikke allerede fyller begge cellene.</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">Standard ikonfarge for linje og tilpasset layout</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">Brukes for linje og egendefinerte layout ikoner uten sin egen farge. Det kompakte linjeikonet har en egen innstilling.</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">Første tekst fargetone</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Noen versjoner av Essentials bruker alltid tematekstfargen.</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">Andre tekst fargetone</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">Kompakt bar ikon fargetone</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">Materialikoner bruker øyas aksent som standard. Emoji og limte bilder holder sine opprinnelige farger.</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">Første tekst bare når alene</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">Vis den første teksten bare når dette elementet vises alene på øya.</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">Andre tekst bare når alene</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">Vis den andre teksten bare når dette elementet vises alene på øya.</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">Ikon bare når det er alene</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">Vis ikonet bare når dette elementet vises alene på øya.</string>
+    <string name="inline_show_pill_809940d5" formatted="false">Vis kompakt bar</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">Gjem den kompakte baren ved kameraet. Du kan fortsatt be Essentials om å vise sin linje eller åpne sitt panel.</string>
+    <string name="inline_placement_33536f11" formatted="false">Plassering</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">Festet kompakte barer holder seg i nærheten av kameraet. Dynamiske kompakte stenger bruker ledig plass.</string>
+    <string name="inline_priority_b6bcf758" formatted="false">Prioritet</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">Skriv inn 11 til 100 (standard 30). Lavere tall kommer først med mindre du setter en bestilling i Essentials.</string>
+    <string name="inline_override_priority_87440d88" formatted="false">Overstyringsprioritet</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">Skriv inn en prioritet fra 11 til 100 for å overstyre bestillingen din i Essentials. Lavere tall kommer først.</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">I nærheten av å sveipe</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">Sveip for å stenge panelet. Elementet forblir lagret med mindre du også angir en Fjernelementhandling.</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">Tilpasset kompakt bar layout</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">Kompakt barinnhold</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">Legg til ett eller to felt med tekst, et ikon eller begge deler. Dette erstatter den vanlige kompakte linjeteksten og ikonet.</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">Linjeinnstillinger</string>
+    <string name="inline_show_line_475147c5" formatted="false">Tillate linjen</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">Linjen er en kort, bredere forhåndsvisning ved siden av kameraet. Å tillate den åpner den ikke automatisk.</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">Linje ikon fargetone</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">Endre ikonfargen i den bredere linjen. Uten overstyring brukes standardikonets fargetone.</string>
+    <string name="inline_line_emoji_abc35213">Linje ikon</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">La det tomme være å bruke det kompakte linjeikonet.</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">Custom linje ikon</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">En tilpasset Base64 PNG erstatter linjen emoji. Uten det brukes linjen emoji eller kompakt stang ikon.</string>
+    <string name="inline_line_start_34fe97da" formatted="false">Tekst til venstre</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">Tekst til venstre for linjen. La det stå tomt for å bruke den kompakte linjeteksten.</string>
+    <string name="inline_line_end_1df16211" formatted="false">Tekst til høyre</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">Ekstra informasjon om linjens rett.</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">Vis linje etter sending</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Spør Essentials om å vise linjen etter sending. Vent 10 sekunder mellom forespørsler. Utvidelse prioriteres.</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">Utvid etter sending</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">Be Essentials åpne panelet etter sending. Slå på Utvidet visning først, og vent 30 sekunder mellom forsøk.</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">Korttittel</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">Tittelen som vises i kortraden.</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">Undertittel</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">Ekstra tekst på kortet. Dens posisjon avhenger av kortformen.</string>
+    <string name="inline_card_shape_sdk">Kortform</string>
+    <string name="inline_card_shape_help_sdk">Gi hvert kort en unik ID. Figuren som er satt i Essentials → Island → Oversikt → Seksjoner → Rediger gjelder for alle kort fra dette tillegget.</string>
+    <string name="inline_draw_card_content">Tilpasset kortinnhold</string>
+    <string name="inline_draw_card_content_help">Legg til en tittel, beskrivelse, bilde eller fremdriftslinje selv uten en side. Krever støtte for kortformer.</string>
+    <string name="inline_card_tap_action_sdk">I stedet for å åpne kortsiden</string>
+    <string name="inline_card_tap_action_help_sdk">På versjoner av Essentials som støtter kortformer, erstatter dette å åpne siden. «Send-hendelse» varsler Tasker og avslutter Oversikt.</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">Oversikt kort utseende</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">Emoji til venstre på kortet, for eksempel 📅.</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">Lim inn en Base64-kodet PNG for å erstatte emoji til venstre for kortet.</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">Høyre side tekst</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">Tekst som vises til høyre for kortet.</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">Høyre ikon</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">Høyre ikon.</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">Egendefinert høyre ikon</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 Høyre ikon.</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">Venstre ikon fargetone</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">Endre fargen på kortets venstre ikon. Teksten følger fortsatt Essentials temaet.</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">Høyre ikon fargetone</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">Høyre ikon fargetone. Teksten bruker Essentials farger.</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">Alternative titler</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">Brukes når korttittelen er tom.</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">Åpner oversiktskortet</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">Åpne en side når du er tappet</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">Legg til en side med plass for knapper, innspill og mer informasjon. Å slå av siden av holder kortet synlig.</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">Når kortsiden åpnes</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">Velg om du vil varsle Tasker når siden åpnes. Hvis du vil bruke knapper eller skriver inn tekst, holder du siden åpen.</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">Bruk kort header</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">Bruk korttittelen eller underteksten når en side ikke har noen tittel eller beskrivelse.</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">Startsidehøyde</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">Inngi 80 til 640 dp. Siden starter ved 240 dp med tilpasset innhold eller 96 dp uten det. Essentials kan endre størrelsen på den.</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">Vedlegg under spilleren</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">Spor tittel</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">Skriv inn hele tittelen. Sak og mellomrom i hver ende spiller ingen rolle. La det være tomt for å bruke dette panelet når ingen andre passer.</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">Tid mellom pulsene (ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">Innlegg 250-2000 ms. Kortere intervaller gjør gløden puls raskere.</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">Pulsforskyvning (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">Sett pulsintervallet først. For å skifte puls, Essentials trenger avspillingsposisjonen.</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">Flytte lys</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">Slå av de bevegelige stedene av lys. Gløden kan fortsatt pulsere til rytmen.</string>
+    <string name="inline_option_16dc3084">Stille modusbryter</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">Bytt merke</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">Tekst som vises ved siden av bryteren.</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">Alternativt navn</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">Vis når bryteretiketten mangler. Hvis begge feltene er tomme, brukes identifikatoren.</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">Innledende tilstand</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">Velg den opprinnelige tilstanden. Hver endring sender en hendelse til Tasker.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">Element utsikt</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">Utvidet visning</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">Aktiver et større panel som kan åpne på en kompakt strekkran eller kommando. Legg til tekst, bilder, fremdrift og knapper.</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">Hvor lenge panelet holder åpent</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">Utvidet visningsklokke (er)</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">Skriv inn 1 til 86400 sekunder, la det stå tomt for Essentials timer eller skriv inn 0 for å slå den av. Panelet lukkes når tiden renner ut med mindre du setter en annen handling.</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">Når timeren slutter</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">Velg hva som skjer når tiden renner ut. Hvis du ikke velger en handling, kollapser panelet.</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">Se innhold</string>
+    <string name="inline_large_emoji_icon_7f0e846f">Overskriftsikonet</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">Ikon over panelinnholdet.</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">Vis tittel</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">Tekst øverst i panelet.</string>
+    <string name="inline_view_description_91892d02" formatted="false">Vis beskrivelse</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">Skriv inn en beskrivelse eller bruk en Tasker variabel, for eksempel gjeldende temperatur.</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">Panelbilde</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">Bilde for utvidet visning. Velg en fil, bruk en nettkobling eller angi en Tasker variabel til Base64 bildedata.</string>
+    <string name="inline_progress_118079a6" formatted="false">Fremgang (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">Fremdriftslinjenstavverdi fra 0 til 100, f.eks. batterinivå eller aktivitetsfremdrift.</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">Fremdriftsetikett</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">Denne etiketten vises over linjen på sider som viser fremgang.</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">Informasjon rader</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">Tilsett en etikett og en verdi, for eksempel temperatur: 21°C.</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">Innholdssider</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">Legg til opptil åtte sider som er navigert med knapper. Hver kan ha sin egen tittel, tekst, bilde, fremgang, emoji og rader.</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">På sideendring</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker får sidenummeret i %ti_value, fra 1. «Send-arrangement» sender det også inn %value via TAPPED.</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">Tekst inndata hint</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">Skriv inn et hint, for eksempel Legg til et notat, for å vise et tekstfelt. Tasker plugin mottar den innsendte teksten i %ti_value.</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">Tekstinngangsknappeetikett</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">La det stå tomt for å bruke \"OK\". Knappen og ferdigtasten sender begge teksten.</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">Klar etter sending</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">Velg om du vil fjerne teksten etter innsending.</string>
+    <string name="inline_buttons_b1d42693" formatted="false">Knapper</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">Vis knapper</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">Knapper per rad</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">Velg maksimalt antall knapper per rad. Standarden er to på oversiktssider og fire på andre paneler.</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">Utseende og størrelse</string>
+    <string name="inline_height_dp_84464c55" formatted="false">Høyde (dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">Sett høyden til 80-640 dp, eller 40-240 dp for et lydtillegg. En egen oversiktsidehøyde prioriteres.</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">Vis bakgrunnsfarge</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">Velg en farge eller skriv inn en kode som #101820. Essentials Bakgrunnen bruker øyfargene.</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">Vis tekstfarge</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">La det stå tomt for automatisk kontrast eller velg en farge, for eksempel #FFFFFF.</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">Aksentfarge</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">Element, fremgang og knapp farge, f.eks. #FF5722.</string>
+    <string name="inline_gestures_fb680a14" formatted="false">Øya gester</string>
+    <string name="inline_tap_1b5e4516" formatted="false">Trykk på den kompakte linjen</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">Velg hva som skjer når du trykker på den kompakte linjen. Dette endrer ikke hva som avlytting av linjen gjør.</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">Langt trykk</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">Velg hva som skjer når du holder elementet. På den kompakte linjen prioriteres en langpressehandling i Essentials.</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">Bakgrunnstrykk</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">Velg hva som skjer når den utvidede panelbakgrunnen er tappet.</string>
+    <string name="inline_on_open_f551468d" formatted="false">På åpen</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Velg hva som skjer når Essentials ber om at elementet åpner. Dette er atskilt fra utsikten som vises.</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">Etter å ha sveipet for å lukke</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">Sveiping lukker utsikten. Elementet forblir lagret med mindre du også velger \"Fjern element\".</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">Når panelet åpnes</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">Kjør en handling når det utvidede panelet vises, for eksempel varsle Tasker om å oppdatere data.</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">Når panelet lukkes</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">Kjør en handling når det utvidede panelet forsvinner. Dette betyr ikke at det lagrede elementet ble slettet.</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">Etter automatisk fjerning</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">Velg hva du skal gjøre når tidtakeren fjerner elementet, for eksempel varsling Tasker.</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">Om tekstinnsending</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker får teksten i %ti_value. «Send-arrangement» sender det også inn %value via TAPPED.</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">Velg hva som skjer når panelbakgrunnen er tappet.</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">Kjør en handling når panelet laster. Det kan kjøre igjen hvis Essentials gjenskaper utsikten.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">Kjør en handling når panelet forsvinner. Dette betyr ikke at det lagrede elementet ble slettet.</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">Velg en handling når bryteren er fjernet fordi levetiden utløp.</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">Ikke-støttede felt</string>
+    <string name="inline_check_field_1_s_7c59a4e9">Sjekk «%1$s».</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">Sjekk listeoppføringene.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">For mye data. Bruk mindre bilder eller del gruppen.</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">For mange felt å sende.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">Ugyldig token.</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">Ikke-støttede felt: %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">Ukjent type: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">ID-en til en kompakt bar kan ikke starte med brief. eller attach..</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">En bryter-ID kan ikke inneholde =.</string>
+    <string name="builder_shared_colors">Delte farger</string>
+    <string name="builder_panel_gestures">Se bevegelser</string>
+    <string name="builder_haptics_item">Element vibrasjoner</string>
+    <string name="builder_haptics_brief">Kortvibrasjoner</string>
+    <string name="builder_haptics_attach">Panelvibrasjoner</string>
+    <string name="builder_haptics_option">Bytt vibrasjon</string>
+    <string name="builder_haptic_pill">Kompakt bar trykk</string>
+    <string name="builder_haptic_line">Linje trykk</string>
+    <string name="builder_haptic_card">Kort trykk</string>
+    <string name="builder_haptic_background">Bakgrunnstrykk</string>
+    <string name="builder_haptic_button">Knapp vibrasjon</string>
+    <string name="builder_haptic_switch">Bytt veksle</string>
+    <string name="builder_haptic_pill_help">Bruk vibrasjonsinnstillingene på øya, slå av vibrasjoner eller velg ditt eget mønster.</string>
+    <string name="builder_haptic_line_help">Vibrasjon når linjetitten er tappet.</string>
+    <string name="builder_haptic_card_help">Vibrasjon når dette oversiktskortet er tappet.</string>
+    <string name="builder_haptic_long_help">Vibrasjon når dette elementet holdes.</string>
+    <string name="builder_haptic_background_help">Vibrasjon når den utvidede bakgrunnen er tappet.</string>
+    <string name="builder_haptic_button_help">Angi vibrasjoner for alle knapper. Du kan endre den for hver knapp separat.</string>
+    <string name="builder_haptic_switch_help">Vibrasjon når bryteren endrer tilstand.</string>
+</resources>

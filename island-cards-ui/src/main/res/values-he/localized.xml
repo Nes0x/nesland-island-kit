@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">לא יכולתי לקרוא את התצורה. בדוק את JSON.</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">עורך</string>
+    <string name="builder_step_content">תוכן</string>
+    <string name="builder_step_options">אפשרויות</string>
+    <string name="builder_step_export">ייצוא</string>
+    <string name="builder_preview">תצוגה מקדימה</string>
+    <string name="builder_next">הבא</string>
+    <string name="builder_back">חזרה</string>
+    <string name="builder_test">מבחן על האי</string>
+    <string name="builder_test_short">בדיקה</string>
+    <string name="builder_exit">קבלן יציאה</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">שינוי סדר</string>
+    <string name="builder_drag_order_hint">גרור את הידיות כדי לשנות את ההזמנה, ולאחר מכן לשמור.</string>
+    <string name="builder_order_unnamed_item">אלמנט %1$d</string>
+    <string name="builder_order_save">שמירה</string>
+    <string name="builder_drag_reorder">גרר כדי לשנות את הסדר</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">שנה את הטקסט של האפליקציה בשפה שלך. השינויים שלך נשארים במכשיר הזה.</string>
+    <string name="local_translation_edit_mode">החזק פקד או תווית כדי לתרגם אותו</string>
+    <string name="local_translation_visible">השתמש בתרגומים שלי</string>
+    <string name="local_translation_count">השינויים שלך: %1$d</string>
+    <string name="local_translation_english">אנגלית מקורית</string>
+    <string name="local_translation_value">התרגום שלך</string>
+    <string name="local_translation_invalid">שמור את כל סמני העיצוב והזן קצת טקסט.</string>
+    <string name="local_translation_reset">שחזור טקסט מקורי</string>
+    <string name="local_translation_reset_all">שחזור כל הטקסט המקורי</string>
+    <string name="local_translation_reset_confirm">להסיר את השינויים שלך עבור השפה הנוכחית?</string>
+    <string name="local_translation_sequential">תרגם אחד אחד</string>
+    <string name="local_translation_progress">%1$d של %2$d</string>
+    <string name="local_translation_next">שמור והבא</string>
+    <string name="local_translation_previous">הקודם</string>
+    <string name="local_translation_skip">דילוג</string>
+    <string name="local_translation_complete">הגעת לסוף הקטלוג.</string>
+    <string name="local_translation_done">סיום</string>
+    <string name="local_translation_export">ייצוא התרגומים שלי</string>
+    <string name="local_translation_exported">תרגומים נשמרים</string>
+    <string name="local_translation_export_error">לא ניתן לשמור את הקובץ</string>
+    <string name="local_translation_github">תרומה בGitHub</string>
+    <string name="local_translation_github_info">ייצא את הקובץ שלך XML ופתח את הפרויקט ב- GitHub אם יש לך גישה. צור בקשה משלך ומשיכת מזלג משלך. רק אתה מחליט מה להגיש.</string>
+    <string name="local_translation_browser_error">לא ניתן לפתוח GitHub</string>
+    <string name="local_translation_missing_only">רק תרגומים חסרים חסרים</string>
+    <string name="local_translation_missing_entry">תרגום חסר באפליקציה</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">מערכת</string>
+    <string name="theme_light">בהיר</string>
+    <string name="theme_dark">כהה</string>
+    <string name="plugin_event_support">האירוע שנבחר מפעיל את המשימה. האירועים הזמינים תלויים באפליקציה שמציגה את האי.</string>
+    <string name="plugin_optional_filters">השאירו שדה ריק כדי להתאים לכל ערך.</string>
+    <string name="plugin_kind">סוג אלמנט</string>
+    <string name="plugin_all">הכל</string>
+    <string name="plugin_key">אלמנט ID</string>
+    <string name="plugin_identifier">כפתור או מתג מזהה</string>
+    <string name="plugin_open_builder">פתיחת העורך</string>
+    <string name="plugin_task_variables">משתני משימות</string>
+    <string name="plugin_save">חיסכון בTasker</string>
+    <string name="plugin_event_type">סוג האירוע</string>
+    <string name="plugin_event_open_description">Essentials ביקש לפתוח את היסוד. נקודת המבט שלו עדיין יכולה להיות מוסתרת.</string>
+    <string name="plugin_event_view_description">פתיחה מחדש של הנוף יכולה להפעיל את האירוע שוב. סגירתו שומרת את היסוד נשמר.</string>
+    <string name="plugin_event_dismiss_description">הנוף נסגר במחווה. ניתן עדיין להינצל את היסוד.</string>
+    <string name="plugin_event_timeout_description">הטיימר הסתיים להשקפה זו. ניתן עדיין להינצל את היסוד.</string>
+    <string name="plugin_event_expire_description">היסוד הוסר כאשר הזמן שלו אזל.</string>
+    <string name="plugin_event_any_description">מפעיל את המשימה עבור כל אירוע תואם.</string>
+    <string name="plugin_query_prompt">מה אתה רוצה לבדוק?</string>
+    <string name="plugin_choose_query">בחר שאילתה</string>
+    <string name="plugin_active_entry_description">אלמנט פעיל בעודו נשמר וללא תקיפו, גם כאשר מוסתר.</string>
+    <string name="color_custom">צבע מותאם אישית</string>
+    <string name="color_hue">יוּהָה</string>
+    <string name="color_saturation">רוויה</string>
+    <string name="color_brightness">בהירות</string>
+    <string name="color_opacity">אטימות</string>
+    <string name="color_fine_adjust">התאמות משובחות</string>
+    <string name="color_hex">צבע HEX</string>
+    <string name="color_apply">השתמש בצבע</string>
+    <string name="color_use_variable">שימוש במשתנה</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">הזן שם משתנה כגון %1$s. לפני פעולה זו, הגדר אותו ב Tasker לאחד מהערכים הללו.\n%2$s</string>
+    <string name="variable_list_hint">ניתן להזין שם משתנה כגון %1$s. הגדר אותו ב Tasker למערך JSON כמו זה.\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">הזן שם כגון %status והגדר אותו לטקסט כגון מוכן בשנת Tasker.</string>
+    <string name="variable_id_hint" formatted="false">השתמש במשתנה כגון %element_id. בשנת Tasker, הגדר אותו למזהה המדויק של היסוד.</string>
+    <string name="variable_progress_hint" formatted="false">השתמש במספר שלם מ 0 עד 100 ללא סימן אחוז. לדוגמה, %BATT נותן את רמת הסוללה.</string>
+    <string name="variable_priority_hint" formatted="false">Essentials משתמש במספרים שלמים מ-11 עד 100. לדוגמה, סעיף %priority ל-30.</string>
+    <string name="variable_height_hint" formatted="false">השתמש במספר שלם ללא הסיומת dp. לדוגמה, ערוך %height ל-120.</string>
+    <string name="variable_seconds_hint" formatted="false">השתמש בשניות שלמות. לדוגמה, הגדר %seconds עד 60 לדקה אחת.</string>
+    <string name="variable_peek_hint" formatted="false">הגדר משתנה כגון %duration עד 0 או מספר שלם מ 1000 עד 8000, למשל. 2000 למשך 2 שניות.</string>
+    <string name="variable_decimal_hint" formatted="false">השתמש באלפיות שנייה ונקודה עשרונית. לדוגמה, הגדר %pulse ל-500.5.</string>
+    <string name="variable_emoji_hint" formatted="false">לדוגמה, הזן %symbol כאן והציב אותו ל- 🔋 ב-Tasker.</string>
+    <string name="variable_json_hint" formatted="false">בשנת JSON, לשים שמות משתנים בציטוטים. לדוגמה, השתמש {\\\"text\\\":\\\"%BATT\\\"} כדי להציג את רמת הסוללה.</string>
+    <string name="color_tasker_variable">Tasker משתנה</string>
+    <string name="color_tasker_variable_hint" formatted="false">הזן משתנה כגון %card_color. כאשר Tasker מפעיל את המשימה, המשתנה זקוק לקוד צבע כגון #1E88E5.</string>
+    <string name="palette_custom">מותאם אישית</string>
+    <string name="palette_forest">יער</string>
+    <string name="palette_ocean">אושן</string>
+    <string name="palette_lavender">לבנדר</string>
+    <string name="palette_rose">רוז</string>
+    <string name="palette_graphite">גרפיט</string>
+    <string name="palette_system">צבעי מערכת</string>
+    <string name="choose_form_color_for">בחר צבע עבור %1$s</string>
+    <string name="form_color_default">ברירת מחדל</string>
+    <string name="form_color_host">Essentials רקע</string>
+    <string name="form_color_transparent">שקוף שקוף</string>
+    <string name="main_cancel">ביטול</string>
+    <string name="builder_mode_item_description">רכיב קטן ליד המצלמה, כגון רמת הסוללה.</string>
+    <string name="builder_mode_brief_description">כרטיס סקירה שיכול לפתוח דף עם כפתורים.</string>
+    <string name="builder_mode_attach_description">פאנל מתחת לנגן המוזיקה.</string>
+    <string name="builder_mode_option_description">מתג ב- Essentials המספר Tasker כאשר מצבה משתנה.</string>
+    <string name="builder_mode_action_description">לשלוט באי, למשל על ידי הרחבת סרגל קומפקטי או הסרת אלמנט.</string>
+    <string name="builder_choice_default">ברירת מחדל</string>
+    <string name="builder_choice_yes">כן.</string>
+    <string name="builder_choice_no">לא</string>
+    <string name="builder_choice_accent">מבטא האי</string>
+    <string name="builder_choice_warning">צבע התראה</string>
+    <string name="builder_choice_original_colors">צבע סמל מקורי</string>
+    <string name="builder_choice_dynamic">דינמי</string>
+    <string name="builder_choice_pinned">מוצמד</string>
+    <string name="preview_audio_fallback">כאשר אין כותרת מסלול מתאימה</string>
+    <string name="preview_audio_track">עבור המסלול \"%1$s\"</string>
+    <string name="plugin_island_action">אייל אקשן</string>
+    <string name="plugin_island_query">קבל מידע</string>
+    <string name="query_installed">האם Essentials מותקן?</string>
+    <string name="query_connected">חיבור לEssentials</string>
+    <string name="query_version">Essentials גרסה</string>
+    <string name="query_fork">בדיקה אם מותקנת גרסה ישנה</string>
+    <string name="query_active">האם יסוד הוא פעיל?</string>
+    <string name="query_items">רשימת אלמנטים פעילים</string>
+    <string name="plugin_json">מותאם אישית JSON</string>
+    <string name="plugin_anyevent">אירוע באי</string>
+    <string name="event_any">כל אירוע</string>
+    <string name="event_tap">הקשה</string>
+    <string name="event_card_tap">הקש על כרטיס סקירה</string>
+    <string name="event_long">לחיצה ארוכה</string>
+    <string name="event_background_tap">הצג את הרקע טפח</string>
+    <string name="event_open">בקשה פתוחה מEssentials</string>
+    <string name="event_button">כפתור לחץ</string>
+    <string name="event_input">טקסט שנשלח</string>
+    <string name="event_page">הדף השתנה</string>
+    <string name="event_switch">המתג השתנה</string>
+    <string name="event_shown">תצוגה הופיעה</string>
+    <string name="event_hidden">מבט נעלם</string>
+    <string name="event_dismiss">נדחה על ידי מחווה</string>
+    <string name="event_timeout">צפייה מתוזמן</string>
+    <string name="event_expire">אלמנט פג תוקף</string>
+    <string name="plugin_installedstate">Essentials מותקן</string>
+    <string name="plugin_connectedstate">Essentials מחובר</string>
+    <string name="plugin_forkstate">מותקנת גרסה ישנה</string>
+    <string name="plugin_activestate">אלמנט פעיל</string>
+    <string name="inline_flashlight_70396801" formatted="false">פנס</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">הסר את הסרגל הקומפקטי של הפנס</string>
+    <string name="inline_battery_c7c51a33" formatted="false">סוללה</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"סוללה\",\"line_end\":\"חבר מטען\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"פיצה\",\"line_end\":\"12 דקות שמאלה\",\"exp_title\":\"פיצה בתנור\",\"exp_progress\":\"40\",\"exp_buttons\":\"עוד זמן=more;סיום=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"זרם חי\",\"exp_body\":\"הזרם רק התחיל.\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"צפייה=youtube@remove;מאוחר יותר=later@collapse;סגירה=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">הערה</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"הערה\",\"exp_title\":\"הערה מהירה\",\"exp_input\":\"הקלד כאן…\",\"exp_input_button\":\"שמירה\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">כפתורי רשימת בדיקה</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"היום\",\"subtitle\":\"3 משימות\",\"emoji\":\"📋\",\"exp_buttons\":\"רענון=refresh;סיום=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">בקרת אור</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"אור\",\"subtitle\":\"הקש כדי לעבור\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">עקוב אחר פרטים</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"כותרת מסלול\",\"exp_title\":\"מילים\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">תוכנית יומיומית</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"תוכנית יומיומית\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"בוקר.\",\"exp_body\":\"הכן משימות\"},{\"exp_title\":\"אחר הצהריים\",\"exp_body\":\"בדוק את ההתקדמות\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">בר וכרטיס קומפקטי יחד</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"סיום\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"תוכנית יומיומית\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"מצב שקט\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">שלב %1$s משנת %2$s · %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">נכון JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">דלג על שדות אלה</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">מה היית רוצה ליצור?</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">הזן שם משתנה החל מ%, כגון %BATT עבור רמת הסוללה. עבור המשתנים שלך, השתמש Variable Set ב Tasker לפני פעולת התוסף.</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">התחל עם תבנית</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">דרכים נוספות להתחיל</string>
+    <string name="inline_library_7fbb546c" formatted="false">הספרייה</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">יבוא JSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">צורה ברורה</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">הכללת תכונות של Nes0x</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">פעולות נוספות לאחר פתיחת דף הכרטיס</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">פרטי תצורה</string>
+    <string name="inline_active_fields_681a355f" formatted="false">שדות כלולים</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">הצג JSON</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">העתקה JSON בלבד</string>
+    <string name="inline_templates_319428a4" formatted="false">תבניות</string>
+    <string name="inline_close_573daf18" formatted="false">סגירה</string>
+    <string name="inline_label_39d86997" formatted="false">תווית</string>
+    <string name="inline_value_c0a60e09" formatted="false">ערך</string>
+    <string name="inline_text_3f7b586c" formatted="false">טקסט</string>
+    <string name="inline_actions_7c98da5b" formatted="false">פעולות</string>
+    <string name="inline_remove_1eefacec" formatted="false">הסרה</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">הוספת שדה</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">הוספת כניסה</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">הוספת דף</string>
+    <string name="inline_add_button_b49ead73" formatted="false">הוסף כפתור</string>
+    <string name="inline_add_row_2a03a950" formatted="false">הוסף שורה</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">הזן תוויות כפתור</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">הזן תוויות שורה</string>
+    <string name="inline_loaded_b73f304a" formatted="false">טעון.</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">שדות מדלגים</string>
+    <string name="inline_invalid_json_1_s_af89acca">לא יציב JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">אפשרות · %id = מזהה מתג, %value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">ארוך · Tasker אינו מקבל אירוע אם Essentials מטפל בעיתונות הארוכה</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">הקש · כאשר דף הכרטיס נפתח</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">קלט · %value = טקסט שנשלח</string>
+    <string name="inline_empty_cbd61297" formatted="false">(ריק)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">דף · %value = מספר עמוד</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">בחר פעולה.</string>
+    <string name="inline_field_too_long">השתמש לא יותר מאשר %1$d תווים.</string>
+    <string name="inline_collapse_46838b30" formatted="false">קריסה</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">הרחב</string>
+    <string name="inline_expanded_aeea3495" formatted="false">מורחב</string>
+    <string name="inline_collapsed_3f545724" formatted="false">התמוטט.</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker משתנה</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">מוחק את הרכיב עם מזהה זה וסוג זה.</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">מסיר אלמנטים שנשמרו על ידי תוסף זה. כל הסוגים מסירים את כל האלמנטים שלו, לא את שאר האי.</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">לפרסם מחדש ערכים ואפשרויות שנשמרו.</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">מציל ושולח את כל האלמנטים יחד.</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">מבקש Essentials לפתוח את Tasker Island Integration. שתי האפליקציות חייבות לאפשר פתיחתו מהאי.</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">משתמש בצבע האי. עם צבעים אוטומטיים, זה יכול להתאים את אמנות הכיסוי.</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">משתמש בצבע האזהרה מEssentials.</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">צבעים מקוריים משאירים את הסמל ללא שינוי.</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">דף הצג</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">שלח והצגה</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">שלח והתמוטטות</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">פעולות בצו הוצאה להורג</string>
+    <string name="action_sequence_add">הוספת פעולה</string>
+    <string name="action_sequence_empty">הוסף פעולות בסדר שהם צריכים להפעיל.</string>
+    <string name="action_sequence_edit_text">ערוך כטקסט</string>
+    <string name="action_sequence_hide_text">הסתר את עורך הטקסט</string>
+    <string name="action_sequence_order_hint">פעולות פועלות מלמעלה למטה. השתמש בחצים כדי לשנות את הסדר.</string>
+    <string name="action_sequence_variable_note">אפליקציית האוטומציה שלך מגדירה את המשתנה הזה לפני שהפעולה פועלת. פעולות זמינות · %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">הצטרפו לפעולות עם +. ניתן גם להגדיר %actions לcallback ב Tasker כדי לשלוח אירוע.</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">כפתורים (עד 4)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker מקבל %ti_id ו %ti_value על כל עיתונות, גם ללא פעולה.</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">תאיבת כפתור</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">כפתור ID</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">ערך (אופציונלי)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">הסרת כפתור</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">תווית ושורות ערך. העורך עובר ל- JSON עבור תוויות או ערכים המכילים ; או =.</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">הסר שורה</string>
+    <string name="inline_add_row_8184648e" formatted="false">הוסף שורה</string>
+    <string name="inline_timer_077434ef" formatted="false">טיימר</string>
+    <string name="inline_stream_1a753dd5" formatted="false">זרם</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">עזרה עבור %1$s</string>
+    <string name="more_for">אפשרויות נוספות עבור %1$s</string>
+    <string name="default_pill">ברירת מחדל (בר קומפקטי)</string>
+    <string name="keep_current">שמור על עדכניות</string>
+    <string name="command_expand">מבקש Essentials לפתוח את התצוגה המורחבת של הבר הקומפקטי. חכה 30 שניות לפני שתנסה שוב.</string>
+    <string name="all_types">כל סוגי האלמנטים</string>
+    <string name="compatibility">גרסאות אחרות של Essentials</string>
+    <string name="portable_explanation">הכללת פעולות הטיימר וההחלקה בייצוא. הן פועלות רק בגרסאות תואמות של Nes0x.</string>
+    <string name="filters">מסננים</string>
+    <string name="filter_conflict">מסנן אינו תואם את האירוע הזה. נקה את זה או בחר אירוע אחר.</string>
+    <string name="switch_id">החלפת מזהה</string>
+    <string name="query_result">התוצאה ב%1$s</string>
+    <string name="query_default_key">השאר ריק כדי להשתמש במזהה \"default\".</string>
+    <string name="cell_id">זיהוי תא</string>
+    <string name="tasker_data">Tasker נתונים</string>
+    <string name="choose_command">מה צריך לקרות?</string>
+    <string name="edit_list_text">ערוך כטקסט</string>
+    <string name="json_or_variable">JSON או Tasker משתנה</string>
+    <string name="list_variable">%1$s מתוך משתנה</string>
+    <string name="review_failed">לא יכולתי לסיים. בדוק את האלמנטים שנשמרו לפני שתנסה שוב.</string>
+    <string name="warn_both_hidden">גם הבר הקופקטי וגם הקו מוסתרים. אפשר לפחות אחד באפשרויות.</string>
+    <string name="warn_expand_priority">שתי האפשרויות פועלות. פתיחת הפאנל מקבלת עדיפות על פני הצגת הקו.</string>
+    <string name="after_send_variable_conflict">אם Tasker מפעיל את שתי האפשרויות, הדעה המורחבת מקבלת עדיפות.</string>
+    <string name="warn_slots">הסמל והטקסט הראשון ממלאים את שני החריצים. הסר אחד כדי להציג את הטקסט השני.</string>
+    <string name="warn_cells">תאים מותאמים אישית מחליפים את הטקסט והסמל של הסרגל הקומפקטי הסטנדרטי. הסר את התאים כדי לשחזר אותם.</string>
+    <string name="warn_expanded">תוכן מורחב יודלג. אפשרו את התצוגה המורחבת להשתמש בו.</string>
+    <string name="warn_timer">הטיימר כבוי. נקה את משך הזמן או הזן 1-86400 שניות כדי להשתמש בפעולה זו.</string>
+    <string name="warn_swipe">הפעל את Close על ידי החלקה כדי להשתמש בפעולה זו.</string>
+    <string name="warn_page">הדף כבוי. הפעל אותו כדי להשתמש בפקדי דפים ופעולות.</string>
+    <string name="warn_expire">הגדר טיימר להסרת. בלי זה, פעולה זו לא תרוץ.</string>
+    <string name="warn_pages">הוסף לפחות שני עמודים לשימוש בפעולה לשינוי הדף.</string>
+    <string name="warn_input">הזן בקשה להוסיף שדה טקסט ללוח.</string>
+    <string name="builder_shape_wide">רחבים</string>
+    <string name="builder_shape_square">כיכר</string>
+    <string name="brief_shape_preview">תצוגה מקדימה של הצורה שנבחרה</string>
+    <string name="template_group_phone">אי</string>
+    <string name="template_group_brief">כרטיסי סקירה כללית</string>
+    <string name="template_group_other">אחרים</string>
+    <string name="template_intro">בחר דוגמה כדי למלא את הטופס. שום דבר לא נשלח עדיין.</string>
+    <string name="template_live_battery">סוללה לטלפון</string>
+    <string name="template_live_battery_desc">הצג את רמת הסוללה כאשר הפעילות פועלת.</string>
+    <string name="template_charging_desc">הצג סרגל קומפקטי טעינה. הפרופיל שלו Tasker מוסיף אותו כאשר אתה מחבר את המטען ומסיר אותו כאשר אתה מנתק.</string>
+    <string name="template_brief_battery">כרטיס סוללה מרובע</string>
+    <string name="template_brief_battery_desc">מציג את סוללת הטלפון בסקירה כללית. הוסף עוד כרטיס מרובע כדי להראות אותם זה לצד זה.</string>
+    <string name="template_room_climate">טמפרטורת החדר</string>
+    <string name="template_room_climate_desc">תראה טמפרטורה מהחיישן שלך.</string>
+    <string name="template_next_bus">היציאה הבאה</string>
+    <string name="template_next_bus_desc">הצג מספר שורה וזמן המתנה מלוח הזמנים שלך.</string>
+    <string name="template_laundry">הכביסה הסתיימה.</string>
+    <string name="template_laundry_desc">מראה מתי הכביסה נגמרת. הקש על בוצע כדי להסיר את הכרטיס.</string>
+    <string name="template_flashlight_desc">טיפול ברז ב- Tasker כדי להחליף את הלפיד.</string>
+    <string name="template_timer_desc">דוגמה ספירה לאחור. רענן אותו משעון זמן Tasker כדי להראות התקדמות אמיתית.</string>
+    <string name="template_low_battery_desc">השתמש במדגם זה עם פרופיל סוללה נמוכה.</string>
+    <string name="template_buttons_desc">שלח אירועי כפתור למשימות כגון רענון או ניקוי רשימה.</string>
+    <string name="template_pages_desc">הצג דפי בוקר וצהריים נפרדים.</string>
+    <string name="template_light_desc">טפל בדף הסקירה הכללית ב- Tasker כדי להחליף אור.</string>
+    <string name="template_note_desc">שמור על פתק קצר זמין על האי.</string>
+    <string name="template_stream_desc">הצג כפתורים כאשר זרם מתחיל. חבר אותם לפרופיל Tasker.</string>
+    <string name="template_music_desc">הצג תוכן נוסף עבור מסלול התאמה בשחקן.</string>
+    <string name="template_switch_desc">טיפול באירוע מתג ב- Tasker כדי לשנות הגדרה.</string>
+    <string name="template_batch_desc">שלח סרגל קומפקטי וכרטיס סקירה בפעולה אחת Tasker.</string>
+    <string name="template_remove_desc">הסר את הסרגל הקומפקטי של הפנס, לא את הלפיד Android.</string>
+    <string name="symbol_material">סמלים חומריים</string>
+    <string name="symbol_custom_value">אימוג\'י או Tasker משתנה</string>
+    <string name="symbol_apply">שימוש</string>
+    <string name="symbol_clear">הסר סמל</string>
+    <string name="symbol_selected_icon">סמל נבחר</string>
+    <string name="symbol_custom_tab">מותאם אישית</string>
+    <string name="symbol_search">סמלי חיפוש</string>
+    <string name="symbol_search_hint">לדוגמה, סוללה או שעון</string>
+    <string name="symbol_no_matches">אין סמלים תואמים את החיפוש הזה.</string>
+    <string name="builder_content_section">פרטים</string>
+    <string name="builder_visibility_section">מה להראות</string>
+    <string name="builder_haptic_default">ברירת מחדל</string>
+    <string name="builder_haptic_off">כבוי</string>
+    <string name="builder_haptic_custom">מותאם אישית</string>
+    <string name="builder_haptic_intensity">אינטנסיביות: %1$d%%</string>
+    <string name="builder_haptic_type_subtle">עדינה</string>
+    <string name="builder_haptic_type_tick">טיק.</string>
+    <string name="builder_haptic_type_click">לחץ</string>
+    <string name="builder_haptic_type_double">כפול</string>
+    <string name="builder_haptic_type_strong">חזק.</string>
+    <string name="builder_haptic_type_rumble">ראמבל</string>
+    <plurals name="symbol_result_count">
+        <item quantity="one">%1$d סמל</item>
+        <item quantity="two">%1$d סמלים</item>
+        <item quantity="other">%1$d סמלים</item>
+    </plurals>
+    <string name="template_profiles">Tasker פרופילים</string>
+    <string name="profile_charging">אינדיקטור טעינה</string>
+    <string name="image_size_field_warning">תמונה זו היא גדולה מדי ותדלג. השתמש בתמונה קטנה יותר כדי לשמור אותו.</string>
+    <string name="image_size_variable_help" formatted="false">עבור תמונות, השתמש במשתנה כגון %image המכיל Base64 נתונים. לשנות את גודל או לדחוס את התמונה לפני קודדו ב Tasker.</string>
+    <string name="line_hint_disabled">הקו לא בסדר. אפשרו לו לפני שתתבקשו להראות זאת לאחר השליחה.</string>
+    <string name="builder_hint_tasker_value">Tasker ממלא זאת כאשר המשימה פועלת. התצוגה המקדימה אינה משתמשת בערכים חיים.</string>
+    <string name="line_hint_enable_after_send">לאפשר קו לא פותח אותו. כדי להראות את זה בקצרה, הפעל את \"שורת הצג לאחר השליחה\", ולאחר מכן שלח את האלמנט.</string>
+    <string name="line_hint_add_content">אין מה להראות על הקו. הוספת טקסט שורה, טקסט סרגל קומפקטי או סמל.</string>
+    <string name="line_hint_host_controls">כדי שהקו יופיע, הפעל את \"הצצה שורה\" בEssentials.</string>
+    <string name="builder_pill_options">סרגל קומפקטי</string>
+    <string name="builder_brief_options">כרטיס סקירה</string>
+    <string name="builder_expanded_options">הגדרות תצוגה מורחבות</string>
+    <string name="builder_brief_panel_options">הדף המוצג בעת פתיחת הכרטיס</string>
+    <string name="builder_brief_custom_content">תוכן כרטיס מותאם אישית</string>
+    <string name="builder_pill_appearance">מראה בר קומפקטי</string>
+    <string name="builder_player_lighting">אפקטים של תאורה</string>
+    <string name="builder_feedback_count">משוב (%1$d)</string>
+    <string name="builder_feedback_title">משוב</string>
+    <string name="builder_feedback_none">לא נמצאו בעיות.</string>
+    <string name="builder_feedback_fix">צרכים תיקון</string>
+    <string name="builder_feedback_display">מגבלות תצוגה</string>
+    <string name="builder_feedback_results">תוצאות אחרונות</string>
+    <string name="builder_feedback_tips">טוב לדעת.</string>
+    <string name="builder_expand_preview">הרחב את התצוגה המקדימה</string>
+    <string name="builder_collapse_preview">תצוגה מקדימה של קריסה</string>
+    <string name="builder_preview_expanded">מורחב</string>
+    <string name="builder_preview_collapsed">התמוטט.</string>
+    <string name="symbol_source_emoji">אימוג\'י</string>
+    <string name="symbol_source_image">תמונה</string>
+    <string name="image_source_file">מתוך קובץ</string>
+    <string name="image_source_web">מתוך האינטרנט</string>
+    <string name="image_source_variable">מתוך משתנה Tasker</string>
+    <string name="image_source_choose_file">בחר קובץ תמונה</string>
+    <string name="image_source_link">קישור תמונה ישיר</string>
+    <string name="image_source_web_help">השתמש בקישור HTTPS לתמונה עצמה. האפליקציה אינה שומרת קובץ נפרד.</string>
+    <string name="image_source_link_invalid">השתמש בקישור תמונה ישיר של HTTPS.</string>
+    <string name="image_source_use_link">השתמש בתמונה מהקישור</string>
+    <string name="image_source_search_web">חפש באינטרנט</string>
+    <string name="image_source_no_browser">לא ניתן לפתוח דפדפן.</string>
+    <string name="image_source_working">התאמת תמונה…</string>
+    <string name="image_source_file_failed">לא יכולתי לפתוח את התמונה הזאת. נסה קובץ קטן יותר או פורמט אחר.</string>
+    <string name="image_source_web_failed">תמונה נבחרה</string>
+    <string name="image_source_selected">תמונה לתצוגה המורחבת. בחר קובץ, השתמש בקישור אינטרנט או הגדרת משתנה Tasker עד Base64 נתוני תמונה.</string>
+    <string name="symbol_image_value">Base64 תמונה או משתנה</string>
+    <string name="symbol_image_help" formatted="false">הדבק תמונה Base64 או הזן משתנה כגון %icon. בשנת Tasker, הגדר אותו לנתונים Base64.</string>
+    <string name="symbol_image_invalid">לא יכולתי לקרוא את התמונה הזאת. בדוק את Base64 או הזן משתנה Tasker.</string>
+    <string name="builder_back_to_all_options">חזרה לאפשרויות</string>
+    <string name="builder_back_to_category">חזרה לסעיף</string>
+    <string name="preview_interaction_pill">סרגל קומפקטי</string>
+    <string name="preview_interaction_line">שורת הטקסט</string>
+    <string name="page_previous">הקודם</string>
+    <string name="page_next">הבא</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

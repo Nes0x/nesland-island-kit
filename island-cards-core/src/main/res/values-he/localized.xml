@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">אובייקט JSON מכיל את אותו שדה פעמיים. שמור על ערך אחד עבור כל שדה.</string>
+    <string name="document_invalid">בדוק את JSON מבנה וקינון.</string>
+    <string name="stored_list_unreadable">לא ניתן היה לקרוא את הרשימה שנשמרה. הוא נותר ללא שינוי.</string>
+    <string name="invalid_action_target">בדוק את הפעולה, סוג האלמנט ואת הזיהוי לאחר החלפה משתנה.</string>
+    <string name="list_limit">%1$s · השתמש עד %2$d ערכים.</string>
+    <string name="list_invalid_entry">%1$s · הזנת בדיקה %2$d.</string>
+    <string name="list_token">%1$s · הסר את אסימון הגישה מהכניסה %2$d.</string>
+    <string name="list_missing_label">%1$s · הוסף תווית לכניסה %2$d.</string>
+    <string name="list_nested_command">הסר את הפקודה או קבוצה מקוננת מהכניסה %1$d.</string>
+    <string name="document_too_large">הקובץ גדול מדי. ייבא פחות אלמנטים בכל פעם.</string>
+    <string name="document_missing">היכנסו או הדבקו JSON תחילה.</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">הצגה בקפסולה</string>
+    <string name="native_element_presentation_help">השתמש בהגדרת המקור, הפעל או כבה באפשרות זו, או הזן משתנה (inherit, on, off, true, false, 1 or 0). הגדרת האי העיקרית חייבת להיות על.</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">שלח אירוע</string>
+    <string name="builder_action_collapse">קריסה</string>
+    <string name="builder_action_ignore">התעלם</string>
+    <string name="builder_action_default">Essentials התנהגות</string>
+    <string name="builder_action_expand">הרחב</string>
+    <string name="builder_action_dismiss">דחה</string>
+    <string name="builder_action_remove">הסר יסוד</string>
+    <string name="builder_action_peek">שורת הצגה</string>
+    <string name="builder_action_keep_alive">שמור על הפאנל פתוח יותר</string>
+    <string name="builder_action_clear">הסר את הכל</string>
+    <string name="builder_action_open_app">פתיחת האפליקציה</string>
+    <string name="builder_action_republish">Resend אלמנטים נחוצים</string>
+    <string name="builder_action_batch">שלח אלמנטים יחד</string>
+    <string name="invalid_button_action">בדוק את הפעולות עבור כפתור %1$d.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">שלח Tasker את האירוע, סוג הרכיב, מזהה ונתונים נוספים.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">סגור את הדף התצוגה או הסקירה המורחבת מבלי להסיר את הרכיב.</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">אל תפעילו פעולה. כשלעצמן, סקיפ אינו משתמש בפעולה ברירת המחדל Essentials.</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">השתמש ב- Essentials ברירות מחדל. הרחב את סרגל קומפקטי עם תצוגה או פתח כרטיס סקירה.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">להרחיב את האלמנט הזה. השתמש expand:key עבור אלמנט אחר. מתוך בר קומפקטי, expand:brief לבדו פותח את הסקירה היומית.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">סגור את הדף או את הדף הנוכחי. האלמנט השמור יכול להופיע שוב.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">הסר את הרכיב והעדכון Essentials.</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">תראה את השורה בקצרה. חכה 10 שניות לפני שתנסה שוב.</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">תשאיר את הלוח הנוכחי פתוח עוד קצת.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">הסר את כל הרכיבים, הכרטיסים, הקבצים המצורפים והאפשרויות שנשמרו.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">פתוח Tasker Island Integration אם מותר. אחרת, לשלוח אירוע לTasker.</string>
+    <string name="inline_pill_4b10a36b" formatted="false">סרגל קומפקטי</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">כרטיס סקירה</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">קובץ מצורף אודיו</string>
+    <string name="inline_switch_b512e941" formatted="false">מתג</string>
+    <string name="inline_command_58bbd39f" formatted="false">פיקוד</string>
+    <string name="inline_action_e2921b20" formatted="false">פעולה</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">בחר מה לעשות עם אלמנטים של האי, כגון הרחבת מוט קומפקטי או הסרת כרטיס.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">סוג אלמנט</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">בחר את סוג האלמנט לשליטה. להסר את הכל, השאר ריק כדי לכלול כל סוג.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">אלמנט ID</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">הזן את מזהה האלמנט שברצונך לשלוט בו.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">אלמנטים לשלוח</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">הוסף 1 עד 23 אלמנטים כדי לשמור ולשלוח יחד.</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">משך הקו (ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">הזן 1000 עד 8000 ms (1 עד 8 שניות). השאירו ריק למשך 5 שניות או הזן 0 כדי להשתמש בהגדרה Essentials.</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">אסימון גישה</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent צריך אסימון אלא אם כן אתה מאפשר פקודות ללא אחד.</string>
+    <string name="inline_general_4847f71b" formatted="false">כללי</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">תן לאלמנט מזהה כגון סוללה. השתמש ב-Res I.</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">נתונים נוספים עבור Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker מקבל טקסט זה ב %ti_data עם האירוע.</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">הסרה אוטומטית</string>
+    <string name="builder_update_item">עדכון אלמנט</string>
+    <string name="builder_pill_position_priority">מיקום וסדר</string>
+    <string name="builder_brief_page">דף כרטיס סקירה</string>
+    <string name="builder_view_pages">הצגת דפים</string>
+    <string name="builder_view_input">קלט טקסט</string>
+    <string name="builder_view_events">צפה באירועים</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">הסר לאחר (ים)</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">הזן 0 כדי לבטל את ההסרה האוטומטית. שדה ריק שומר את הטיימר על עדכונים חלקיים ומנקה אותו על החלפה.</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">עדכן רק את השדות שאתה ממלא</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">שמור שדות שאתה לא משתנה. כבה את זה כדי להחליף את כל האלמנט.</string>
+    <string name="inline_emoji_icon_85c7ffb2">סמל</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">בחר סמל עבור הסרגל הקומפקטי. נקודה מסמנת מוט קומפקטי ריק רק בתצוגה המקדימה.</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">סמל מותאם אישית</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">הדבקו Base64 מקודדים PNG כדי להחליף את האימוג\'י של בר קומפקטי.</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">טקסט שורת קומפקטי</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">טקסט על ידי המצלמה, כגון 85 % או המשתנה Tasker %BATT. סמל לוקח את אחד משני המקומות בסרגל הקומפקטי.</string>
+    <string name="inline_second_text_d894398a" formatted="false">טקסט שני</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">טקסט נוסף של סרגל קומפקטי. זמין כאשר הסמל והטקסט הראשון אינם ממלאים כבר את שני התאים.</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">צבע סמל ברירת מחדל עבור שורה ופריסה מותאמת אישית</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">משמש לסמלי שורה ופריסה מותאמים אישית ללא צבע משלהם. לסמל הסרגל הקומפקטי יש הגדרה נפרדת.</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">גוון הטקסט הראשון</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">גרסאות מסוימות של Essentials משתמשות תמיד בצבע הטקסט של ערכת הנושא.</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">גוון טקסט שני</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">גוון סמל בר קומפקטי</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">סמלי חומר משתמשים במבטא האי כברירת מחדל. אימוג\'י ותמונות מודבקות שומרים על הצבעים המקוריים שלהם.</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">טקסט ראשון רק כאשר לבד</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">הצג את הטקסט הראשון רק כאשר אלמנט זה מוצג לבד על האי.</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">טקסט שני רק כאשר לבד</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">הצג את הטקסט השני רק כאשר אלמנט זה מוצג לבד על האי.</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">אייקון רק כאשר לבד</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">הצג את הסמל רק כאשר אלמנט זה מוצג לבד על האי.</string>
+    <string name="inline_show_pill_809940d5" formatted="false">הצג בר קומפקטי</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">הסתר את הרף הקומפקטי ליד המצלמה. אתה עדיין יכול לשאול Essentials כדי להציג את הקו שלה או לפתוח את הפאנל שלה.</string>
+    <string name="inline_placement_33536f11" formatted="false">מיקום</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">סורגים קומפקטיים מוצמדים נשארים ליד המצלמה. סורגים קומפקטיים דינמיים משתמשים בשטח הזמין.</string>
+    <string name="inline_priority_b6bcf758" formatted="false">עדיפות</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">הזן 11 עד 100 (ברירת מחדל 30). מספרים נמוכים יותר מגיעים ראשונים אלא אם כן אתה מגדיר הזמנה בEssentials.</string>
+    <string name="inline_override_priority_87440d88" formatted="false">עדיפות עקיפה</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">הזן עדיפות מ 11 עד 100 כדי לעקוף את ההזמנה שלך ב Essentials. מספרים נמוכים יותר מגיעים ראשונים.</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">סגור על ידי החלקה</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">החלק על הלוח כדי לסגור את הלוח. האלמנט נשאר שמור אלא אם כן אתה מגדיר פעולת אלמנט הסר.</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">פריסת בר קומפקטי מותאם אישית</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">תוכן סרגל קומפקטי</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">הוסף שדות אחת או שתיים עם טקסט, סמל או שניהם. פעולה זו מחליפה את הטקסט והסמל הקומפקטי הרגיל.</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">הגדרות קו</string>
+    <string name="inline_show_line_475147c5" formatted="false">אפשרו את הקו</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">הקו הוא תצוגה מקדימה קצרה ורחבה יותר ליד המצלמה. לאפשר לו לא לפתוח אותו באופן אוטומטי.</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">גוון סמל קו</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">שנה את גוון הסמלים בסרגל הרחב יותר. ללא עקיפה, נעשה שימוש בגוון סמל ברירת המחדל.</string>
+    <string name="inline_line_emoji_abc35213">סמל קו</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">השאר ריק כדי להשתמש בסמל הסרגל הקומפקטי.</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">סמל קו מותאם אישית</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">מנהג Base64 PNG מחליף את האימוג\'י של הקו. בלעדיו, נעשה שימוש באימוג\'י הקו או סמל הסרגל הקומפקטי.</string>
+    <string name="inline_line_start_34fe97da" formatted="false">טקסט בצד שמאל</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">טקסט בצד שמאל של הקו. השאר ריק לשימוש בטקסט הסרגל הקומפקטי.</string>
+    <string name="inline_line_end_1df16211" formatted="false">טקסט בצד ימין</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">מידע נוסף על זכות הקו.</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">שורת הצגה לאחר שליחת</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">בקשו Essentials כדי להציג את השורה לאחר השליחה. המתן 10 שניות בין בקשות. ההתרחבות מקבלת עדיפות.</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">התרחב לאחר שליחת</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">בקשו Essentials לפתוח את הפאנל לאחר שליחתם. הפעל את התצוגה המורחבת ראשונה, והמתן 30 שניות בין ניסיונות.</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">כותרת כרטיס</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">כותרת מוצגת בשורת הכרטיס.</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">כתוביות משנה</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">טקסט נוסף על הכרטיס. המיקום שלו תלוי בצורת הכרטיס.</string>
+    <string name="inline_card_shape_sdk">צורת כרטיס</string>
+    <string name="inline_card_shape_help_sdk">תן לכל כרטיס תעודת זהות ייחודית. הצורה שנקבעה ב Essentials → Island ← סקירה כללית → סעיפים → עריכה חלה על כל הכרטיסים מתוסף זה.</string>
+    <string name="inline_draw_card_content">תוכן כרטיס מותאם אישית</string>
+    <string name="inline_draw_card_content_help">הוספת כותרת, תיאור, תמונה או סרגל התקדמות גם ללא דף. דורש תמיכה בצורות כרטיס.</string>
+    <string name="inline_card_tap_action_sdk">במקום לפתוח את דף הכרטיס</string>
+    <string name="inline_card_tap_action_help_sdk">בגירסאות של Essentials צורות כרטיס תמיכה זה, זה מחליף את פתיחת הדף. \"שלח אירוע\" מודיע Tasker וסגירת סקירה כללית.</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">מראה כרטיס סקירה</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">אימוג\'י משמאל לכרטיס, כמו 📅.</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">הדבקו Base64 מקודדים PNG כדי להחליף את האימוג\'י משמאל לכרטיס.</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">טקסט בצד ימין</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">הטקסט המוצג בצד ימין של הכרטיס.</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">סמל ימני</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">סמל נכון.</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">סמל נכון מותאם אישית</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 סמל נכון.</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">גוון סמל שמאלי</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">שנה את הגוון של הסמל השמאלי של הכרטיס. הטקסט עדיין עוקב אחר הנושא Essentials.</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">גוון סמל ימני</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">גוון סמל ימין. טקסט משתמש Essentials צבעים.</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">כותרת חלופית</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">משמש כאשר כותרת הכרטיס ריקה.</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">פתיחת כרטיס הסקירה</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">פתיחת דף בעת הקשה</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">הוסף דף עם מקום עבור כפתורים, קלט ופרטים נוספים. כיבוי הדף משאיר את הכרטיס גלוי.</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">כאשר דף הכרטיס נפתח</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">בחר אם להודיע Tasker כאשר הדף נפתח. כדי להשתמש בלחצנים או להזין טקסט, שמור את הדף פתוח.</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">השתמש בכותרת כרטיס</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">השתמש בכותרת הכרטיס או בכותרת המשנה כאשר לדף אין כותרת או תיאור.</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">גובה דף התחלה</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">היכנסו ל-80 עד 640 dp. הדף מתחיל ב-240 dp עם תוכן מותאם אישית או 96 dp בלעדיו. Essentials יכול לשנות את גודלו.</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">מצורף מתחת לשחקן</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">כותרת מסלול</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">הזן את הכותרת המלאה. מקרה ומרחבים משני הצדדים אינם חשובים. השאר ריק כדי להשתמש בלוח זה כאשר אף אחד אחר לא תואם.</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">זמן בין פולסים (ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">היכנסו ל-250-000ms. מרווחים קצרים יותר הופכים את הדופק הזוהר למהיר יותר.</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">קיזוז הדופק (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">קבעו את מרווח הדופק קודם. כדי להזיז את הדופק, Essentials צריך את מיקום ההפעלה.</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">אורות נעים</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">כבה את נקודות האור הנעות. הזוהר עדיין יכול לדופק את הקצב.</string>
+    <string name="inline_option_16dc3084">מתג מצב שקט</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">מתג תווית</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">הטקסט המוצג לצד המתג.</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">שם חלופי</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">מוצג כאשר תווית המתג חסרה. אם שני השדות ריקים, נעשה שימוש במזהה.</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">מצב ראשוני</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">בחר את המצב הראשוני. כל שינוי שולח אירוע ל-Tasker.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">נקודת מבט אלמנט</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">תצוגה מורחבת</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">אפשר לוח גדול יותר שיכול להיפתח על בר או פקודה קומפקטית. הוסף טקסט, תמונות, התקדמות וכפתורים.</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">כמה זמן הפאנל נשאר פתוח</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">טיימר תצוגה מורחב (ים)</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">הזן 1 עד 86400 שניות, השאר ריק עבור הטיימר Essentials או הזן 0 כדי לכבות אותו. הלוח נסגר כאשר הזמן אוזל אלא אם כן אתה מגדיר פעולה נוספת.</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">כאשר הטיימר מסתיים</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">בחרו מה קורה כשהזמן אוזל. אם אתה לא בוחר פעולה, הלוח מתמוטט.</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">הצגת תוכן</string>
+    <string name="inline_large_emoji_icon_7f0e846f">סמל כותרת</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">סמל מעל תוכן הפאנל.</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">הצג את הכותרת</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">טקסט בחלק העליון של הלוח.</string>
+    <string name="inline_view_description_91892d02" formatted="false">הצג את תיאור</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">הזן תיאור או השתמש במשתנה Tasker, כגון הטמפרטורה הנוכחית.</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">תמונת פאנל</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">תמונה לתצוגה המורחבת. בחר קובץ, השתמש בקישור אינטרנט או הגדרת משתנה Tasker עד Base64 נתוני תמונה.</string>
+    <string name="inline_progress_118079a6" formatted="false">התקדמות (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">ערך שורת התקדמות מ 0 ל 100, למשל רמת הסוללה או התקדמות המשימה.</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">תווית התקדמות</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">תווית זו מופיעה מעל הסרגל בדפים המציגים התקדמות.</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">שורות מידע</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">הוסף תווית וערך, למשל טמפרטורה: 21°C.</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">דפי תוכן</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">הוסף עד שמונה עמודים מנווטים עם כפתורים. לכל אחד יכול להיות כותרת משלו, טקסט, תמונה, התקדמות, אימוג\'י ושורות.</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">בדף שינוי</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker מקבל את מספר העמוד ב %ti_value, החל מ 1. \"שלח אירוע\" גם שולח אותו ב %value באמצעות TAPPED.</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">רמז קלט טקסט</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">הזן רמז, כגון הוספת הערה, כדי להציג שדה טקסט. התוסף Tasker מקבל את הטקסט שנשלח ב %ti_value.</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">תווית כפתור כניסת טקסט</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">השאר ריק לשימוש \"OK\". הכפתור ומפתח \'בצע\' גם שולחים את הטקסט.</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">ברור לאחר שליחת</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">בחר אם לנקות את הטקסט לאחר ההגשה.</string>
+    <string name="inline_buttons_b1d42693" formatted="false">כפתורים</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">צפה בכפתורים</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">כפתורים לכל שורה</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">בחר את המספר המרבי של לחצנים לכל שורה. ברירת המחדל היא שתיים בדפים סקירה וארבעה בפאנלים אחרים.</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">מראה וגודל</string>
+    <string name="inline_height_dp_84464c55" formatted="false">גובה (dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">הגדר את הגובה ל 80-640 dp, או 40-240 dp עבור תוסף שמע. גובה דף סקירה נפרד מקבל עדיפות.</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">הצג את צבע הרקע</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">בחר צבע או הזן קוד כגון #101820. Essentials הרקע משתמש בצבעי האי.</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">הצג את צבע הטקסט</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">השאירו ריק לניגודיות אוטומטית או בחר צבע, כגון #FFFFFF.</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">צבע מבטא</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">אלמנט, התקדמות וצבע כפתור, למשל. #FF5722</string>
+    <string name="inline_gestures_fb680a14" formatted="false">מחוות אי</string>
+    <string name="inline_tap_1b5e4516" formatted="false">הקש על הסרגל הקומפקטי</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">בחר מה קורה כאשר אתה מקיש על הסרגל הקומפקטי. זה לא משנה את מה שהקשה על הקו עושה.</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">לחיצה ארוכה</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">בחר מה קורה כאשר אתה מחזיק את היסוד. על הסרגל הקומפקטי, פעולה ארוכה שנקבעה ב- Essentials מקבלת עדיפות.</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">ברז רקע</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">בחר מה קורה כאשר הרקע המורחב של הלוח מחובר.</string>
+    <string name="inline_on_open_f551468d" formatted="false">על פתוח</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">בחר מה קורה כאשר Essentials מבקש שהרכיב ייפתח. זה נפרד מהנוף שמופיע.</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">לאחר שהחליקו לסגירה</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">החלקה סוגרת את הנוף. האלמנט נשאר נצל, אלא אם כן אתה בוחר גם \"הסר אלמנט\".</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">כאשר הפאנל נפתח</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">הפעל פעולה כאשר הפאנל המורחב מופיע, למשל, להודיע Tasker כדי לרענן את הנתונים.</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">כאשר הלוח נסגר</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">הפעל פעולה כאשר הלוח המורחב נעלם. זה לא אומר שהאלמנט שנשמר נמחק.</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">לאחר הסרה אוטומטית</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">בחר מה לעשות כאשר הטיימר מסיר את היסוד, כגון הודעה Tasker.</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">על הגשת טקסט</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker מקבל את הטקסט ב %ti_value. \"שלח אירוע\" גם שולח אותו ב %value באמצעות TAPPED.</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">בחר מה קורה כאשר הרקע של החלונית מוקלט.</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">הפעל פעולה כאשר הלוח טוען. זה יכול לרוץ שוב אם Essentials יוצר מחדש את התצוגה.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">הפעל פעולה כאשר הלוח נעלם. זה לא אומר שהאלמנט שנשמר נמחק.</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">בחר פעולה כאשר המתג מוסר מכיוון שתקופת חייו פגה.</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">שדות לא נתמכים</string>
+    <string name="inline_check_field_1_s_7c59a4e9">בדוק \"%1$s\".</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">בדוק את רשומות הרשימה.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">יותר מדי נתונים. השתמש בתמונות קטנות יותר או פיצול הקבוצה.</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">יותר מדי שדות לשלוח.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">אסימון לא חוקי.</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">שדות ללא תמיכה: %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">סוג לא ידוע: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">תעודת הזהות של בר קומפקטי לא יכול להתחיל עם brief. או attach..</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">מזהה מתג לא יכול להכיל =.</string>
+    <string name="builder_shared_colors">צבעים משותפים</string>
+    <string name="builder_panel_gestures">הצג מחוות</string>
+    <string name="builder_haptics_item">תנודות אלמנט</string>
+    <string name="builder_haptics_brief">תנודות קלפים</string>
+    <string name="builder_haptics_attach">תנודות פאנל</string>
+    <string name="builder_haptics_option">החלפת רטט</string>
+    <string name="builder_haptic_pill">בר קומפקטי ברז</string>
+    <string name="builder_haptic_line">קש קו</string>
+    <string name="builder_haptic_card">הקשה על כרטיס</string>
+    <string name="builder_haptic_long">לחיצה ארוכה</string>
+    <string name="builder_haptic_background">ברז רקע</string>
+    <string name="builder_haptic_button">רטט כפתור</string>
+    <string name="builder_haptic_switch">מתג מתג</string>
+    <string name="builder_haptic_pill_help">השתמש בהגדרות רטט האי, כבה את הרטט או בחר את התבנית שלך.</string>
+    <string name="builder_haptic_line_help">רטט כאשר הקו מציץ הוא טפח.</string>
+    <string name="builder_haptic_card_help">רטט כאשר כרטיס סקירה זו הוא טפח.</string>
+    <string name="builder_haptic_long_help">רטט כאשר אלמנט זה מוחזק.</string>
+    <string name="builder_haptic_background_help">רטט כאשר הרקע המורחב הוא טפח.</string>
+    <string name="builder_haptic_button_help">הגדר רטט לכל הכפתורים. אתה יכול לשנות את זה עבור כל כפתור בנפרד.</string>
+    <string name="builder_haptic_switch_help">רטט כאשר המתג משנה את המצב.</string>
+</resources>

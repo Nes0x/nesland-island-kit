@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">एक JSON वस्तु में दो बार एक ही क्षेत्र होता है। प्रत्येक फ़ील्ड के लिए एक मान रखें।</string>
+    <string name="document_invalid">JSON संरचना और घोंसले के शिकार की जाँच करें।</string>
+    <string name="stored_list_unreadable">सहेजी गई सूची को पढ़ा नहीं जा सका। इसे अपरिवर्तित छोड़ दिया गया था।</string>
+    <string name="invalid_action_target">परिवर्तनीय प्रतिस्थापन के बाद क्रिया, तत्व प्रकार और आईडी की जांच करें।</string>
+    <string name="list_limit">%1$s · %2$d प्रविष्टियों तक उपयोग करें।</string>
+    <string name="list_invalid_entry">%1$s · प्रवेश की जाँच करें %2$d।</string>
+    <string name="list_token">%1$s · प्रवेश से पहुंच टोकन निकालें %2$d।</string>
+    <string name="list_missing_label">%1$s · प्रवेश के लिए एक लेबल जोड़ें %2$d।</string>
+    <string name="list_nested_command">आदेश या नेस्टेड समूह को प्रविष्टि से हटा दें %1$d।</string>
+    <string name="document_too_large">फ़ाइल बहुत बड़ी है। एक समय में कम तत्वों को आयात करें।</string>
+    <string name="document_missing">दर्ज करें या पेस्ट करें JSON पहले।</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">एक कैप्सूल में दिखाएं</string>
+    <string name="native_element_presentation_help">स्रोत सेटिंग का उपयोग करें, इस विकल्प को चालू या बंद करें, या एक चर (inherit, on, off, true, false, 1 or 0) दर्ज करें। मुख्य द्वीप सेटिंग चालू होनी चाहिए।</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">घटना भेजें</string>
+    <string name="builder_action_collapse">पतन</string>
+    <string name="builder_action_ignore">अनदेखा करें</string>
+    <string name="builder_action_default">Essentials व्यवहार</string>
+    <string name="builder_action_expand">विस्तार करें</string>
+    <string name="builder_action_dismiss">बर्खास्त करना</string>
+    <string name="builder_action_remove">तत्व निकालें</string>
+    <string name="builder_action_peek">रेखा दिखाएँ</string>
+    <string name="builder_action_keep_alive">पैनल को लंबे समय तक खुला रखें</string>
+    <string name="builder_action_clear">सभी को हटा दें</string>
+    <string name="builder_action_open_app">ऐप खोलें</string>
+    <string name="builder_action_republish">सहेजे गए तत्वों को पुनः भेजें</string>
+    <string name="builder_action_batch">तत्वों को एक साथ भेजें</string>
+    <string name="invalid_button_action">बटन के लिए क्रियाओं की जाँच करें %1$d।</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Tasker घटना, तत्व प्रकार, आईडी और अतिरिक्त डेटा भेजें।</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">तत्व को हटाए बिना विस्तारित दृश्य या अवलोकन पृष्ठ को बंद करें।</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">कार्रवाई न चलाएं। अपने आप में, स्किप डिफ़ॉल्ट Essentials कार्रवाई का उपयोग नहीं करता है।</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Essentials डिफ़ॉल्ट का उपयोग करें। एक दृश्य के साथ एक कॉम्पैक्ट बार का विस्तार करें या एक अवलोकन कार्ड खोलें।</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">इस तत्व का विस्तार करें। expand:key एक अलग तत्व के लिए उपयोग करें। एक कॉम्पैक्ट बार से, expand:brief अकेले दैनिक अवलोकन खोलता है।</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">वर्तमान दृश्य या अवलोकन पृष्ठ को बंद करें। सहेजा गया तत्व फिर से प्रकट हो सकता है।</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">इस तत्व को हटा दें और अपडेट करें Essentials।</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">लाइन को संक्षेप में दिखाएं। फिर से कोशिश करने से पहले 10 सेकंड प्रतीक्षा करें।</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">वर्तमान पैनल को थोड़ा और खुला रखें।</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">सभी सहेजे गए तत्वों, कार्ड, अनुलग्नकों और विकल्पों को हटा दें।</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">खुला Tasker Island Integration यदि अनुमति दी जाए। अन्यथा, Tasker को एक घटना भेजें।</string>
+    <string name="inline_pill_4b10a36b" formatted="false">छोटी पट्टी</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">अवलोकन कार्ड</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">ऑडियो अटैचमेंट</string>
+    <string name="inline_switch_b512e941" formatted="false">स्विच</string>
+    <string name="inline_command_58bbd39f" formatted="false">कमांड</string>
+    <string name="inline_action_e2921b20" formatted="false">क्रिया</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">चुनें कि द्वीप तत्वों के साथ क्या करना है, जैसे कि कॉम्पैक्ट बार का विस्तार करना या कार्ड हटाना।</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">तत्व प्रकार</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">नियंत्रण करने के लिए तत्व का प्रकार चुनें। सभी को हटाने के लिए, हर प्रकार को शामिल करने के लिए रिक्त छोड़ दें।</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">तत्व आईडी</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">उस तत्व की आईडी दर्ज करें जिसे आप नियंत्रित करना चाहते हैं।</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">भेजने के लिए तत्व</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">एक साथ सहेजने और भेजने के लिए 1 से 23 तत्व जोड़ें।</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">लाइन अवधि (ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">1000 से 8000 ms (1 से 8 सेकंड) दर्ज करें। 5 सेकंड के लिए खाली छोड़ दें या Essentials सेटिंग का उपयोग करने के लिए 0 दर्ज करें।</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">एक्सेस टोकन</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent एक टोकन की आवश्यकता है जब तक कि आप एक के बिना आदेशों की अनुमति न दें।</string>
+    <string name="inline_general_4847f71b" formatted="false">जनरल</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">तत्व को बैटरी जैसे आईडी दें। इसे अपडेट करने के लिए इस आईडी का पुन: उपयोग करें।</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">के लिए अतिरिक्त डेटा Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker इस पाठ को %ti_data घटना के साथ प्राप्त करता है।</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">स्वचालित निष्कासन</string>
+    <string name="builder_update_item">एक तत्व को अद्यतन करना</string>
+    <string name="builder_pill_position_priority">स्थिति और आदेश</string>
+    <string name="builder_brief_page">अवलोकन कार्ड पृष्ठ</string>
+    <string name="builder_view_pages">पृष्ठ देखें</string>
+    <string name="builder_view_input">पाठ इनपुट</string>
+    <string name="builder_view_events">घटनाओं को देखें</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">(ओं) के बाद निकालें</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">स्वचालित हटाने को बंद करने के लिए 0 दर्ज करें। एक खाली क्षेत्र आंशिक अपडेट पर टाइमर रखता है और इसे प्रतिस्थापन पर साफ़ करता है।</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">केवल उन फ़ील्ड को अपडेट करें जिन्हें आप भरते हैं</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">उन क्षेत्रों को रखें जिन्हें आप नहीं बदलते हैं। पूरे तत्व को बदलने के लिए इसे बंद करें।</string>
+    <string name="inline_emoji_icon_85c7ffb2">आइकन</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">कॉम्पैक्ट बार के लिए एक आइकन चुनें। एक डॉट केवल पूर्वावलोकन में एक खाली कॉम्पैक्ट बार को चिह्नित करता है।</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">कस्टम आइकन</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">कॉम्पैक्ट बार इमोजी को बदलने के लिए Base64-एन्कोडेड PNG पेस्ट करें।</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">कॉम्पैक्ट बार पाठ</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">कैमरे द्वारा पाठ, जैसे 85 % या Tasker चर %BATT। एक आइकन कॉम्पैक्ट बार में दो स्थानों में से एक लेता है।</string>
+    <string name="inline_second_text_d894398a" formatted="false">दूसरा पाठ</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">अतिरिक्त कॉम्पैक्ट बार पाठ। उपलब्ध है जब आइकन और पहला पाठ पहले से ही दोनों कोशिकाओं को नहीं भरते हैं।</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">लाइन और कस्टम लेआउट के लिए डिफ़ॉल्ट आइकन रंग</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">अपने स्वयं के रंग के बिना लाइन और कस्टम लेआउट आइकन के लिए उपयोग किया जाता है। कॉम्पैक्ट बार आइकन में एक अलग सेटिंग है।</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">पहला पाठ टिंट</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Essentials के कुछ संस्करण हमेशा थीम टेक्स्ट रंग का उपयोग करते हैं।</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">दूसरा पाठ टिंट</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">कॉम्पैक्ट बार आइकन टिंट</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">सामग्री आइकन डिफ़ॉल्ट रूप से द्वीप उच्चारण का उपयोग करते हैं। इमोजी और चिपकाए गए चित्र अपने मूल रंग रखते हैं।</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">पहला पाठ केवल जब अकेले</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">पहला पाठ केवल तभी दिखाएं जब यह तत्व द्वीप पर अकेले प्रदर्शित हो।</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">दूसरा पाठ केवल जब अकेले</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">दूसरा पाठ तभी दिखाएं जब यह तत्व द्वीप पर अकेले प्रदर्शित हो।</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">आइकन केवल जब अकेले</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">आइकन तभी दिखाएं जब यह तत्व द्वीप पर अकेले प्रदर्शित हो।</string>
+    <string name="inline_show_pill_809940d5" formatted="false">कॉम्पैक्ट बार दिखाएं</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">कैमरे द्वारा कॉम्पैक्ट बार को छिपाएं। आप अभी भी Essentials को इसकी लाइन दिखाने या इसके पैनल को खोलने के लिए कह सकते हैं।</string>
+    <string name="inline_placement_33536f11" formatted="false">प्लेसमेंट</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">पिन किए गए कॉम्पैक्ट बार कैमरे के पास रहते हैं। गतिशील कॉम्पैक्ट बार उपलब्ध स्थान का उपयोग करते हैं।</string>
+    <string name="inline_priority_b6bcf758" formatted="false">प्राथमिकता</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">11 से 100 दर्ज करें (डिफ़ॉल्ट 30)। कम संख्या पहले आती है जब तक कि आप Essentials में एक आदेश निर्धारित नहीं करते।</string>
+    <string name="inline_override_priority_87440d88" formatted="false">ओवरराइड प्राथमिकता</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">Essentials में अपने आदेश को ओवरराइड करने के लिए 11 से 100 तक प्राथमिकता दर्ज करें। कम संख्या पहले आती है।</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">स्वाइप करके बंद करें</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">पैनल को बंद करने के लिए स्वाइप करें। तत्व सहेजा जाता है जब तक कि आप एक हटा तत्व क्रिया भी सेट नहीं करते।</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">कस्टम कॉम्पैक्ट बार लेआउट</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">कॉम्पैक्ट बार सामग्री</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">पाठ, एक आइकन, या दोनों के साथ एक या दो फ़ील्ड जोड़ें। यह नियमित कॉम्पैक्ट बार टेक्स्ट और आइकन की जगह लेता है।</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">लाइन सेटिंग्स</string>
+    <string name="inline_show_line_475147c5" formatted="false">लाइन की अनुमति दें</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">लाइन कैमरे के बगल में एक संक्षिप्त, व्यापक पूर्वावलोकन है। इसे अनुमति देने से इसे स्वचालित रूप से नहीं खुलता है।</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">लाइन आइकन टिंट</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">आइकन टिंट को व्यापक बार में बदलें। ओवरराइड के बिना, डिफ़ॉल्ट आइकन टिंट का उपयोग किया जाता है।</string>
+    <string name="inline_line_emoji_abc35213">लाइन आइकन</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">कॉम्पैक्ट बार आइकन का उपयोग करने के लिए रिक्त छोड़ दें।</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">कस्टम लाइन आइकन</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">एक कस्टम Base64 PNG लाइन इमोजी की जगह लेता है। इसके बिना, लाइन इमोजी या कॉम्पैक्ट बार आइकन का उपयोग किया जाता है।</string>
+    <string name="inline_line_start_34fe97da" formatted="false">बाईं ओर पाठ</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">रेखा के बाईं ओर पाठ। कॉम्पैक्ट बार टेक्स्ट का उपयोग करने के लिए खाली छोड़ दें।</string>
+    <string name="inline_line_end_1df16211" formatted="false">दाईं ओर पाठ</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">लाइन के दाईं ओर अतिरिक्त जानकारी।</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">भेजने के बाद लाइन दिखाएँ</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Essentials भेजने के बाद लाइन दिखाने के लिए कहें। अनुरोधों के बीच 10 सेकंड प्रतीक्षा करें। विस्तार प्राथमिकता लेता है।</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">भेजने के बाद विस्तार करें</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">Essentials भेजने के बाद पैनल खोलने के लिए कहें। पहले विस्तारित दृश्य चालू करें, और प्रयासों के बीच 30 सेकंड प्रतीक्षा करें।</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">कार्ड का शीर्षक</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">शीर्षक कार्ड पंक्ति में दिखाया गया है।</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">सबटाइटल</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">कार्ड पर अतिरिक्त पाठ। इसकी स्थिति कार्ड के आकार पर निर्भर करती है।</string>
+    <string name="inline_card_shape_sdk">कार्ड आकार</string>
+    <string name="inline_card_shape_help_sdk">प्रत्येक कार्ड को एक अद्वितीय आईडी दें। आकार में सेट Essentials → द्वीप → अवलोकन → अनुभाग → संपादित इस ऐड-ऑन से सभी कार्डों पर लागू होता है।</string>
+    <string name="inline_draw_card_content">कस्टम कार्ड सामग्री</string>
+    <string name="inline_draw_card_content_help">एक पृष्ठ के बिना भी एक शीर्षक, विवरण, छवि या प्रगति बार जोड़ें। कार्ड के आकार के लिए समर्थन की आवश्यकता है।</string>
+    <string name="inline_card_tap_action_sdk">कार्ड पेज खोलने के बजाय</string>
+    <string name="inline_card_tap_action_help_sdk">Essentials के संस्करणों पर जो कार्ड आकार का समर्थन करते हैं, यह पृष्ठ खोलने की जगह लेता है। “घटना भेजें” सूचित करता है Tasker और अवलोकन बंद करता है।</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">अवलोकन कार्ड उपस्थिति</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">कार्ड के बाईं ओर इमोजी, जैसे 📅।</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">कार्ड के बाईं ओर इमोजी को बदलने के लिए Base64-एन्कोडेड PNG पेस्ट करें।</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">दाईं ओर पाठ</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">कार्ड के दाईं ओर दिखाया गया पाठ।</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">सही आइकन</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">सही आइकन।</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">कस्टम सही आइकन</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 सही आइकन।</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">बाएं आइकन टिंट</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">कार्ड के बाएं आइकन का टिंट बदलें। पाठ अभी भी Essentials विषय का अनुसरण करता है।</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">सही आइकन टिंट</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">सही आइकन टिंट। पाठ Essentials रंगों का उपयोग करता है।</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">वैकल्पिक शीर्षक</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">कार्ड का शीर्षक खाली होने पर उपयोग किया जाता है।</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">अवलोकन कार्ड खोलना</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">टैप होने पर पेज खोलें</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">बटन, इनपुट और अधिक विवरण के लिए स्थान के साथ एक पृष्ठ जोड़ें। पेज को बंद करने से कार्ड दिखाई देता है।</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">जब कार्ड पेज खुलता है</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">चुनें कि पृष्ठ खुलने पर Tasker को सूचित करना है या नहीं। बटन का उपयोग करने या टेक्स्ट दर्ज करने के लिए, पृष्ठ को खुला रखें।</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">कार्ड हेडर का उपयोग करें</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">कार्ड शीर्षक या उपशीर्षक का उपयोग करें जब किसी पृष्ठ का कोई शीर्षक या विवरण न हो।</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">पृष्ठ ऊंचाई शुरू करना</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">प्रवेश करें 80 से 640 dp। पृष्ठ 240 dp से शुरू होता है कस्टम सामग्री या इसके बिना 96 dp के साथ। Essentials इसका आकार बदल सकता है।</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">खाता हैक्ति नीचे खिलाड़ी</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">ट्रैक शीर्षक</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">पूरा शीर्षक दर्ज करें। किसी भी अंत में मामले और रिक्त स्थान मायने नहीं रखते हैं। जब कोई अन्य मैच नहीं होता है तो इस पैनल का उपयोग करने के लिए रिक्त छोड़ दें।</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">दालों के बीच का समय (ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">250-2000 ms दर्ज करें। छोटे अंतराल चमक पल्स को तेजी से बनाते हैं।</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">पल्स ऑफसेट (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">पहले पल्स अंतराल सेट करें। पल्स को स्थानांतरित करने के लिए, Essentials को प्लेबैक स्थिति की आवश्यकता है।</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">चलती रोशनी</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">प्रकाश के चलने वाले स्थानों को बंद करें। चमक अभी भी धड़कन को पल्स कर सकती है।</string>
+    <string name="inline_option_16dc3084">शांत मोड स्विच</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">स्विच लेबल</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">स्विच के बगल में दिखाया गया पाठ।</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">वैकल्पिक नाम</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">स्विच लेबल गायब होने पर दिखाया गया है। यदि दोनों फ़ील्ड रिक्त हैं, तो पहचानकर्ता का उपयोग किया जाता है।</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">प्रारंभिक अवस्था</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">प्रारंभिक स्थिति चुनें। प्रत्येक परिवर्तन Tasker को एक घटना भेजता है।</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">तत्व दृश्य</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">विस्तारित दृश्य</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">एक बड़ा पैनल सक्षम करें जो कॉम्पैक्ट बार टैप या कमांड पर खुल सकता है। पाठ, चित्र, प्रगति और बटन जोड़ें।</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">पैनल कब तक खुला रहता है</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">विस्तारित दृश्य टाइमर (ओं)</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">1 से 86400 सेकंड दर्ज करें, Essentials टाइमर के लिए खाली छोड़ दें या इसे बंद करने के लिए 0 दर्ज करें। पैनल बंद हो जाता है जब समय समाप्त हो जाता है जब तक कि आप एक और कार्रवाई निर्धारित नहीं करते।</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">जब टाइमर समाप्त होता है</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">चुनें कि क्या होता है जब समय समाप्त हो जाता है। यदि आप एक कार्रवाई नहीं चुनते हैं, तो पैनल ढह जाता है।</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">सामग्री देखें</string>
+    <string name="inline_large_emoji_icon_7f0e846f">हेडर आइकन</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">पैनल सामग्री के ऊपर आइकन।</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">शीर्षक देखें</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">पैनल के शीर्ष पर पाठ।</string>
+    <string name="inline_view_description_91892d02" formatted="false">विवरण देखें</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">एक विवरण दर्ज करें या Tasker चर का उपयोग करें, जैसे कि वर्तमान तापमान।</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">पैनल छवि</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">विस्तारित दृश्य के लिए छवि। एक फ़ाइल चुनें, एक वेब लिंक का उपयोग करें या Tasker चर को Base64 छवि डेटा पर सेट करें।</string>
+    <string name="inline_progress_118079a6" formatted="false">प्रगति (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">प्रगति बार मूल्य 0 से 100 तक, जैसे बैटरी स्तर या कार्य प्रगति।</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">प्रगति लेबल</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">यह लेबल प्रगति दिखाने वाले पृष्ठों पर बार के ऊपर दिखाई देता है।</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">सूचना पंक्तियाँ</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">एक लेबल और एक मान जोड़ें, उदाहरण के लिए तापमान: 21 °C।</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">सामग्री पृष्ठ</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">बटन के साथ नेविगेट किए गए आठ पृष्ठों तक जोड़ें। प्रत्येक का अपना शीर्षक, पाठ, छवि, प्रगति, इमोजी और पंक्तियाँ हो सकती हैं।</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">पेज परिवर्तन पर</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker पृष्ठ संख्या प्राप्त करता है %ti_value, 1 से शुरू होता है। “घटना भेजें” इसे %value के माध्यम से भी भेजता है TAPPED।</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">पाठ इनपुट संकेत</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">एक संकेत दर्ज करें, जैसे कि एक नोट जोड़ें, पाठ फ़ील्ड दिखाने के लिए। Tasker प्लगइन %ti_value में प्रस्तुत पाठ प्राप्त करता है।</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">पाठ इनपुट बटन लेबल</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">“ओके” का उपयोग करने के लिए रिक्त छोड़ दें। बटन और डोन कुंजी दोनों पाठ सबमिट करते हैं।</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">भेजने के बाद स्पष्ट</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">चुनें कि सबमिशन के बाद पाठ को साफ़ करना है या नहीं।</string>
+    <string name="inline_buttons_b1d42693" formatted="false">बटन</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">दृश्य बटन</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">पंक्ति प्रति बटन</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">प्रति पंक्ति बटन की अधिकतम संख्या चुनें। डिफ़ॉल्ट दो अवलोकन पृष्ठों पर और चार अन्य पैनलों पर है।</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">उपस्थिति और आकार</string>
+    <string name="inline_height_dp_84464c55" formatted="false">ऊंचाई (dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">एक ऑडियो ऐड-ऑन के लिए 80-640 dp, या 40-240 dp पर ऊंचाई निर्धारित करें। एक अलग अवलोकन पृष्ठ ऊंचाई प्राथमिकता लेता है।</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">पृष्ठभूमि रंग देखें</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">एक रंग चुनें या एक कोड दर्ज करें जैसे #101820। Essentials पृष्ठभूमि द्वीप रंगों का उपयोग करती है।</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">पाठ रंग देखें</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">स्वचालित कंट्रास्ट के लिए खाली छोड़ दें या एक रंग चुनें, जैसे #FFFFFF।</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">एक्सेंट रंग</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">तत्व, प्रगति और बटन रंग, जैसे #FF5722।</string>
+    <string name="inline_gestures_fb680a14" formatted="false">द्वीप इशारों</string>
+    <string name="inline_tap_1b5e4516" formatted="false">कॉम्पैक्ट बार पर टैप करें</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">चुनें कि जब आप कॉम्पैक्ट बार पर टैप करते हैं तो क्या होता है। यह नहीं बदलता है कि लाइन को टैप करने से क्या होता है।</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">दबाकर रखें</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">चुनें कि जब आप तत्व रखते हैं तो क्या होता है। कॉम्पैक्ट बार पर, Essentials में सेट एक लंबी प्रेस कार्रवाई प्राथमिकता लेती है।</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">बैकग्राउंड टैप करें</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">चुनें कि विस्तारित पैनल पृष्ठभूमि को टैप किए जाने पर क्या होता है।</string>
+    <string name="inline_on_open_f551468d" formatted="false">खुले पर</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">चुनें कि क्या होता है जब Essentials अनुरोध करता है कि तत्व खुल जाए। यह दिखाई देने वाले दृश्य से अलग है।</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">बंद करने के लिए स्वाइप करने के बाद</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">स्वाइप करना दृश्य को बंद कर देता है। तत्व सहेजा जाता है जब तक कि आप \"तत्व को हटा दें\" भी नहीं चुनते हैं।</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">जब पैनल खुलता है</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">विस्तारित पैनल दिखाई देने पर एक कार्रवाई चलाएं, उदाहरण के लिए डेटा को ताज़ा करने के लिए Tasker को सूचित करें।</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">जब पैनल बंद हो जाता है</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">विस्तारित पैनल गायब होने पर एक क्रिया चलाएं। इसका मतलब यह नहीं है कि सहेजे गए तत्व को हटा दिया गया था।</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">स्वचालित हटाने के बाद</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">चुनें कि जब टाइमर तत्व को हटाता है, जैसे कि Tasker को अधिसूचित करना है तो क्या करना है।</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">पाठ प्रस्तुत करने पर</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker %ti_value में पाठ मिलता है। “घटना भेजें” इसे %value के माध्यम से भी भेजता है TAPPED।</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">चुनें कि पैनल पृष्ठभूमि को टैप करने पर क्या होता है।</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">एक क्रिया चलाएं जब पैनल लोड हो जाए। यह फिर से चल सकता है यदि Essentials दृश्य को फिर से बनाता है।</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">पैनल के गायब होने पर एक कार्रवाई चलाएं। इसका मतलब यह नहीं है कि सहेजे गए तत्व को हटा दिया गया था।</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">स्विच को हटा दिए जाने पर एक क्रिया चुनें क्योंकि इसका जीवनकाल समाप्त हो गया है।</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">असमर्थित फ़ील्ड</string>
+    <string name="inline_check_field_1_s_7c59a4e9">“%1$s” की जाँच करें।</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">सूची प्रविष्टियों की जाँच करें।</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">बहुत ज्यादा डेटा। छोटी छवियों का उपयोग करें या समूह को विभाजित करें।</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">भेजने के लिए बहुत सारे फ़ील्ड।</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">अमान्य टोकन।</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">असमर्थित क्षेत्र: %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">अज्ञात प्रकार: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">एक कॉम्पैक्ट बार की आईडी brief. या attach. के साथ शुरू नहीं हो सकती है।</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">स्विच आईडी में = नहीं हो सकता।</string>
+    <string name="builder_shared_colors">साझा रंग</string>
+    <string name="builder_panel_gestures">इशारों को देखें</string>
+    <string name="builder_haptics_item">तत्व कंपन</string>
+    <string name="builder_haptics_brief">कार्ड कंपन</string>
+    <string name="builder_haptics_attach">पैनल कंपन</string>
+    <string name="builder_haptics_option">कंपन स्विच करें</string>
+    <string name="builder_haptic_pill">कॉम्पैक्ट बार टैप</string>
+    <string name="builder_haptic_line">लाइन टैप करें</string>
+    <string name="builder_haptic_card">कार्ड टैप करें</string>
+    <string name="builder_haptic_long">दबाकर रखें</string>
+    <string name="builder_haptic_background">बैकग्राउंड टैप करें</string>
+    <string name="builder_haptic_button">बटन कंपन</string>
+    <string name="builder_haptic_switch">स्विच टॉगल</string>
+    <string name="builder_haptic_pill_help">द्वीप कंपन सेटिंग्स का उपयोग करें, कंपन बंद करें या अपना खुद का पैटर्न चुनें।</string>
+    <string name="builder_haptic_line_help">कंपन जब लाइन पीक को टैप किया जाता है।</string>
+    <string name="builder_haptic_card_help">कंपन जब इस अवलोकन कार्ड को टैप किया जाता है।</string>
+    <string name="builder_haptic_long_help">कंपन जब यह तत्व आयोजित किया जाता है।</string>
+    <string name="builder_haptic_background_help">विस्तारित पृष्ठभूमि को टैप किया जाता है जब कंपन।</string>
+    <string name="builder_haptic_button_help">सभी बटनों के लिए कंपन सेट करें। आप इसे प्रत्येक बटन के लिए अलग से बदल सकते हैं।</string>
+    <string name="builder_haptic_switch_help">कंपन जब स्विच राज्य बदलता है।</string>
+</resources>

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">A JSON objekt obsahuje stejné pole dvakrát. Uchovat jednu hodnotu pro každé pole.</string>
+    <string name="document_invalid">Zkontrolujte JSON strukturu a hnízdění.</string>
+    <string name="stored_list_unreadable">Uložený seznam nelze přečíst. Zůstalo to beze změny.</string>
+    <string name="invalid_action_target">Zkontrolujte akci, typ prvku a ID po nahrazení proměnné.</string>
+    <string name="list_limit">%1$s · Využívat až %2$d položky.</string>
+    <string name="list_invalid_entry">%1$s · Kontrola položky %2$d.</string>
+    <string name="list_token">%1$s · Odstranit přístupový token ze vstupu %2$d.</string>
+    <string name="list_missing_label">%1$s · Přidat štítek do položky %2$d.</string>
+    <string name="list_nested_command">Odebrat příkaz nebo vnořenou skupinu ze záznamu %1$d.</string>
+    <string name="document_too_large">Soubor je příliš velký. Importujte méně prvků najednou.</string>
+    <string name="document_missing">Zadejte nebo vložíte JSON jako první.</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">Zobrazit v kapsli</string>
+    <string name="native_element_presentation_help">Použijte nastavení zdroje, zapněte nebo vypněte tuto možnost nebo zadejte proměnnou (inherit, on, off, true, false, 1 or 0). Hlavní nastavení ostrova musí být zapnuté.</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">Odeslat událost</string>
+    <string name="builder_action_ignore">Ignorovat</string>
+    <string name="builder_action_default">Essentials chování</string>
+    <string name="builder_action_remove">Odebrat prvek</string>
+    <string name="builder_action_peek">Zobrazit linku</string>
+    <string name="builder_action_keep_alive">Udržujte panel otevřený déle</string>
+    <string name="builder_action_clear">Odstraňte všechny</string>
+    <string name="builder_action_open_app">Otevřít aplikaci</string>
+    <string name="builder_action_republish">Znovu odeslat uložené prvky</string>
+    <string name="builder_action_batch">Posílejte prvky společně</string>
+    <string name="invalid_button_action">Zkontrolujte akce pro tlačítko %1$d.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Odeslat Tasker událost, typ prvku, ID a další údaje.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">Zavřete stránku rozšířeného zobrazení nebo přehledu bez odstranění prvku.</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">Nespusťte akci. Skip sám o sobě nepoužívá výchozí Essentials akci.</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Použijte Essentials výchozí hodnoty. Rozbalte kompaktní pruh s výhledem nebo otevřete přehledovou kartu.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">Rozšiřte tento prvek. Použití expand:key pro jiný prvek. Z kompaktního baru otevírá denní přehled sám expand:brief.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">Zavřete aktuální stránku zobrazení nebo přehledu. Uložený prvek se může znovu zobrazit.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">Tento prvek a aktualizujte Essentials.</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">Krátce ukažte linku. Počkejte 10 sekund, než to zkusíme znovu.</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">Udržujte aktuální panel otevřený o něco déle.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">Odstraňte všechny uložené prvky, karty, přílohy a možnosti.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">Otevřete Tasker Island Integration, pokud je povoleno. V opačném případě pošlete akci na Tasker.</string>
+    <string name="inline_pill_4b10a36b" formatted="false">Kompaktní lišta</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">Přehledová karta</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">Audio příloha</string>
+    <string name="inline_switch_b512e941" formatted="false">Přepínač</string>
+    <string name="inline_command_58bbd39f" formatted="false">Příkaz</string>
+    <string name="inline_action_e2921b20" formatted="false">Akce</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">Vyberte si, co dělat s prvky Island, jako je rozšíření kompaktního panelu nebo odstranění karty.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">Typ prvku</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">Vyberte typ prvku, který chcete ovládat. Pro odstranění všech nechte prázdné, aby zahrnovalo každý typ.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">ID prvku</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">Zadejte ID prvku, který chcete ovládat.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">Prvky k odeslání</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">Přidejte 1 až 23 prvků pro uložení a odeslání dohromady.</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">Doba trvání čáry (ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">Zadejte 1000 až 8000 ms (1 až 8 sekund). Ponechte prázdné po dobu 5 sekund nebo zadejte 0 pro použití nastavení Essentials.</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">Přístupový token</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent potřebuje token, pokud nepovolíte příkazy bez jednoho.</string>
+    <string name="inline_general_4847f71b" formatted="false">Generále</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">Dejte prvku ID, jako je baterie. Znovu použijte toto ID k jeho aktualizaci.</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">Další údaje pro Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker obdrží tento text v %ti_data s událostí.</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">Automatické odstranění</string>
+    <string name="builder_update_item">Aktualizace prvku</string>
+    <string name="builder_pill_position_priority">Pozice a pořadí</string>
+    <string name="builder_brief_page">Stránka přehledové karty</string>
+    <string name="builder_view_pages">Zobrazení stránek</string>
+    <string name="builder_view_input">Textový vstup</string>
+    <string name="builder_view_events">Zobrazit události</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">Odebrat po (s)</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">Zadejte 0 pro vypnutí automatického odstranění. Prázdné pole udržuje časovač na částečných aktualizacích a vymaže jej při výměně.</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">Aktualizujte pouze pole, která vyplníte</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">Udržujte pole, která nezměníte. Vypněte to, abyste nahradili celý prvek.</string>
+    <string name="inline_emoji_icon_85c7ffb2">Ikona</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">Vyberte ikonu kompaktního panelu. Tečka označuje prázdný kompaktní pruh pouze v náhledu.</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">Vlastní ikona</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">Vložte Base64kódované PNG, abyste nahradili kompaktní bar emoji.</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">Kompaktní text pruhu</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">Text fotoaparátem, například 85% nebo proměnná Tasker %BATT. Ikona zaujme jedno ze dvou míst v kompaktním panelu.</string>
+    <string name="inline_second_text_d894398a" formatted="false">Druhý text</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">Další kompaktní text pruhu. K dispozici, když ikona a první text již nevyplní obě buňky.</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">Výchozí barva ikon pro řádkové a vlastní rozložení</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">Používá se pro ikony řádků a vlastních rozvržení bez vlastní barvy. Kompaktní ikona panelu má samostatné nastavení.</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">První textový odstín</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Některé verze Essentials vždy používají barvu textu motivu.</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">Druhý text odstín</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">Kompaktní bar ikona tón</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">Materiální ikony používají ve výchozím nastavení Islandový přízvuk. Emoji a vložené obrázky si zachovávají své původní barvy.</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">První text pouze tehdy, když je sám</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">Zobrazte první text pouze tehdy, když je tento prvek zobrazen samostatně na ostrově.</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">Druhý text pouze tehdy, když je sám</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">Druhý text ukážte pouze tehdy, když je tento prvek zobrazen samostatně na ostrově.</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">Ikona pouze tehdy, když je sama</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">Zobrazte ikonu pouze tehdy, když je tento prvek zobrazen samostatně na ostrově.</string>
+    <string name="inline_show_pill_809940d5" formatted="false">Zobrazit kompaktní bar</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">Skrýt kompaktní lištu u fotoaparátu. Stále můžete požádat Essentials o zobrazení svého řádku nebo otevření svého panelu.</string>
+    <string name="inline_placement_33536f11" formatted="false">Umístění</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">Připnuté kompaktní tyče zůstávají v blízkosti fotoaparátu. Dynamické kompaktní tyče využívají dostupný prostor.</string>
+    <string name="inline_priority_b6bcf758" formatted="false">Priorita</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">Zadejte 11 až 100 (výchozí 30). Nižší čísla jsou na prvním místě, pokud nenastavíte objednávku v Essentials.</string>
+    <string name="inline_override_priority_87440d88" formatted="false">Priorita přehlasování</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">Zadejte prioritu od 11 do 100 a přehlasujte svou objednávku v Essentials. Nižší čísla jsou na prvním místě.</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">Zavřít přejetím prstem</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">Přejetím prstu panel zavřete. Prvek zůstane uložen, pokud také nenastavíte akci Odebrat prvek.</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">Vlastní kompaktní uspořádání tyče</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">Kompaktní barový obsah</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">Přidejte jedno nebo dvě pole s textem, ikonou nebo obojím. Tím nahradíte běžný kompaktní pruhový text a ikonu.</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">Nastavení řádku</string>
+    <string name="inline_show_line_475147c5" formatted="false">Povolte linku</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">Řádek je krátký, širší náhled vedle fotoaparátu. Povolení ji neotevře automaticky.</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">Tílko ikony čáry</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">Změna odstínu ikony v širším pruhu. Bez přepsání se použije výchozí odstín ikony.</string>
+    <string name="inline_line_emoji_abc35213">Ikona řádku</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">Nechte prázdné a použijte ikonu kompaktního pruhu.</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">Vlastní ikona řádku</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">Vlastní Base64 PNG nahrazuje řádek emoji. Bez něj se používá linková emoji nebo ikona kompaktního pruhu.</string>
+    <string name="inline_line_start_34fe97da" formatted="false">Text vlevo</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">Text na levé straně řádku. Nechte prázdný použít kompaktní text pruhu.</string>
+    <string name="inline_line_end_1df16211" formatted="false">Text vpravo</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">Extra informace vpravo od řádku.</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">Zobrazit řádek po odeslání</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Požádejte Essentials o zobrazení řádku po odeslání. Počkejte 10 sekund mezi požadavky. Rozšíření má prioritu.</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">Rozbalit po odeslání</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">Požádejte Essentials o otevření panelu po odeslání. Nejprve zapněte Rozšířené zobrazení a mezi pokusy počkejte 30 sekund.</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">Titul karty</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">Název zobrazený v řádku karty.</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">Titulky</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">Extra text na kartě. Jeho pozice závisí na tvaru karty.</string>
+    <string name="inline_card_shape_sdk">Tvar karty</string>
+    <string name="inline_card_shape_help_sdk">Dejte každé kartě jedinečné ID. Obrazec nastavený Essentials → Ostrov → Přehled → Sekce → Úpravy platí pro všechny karty z tohoto doplňku.</string>
+    <string name="inline_draw_card_content">Vlastní obsah karty</string>
+    <string name="inline_draw_card_content_help">Přidejte název, popis, obrázek nebo postup i bez stránky. Vyžaduje podporu pro tvary karet.</string>
+    <string name="inline_card_tap_action_sdk">Místo otevření stránky karty</string>
+    <string name="inline_card_tap_action_help_sdk">U verzí Essentials, které podporují tvary karet, je nahrazeno otevření stránky. „Odeslat událost“ upozorní Tasker a zavře Přehled.</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">Přehled vzhled karty</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">Emoji na levé straně karty, jako například 📅.</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">Vložte Base64kódované PNG, aby nahradil emoji na levé části karty.</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">Text na pravé straně</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">Text zobrazený na pravé straně karty.</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">Správná ikona</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">Správná ikona.</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">Vlastní pravá ikona</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 pravá ikona.</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">Tón levé ikony</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">Změňte odstín levé ikony karty. Text stále následuje po Essentials tématu.</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">Správná ikona odstín</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">Správná ikona odstín. Text používá Essentials barvy.</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">Alternativní název</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">Používá se, když je název karty prázdný.</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">Otevření přehledové karty</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">Otevřete stránku při klepnutí</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">Přidejte stránku s prostorem pro tlačítka, vstup a další podrobnosti. Vypnutí stránky udržuje kartu viditelnou.</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">Když se otevře stránka karty</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">Zvolte, zda chcete upozornit Tasker, když se stránka otevře. Chcete-li použít tlačítka nebo zadat text, udržujte stránku otevřenou.</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">Použití záhlaví karty</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">Použijte název karty nebo titulek, pokud stránka nemá název nebo popis.</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">Výška úvodní stránky</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">Zadejte 80 až 640 dp. Stránka začíná na 240 dp s vlastním obsahem nebo 96 dp bez něj. Essentials může změnit velikost.</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">Připevnění pod hráčem</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">Název stopy</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">Zadejte celý název. Případ a prostory na obou koncích nezáleží. Nechte prázdný použít tento panel, když se nikdo jiný neshoduje.</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">Doba mezi pulsy (ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">Zadejte 250-2000 ms. Kratší intervaly zrychlují zářivý puls.</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">Pulzní posun (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">Nejprve nastavte pulzní interval. Pro posun pulsu Essentials je potřeba pozice přehrávání.</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">Pohyblivá světla</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">Vypněte pohyblivá místa světla. Záře může stále pulzovat do rytmu.</string>
+    <string name="inline_option_16dc3084">Tichý přepínač režimu</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">Přepínač štítek</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">Text zobrazený vedle přepínače.</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">Alternativní název</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">Zobrazeno, kdy chybí popisek přepínače. Pokud jsou obě pole prázdná, použije se identifikátor.</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">Počáteční stav</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">Vyberte počáteční stav. Každá změna vysílá událost na Tasker.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">Zobrazení prvků</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">Rozšířený pohled</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">Povolte větší panel, který se může otevřít na kompaktním panelu klepnutí nebo příkazu. Přidejte text, obrázky, průběh a tlačítka.</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">Jak dlouho zůstane panel otevřený</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">Časovač (časovače) rozšířeného zobrazení</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">Zadejte 1 až 86400 sekund, ponechte prázdné pro časovač Essentials nebo zadejte 0, abyste jej vypnuli. Panel se zavře při vypršení času, pokud nenastavíte další akci.</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">Když časovač končí</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">Vyberte si, co se stane, když čas vyprší. Pokud nevyberete akci, panel se zhroutí.</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">Zobrazit obsah</string>
+    <string name="inline_large_emoji_icon_7f0e846f">Ikona záhlaví</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">Ikona nad obsahem panelu.</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">Zobrazit název</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">Text v horní části panelu.</string>
+    <string name="inline_view_description_91892d02" formatted="false">Zobrazit popis</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">Zadejte popis nebo použijte proměnnou Tasker, například aktuální teplotu.</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">Obraz panelu</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">Obrázek pro rozšířené zobrazení. Zvolte soubor, použijte webový odkaz nebo nastavte proměnnou Tasker na Base64 obrazová data.</string>
+    <string name="inline_progress_118079a6" formatted="false">Pokrok (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">Hodnota postupové lišty od 0 do 100, např. úroveň baterie nebo průběh úkolu.</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">Označení Progress</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">Tento štítek se zobrazí nad pruhem na stránkách, které ukazují pokrok.</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">Informační řádky</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">Přidejte štítek a hodnotu, například teplotu: 21°C.</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">Obsahové stránky</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">Přidejte až osm stránek navigovaných pomocí tlačítek. Každý může mít svůj vlastní název, text, obrázek, pokrok, emoji a řádky.</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">Změna stránky</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker dostane číslo stránky v %ti_value, začíná na 1. „Poslat událost“ ji také zasílá %value prostřednictvím TAPPED.</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">Textový vstupní nápověda</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">Zadejte nápovědu, například Přidat poznámku, abyste zobrazila textové pole. Zásuvka Tasker obdrží odeslanou zprávu v roce %ti_value.</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">Popisek tlačítka pro zadávání textu</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">Nechte prázdné použít „OK“. Tlačítko a tlačítko Hotovo oba odešle text.</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">Vymazat po odeslání</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">Zvolte, zda máte text po odeslání vymazat.</string>
+    <string name="inline_buttons_b1d42693" formatted="false">Tlačítka</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">Zobrazit tlačítka</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">Tlačítka na řádek</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">Vyberte maximální počet tlačítek na řádek. Výchozí je dva na přehledových stránkách a čtyři na dalších panelech.</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">Vzhled a velikost</string>
+    <string name="inline_height_dp_84464c55" formatted="false">Výška (dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">Nastavte výšku na 80-640 dp, nebo 40-240 dp pro zvukový doplněk. Samostatná výška stránky má přednost.</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">Zobrazit barvu pozadí</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">Vyberte barvu nebo zadejte kód typu #101820. Essentials pozadí používá ostrovní barvy.</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">Zobrazení barvy textu</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">Ponechte prázdný pro automatický kontrast nebo zvolte barvu, například #FFFFFF.</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">Přízvuk barvy</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">Prvek, pokrok a barva tlačítek, např. #FF5722.</string>
+    <string name="inline_gestures_fb680a14" formatted="false">Ostrovní gesta</string>
+    <string name="inline_tap_1b5e4516" formatted="false">Klepněte na kompaktní pruh</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">Vyberte, co se stane, když klepnete na kompaktní lištu. To nemění nic na tom, co klepnutí na linku dělá.</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">Podržení</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">Vyberte, co se stane, když držíte prvek. Na kompaktním panelu má přednost akce s dlouhým lisováním Essentials.</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">Pozadí klepnutí</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">Vyberte, co se stane, když je rozšířené pozadí panelu klepnuto.</string>
+    <string name="inline_on_open_f551468d" formatted="false">Na otevřeném</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Vyberte, co se stane, když Essentials požádá, aby se prvek otevřel. To je oddělené od pohledu, který se objeví.</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">Po přejetí na zavření</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">Přejetím prstem zavře pohled. Prvek zůstane uložen, pokud také nezvolíte „Odebrat prvek“.</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">Když se panel otevře</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">Spusťte akci, když se zobrazí rozšířený panel, např. upozornění Tasker pro obnovení dat.</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">Když se panel zavře</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">Spusťte akci, když rozšířený panel zmizí. To neznamená, že uložený prvek byl odstraněn.</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">Po automatickém odstranění</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">Zvolte, co dělat, když časovač odstraní prvek, například oznámení Tasker.</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">O textovém podání</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker text dostane v %ti_value. „Poslat událost“ ji také zasílá %value prostřednictvím TAPPED.</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">Vyberte, co se stane, když je na pozadí panelu klepnuto.</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">Spusťte akci při načtení panelu. Může běžet znovu, pokud Essentials znovu vytvoří pohled.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">Spusťte akci, když panel zmizí. To neznamená, že uložený prvek byl odstraněn.</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">Vyberte akci, když je přepínač odstraněn, protože jeho životnost vypršela.</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">Nepodporovaná pole</string>
+    <string name="inline_check_field_1_s_7c59a4e9">Zkontrolujte „%1$s“.</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">Zkontrolujte položky seznamu.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">Příliš mnoho dat. Použijte menší obrázky nebo rozdělte skupinu.</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">Příliš mnoho polí na odeslání.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">Neplatný token.</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">Nepodporovaná pole: %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">Neznámý typ: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">ID kompaktního pruhu nemůže začít brief. nebo attach..</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">ID přepínače nemůže obsahovat =.</string>
+    <string name="builder_shared_colors">Sdílené barvy</string>
+    <string name="builder_panel_gestures">Zobrazit gesta</string>
+    <string name="builder_haptics_item">Vibrace prvků</string>
+    <string name="builder_haptics_brief">Vibrace karty</string>
+    <string name="builder_haptics_attach">Vibrace panelu</string>
+    <string name="builder_haptics_option">Přepínání vibrací</string>
+    <string name="builder_haptic_pill">Kompaktní barový kohoutek</string>
+    <string name="builder_haptic_line">Čárový kohoutek</string>
+    <string name="builder_haptic_card">Karta kohoutek</string>
+    <string name="builder_haptic_long">Podržení</string>
+    <string name="builder_haptic_background">Pozadí klepnutí</string>
+    <string name="builder_haptic_button">Tlačítkové vibrace</string>
+    <string name="builder_haptic_switch">Přepnout přepínač</string>
+    <string name="builder_haptic_pill_help">Použijte nastavení vibrací Island, vypněte vibrace nebo si vyberte vlastní vzor.</string>
+    <string name="builder_haptic_line_help">Vibrace, když je napíchnutí linky ťuknuté.</string>
+    <string name="builder_haptic_card_help">Vibrace při napíchnutí této přehledové karty.</string>
+    <string name="builder_haptic_long_help">Vibrace, když je tento prvek držen.</string>
+    <string name="builder_haptic_background_help">Vibrace při napíchnutí rozšířeného pozadí.</string>
+    <string name="builder_haptic_button_help">Nastavit vibrace pro všechna tlačítka. Můžete jej změnit pro každé tlačítko zvlášť.</string>
+    <string name="builder_haptic_switch_help">Vibrace, když přepínač změní stav.</string>
+</resources>

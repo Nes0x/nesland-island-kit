@@ -32,7 +32,18 @@ foreach ($key in $en.Keys) {
 $config = [xml][IO.File]::ReadAllText("$kit/island-cards-core/src/main/res/xml/island_kit_locales_config.xml")
 $tags = @($config.'locale-config'.locale | ForEach-Object { $_.GetAttribute('name','http://schemas.android.com/apk/res/android') })
 $targets = @('island-cards-core','island-cards-ui','island-tasker-plugin' | ForEach-Object { Join-Path $kit "$_/src/main/res" }) + @($companion)
-$report = @('# Shared locale coverage','','Exact English and Polish matches, or unambiguous English phrases and common controls, reuse vetted translations from Nesland. Missing text falls back to English; this does not imply full translation.','','| Module | Imported entries across community languages |','| --- | ---: |')
+$report = @(
+    '# Shared locale coverage'
+    ''
+    'Nesland and Tasker Island Integration use the same editor translations in 41 locales. Each locale covers 273 entries in `island-cards-core` and 383 in `island-cards-ui`, including the icon count plural. Six JSON templates are excluded because they contain Tasker commands.'
+    ''
+    'English and Polish are the primary languages. The other 39 locales combine community contributions and machine-assisted translations. Coverage measures the presence of resources. Native speaker review and on-device layout checks are still useful.'
+    ''
+    'Edit `localized.xml` or the relevant feature file in each language folder. The import script keeps these translations and writes compatible matches from Nesland to `shared_compatible_strings.xml`. Only those imported entries are counted below.'
+    ''
+    '| Module | Imported entries across community languages |'
+    '| --- | ---: |'
+)
 foreach ($target in $targets) {
     $base = Read-Strings "$target/values"; $polish = Read-Strings "$target/values-pl"; $matches = @{}
     foreach ($key in $base.Keys) { $fp = Fingerprint $base[$key] $polish[$key]; if ($fp -and $memory.ContainsKey($fp)) { $matches[$key] = $memory[$fp] } else { $efp = $base[$key].InnerText + [char]31 + $base[$key].GetAttribute('formatted'); if ($englishMemory.ContainsKey($efp)) { $matches[$key] = $englishMemory[$efp] } } }

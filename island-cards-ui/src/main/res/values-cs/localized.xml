@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">Nelze přečíst konfiguraci. Zkontrolujte JSON.</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">Editor</string>
+    <string name="builder_step_content">Obsah</string>
+    <string name="builder_step_options">Možnosti</string>
+    <string name="builder_step_export">Export</string>
+    <string name="builder_next">Další</string>
+    <string name="builder_test">Test na ostrově</string>
+    <string name="builder_test_short">Vyzkoušet</string>
+    <string name="builder_exit">Výstupní stavitel</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">Změnit pořadí</string>
+    <string name="builder_drag_order_hint">Přetažením úchytů změníte pořadí a uložte.</string>
+    <string name="builder_order_unnamed_item">Prvek %1$d</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">Změňte text aplikace ve svém jazyce. Vaše změny zůstanou na tomto zařízení.</string>
+    <string name="local_translation_edit_mode">Držte ovládací prvek nebo štítek, abyste jej přeložili</string>
+    <string name="local_translation_visible">Použijte mé překlady</string>
+    <string name="local_translation_count">Vaše změny: %1$d</string>
+    <string name="local_translation_english">Anglický originál</string>
+    <string name="local_translation_value">Tvůj překlad</string>
+    <string name="local_translation_invalid">Uchovávejte všechny značky formátování a zadejte nějaký text.</string>
+    <string name="local_translation_reset">Obnovení původního textu</string>
+    <string name="local_translation_reset_all">Obnovení veškerého původního textu</string>
+    <string name="local_translation_reset_confirm">Odstranit změny aktuálního jazyka?</string>
+    <string name="local_translation_sequential">Přeložit jeden po druhém</string>
+    <string name="local_translation_progress">%1$d z %2$d</string>
+    <string name="local_translation_next">Uložit a další</string>
+    <string name="local_translation_previous">Předchozí</string>
+    <string name="local_translation_skip">Přeskočit</string>
+    <string name="local_translation_complete">Dosáhl jsi konce katalogu.</string>
+    <string name="local_translation_done">Hotovo</string>
+    <string name="local_translation_export">Exportovat mé překlady</string>
+    <string name="local_translation_exported">Překlady uložené</string>
+    <string name="local_translation_export_error">Nelze uložit soubor</string>
+    <string name="local_translation_github">Příspěvek na GitHub</string>
+    <string name="local_translation_github_info">Exportujte svůj XML soubor a otevřete projekt na GitHub, pokud máte přístup. Vytvořte si vlastní požadavek na vidličku a tah. Jen vy rozhodujete, co předložíte.</string>
+    <string name="local_translation_browser_error">Nemohu otevřít GitHub</string>
+    <string name="local_translation_missing_only">Chybí jen sdružené překlady</string>
+    <string name="local_translation_missing_entry">Chybějící překlad v aplikaci</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">Systém</string>
+    <string name="theme_light">Světlý</string>
+    <string name="theme_dark">Tmavý</string>
+    <string name="plugin_event_support">Vybraná událost spustí úlohu. Dostupné události závisí na aplikaci, která zobrazuje ostrůvek.</string>
+    <string name="plugin_optional_filters">Ponechte pole prázdné, aby odpovídalo libovolné hodnotě.</string>
+    <string name="plugin_kind">Typ prvku</string>
+    <string name="plugin_all">Všechno</string>
+    <string name="plugin_key">ID prvku</string>
+    <string name="plugin_identifier">Tlačítko nebo přepínač ID</string>
+    <string name="plugin_open_builder">Otevřít editor</string>
+    <string name="plugin_task_variables">Proměnné úlohy</string>
+    <string name="plugin_save">Ušetřete v Tasker</string>
+    <string name="plugin_event_type">Typ události</string>
+    <string name="plugin_event_open_description">Essentials požádal o otevření prvku. Jeho pohled může být stále skryt.</string>
+    <string name="plugin_event_view_description">Znovuotevření zobrazení může událost znovu vyvolat. Jeho uzavření udržuje prvek uložený.</string>
+    <string name="plugin_event_dismiss_description">Výhled byl uzavřen gestem. Prvek může být stále uložen.</string>
+    <string name="plugin_event_timeout_description">Časovač skončil pro tento pohled. Prvek může být stále uložen.</string>
+    <string name="plugin_event_expire_description">Prvek byl odstraněn, když mu vypršel čas.</string>
+    <string name="plugin_event_any_description">Spustí úkol pro každou odpovídající událost.</string>
+    <string name="plugin_query_prompt">Co chcete zkontrolovat?</string>
+    <string name="plugin_choose_query">Vyberte dotaz</string>
+    <string name="plugin_active_entry_description">Prvek je aktivní, zatímco je uložen a neprošlý, i když je skrytý.</string>
+    <string name="color_custom">Vlastní barva</string>
+    <string name="color_hue">Odstín</string>
+    <string name="color_saturation">Nasycení</string>
+    <string name="color_brightness">Jasnost</string>
+    <string name="color_opacity">Neprůhlednost</string>
+    <string name="color_fine_adjust">Jemné úpravy</string>
+    <string name="color_hex">HEX barva</string>
+    <string name="color_apply">Použijte barvu</string>
+    <string name="color_use_variable">Použít proměnnou</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">Zadejte název proměnné typu %1$s. Před touto akcí ji nastavte Tasker na jednu z těchto hodnot.\n%2$s</string>
+    <string name="variable_list_hint">Můžete zadat název proměnné, například %1$s. Nastavte to na Tasker na pole JSON, jako je toto.\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">Zadejte název typu %status a nastavte jej na text, jako je Ready in Tasker.</string>
+    <string name="variable_id_hint" formatted="false">Použijte proměnnou jako %element_id. V Tasker jej nastavte na přesné ID prvku.</string>
+    <string name="variable_progress_hint" formatted="false">Použijte celé číslo od 0 do 100 bez procenta znamení. Například %BATT dává baterii úroveň.</string>
+    <string name="variable_priority_hint" formatted="false">Essentials používá celá čísla od 11 do 100. Například nastavte %priority na 30.</string>
+    <string name="variable_height_hint" formatted="false">Použijte celé číslo bez přípony dp. Například nastavte %height na 120.</string>
+    <string name="variable_seconds_hint" formatted="false">Použijte celé vteřiny. Například nastavte %seconds na 60 po dobu jedné minuty.</string>
+    <string name="variable_peek_hint" formatted="false">Nastavte proměnnou jako %duration na 0 nebo celé číslo od 1000 do 8000, např. 2000 na 2 sekundy.</string>
+    <string name="variable_decimal_hint" formatted="false">Použijte milisekundy a desetinnou čárku. Například nastavte %pulse na 500,5.</string>
+    <string name="variable_emoji_hint" formatted="false">Zadejte například %symbol zde a nastavte jej na 🔋 v Tasker.</string>
+    <string name="variable_json_hint" formatted="false">V JSON vložte názvy proměnných do uvozovek. Například použijte {\\\"text\\\":\\\"%BATT\\\"} pro zobrazení úrovně baterie.</string>
+    <string name="color_tasker_variable">Tasker proměnná</string>
+    <string name="color_tasker_variable_hint" formatted="false">Zadejte proměnnou typu %card_color. Když úkol spustí Tasker, variabilní kód potřebuje barevný kód jako #1E88E5.</string>
+    <string name="palette_custom">Vlastní</string>
+    <string name="palette_forest">Les</string>
+    <string name="palette_ocean">Oceán</string>
+    <string name="palette_lavender">Levandule</string>
+    <string name="palette_rose">Růže</string>
+    <string name="palette_graphite">Grafit</string>
+    <string name="palette_system">Systémové barvy</string>
+    <string name="choose_form_color_for">Zvolte barvu pro %1$s</string>
+    <string name="form_color_default">Výchozí</string>
+    <string name="form_color_host">Essentials pozadí</string>
+    <string name="form_color_transparent">Transparentní</string>
+    <string name="builder_mode_item_description">Malý prvek u fotoaparátu, jako je úroveň baterie.</string>
+    <string name="builder_mode_brief_description">Přehledná karta, která může otevřít stránku s tlačítky.</string>
+    <string name="builder_mode_attach_description">Panel pod hudebním přehrávačem.</string>
+    <string name="builder_mode_option_description">Přepínač v Essentials, který říká Tasker, když se změní jeho stav.</string>
+    <string name="builder_mode_action_description">Ovládejte ostrov, například rozšířením kompaktního panelu nebo odstraněním prvku.</string>
+    <string name="builder_choice_default">Výchozí</string>
+    <string name="builder_choice_yes">Ano</string>
+    <string name="builder_choice_no">Ne</string>
+    <string name="builder_choice_accent">Ostrovní přízvuk</string>
+    <string name="builder_choice_warning">Barva upozornění</string>
+    <string name="builder_choice_original_colors">Původní barva ikon</string>
+    <string name="builder_choice_dynamic">Dynamické</string>
+    <string name="builder_choice_pinned">Připnuto</string>
+    <string name="preview_audio_fallback">Když žádný titul stopy nebude odpovídat</string>
+    <string name="preview_audio_track">Pro stopu „%1$s“</string>
+    <string name="plugin_island_action">Ostrovní akce</string>
+    <string name="plugin_island_query">Získejte informace</string>
+    <string name="query_installed">Je Essentials nainstalován?</string>
+    <string name="query_connected">Napojení na Essentials</string>
+    <string name="query_version">Essentials verze</string>
+    <string name="query_fork">Ověřit přítomnost starší verze</string>
+    <string name="query_active">Je prvek aktivní?</string>
+    <string name="query_items">Seznam aktivních prvků</string>
+    <string name="plugin_json">Vlastní JSON</string>
+    <string name="plugin_anyevent">Událost ostrůvku</string>
+    <string name="event_any">Nějaká událost</string>
+    <string name="event_tap">Klepnutí</string>
+    <string name="event_card_tap">Klepněte na kartu přehledu</string>
+    <string name="event_long">Podržení</string>
+    <string name="event_background_tap">Zobrazit pozadí klepnuté</string>
+    <string name="event_open">Otevřená žádost od Essentials</string>
+    <string name="event_button">Tlačítko stisknuté</string>
+    <string name="event_input">Text předložen</string>
+    <string name="event_page">Stránka změněna</string>
+    <string name="event_switch">Změna přepínače</string>
+    <string name="event_shown">Objevil se pohled</string>
+    <string name="event_hidden">Pohled zmizel</string>
+    <string name="event_dismiss">Zamítnuto gestem</string>
+    <string name="event_timeout">Zobrazit načasováno</string>
+    <string name="event_expire">Prvek vypršel</string>
+    <string name="plugin_installedstate">Essentials instalováno</string>
+    <string name="plugin_connectedstate">Essentials připojené</string>
+    <string name="plugin_forkstate">Je nainstalovaná starší verze</string>
+    <string name="plugin_activestate">Element aktivní</string>
+    <string name="inline_flashlight_70396801" formatted="false">Svítilna</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">Odstraňte kompaktní tyč svítilny</string>
+    <string name="inline_battery_c7c51a33" formatted="false">Baterie</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"Baterie\",\"line_end\":\"Connect nabíječka\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"Pizza\",\"line_end\":\"12 min vlevo\",\"exp_title\":\"Pizza v troubě\",\"exp_progress\":\"40\",\"exp_buttons\":\"Více času=more;Hotovo=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"Živý přenos\",\"exp_body\":\"Právě začal proud.\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"Sledovat=youtube@remove;Později=later@collapse;Zavřít=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">Poznámka</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"Poznámka\",\"exp_title\":\"Rychlá poznámka\",\"exp_input\":\"Typ zde…\",\"exp_input_button\":\"Uložit\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">Tlačítka kontrolního seznamu</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"Dnes\",\"subtitle\":\"3 úkoly\",\"emoji\":\"📋\",\"exp_buttons\":\"Obnovit=refresh;Hotovo=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">Ovládání světla</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"Světlo\",\"subtitle\":\"Klepnutím přepnete\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">Podrobnosti o stopě</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"Název stopy\",\"exp_title\":\"Texty písní\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">Denní plán</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Denní plán\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"Ráno\",\"exp_body\":\"Připravte úkoly\"},{\"exp_title\":\"Odpoledne\",\"exp_body\":\"Zkontrolovat průběh\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">Kompaktní bar a karta dohromady</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"Hotovo\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Denní plán\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"Tichý režim\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">Krok %1$s %2$s · %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">Správně JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">Přeskočte tato pole</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">Co byste chtěl vytvořit?</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">Zadejte název proměnné začínající na %, například %BATT pro úroveň baterie. Pro vlastní proměnné použijte Variable Set v Tasker před akcí pluginu.</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">Začněte se šablonou</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">Více způsobů, jak začít</string>
+    <string name="inline_library_7fbb546c" formatted="false">Knihovna</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">Import JSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">Přehledný formulář</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">Zahrnout funkce Nes0x</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">Další akce po otevření stránky karty</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">Konfigurační detaily</string>
+    <string name="inline_active_fields_681a355f" formatted="false">Pole v ceně</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">Zobrazit JSON</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">Kopírovat JSON pouze</string>
+    <string name="inline_templates_319428a4" formatted="false">Šablony</string>
+    <string name="inline_close_573daf18" formatted="false">Zavřít</string>
+    <string name="inline_label_39d86997" formatted="false">Štítek</string>
+    <string name="inline_value_c0a60e09" formatted="false">Hodnota</string>
+    <string name="inline_text_3f7b586c" formatted="false">Text</string>
+    <string name="inline_actions_7c98da5b" formatted="false">Akce</string>
+    <string name="inline_remove_1eefacec" formatted="false">Odebrat</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">Přidat pole</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">Přidat položku</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">Přidat stránku</string>
+    <string name="inline_add_button_b49ead73" formatted="false">Přidat tlačítko</string>
+    <string name="inline_add_row_2a03a950" formatted="false">Přidat řádek</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">Zadejte štítky tlačítek</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">Zadejte štítky řádku</string>
+    <string name="inline_loaded_b73f304a" formatted="false">Naloženo.</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">Přeskočená pole</string>
+    <string name="inline_invalid_json_1_s_af89acca">Neplatné JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">možnost · %id = přepínač ID, %value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">long · Tasker nedostává žádnou událost, pokud Essentials zpracovává dlouhý tisk</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">klepněte na · když se otevře stránka karty</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">vstup · %value = předložen text</string>
+    <string name="inline_empty_cbd61297" formatted="false">(prázdné)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">strana · %value = číslo stránky</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">Vyberte si akci.</string>
+    <string name="inline_field_too_long">Nepoužívejte více než %1$d znaky.</string>
+    <string name="inline_collapse_46838b30" formatted="false">Zhroucení</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">Rozbalit</string>
+    <string name="inline_expanded_aeea3495" formatted="false">Rozšířeno</string>
+    <string name="inline_collapsed_3f545724" formatted="false">Zhroucená</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker proměnná</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">Odstraní prvek s tímto ID a typem.</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">Odebere prvky uložené tímto doplňkem. Všechny typy odstraňují všechny jeho prvky, ne zbytek ostrova.</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">Znovu zveřejňuje uložené položky a možnosti.</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">Uloží a odešle všechny prvky dohromady.</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">Požádá Essentials o otevření Tasker Island Integration. Obě aplikace musí umožnit jeho otevření z ostrova.</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">Používá barvu ostrova. S automatickými barvami může odpovídat obálce umění.</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">Používá výstražnou barvu z Essentials.</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">Původní barvy ponechávají ikonu beze změny.</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">Zobrazit stránku</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">Poslat a ukázat</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">Poslat a zhroutit</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">Akce v příkazu k provedení</string>
+    <string name="action_sequence_add">Přidat akci</string>
+    <string name="action_sequence_empty">Přidejte akce v pořadí, v jakém by měly běžet.</string>
+    <string name="action_sequence_edit_text">Upravit jako text</string>
+    <string name="action_sequence_hide_text">Skrýt textový editor</string>
+    <string name="action_sequence_order_hint">Akce běží shora dolů. Pomocí šipek změňte pořadí.</string>
+    <string name="action_sequence_variable_note">Automatizační aplikace nastaví tuto proměnnou před spuštěním akce. Dostupné akce · %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">Připojte akce s +. Můžete také nastavit %actions na callback v Tasker pro odeslání události.</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">Tlačítka (až 4)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker přijímá %ti_id a %ti_value na každém tisku, a to i bez akce.</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">Tlačítkové etikety</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">Tlačítkové ID</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">Hodnota (volitelné)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">Odstranit tlačítko</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">Řádky štítků a hodnot. Editor přepne na JSON pro štítky nebo hodnoty obsahující ; nebo =.</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">Odstranit řádek</string>
+    <string name="inline_add_row_8184648e" formatted="false">Přidat řádek</string>
+    <string name="inline_timer_077434ef" formatted="false">Časovač</string>
+    <string name="inline_stream_1a753dd5" formatted="false">Stream</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">Pomoc pro %1$s</string>
+    <string name="more_for">Více možností pro %1$s</string>
+    <string name="default_pill">Výchozí (kompaktní pruh)</string>
+    <string name="keep_current">Udržujte aktuální</string>
+    <string name="command_expand">Požádá Essentials o otevření rozšířeného pohledu kompaktního panelu. Počkejte 30 sekund, než to zkusíte znovu.</string>
+    <string name="all_types">Všechny typy prvků</string>
+    <string name="compatibility">Jiné verze Essentials</string>
+    <string name="portable_explanation">Zahrnout do exportu akce časovače a přejetí prstem. Fungují jen v kompatibilních verzích Nes0x.</string>
+    <string name="filters">Filtry</string>
+    <string name="filter_conflict">Filtr neodpovídá této události. Vyčistěte to nebo zvolte jinou událost.</string>
+    <string name="switch_id">Přepnout ID</string>
+    <string name="query_result">Výsledek v %1$s</string>
+    <string name="query_default_key">Ponechte prázdné pro použití ID „default“.</string>
+    <string name="cell_id">ID buňky</string>
+    <string name="tasker_data">Tasker údaje</string>
+    <string name="choose_command">Co by se mělo stát?</string>
+    <string name="edit_list_text">Upravit jako text</string>
+    <string name="json_or_variable">JSON nebo Tasker proměnná</string>
+    <string name="list_variable">%1$s z proměnné</string>
+    <string name="review_failed">Nemohl jsem to dokončit. Před opětovným pokusem zkontrolujte uložené prvky.</string>
+    <string name="warn_both_hidden">Kompaktní bar i linka jsou skryté. Povolit alespoň jednu v možnostech.</string>
+    <string name="warn_expand_priority">Obě možnosti jsou zapnuté. Otevření panelu má přednost před zobrazením řádku.</string>
+    <string name="after_send_variable_conflict">Pokud Tasker obě možnosti zapnou, má rozšířený pohled přednost.</string>
+    <string name="warn_slots">Ikona a první text vyplňují oba sloty. Vyjměte jeden, abyste zobrazili druhý text.</string>
+    <string name="warn_cells">Vlastní buňky nahrazují standardní kompaktní text a ikonu panelu. Odstraňte buňky, abyste je obnovili.</string>
+    <string name="warn_expanded">Rozšířený obsah bude přeskočen. Povolte rozšířené zobrazení pro jeho použití.</string>
+    <string name="warn_timer">Časovač je vypnutý. Chcete-li tuto akci použít, vyklizte dobu trvání nebo zadejte 1-86400 sekund.</string>
+    <string name="warn_swipe">Zapněte Zavřít přejetím prstem pro použití této akce.</string>
+    <string name="warn_page">Stránka je vypnutá. Zapněte jej a použijte ovládací prvky a akce stránky.</string>
+    <string name="warn_expire">Nastavte časovač odstranění. Bez ní tato akce nepoběží.</string>
+    <string name="warn_pages">Přidejte alespoň dvě stránky pro použití akce změny stránky.</string>
+    <string name="warn_input">Zadejte výzvu k přidání textového pole do panelu.</string>
+    <string name="builder_shape_wide">Široký</string>
+    <string name="builder_shape_square">Náměstí</string>
+    <string name="brief_shape_preview">Náhled vybraného tvaru</string>
+    <string name="template_group_phone">Ostrůvek</string>
+    <string name="template_group_brief">Přehledové karty</string>
+    <string name="template_group_other">Ostatní</string>
+    <string name="template_intro">Vyberte příklad pro vyplnění formuláře. Zatím není nic posláno.</string>
+    <string name="template_live_battery">Telefonní baterie</string>
+    <string name="template_live_battery_desc">Zobrazení úrovně baterie při spuštění úlohy.</string>
+    <string name="template_charging_desc">Ukažte nabíjecí kompaktní lištu. Jeho Tasker profil jej přidá, když připojíte nabíječku a odstraníte ji při odpojení.</string>
+    <string name="template_brief_battery">Čtvercová karta baterie</string>
+    <string name="template_brief_battery_desc">Zobrazí baterii telefonu v Přehledu. Přidejte další čtvercovou kartu, abyste je ukázali vedle sebe.</string>
+    <string name="template_room_climate">Teplota pokoje</string>
+    <string name="template_room_climate_desc">Ukažte teplotu z vlastního senzoru.</string>
+    <string name="template_next_bus">Další odjezd</string>
+    <string name="template_next_bus_desc">Zobrazte číslo řádku a čekejte čas od svého jízdního řádu.</string>
+    <string name="template_laundry">Prádlo je hotové</string>
+    <string name="template_laundry_desc">Ukazuje, kdy je prádlo hotové. Klepnutím na Hotovo vyjmute kartu.</string>
+    <string name="template_flashlight_desc">Zacházejte s kohoutkem Tasker, abyste přepnuli hořák.</string>
+    <string name="template_timer_desc">Příklad odpočítávání. Osvěžte ji z časovače Tasker, abyste ukázali skutečný pokrok.</string>
+    <string name="template_low_battery_desc">Použijte tento vzorek s nízkým profilem baterie.</string>
+    <string name="template_buttons_desc">Poslat události tlačítek na úkoly, jako je obnovení nebo vymazání seznamu.</string>
+    <string name="template_pages_desc">Zobrazit samostatné ranní a odpolední stránky.</string>
+    <string name="template_light_desc">Zvládněte popisovací stránku klepněte na Tasker pro přepnutí světla.</string>
+    <string name="template_note_desc">Mějte na ostrově k dispozici krátkou poznámku.</string>
+    <string name="template_stream_desc">Zobraz tlačítka, když se spustí stream. Připojte je k profilu Tasker.</string>
+    <string name="template_music_desc">Zobrazit další obsah pro odpovídající stopu v přehrávači.</string>
+    <string name="template_switch_desc">Zvládněte událost přepínače v Tasker pro změnu nastavení.</string>
+    <string name="template_batch_desc">Pošlete kompaktní lištu a přehledovou kartu v jedné Tasker akci.</string>
+    <string name="template_remove_desc">Odstraňte kompaktní tyč svítilny, ne točnice Android.</string>
+    <string name="symbol_material">Materiální ikony</string>
+    <string name="symbol_custom_value">Emoji nebo Tasker proměnná</string>
+    <string name="symbol_apply">Použití</string>
+    <string name="symbol_clear">Odebrat ikonu</string>
+    <string name="symbol_selected_icon">Vybraná ikona</string>
+    <string name="symbol_custom_tab">Vlastní</string>
+    <string name="symbol_search">Hledat ikony</string>
+    <string name="symbol_search_hint">Například baterie nebo hodiny</string>
+    <string name="symbol_no_matches">Žádné ikony se tomuto vyhledávání neshodují.</string>
+    <string name="builder_content_section">Podrobnosti</string>
+    <string name="builder_visibility_section">Co ukázat</string>
+    <string name="builder_haptic_default">Výchozí</string>
+    <string name="builder_haptic_off">Vypnuto</string>
+    <string name="builder_haptic_custom">Vlastní</string>
+    <string name="builder_haptic_intensity">Intenzita: %1$d%%</string>
+    <string name="builder_haptic_type_subtle">Subtilní</string>
+    <string name="builder_haptic_type_tick">Klíště</string>
+    <string name="builder_haptic_type_click">Klikněte</string>
+    <string name="builder_haptic_type_double">Dvojitý</string>
+    <string name="builder_haptic_type_strong">Silný</string>
+    <string name="builder_haptic_type_rumble">Rachot</string>
+    <plurals name="symbol_result_count">
+        <item quantity="one">%1$d ikona</item>
+        <item quantity="few">%1$d ikony</item>
+        <item quantity="other">%1$d ikon</item>
+    </plurals>
+    <string name="template_profiles">Tasker profily</string>
+    <string name="profile_charging">Indikátor nabíjení</string>
+    <string name="image_size_field_warning">Tento obrázek je příliš velký a bude přeskočen. Použijte menší obrázek, abyste ho udrželi.</string>
+    <string name="image_size_variable_help" formatted="false">Pro snímky použijte proměnnou, jako je %image obsahující údaje Base64. Změňte velikost nebo zkomprimujte obrázek před jeho kódováním Tasker.</string>
+    <string name="line_hint_disabled">Linka je vypnutá. Povolte ji před tím, než ji požádáte o jeho zobrazení po odeslání.</string>
+    <string name="builder_hint_tasker_value">Tasker vyplní to, když úkol běží. Náhled nepoužívá živé hodnoty.</string>
+    <string name="line_hint_enable_after_send">Povolení řádku ji neotevře. Chcete-li jej zobrazit krátce, zapněte „Zobrazit řádek po odeslání“, poté odešlete prvek.</string>
+    <string name="line_hint_add_content">Na lince není co ukázat. Přidat text řádku, kompaktní text řádku nebo ikonu.</string>
+    <string name="line_hint_host_controls">Aby se řádek objevil, zapněte „Line peek“ v Essentials.</string>
+    <string name="builder_pill_options">Kompaktní lišta</string>
+    <string name="builder_brief_options">Přehledová karta</string>
+    <string name="builder_expanded_options">Rozšířené nastavení zobrazení</string>
+    <string name="builder_brief_panel_options">Stránka zobrazená při otevírání karty</string>
+    <string name="builder_brief_custom_content">Vlastní obsah karty</string>
+    <string name="builder_pill_appearance">Kompaktní bar vzhled</string>
+    <string name="builder_player_lighting">Osvětlovací efekty</string>
+    <string name="builder_feedback_count">Zpětná vazba (%1$d)</string>
+    <string name="builder_feedback_title">Zprávy</string>
+    <string name="builder_feedback_none">Žádné problémy nebyly nalezeny.</string>
+    <string name="builder_feedback_fix">Potřebuje opravit</string>
+    <string name="builder_feedback_display">Limity zobrazení</string>
+    <string name="builder_feedback_results">Poslední výsledky</string>
+    <string name="builder_feedback_tips">Dobré vědět</string>
+    <string name="builder_expand_preview">Rozbalit náhled</string>
+    <string name="builder_collapse_preview">Zhroucení náhledu</string>
+    <string name="builder_preview_expanded">Rozšířeno</string>
+    <string name="builder_preview_collapsed">Zhroucená</string>
+    <string name="symbol_source_emoji">Emoji</string>
+    <string name="symbol_source_image">Obrázek</string>
+    <string name="image_source_file">Ze souboru</string>
+    <string name="image_source_web">Z webu</string>
+    <string name="image_source_variable">Z proměnné Tasker</string>
+    <string name="image_source_choose_file">Zvolte soubor obrázku</string>
+    <string name="image_source_link">Přímý obrazový odkaz</string>
+    <string name="image_source_web_help">Použijte odkaz HTTPS na samotný obrázek. Aplikace neuloží samostatný soubor.</string>
+    <string name="image_source_link_invalid">Použijte přímý odkaz na obrázek HTTPS.</string>
+    <string name="image_source_use_link">Použití obrázku z odkazu</string>
+    <string name="image_source_search_web">Prohledejte web</string>
+    <string name="image_source_no_browser">Nelze otevřít prohlížeč.</string>
+    <string name="image_source_working">Příprava obrazu…</string>
+    <string name="image_source_file_failed">Nemohu otevřít tento obrázek. Zkuste menší soubor nebo jiný formát.</string>
+    <string name="image_source_web_failed">Vybraný obrázek</string>
+    <string name="image_source_selected">Obrázek pro rozšířené zobrazení. Zvolte soubor, použijte webový odkaz nebo nastavte proměnnou Tasker na Base64 obrazová data.</string>
+    <string name="symbol_image_value">Base64 obrázek nebo proměnná</string>
+    <string name="symbol_image_help" formatted="false">Vložit obrázek Base64 nebo zadat proměnnou, jako je %icon. V Tasker jej nastavte na údaje Base64.</string>
+    <string name="symbol_image_invalid">Tento obrázek jsem nemohl přečíst. Zkontrolujte proměnnou Base64 nebo zadejte proměnnou Tasker.</string>
+    <string name="builder_back_to_all_options">Zpět na možnosti</string>
+    <string name="builder_back_to_category">Zpět na sekci</string>
+    <string name="preview_interaction_pill">Kompaktní lišta</string>
+    <string name="preview_interaction_line">Řádek textu</string>
+    <string name="page_previous">Předchozí</string>
+    <string name="page_next">Další</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

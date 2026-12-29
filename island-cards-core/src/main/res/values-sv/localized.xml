@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">A JSON-objekt innehåller samma fält två gånger. Behåll ett värde för varje fält.</string>
+    <string name="document_invalid">Kontrollera JSON struktur och häckning.</string>
+    <string name="stored_list_unreadable">Den sparade listan kunde inte läsas. Den lämnades oförändrad.</string>
+    <string name="invalid_action_target">Kontrollera åtgärden, elementtypen och ID efter variabel substitution.</string>
+    <string name="list_limit">%1$s · Använda upp till %2$d poster.</string>
+    <string name="list_invalid_entry">%1$s · Kontrollera inmatning %2$d.</string>
+    <string name="list_token">%1$s · Ta bort åtkomsttoken från inresa %2$d.</string>
+    <string name="list_missing_label">%1$s · Lägga till en etikett till post %2$d.</string>
+    <string name="list_nested_command">Avlägsna kommandot eller den kapslade gruppen från ingången %1$d.</string>
+    <string name="document_too_large">Filen är för stor. Importera färre element i taget.</string>
+    <string name="document_missing">Ange eller klistra in JSON först.</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">Visa i en kapsel</string>
+    <string name="native_element_presentation_help">Använd källinställningen, slå på eller av det här alternativet eller ange en variabel (inherit, on, off, true, false, 1 or 0). Den huvudsakliga ön inställningen måste vara på.</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">Skicka händelse</string>
+    <string name="builder_action_ignore">Ignorera</string>
+    <string name="builder_action_default">Essentials beteende</string>
+    <string name="builder_action_remove">Ta bort element</string>
+    <string name="builder_action_peek">Visa linje</string>
+    <string name="builder_action_keep_alive">Håll panelen öppen längre</string>
+    <string name="builder_action_clear">Ta bort alla</string>
+    <string name="builder_action_open_app">Öppen app</string>
+    <string name="builder_action_republish">Skicka sparade element</string>
+    <string name="builder_action_batch">Skicka element tillsammans</string>
+    <string name="invalid_button_action">Kontrollera åtgärderna för knapp %1$d.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Skicka Tasker händelse, element typ, ID och extra data.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">Stäng den utökade vy eller översiktssidan utan att ta bort elementet.</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">Kör inte en åtgärd. Skip använder inte standarden Essentials-åtgärden.</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Använd Essentials Standardinställningar. Utöka en kompakt stapel med utsikt eller öppna ett översiktskort.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">Utöka detta element. Använd expand:key för ett annat element. Från en kompakt bar, expand:brief ensam öppnar den dagliga översikten.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">Stäng den aktuella vy eller översiktssida. Det sparade elementet kan visas igen.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">Ta bort detta element och uppdatering Essentials.</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">Visa linjen kortfattat. Vänta 10 sekunder innan du försöker igen.</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">Håll den nuvarande panelen öppen lite längre.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">Ta bort alla sparade element, kort, bilagor och alternativ.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">Öppet Tasker Island Integration om det är tillåtet. Annars skicka ett event till Tasker.</string>
+    <string name="inline_pill_4b10a36b" formatted="false">Kompakt fält</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">Översikt kort</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">Ljudtillbehör</string>
+    <string name="inline_switch_b512e941" formatted="false">Byt</string>
+    <string name="inline_command_58bbd39f" formatted="false">Kommandot</string>
+    <string name="inline_action_e2921b20" formatted="false">Åtgärder</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">Välj vad du ska göra med öelement, till exempel att utöka en kompakt stapel eller ta bort ett kort.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">Typ av element</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">Välj typ av element för att kontrollera. För Ta bort alla, låt tomt inkludera alla typer.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">Element-ID</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">Ange ID:n för det element du vill kontrollera.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">Element att skicka</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">Lägg till 1 till 23 element för att spara och skicka ihop.</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">Linjetidning (ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">Ange 1000 till 8000 ms (1-8 sekunder). Lämna blankt i 5 sekunder eller ange 0 för att använda inställningen Essentials.</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">Tillgång till token</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent behöver en token om du inte tillåter kommandon utan en.</string>
+    <string name="inline_general_4847f71b" formatted="false">Allmänt</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">Ge elementet ett ID som batteri. Använd detta ID för att uppdatera det.</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">Extra data för Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker får denna text i %ti_data med evenemanget.</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">Automatisk borttagning</string>
+    <string name="builder_update_item">Uppdatering av ett element</string>
+    <string name="builder_pill_position_priority">Position och ordning</string>
+    <string name="builder_brief_page">Översikt kortsida</string>
+    <string name="builder_view_pages">Visa sidor</string>
+    <string name="builder_view_input">Inmatning av text</string>
+    <string name="builder_view_events">Visa händelser</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">Ta bort efter (s)</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">Ange 0 för att stänga av automatisk borttagning. Ett tomt fält håller timern på partiella uppdateringar och rensar den vid ersättning.</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">Uppdatera endast de fält du fyller i</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">Håll fälten som du inte ändrar. Stäng av detta för att ersätta hela elementet.</string>
+    <string name="inline_emoji_icon_85c7ffb2">Ikon</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">Välj en ikon för den kompakta baren. En prick markerar en tom kompakt stapel endast i förhandsvisningen.</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">Anpassad ikon</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">Klistra in a Base64-kodade PNG för att ersätta den kompakta baren emoji.</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">Kompakt stapel text</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">Text av kameran, t.ex. 85% eller Tasker-variabeln %BATT. En ikon tar en av de två platserna i den kompakta baren.</string>
+    <string name="inline_second_text_d894398a" formatted="false">Andra texten</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">Tilläggspakt text. Finns när ikonen och första texten inte redan fyller i båda cellerna.</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">Standardikonfärg för rad och anpassad layout</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">Används för linje och anpassade layoutikoner utan egen färg. Den kompakta streckikonen har en separat inställning.</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">Första textfärgen</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Vissa versioner av Essentials använder alltid temat textfärg.</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">Andra text nyansen</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">Kompakt bar ikonfärg</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">Materialikoner använder öns accent som standard. Emoji och klistrade bilder håller sina ursprungliga färger.</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">Första texten bara när ensam</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">Visa den första texten endast när detta element visas ensamt på ön.</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">Andra text endast när ensam</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">Visa den andra texten endast när detta element visas ensamt på ön.</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">Ikon bara när ensam</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">Visa ikonen endast när detta element visas ensamt på ön.</string>
+    <string name="inline_show_pill_809940d5" formatted="false">Visa kompakt stapel</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">Dölj den kompakta ribban vid kameran. Du kan fortfarande be Essentials att visa sin linje eller öppna sin panel.</string>
+    <string name="inline_placement_33536f11" formatted="false">Placering av placering</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">Fästa kompakta barer ligger nära kameran. Dynamiska kompakta staplar använder det tillgängliga utrymmet.</string>
+    <string name="inline_priority_b6bcf758" formatted="false">Prioritering</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">Ange 11 till 100 (standard 30). Lägre siffror kommer först om du inte ställer in en beställning Essentials.</string>
+    <string name="inline_override_priority_87440d88" formatted="false">Override prioriterad</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">Ange en prioritet från 11 till 100 för att åsidosätta din beställning i Essentials. Lägre siffror kommer först.</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">I närheten av att svepa</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">Svep för att stänga panelen. Elementet förblir sparat om du inte också ställer in en borttagningselementåtgärd.</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">Anpassad kompakt stapellayout</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">Kompakt stapel innehåll</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">Lägg till ett eller två fält med text, en ikon eller båda. Detta ersätter den vanliga kompakta strecktexten och ikonen.</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">Inställningar för linje</string>
+    <string name="inline_show_line_475147c5" formatted="false">Tillåt linjen</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">Linjen är en kort, bredare förhandsvisning bredvid kameran. Att låta det öppnas inte automatiskt.</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">Linje ikonfärg</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">Ändra ikonfärgen i den bredare baren. Utan en åsidosättning används standardikonfärgen.</string>
+    <string name="inline_line_emoji_abc35213">Ikon för linje</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">Lämna blankt för att använda den kompakta streckikonen.</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">Anpassad linje ikon</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">En sednad Base64 PNG ersätter linje emoji. Utan den används linjeemoji- eller kompaktstreckikonen.</string>
+    <string name="inline_line_start_34fe97da" formatted="false">Text till vänster</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">Text till vänster om linjen. Lämna blankt för att använda den kompakta strecktexten.</string>
+    <string name="inline_line_end_1df16211" formatted="false">Text till höger</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">Extra information om gränsen.</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">Visa linje efter att ha skickat</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Be Essentials att visa linjen efter att ha skickat. Vänta 10 sekunder mellan förfrågningarna. Expansion prioriteras.</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">Expandera efter att ha skickat</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">Be Essentials att öppna panelen efter att ha skickat. Slå på Expanded view först och vänta 30 sekunder mellan försöken.</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">Kort titel</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">Titel visas i kortraden.</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">Undertextning</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">Extra text på kortet. Dess position beror på kortformen.</string>
+    <string name="inline_card_shape_sdk">Kortform</string>
+    <string name="inline_card_shape_help_sdk">Ge varje kort ett unikt ID. Formuppsättningen i Essentials → Ö → Översikt → Avsnitt → Avsnitt → Redigera gäller för alla kort från detta tillägg.</string>
+    <string name="inline_draw_card_content">Anpassat kort innehåll</string>
+    <string name="inline_draw_card_content_help">Lägg till en titel, beskrivning, bild eller framstegsfält även utan en sida. Kräver stöd för kortformer.</string>
+    <string name="inline_card_tap_action_sdk">Istället för att öppna kortsidan</string>
+    <string name="inline_card_tap_action_help_sdk">På versioner av Essentials som supportkortsformer ersätter detta sidan att öppna. \"Skicka händelse\" meddelar Tasker och stänger Översikt.</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">Översikt kort utseende</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">Emoji till vänster om kortet, som 📅.</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">Klistra in a Base64-kodad PNG för att ersätta emoji till vänster om kortet.</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">Text för höger sida</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">Text som visas till höger om kortet.</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">Rätt ikon</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">Rätt ikon.</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">Anpassad höger ikon</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 rätt ikon.</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">Vänster ikon tint</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">Ändra nyansen på kortets vänsterikon. Texten följer fortfarande temat Essentials.</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">Rätt ikon tint</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">Rätt ikonfärg. Texten använder Essentials färger.</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">Alternativ titel</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">Används när korttiteln är tom.</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">Öppna översiktskortet</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">Öppna en sida när du är påslagen</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">Lägg till en sida med utrymme för knappar, input och mer information. Att stänga av sidan håller kortet synligt.</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">När kortsidan öppnas</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">Välj om du vill anmäla Tasker när sidan öppnas. Om du vill använda knappar eller skriv in text håller du sidan öppen.</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">Använd kort header</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">Använd korttiteln eller undertexten när en sida inte har någon titel eller beskrivning.</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">Startsida höjd</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">Ange 80 till 640 dp. Sidan börjar vid 240 dp med anpassat innehåll eller 96 dp utan det. Essentials kan ändra storlek på den.</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">Fäste under spelare</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">Spår titel</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">Ange hela titeln. Fall och utrymmen i vardera änden spelar ingen roll. Lämna blankt för att använda den här panelen när ingen annan matchar.</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">Tid mellan pulser (ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">Ange 250-2000 ms. Kortare intervall gör glödpulsen snabbare.</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">Puls offset (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">Ställ pulsintervallet först. För att flytta pulsen, Essentials behöver uppspelningspositionen.</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">Rörliga ljus</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">Stäng av de rörliga ljuspunkterna. Glöden kan fortfarande pulsera till takten.</string>
+    <string name="inline_option_16dc3084">Tyst lägesbrytare</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">Byt etikett</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">Text som visas bredvid omkopplaren.</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">Alternativt namn</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">Visas när switch-etiketten saknas. Om båda fälten är tomma används identifieraren.</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">Första delstaten</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">Välj det ursprungliga tillståndet. Varje ändring skickar ett evenemang till Tasker.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">Elementsvy</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">Utökad utsikt</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">Aktivera en större panel som kan öppnas på en kompakt stapelkran eller kommando. Lägg till text, bilder, framsteg och knappar.</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">Hur länge panelen håller öppet</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">Utökad visning timer (s)</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">Ange 1 till 86400 sekunder, lämna tomt för Essentials-tidgivaren eller ange 0 för att stänga av den. Panelen stängs när tiden rinner ut om du inte ställer in en annan åtgärd.</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">När timern slutar</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">Välj vad som händer när tiden rinner ut. Om du inte väljer en åtgärd kollapsar panelen.</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">Visa innehåll</string>
+    <string name="inline_large_emoji_icon_7f0e846f">Ikon för huvudbandet</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">Icon ovanför panelens innehåll.</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">Visa titel</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">Text högst upp i panelen.</string>
+    <string name="inline_view_description_91892d02" formatted="false">Se beskrivning</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">Ange en beskrivning eller använd en Tasker-variabel, till exempel aktuell temperatur.</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">Panelbild</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">Bild för den utökade vyn. Välj en fil, använd en webblänk eller ange en Tasker-variabel till Base64 bilddata.</string>
+    <string name="inline_progress_118079a6" formatted="false">Framsteg (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">Progress stångvärde från 0 till 100, t.ex. batterinivå eller uppgiftsförlopp.</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">Progress märkning</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">Denna etikett visas ovanför ribban på sidor som visar framsteg.</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">Informationsrader</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">Lägg till en etikett och ett värde, t.ex. Temperatur: 21°C.</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">Sidor för innehåll</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">Lägg till upp till åtta sidor som navigeras med knappar. Var och en kan ha sin egen titel, text, bild, framsteg, emoji och rader.</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">På sidan ändra</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker får sidnumret i %ti_value, från och med 1. Skicka händelse” skickar det också in %value via TAPPED.</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">Texting ingångstips</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">Ange en ledtråd, till exempel Lägg till en anteckning, för att visa ett textfält. Insticksprogrammet Tasker mottar den inskickade texten %ti_value.</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">Knappet för textinmatningsknapp</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">Lämna blankt för att använda \"OK\". Knappen och Done-tangenten skickar båda texten.</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">Rensa efter att ha skickat</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">Välj om du vill rensa texten efter inlämning.</string>
+    <string name="inline_buttons_b1d42693" formatted="false">Knappar</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">Visa knappar</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">Knappar per rad</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">Välj maximalt antal knappar per rad. Standardvärdet är två på översiktssidor och fyra på andra paneler.</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">Utseende och storlek</string>
+    <string name="inline_height_dp_84464c55" formatted="false">Höjd (dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">Ställ in höjden till 80-640 dp, eller 40-240 dp för ett ljudtillägg. En separat översiktshöjd är prioriterad.</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">Visa bakgrundsfärg</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">Välj en färg eller ange en kod som #101820. Essentials bakgrund använder öns färger.</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">Visa textfärg</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">Lämna tomt för automatisk kontrast eller välj en färg, till exempel #FFFFFF.</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">Accent färg</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">Element, framsteg och knappfärg, t.ex. #FF5722.</string>
+    <string name="inline_gestures_fb680a14" formatted="false">Ögester</string>
+    <string name="inline_tap_1b5e4516" formatted="false">Tryck på den kompakta baren</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">Välj vad som händer när du trycker på den kompakta baren. Detta förändrar inte vad avlyssning av linjen gör.</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">Långt tryck</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">Välj vad som händer när du håller elementet. På den kompakta baren prioriteras en lång pressåtgärd som anges i Essentials.</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">Bakgrundstryck</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">Välj vad som händer när den utökade panelens bakgrund är avlyssnad.</string>
+    <string name="inline_on_open_f551468d" formatted="false">På öppet</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Välj vad som händer när Essentials begär att elementet öppnas. Detta är skilt från den syn som visas.</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">Efter att ha svept för att stänga</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">Swiping stänger utsikten. Elementet förblir sparat om du inte också väljer \"Ta bort element\".</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">När panelen öppnas</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">Kör en åtgärd när den utökade panelen visas, t.ex. meddela Tasker för att uppdatera data.</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">När panelen stängs</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">Kör en åtgärd när den utökade panelen försvinner. Det betyder inte att det sparade elementet togs bort.</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">Efter automatisk borttagning</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">Välj vad du ska göra när timern tar bort elementet, till exempel att meddela Tasker.</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">På textinlämning</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker får texten i %ti_value. Skicka händelse” skickar det också in %value via TAPPED.</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">Välj vad som händer när panelens bakgrund är avlyssnad.</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">Kör en åtgärd när panelen laddas. Det kan köras igen om Essentials återskapar utsikten.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">Kör en åtgärd när panelen försvinner. Det betyder inte att det sparade elementet togs bort.</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">Välj en åtgärd när strömbrytaren tas bort eftersom dess livslängd löpte ut.</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">Frikortsade fält ej stöd</string>
+    <string name="inline_check_field_1_s_7c59a4e9">Kolla \"%1$s\".</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">Kontrollera listposterna.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">För mycket data. Använd mindre bilder eller dela gruppen.</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">För många fält att skicka.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">Ogiltig token.</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">Fri- och stödfält (stödd” %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">Okänd typ: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">ID i en kompakt bar kan inte börja med brief. eller attach..</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">Ett switch ID kan inte innehålla =.</string>
+    <string name="builder_shared_colors">Delade färger</string>
+    <string name="builder_panel_gestures">Visa gester</string>
+    <string name="builder_haptics_item">Element vibrationer</string>
+    <string name="builder_haptics_brief">Vibreringar av kort vibrationer</string>
+    <string name="builder_haptics_attach">Panelvibrationer</string>
+    <string name="builder_haptics_option">Växla vibration</string>
+    <string name="builder_haptic_pill">Kompakt stapeltryck</string>
+    <string name="builder_haptic_line">Linjetryck</string>
+    <string name="builder_haptic_card">Korttryck</string>
+    <string name="builder_haptic_long">Långt tryck</string>
+    <string name="builder_haptic_background">Bakgrundstryck</string>
+    <string name="builder_haptic_button">Knapp vibration</string>
+    <string name="builder_haptic_switch">Byt växling</string>
+    <string name="builder_haptic_pill_help">Använd ö-vibrationsinställningarna, stäng av vibrationer eller välj ditt eget mönster.</string>
+    <string name="builder_haptic_line_help">Vibrering när linjetittet är avlyssnat.</string>
+    <string name="builder_haptic_card_help">Vibration när detta översiktskort är avlyssnat.</string>
+    <string name="builder_haptic_long_help">Vibrationer när detta element hålls.</string>
+    <string name="builder_haptic_background_help">Vibration när den expanderade bakgrunden tappas.</string>
+    <string name="builder_haptic_button_help">Ställ in vibrationer för alla knappar. Du kan ändra den för varje knapp separat.</string>
+    <string name="builder_haptic_switch_help">Vibrationer när omkopplaren ändras.</string>
+</resources>

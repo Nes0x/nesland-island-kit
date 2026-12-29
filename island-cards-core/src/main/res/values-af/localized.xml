@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">\'n JSON voorwerp bevat twee keer dieselfde veld. Hou een waarde vir elke veld.</string>
+    <string name="document_invalid">Kontroleer die JSON struktuur en nes.</string>
+    <string name="stored_list_unreadable">Die gestoorde lys kon nie gelees word nie. Dit is onveranderd gelaat.</string>
+    <string name="invalid_action_target">Gaan die aksie, element tipe en ID na na veranderlike vervanging.</string>
+    <string name="list_limit">%1$s · Gebruik tot %2$d inskrywings.</string>
+    <string name="list_invalid_entry">%1$s · Kontroleer inskrywing %2$d.</string>
+    <string name="list_token">%1$s · Verwyder die toegangsteken van inskrywing %2$d.</string>
+    <string name="list_missing_label">%1$s · Voeg \'n etiket by inskrywing %2$d.</string>
+    <string name="list_nested_command">Verwyder die opdrag of geneste groep van inskrywing %1$d.</string>
+    <string name="document_too_large">Die lêer is te groot. Voer minder elemente op \'n slag in.</string>
+    <string name="document_missing">Tik of plak JSON eerste.</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">Wys in \'n kapsule</string>
+    <string name="native_element_presentation_help">Gebruik die broninstelling, skakel hierdie opsie aan of af, of voer \'n veranderlike in (inherit, on, off, true, false, 1 or 0). Die hoofeiland-instelling moet aan wees.</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">Stuur gebeurtenis</string>
+    <string name="builder_action_ignore">Ignoreer</string>
+    <string name="builder_action_default">Essentials gedrag</string>
+    <string name="builder_action_remove">Verwyder element</string>
+    <string name="builder_action_peek">Wys lyn</string>
+    <string name="builder_action_keep_alive">Hou die paneel langer oop</string>
+    <string name="builder_action_clear">Verwyder alles</string>
+    <string name="builder_action_open_app">Maak toepassing oop</string>
+    <string name="builder_action_republish">Stuur gestoorde elemente weer</string>
+    <string name="builder_action_batch">Stuur elemente saam</string>
+    <string name="invalid_button_action">Gaan die aksies vir knoppie %1$d na.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Stuur Tasker die gebeurtenis, element tipe, ID en ekstra data.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">Maak die uitgebreide aansig of oorsigbladsy toe sonder om die element te verwyder.</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">Moenie \'n aksie uitvoer nie. Op sy eie gebruik Skip nie die verstek Essentials aksie nie.</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Gebruik Essentials verstek. Brei \'n kompakte balk uit met \'n uitsig of maak \'n oorsigkaart oop.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">Brei hierdie element uit. Gebruik expand:key vir \'n ander element. Van \'n kompakte kroeg, expand:brief alleen maak die daaglikse oorsig oop.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">Maak die huidige aansig of oorsigbladsy toe. Die gestoorde element kan weer verskyn.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">Verwyder hierdie element en werk op Essentials.</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">Wys die lyn kortliks. Wag 10 sekondes voor jy weer probeer.</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">Hou die huidige paneel \'n bietjie langer oop.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">Verwyder alle gestoorde elemente, kaarte, aanhangsels en opsies.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">Maak oop Tasker Island Integration indien toegelaat. Andersins, stuur \'n geleentheid na Tasker.</string>
+    <string name="inline_pill_4b10a36b" formatted="false">Kompakte balk</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">Oorsig kaart</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">Oudio-aanhegsel</string>
+    <string name="inline_switch_b512e941" formatted="false">Skakel oor</string>
+    <string name="inline_command_58bbd39f" formatted="false">Bevel</string>
+    <string name="inline_action_e2921b20" formatted="false">Aksie</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">Kies wat om te doen met Island elemente, soos die uitbreiding van \'n kompakte bar of die verwydering van \'n kaart.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">Element tipe</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">Kies die tipe element om te beheer. Vir Verwyder alles, laat leeg om elke tipe in te sluit.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">Element-ID</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">Voer die ID in van die element wat jy wil beheer.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">Elemente om te stuur</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">Voeg 1 tot 23 elemente by om te stoor en saam te stuur.</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">Lynduur (ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">Voer 1000 tot 8000 ms in (1 tot 8 sekondes). Laat leeg vir 5 sekondes of voer 0 in om die Essentials-instelling te gebruik.</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">Toegangsteken</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent benodig \'n teken tensy jy opdragte sonder een toelaat.</string>
+    <string name="inline_general_4847f71b" formatted="false">Algemeen</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">Gee die element \'n ID soos battery. Hergebruik hierdie ID om dit op te dateer.</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">Ekstra data vir Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker ontvang hierdie teks in %ti_data saam met die gebeurtenis.</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">Outomatiese verwydering</string>
+    <string name="builder_update_item">Dateer tans \'n element op</string>
+    <string name="builder_pill_position_priority">Posisie en volgorde</string>
+    <string name="builder_brief_page">Oorsig kaart bladsy</string>
+    <string name="builder_view_pages">Bekyk bladsye</string>
+    <string name="builder_view_input">Teksinvoer</string>
+    <string name="builder_view_events">Bekyk geleenthede</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">Verwyder na (s)</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">Tik 0 in om outomatiese verwydering af te skakel. \'n Leë veld hou die tydteller op gedeeltelike opdaterings en maak dit skoon wanneer dit vervang word.</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">Dateer slegs die velde op wat jy invul</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">Hou velde wat jy nie verander nie. Skakel dit af om die hele element te vervang.</string>
+    <string name="inline_emoji_icon_85c7ffb2">Ikoon</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">Kies \'n ikoon vir die kompakte balk. \'N Dot merk \'n leë kompakte balk slegs in die voorskou.</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">Pasgemaakte ikoon</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">Plak \'n Base64-enkodeer PNG om die kompakte staaf-emoji te vervang.</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">Kompakte staafteks</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">Teks deur die kamera, soos 85% of die Tasker veranderlike %BATT. \'N ikoon neem een van die twee kolle in die kompakte bar.</string>
+    <string name="inline_second_text_d894398a" formatted="false">Tweede teks</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">Bykomende kompakte staafteks. Beskikbaar wanneer die ikoon en eerste teks nie reeds vul beide selle.</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">Verstek ikoonkleur vir lyn en pasgemaakte uitleg</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">Word gebruik vir lyn- en pasgemaakte uitlegikone sonder hul eie kleur. Die kompakte bar ikoon het \'n aparte instelling.</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">Eerste teks tint</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Sommige weergawes van Essentials gebruik altyd die tema tekskleur.</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">Tweede teks tint</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">Kompakte bar ikoon tint</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">Materiaal ikone gebruik die eiland aksent by verstek. Emoji en geplakte beelde hou hul oorspronklike kleure.</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">Eerste teks slegs wanneer alleen</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">Wys die eerste teks slegs wanneer hierdie element alleen op die eiland vertoon word.</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">Tweede teks slegs wanneer alleen</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">Wys die tweede teks slegs wanneer hierdie element alleen op die eiland vertoon word.</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">Ikoon slegs wanneer alleen</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">Wys die ikoon slegs wanneer hierdie element alleen op die eiland vertoon word.</string>
+    <string name="inline_show_pill_809940d5" formatted="false">Wys kompakte kroeg</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">Steek die kompakte balk deur die kamera. U kan steeds Essentials vra om sy lyn te wys of sy paneel oop te maak.</string>
+    <string name="inline_placement_33536f11" formatted="false">Plasing</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">Vasgespelde kompakte tralies bly naby die kamera. Dinamiese kompakte stawe gebruik die beskikbare ruimte.</string>
+    <string name="inline_priority_b6bcf758" formatted="false">Prioriteit</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">Tik 11 tot 100 (verstek 30) in. Laer getalle kom eerste, tensy u \'n bestelling in Essentials stel.</string>
+    <string name="inline_override_priority_87440d88" formatted="false">Oorskryf prioriteit</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">Voer \'n prioriteit van 11 tot 100 in om u bestelling in Essentials te ignoreer. Laer getalle kom eerste.</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">Naby deur swiping</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">Swiep om die paneel te sluit. Die element bly gered, tensy jy ook stel \'n Verwyder element aksie.</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">Pasgemaakte kompakte kroeguitleg</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">Kompakte kroeginhoud</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">Voeg een of twee velde met teks, \'n ikoon, of albei. Dit vervang die gereelde kompakte balk teks en ikoon.</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">Lyn instellings</string>
+    <string name="inline_show_line_475147c5" formatted="false">Laat die lyn toe</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">Die lyn is \'n kort, wyer voorskou langs die kamera. Om dit toe te laat, maak dit nie outomaties oop nie.</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">Lyn ikoon tint</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">Verander die ikoon tint in die breër bar. Sonder \'n override word die standaard ikoon tint gebruik.</string>
+    <string name="inline_line_emoji_abc35213">Lyn ikoon</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">Laat leeg om die kompakte staafikoon te gebruik.</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">Pasgemaakte lynikoon</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">\'N Gebruiklike Base64 PNG vervang die lyn-emoji. Daarsonder word die lyn-emoji of kompakte staafikoon gebruik.</string>
+    <string name="inline_line_start_34fe97da" formatted="false">Teks aan die linkerkant</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">Teks aan die linkerkant van die lyn. Laat leeg om die kompakte staafteks te gebruik.</string>
+    <string name="inline_line_end_1df16211" formatted="false">Teks aan die regterkant</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">Ekstra inligting aan die regterkant van die lyn.</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">Wys lyn na die stuur</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Vra Essentials om die lyn te wys nadat jy gestuur het. Wag 10 sekondes tussen versoeke. Uitbreiding neem prioriteit.</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">Brei uit na die stuur</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">Vra Essentials om die paneel oop te maak nadat dit gestuur is. Skakel eers Uitgebreide uitsig aan, en wag 30 sekondes tussen pogings.</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">Kaart titel</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">Titel in die kaartry gewys.</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">Subtitel</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">Ekstra teks op die kaart. Die posisie daarvan hang af van die kaartvorm.</string>
+    <string name="inline_card_shape_sdk">Kaart vorm</string>
+    <string name="inline_card_shape_help_sdk">Gee elke kaart \'n unieke ID. Die vorm wat in Essentials → Island → Oorsig → Afdelings → Wysig is van toepassing op alle kaarte van hierdie byvoeging.</string>
+    <string name="inline_draw_card_content">Pasgemaakte kaartinhoud</string>
+    <string name="inline_draw_card_content_help">Voeg \'n titel, beskrywing, beeld of vordering bar selfs sonder \'n bladsy. Vereis ondersteuning vir kaartvorms.</string>
+    <string name="inline_card_tap_action_sdk">In plaas daarvan om die kaartbladsy oop te maak</string>
+    <string name="inline_card_tap_action_help_sdk">Op weergawes van Essentials wat ondersteuningskaartvorms, vervang dit die opening van die bladsy. “Stuur gebeurtenis” stel Tasker in kennis en sluit Oorsig.</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">Oorsig kaart voorkoms</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">Emoji aan die linkerkant van die kaart, soos 📅.</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">Plak \'n Base64-gekodeerde PNG om die emoji aan die linkerkant van die kaart te vervang.</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">Regs-kant teks</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">Teks aan die regterkant van die kaart.</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">Regte ikoon</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">Regte ikoon.</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">Pasgemaakte regte ikoon</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 regte ikoon.</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">Linker ikoon tint</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">Verander die tint van die kaart se linkerikoon. Teks volg steeds die Essentials tema.</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">Regte ikoon tint</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">Regte ikoon tint. Teks gebruik Essentials kleure.</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">Alternatiewe titel</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">Gebruik wanneer die kaart titel is leeg.</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">Die opening van die oorsig kaart</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">Maak \'n bladsy oop wanneer dit getik word</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">Voeg \'n bladsy met ruimte vir knoppies, insette en meer besonderhede. Om die bladsy af te skakel, hou die kaart sigbaar.</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">Wanneer die kaartbladsy oopmaak</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">Kies of u Tasker in kennis moet stel wanneer die bladsy oopmaak. Om knoppies te gebruik of teks in te voer, hou die bladsy oop.</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">Gebruik kaartkop</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">Gebruik die kaarttitel of subtitel wanneer \'n bladsy geen titel of beskrywing het nie.</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">Begin bladsy hoogte</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">Tik 80 tot 640 in dp. Die bladsy begin by 240 dp met persoonlike inhoud of 96 dp daarsonder. Essentials kan dit verander.</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">Aanhegting onder speler</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">Volg titel</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">Tik die volle titel in. Geval en spasies aan weerskante maak nie saak nie. Laat leeg om hierdie paneel te gebruik wanneer geen ander een ooreenstem nie.</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">Tyd tussen pulse (ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">Tik 250-2000 ms in. Korter tussenposes maak die gloed pols vinniger.</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">Polsverrekening (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">Stel die polsinterval eerste. Om die pols te verskuif, het Essentials die afspeelposisie nodig.</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">Bewegende ligte</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">Skakel die bewegende kolle van lig af. Die gloed kan nog steeds pols na die maat.</string>
+    <string name="inline_option_16dc3084">Stil modus skakelaar</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">Skakel etiket</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">Teks wat langs die skakelaar gewys word.</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">Alternatiewe naam</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">Gewys wanneer die skakelaaretiket ontbreek. As albei velde leeg is, word die identifiseerder gebruik.</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">Aanvanklike toestand</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">Kies die aanvanklike staat. Elke verandering stuur \'n gebeurtenis na Tasker.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">Element aansig</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">Uitgebreide uitsig</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">Aktiveer \'n groter paneel wat op \'n kompakte staafkraan of opdrag kan oopmaak. Voeg teks, beelde, vordering en knoppies by.</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">Hoe lank bly die paneel oop</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">Uitgebreide uitsig timer (s)</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">Tik 1 tot 86400 sekondes in, laat leeg vir die Essentials timer of voer 0 in om dit af te skakel. Die paneel sluit wanneer die tyd opraak, tensy jy \'n ander aksie stel.</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">Wanneer die timer eindig</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">Kies wat gebeur wanneer die tyd opraak. As u nie \'n aksie kies nie, stort die paneel in duie.</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">Bekyk inhoud</string>
+    <string name="inline_large_emoji_icon_7f0e846f">Kop ikoon</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">Ikoon bo die paneelinhoud.</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">Bekyk titel</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">Teks aan die bokant van die paneel.</string>
+    <string name="inline_view_description_91892d02" formatted="false">Bekyk beskrywing</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">Voer \'n beskrywing in of gebruik \'n Tasker veranderlike, soos die huidige temperatuur.</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">Paneelbeeld</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">Beeld vir die uitgebreide uitsig. Kies \'n lêer, gebruik \'n webskakel of stel \'n Tasker veranderlike in Base64 beelddata.</string>
+    <string name="inline_progress_118079a6" formatted="false">Vooruitgang (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">Vordering bar waarde van 0 tot 100, bv battery vlak of taak vordering.</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">Vorder etiket</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">Hierdie etiket verskyn bo die balk op bladsye wat vordering toon.</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">Inligting rye</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">Voeg \'n etiket en \'n waarde by, byvoorbeeld Temperatuur: 21 °C.</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">Inhoud bladsye</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">Voeg tot agt bladsye wat met knoppies navigeer word. Elkeen kan sy eie titel, teks, beeld, vordering, emoji en rye hê.</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">Op bladsy verander</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker kry die bladsynommer in %ti_value, vanaf 1. “Stuur gebeurtenis” stuur dit ook in %value via TAPPED.</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">Teks invoer wenk</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">Tik \'n wenk, soos Voeg \'n nota by, om \'n teksveld te wys. Die Tasker plugin ontvang die ingediende teks in %ti_value.</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">Teks invoer knoppie etiket</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">Laat leeg om “OK” te gebruik. Die knoppie en die Done-sleutel dien albei die teks in.</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">Duidelik na die stuur</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">Kies of u die teks na indiening moet skoonmaak.</string>
+    <string name="inline_buttons_b1d42693" formatted="false">Knoppies</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">Bekyk knoppies</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">Knoppies per ry</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">Kies die maksimum aantal knoppies per ry. Die standaard is twee op oorsigbladsye en vier op ander panele.</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">Voorkoms en grootte</string>
+    <string name="inline_height_dp_84464c55" formatted="false">Hoogte (dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">Stel die hoogte op 80-640 dp, of 40-240 dp vir \'n klankbyvoeging. \'N Afsonderlike oorsigbladsyhoogte neem prioriteit.</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">Bekyk agtergrondkleur</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">Kies \'n kleur of voer \'n kode in soos #101820. Essentials agtergrond gebruik die eiland kleure.</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">Bekyk tekskleur</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">Laat leeg vir outomatiese kontras of kies \'n kleur, soos #FFFFFF.</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">Aksent kleur</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">Element, vooruitgang en knoppie kleur, bv. #FF5722.</string>
+    <string name="inline_gestures_fb680a14" formatted="false">Eiland gebare</string>
+    <string name="inline_tap_1b5e4516" formatted="false">Tik die kompakte balk</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">Kies wat gebeur wanneer jy die kompakte balk tik. Dit verander nie wat die afluister van die lyn doen nie.</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">Druk en hou</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">Kies wat gebeur wanneer jy die element hou. Op die kompakte balk neem \'n langpers-aksie wat in Essentials gestel is, prioriteit.</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">Agtergrond kraan</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">Kies wat gebeur wanneer die uitgebreide paneelagtergrond getik word.</string>
+    <string name="inline_on_open_f551468d" formatted="false">Op oop</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Kies wat gebeur wanneer Essentials versoek dat die element oopgaan. Dit is apart van die siening wat verskyn.</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">Na swiep om te sluit</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">Swiping sluit die uitsig. Die element bly gered, tensy jy ook kies “Verwyder element”.</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">Wanneer die paneel oopmaak</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">Begin \'n aksie wanneer die uitgebreide paneel verskyn, bv. stel Tasker in kennis om data te verfris.</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">Wanneer die paneel sluit</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">Begin \'n aksie wanneer die uitgebreide paneel verdwyn. Dit beteken nie dat die gestoorde element uitgevee is nie.</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">Na outomatiese verwydering</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">Kies wat om te doen wanneer die timer die element verwyder, soos om in kennis te stel Tasker.</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">Op teks voorlegging</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker kry die teks in %ti_value. “Stuur gebeurtenis” stuur dit ook in %value via TAPPED.</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">Kies wat gebeur wanneer die paneel agtergrond is getik.</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">Begin \'n aksie wanneer die paneel laai. Dit kan weer loop as Essentials die uitsig herskep.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">Begin \'n aksie wanneer die paneel verdwyn. Dit beteken nie dat die gestoorde element uitgevee is nie.</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">Kies \'n aksie wanneer die skakelaar verwyder word omdat sy leeftyd verstryk het.</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">Onondersteunde velde</string>
+    <string name="inline_check_field_1_s_7c59a4e9">Kyk “%1$s”.</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">Gaan die lysinskrywings na.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">Te veel data. Gebruik kleiner beelde of verdeel die groep.</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">Te veel velde om te stuur.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">Ongeldige teken.</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">Onondersteunde velde: %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">Onbekende tipe: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">Die ID van \'n kompakte balk kan nie begin met brief. of attach. nie.</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">\'N Skakelaar-ID kan nie bevat nie =.</string>
+    <string name="builder_shared_colors">Gedeelde kleure</string>
+    <string name="builder_panel_gestures">Bekyk gebare</string>
+    <string name="builder_haptics_item">Element vibrasies</string>
+    <string name="builder_haptics_brief">Kaart vibrasies</string>
+    <string name="builder_haptics_attach">Paneel vibrasies</string>
+    <string name="builder_haptics_option">Skakel vibrasie</string>
+    <string name="builder_haptic_pill">Kompakte staaf kraan</string>
+    <string name="builder_haptic_line">Lyn kraan</string>
+    <string name="builder_haptic_card">Kaart tik</string>
+    <string name="builder_haptic_long">Druk en hou</string>
+    <string name="builder_haptic_background">Agtergrond kraan</string>
+    <string name="builder_haptic_button">Knoppie vibrasie</string>
+    <string name="builder_haptic_switch">Skakel aan of af</string>
+    <string name="builder_haptic_pill_help">Gebruik die Eiland vibrasie instellings, draai vibrasie af of kies jou eie patroon.</string>
+    <string name="builder_haptic_line_help">Vibrasie wanneer die lyn loer is getap.</string>
+    <string name="builder_haptic_card_help">Vibrasie wanneer hierdie oorsigkaart getik word.</string>
+    <string name="builder_haptic_long_help">Vibrasie wanneer hierdie element gehou word.</string>
+    <string name="builder_haptic_background_help">Vibrasie wanneer die uitgebreide agtergrond getik word.</string>
+    <string name="builder_haptic_button_help">Stel vibrasie vir alle knoppies. U kan dit vir elke knoppie afsonderlik verander.</string>
+    <string name="builder_haptic_switch_help">Vibrasie wanneer die skakelaar verander toestand.</string>
+</resources>

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">Об\'єкт JSON містить одне і те ж поле двічі. Зберігайте по одному значенню для кожного поля.</string>
+    <string name="document_invalid">Перевірте структуру та гніздування JSON.</string>
+    <string name="stored_list_unreadable">Збережений список не можна було прочитати. Він залишився без змін.</string>
+    <string name="invalid_action_target">Перевірте дію, тип елемента та ідентифікатор після заміни змінної.</string>
+    <string name="list_limit">%1$s · Використовуйте до %2$d записів.</string>
+    <string name="list_invalid_entry">%1$s · Перевірка запису %2$d.</string>
+    <string name="list_token">%1$s · Видалити маркер доступу з запису %2$d.</string>
+    <string name="list_missing_label">%1$s · Додати етикетку до запису %2$d.</string>
+    <string name="list_nested_command">Видаліть команду або вкладену групу з запису %1$d.</string>
+    <string name="document_too_large">Файл занадто великий. Імпортуйте менше елементів одночасно.</string>
+    <string name="document_missing">Спочатку введіть або вставте JSON.</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">Показати в капсулі</string>
+    <string name="native_element_presentation_help">Використовуйте параметр джерела, ввімкніть або ввімкніть або вимкніть цей параметр або введіть змінну (inherit, on, off, true, false, 1 or 0). Головна острівна обстановка повинна бути на.</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">Відправити подію</string>
+    <string name="builder_action_ignore">Ігнорувати</string>
+    <string name="builder_action_default">Essentials поведінка</string>
+    <string name="builder_action_remove">Вилучити елемент</string>
+    <string name="builder_action_peek">Показова лінія</string>
+    <string name="builder_action_keep_alive">Тримайте панель відкритою довше</string>
+    <string name="builder_action_clear">Видалити всі</string>
+    <string name="builder_action_open_app">Відкритий додаток</string>
+    <string name="builder_action_republish">Повторно відшкодуйте збережені елементи</string>
+    <string name="builder_action_batch">Відправляйте елементи разом</string>
+    <string name="invalid_button_action">Перевірте дії для кнопки %1$d.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Надішліть Tasker подію, тип елемента, ідентифікатор та додаткові дані.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">Закрийте розширене подання або сторінку огляду, не видаляючи елемент.</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">Не запускайте дію. Сам по собі, Sping не використовує дію за замовчуванням Essentials.</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Використовуйте Essentials значення за замовчуванням. Розгорніть компактну панель з видом або відкрийте оглядову карту.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">Розширити цей елемент. Використовуйте expand:key для іншого елемента. З компактного бару expand:brief лише відкривається щоденний огляд.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">Закрийте поточне подання або сторінку огляду. Збережений елемент може з\'явитися знову.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">Видаліть цей елемент і оновіть Essentials.</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">Коротко покажіть лінію. Зачекайте 10 секунд, перш ніж спробувати ще раз.</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">Тримайте поточну панель відкритою трохи довше.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">Видаліть всі збережені елементи, картки, вкладення та параметри.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">Відкрито Tasker Island Integration, якщо дозволено. В іншому випадку надішліть подію Tasker.</string>
+    <string name="inline_pill_4b10a36b" formatted="false">Компактна панель</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">Картка огляду</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">Аудіо прикріплення</string>
+    <string name="inline_switch_b512e941" formatted="false">Перемикач</string>
+    <string name="inline_command_58bbd39f" formatted="false">Командування</string>
+    <string name="inline_action_e2921b20" formatted="false">Дія</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">Виберіть, що робити з елементами острова, наприклад, розширити компактну планку або зняти карту.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">Тип елемента</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">Виберіть тип елемента для управління. Щоб видалити все, залиште порожнім, щоб включити кожен тип.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">Ідентифікатор елемента</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">Введіть ідентифікатор елемента, який потрібно контролювати.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">Елементи для відправки</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">Додайте 1 до 23 елементів, щоб зберегти та надіслати разом.</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">Тривалість лінії (ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">Введіть від 1000 до 8000 ms (від 1 до 8 секунд). Залиште порожнім на 5 секунд або введіть 0, щоб скористатися налаштуванням Essentials.</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">Токен доступу</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent потрібен токен, якщо ви не дозволяєте команди без нього.</string>
+    <string name="inline_general_4847f71b" formatted="false">Загальні</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">Надайте елементу ідентифікатор, такий як акумулятор. Повторно використовуйте цей ідентифікатор, щоб оновити його.</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">Додаткові дані для Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker отримує цей текст у %ti_data з подією.</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">Автоматичне видалення</string>
+    <string name="builder_update_item">Оновлення елемента</string>
+    <string name="builder_pill_position_priority">Позиція і порядок</string>
+    <string name="builder_brief_page">Сторінка оглядової картки</string>
+    <string name="builder_view_pages">Перегляд сторінок</string>
+    <string name="builder_view_input">Введення тексту</string>
+    <string name="builder_view_events">Переглянути події</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">Видалити після (s)</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">Введіть 0, щоб вимкнути автоматичне видалення. Порожнє поле зберігає таймер на часткових оновленнях і очищає його при заміні.</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">Оновіть лише поля, які ви заповнили</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">Зберігайте поля, які ви не змінюєте. Вимкніть це, щоб замінити весь елемент.</string>
+    <string name="inline_emoji_icon_85c7ffb2">Ікона</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">Виберіть значок для компактної панелі. Крапка позначає порожню компактну панель лише в попередньому перегляді.</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">Спеціальна піктограма</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">Вставте Base64-закодований PNG для заміни компактного барного емодзі.</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">Компактний текст смуги</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">Текст за допомогою камери, наприклад 85% або змінна Tasker %BATT. Ікона займає одне з двох місць у компактній планці.</string>
+    <string name="inline_second_text_d894398a" formatted="false">Другий текст</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">Додатковий компактний текст смуги. Доступно, коли значок і перший текст ще не заповнюють обидві комірки.</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">Кольор значок за замовчуванням для лінійного та користувацького макета</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">Використовується для лінійних і нестандартних значків макета без власного кольору. Значок компактної смуги має окрему обстановку.</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">Перший текстовий відтінок</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Деякі версії Essentials завжди використовують колір тексту теми.</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">Другий текстовий відтінок</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">Компактний відтінок піктограми бару</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">Значки матеріалу використовують акцент острова за замовчуванням. Смайли та вставлені зображення зберігають свої оригінальні кольори.</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">Перший текст тільки тоді, коли тільки</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">Показати перший текст тільки тоді, коли цей елемент відображається окремо на острові.</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">Другий текст тільки тоді, коли поодинці</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">Показати другий текст тільки тоді, коли цей елемент відображається окремо на острові.</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">Ікона тільки тоді, коли на самоті</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">Показати значок тільки тоді, коли цей елемент відображається окремо на острові.</string>
+    <string name="inline_show_pill_809940d5" formatted="false">Показати компактний бар</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">Приховати компактну планку за допомогою камери. Ви все ще можете попросити Essentials показати його лінію або відкрити панель.</string>
+    <string name="inline_placement_33536f11" formatted="false">Розміщення</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">Закріплені компактні бруски залишаються біля камери. Динамічні компактні бруски використовують доступний простір.</string>
+    <string name="inline_priority_b6bcf758" formatted="false">Пріоритет</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">Введіть 11 до 100 (за замовчуванням 30). Нижчі числа на першому місці, якщо ви не встановите замовлення в Essentials.</string>
+    <string name="inline_override_priority_87440d88" formatted="false">Перевизначити пріоритет</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">Введіть пріоритет від 11 до 100, щоб перевизначити своє замовлення в Essentials. Нижчі цифри на першому місці.</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">Поруч, проводячи пальцем</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">Проведіть пальцем, щоб закрити панель. Елемент залишається збереженим, якщо ви також не встановите дію елемента Видалити.</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">Спеціальне компактне планування панелі</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">Компактний вміст смуги</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">Додайте одне або два поля з текстом, піктограмою або обома. Це замінює звичайний компактний текст і значок.</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">Налаштування лінії</string>
+    <string name="inline_show_line_475147c5" formatted="false">Дозволити лінію</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">Лінія являє собою короткий, ширший попередній перегляд поруч з камерою. Дозволяючи йому не відкривати його автоматично.</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">Відтінок ікони лінії</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">Змініть відтінок піктограми на ширшій панелі. Без перевизначення використовується відтінок піктограми за замовчуванням.</string>
+    <string name="inline_line_emoji_abc35213">Значок лінії</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">Залиште порожнім, щоб використовувати компактну піктограму смуги.</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">Спеціальна піктограма лінії</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">Спеціальний Base64 PNG замінює лінійні емодзі. Без нього використовується лінійка емодзі або компактна піктограма бару.</string>
+    <string name="inline_line_start_34fe97da" formatted="false">Текст зліва</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">Текст зліва від лінії. Залиште порожнім, щоб використовувати компактний текст смуги.</string>
+    <string name="inline_line_end_1df16211" formatted="false">Текст праворуч</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">Додаткова інформація праворуч від лінії.</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">Показувати рядок після відправки</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Попросіть Essentials показати лінію після надсилання. Зачекайте 10 секунд між запитами. Розширення має пріоритет.</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">Розширюйте після надсилання</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">Попросіть Essentials відкрити панель після відправки. Спочатку увімкніть розширений вигляд і зачекайте 30 секунд між спробами.</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">Назва картки</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">Назва відображається в рядку картки.</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">Підзаголовок</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">Додатковий текст на картці. Її положення залежить від форми карти.</string>
+    <string name="inline_card_shape_sdk">Форма карти</string>
+    <string name="inline_card_shape_help_sdk">Надайте кожній картці унікальний ідентифікатор. Форма, встановлена в Essentials → Острів → Огляд → Розділи → Редагувати застосовується до всіх карт з цього додатка.</string>
+    <string name="inline_draw_card_content">Користувацький вміст картки</string>
+    <string name="inline_draw_card_content_help">Додайте заголовок, опис, зображення або панель прогресу навіть без сторінки. Потрібна підтримка для форм карт.</string>
+    <string name="inline_card_tap_action_sdk">Замість того, щоб відкривати сторінку картки</string>
+    <string name="inline_card_tap_action_help_sdk">У версіях Essentials, які підтримують форми карт, це замінює відкриття сторінки. \"Відправити подію\" повідомляє Tasker і закриває огляд.</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">Огляд зовнішнього вигляду картки</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">Смайли зліва від картки, наприклад 📅.</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">Вставте Base64-кодований PNG, щоб замінити смайлик зліва від картки.</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">Правий бічний текст</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">Текст, показаний праворуч від картки.</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">Правий значок</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">Правильна ікона.</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">Спеціальний правий значок</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 правий значок.</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">Відтінок лівої іконки</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">Змініть відтінок лівої іконки картки. Текст все ще слідує за темою Essentials.</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">Правий відтінок іконки</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">Правий відтінок ікони. Текст використовує Essentials кольори.</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">Альтернативна назва</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">Використовується, коли право власності на картку порожнє.</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">Відкриття оглядової картки</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">Відкрийте сторінку при натисканні</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">Додайте сторінку з місцем для кнопок, введення та більш докладної інформації. Вимкнення сторінки зберігає картку видимим.</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">Коли відкриється сторінка картки</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">Виберіть, чи потрібно повідомляти Tasker, коли відкриється сторінка. Щоб скористатися кнопками або ввести текст, тримайте сторінку відкритою.</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">Використовуйте заголовок картки</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">Використовуйте правовстановлюючі або субтитри, коли сторінка не має назви або опису.</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">Висота стартової сторінки</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">Введіть від 80 до 640 dp. Сторінка починається з 240 dp з користувацьким вмістом або 96 dp без неї. Essentials може змінити його розмір.</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">Вкладення нижче гравця</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">Назва треку</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">Введіть повну назву. Корпус і пробіли на будь-якому кінці не мають значення. Залиште порожнім, щоб використовувати цю панель, коли інші збігаються.</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">Час між імпульсами (ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">Введіть 250-2000 ms. Коротші інтервали роблять імпульс світіння швидшим.</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">Пульсове зміщення (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">Спочатку встановіть інтервал пульсу. Щоб зміщувати імпульс, Essentials потрібна позиція відтворення.</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">Рухомі вогні</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">Вимкніть рухомі місця світла. Сяйво все ще може пульсувати до удару.</string>
+    <string name="inline_option_16dc3084">Тихий перемикач режиму</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">Перемикання етикетки</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">Текст, показаний поруч з перемикачем.</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">Альтернативна назва</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">Показано, коли мітка перемикача відсутня. Якщо обидва поля порожні, використовується ідентифікатор.</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">Початковий стан</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">Виберіть початковий стан. Кожна зміна надсилає подію на Tasker.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">Перегляд елементів</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">Розширений вигляд</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">Увімкніть більшу панель, яка може відкриватися на компактному натисканні або команді. Додайте текст, зображення, прогрес і кнопки.</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">Як довго панель залишається відкритою</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">Розширений таймер перегляду (и)</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">Введіть від 1 до 86400 секунд, залиште порожнім для таймера Essentials або введіть 0, щоб вимкнути його. Панель закривається, коли закінчується час, якщо не встановити іншу дію.</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">Коли закінчується таймер</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">Виберіть, що відбувається, коли закінчиться час. Якщо не вибрати дію, панель згорнеться.</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">Перегляд вмісту</string>
+    <string name="inline_large_emoji_icon_7f0e846f">Значок заголовка</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">Іконка над вмістом панелі.</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">Переглянути заголовок</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">Текст у верхній частині панелі.</string>
+    <string name="inline_view_description_91892d02" formatted="false">Переглянути опис</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">Введіть опис або скористайтеся змінною Tasker, наприклад поточною температурою.</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">Зображення панелі</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">Зображення для розширеного перегляду. Виберіть файл, скористайтеся веб-посиланням або встановіть змінну Tasker на Base64 дані зображення.</string>
+    <string name="inline_progress_118079a6" formatted="false">Прогрес (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">Значення рядка прогресу від 0 до 100, наприклад, рівень заряду акумулятора або виконання завдань.</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">Етикетка прогресу</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">Ця мітка з\'являється над панеллю на сторінках, які показують прогрес.</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">Інформаційні рядки</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">Додайте мітку та значення, наприклад Температура: 21°C.</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">Сторінки вмісту</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">Додайте до восьми сторінок, наведених за допомогою кнопок. Кожен може мати свій заголовок, текст, зображення, прогрес, емодзі та рядки.</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">На сторінці зміни</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker отримує номер сторінки в %ti_value, починаючи з 1. «Подія «Надіслати» також надсилає його в %value через TAPPED.</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">Підказка щодо введення тексту</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">Введіть підказку, наприклад Додати нотатку, щоб відобразити текстове поле. Плагін Tasker отримує надісланий текст у %ti_value.</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">Етикетка кнопки введення тексту</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">Залиште порожнім, щоб використовувати “ОК”. Кнопка та клавіша «Донорство» надіслали текст.</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">Очистити після відправки</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">Виберіть, чи потрібно очистити текст після подання.</string>
+    <string name="inline_buttons_b1d42693" formatted="false">Кнопки</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">Перегляд кнопок</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">Кнопки в ряд</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">Виберіть максимальну кількість кнопок у кожному рядку. За замовчуванням є дві на оглядових сторінках і чотири на інших панелях.</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">Зовнішній вигляд і розмір</string>
+    <string name="inline_height_dp_84464c55" formatted="false">Висота (dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">Встановіть висоту на 80-640 dp або 40-240 dp для аудіодоповнення. Окрема висота оглядової сторінки має пріоритет.</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">Переглянути колір фону</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">Виберіть колір або введіть код, наприклад #101820. Essentials фон використовує кольори острова.</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">Перегляд кольору тексту</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">Залиште порожніми для автоматичного контрасту або виберіть колір, наприклад #FFFFFF.</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">Акцентний колір</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">Елемент, прогрес і колір кнопки, наприклад. #FF5722.</string>
+    <string name="inline_gestures_fb680a14" formatted="false">Жести острова</string>
+    <string name="inline_tap_1b5e4516" formatted="false">Торкніться компактної панелі</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">Виберіть, що відбувається, коли ви натискаєте компактну панель. Це не змінює того, що робить натискання лінії.</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">Тривале натискання</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">Виберіть, що відбувається, коли ви тримаєте елемент. На компактній панелі пріоритетом має дія тривалої преси, встановлена в Essentials.</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">Фоновий дотик</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">Виберіть, що відбувається, коли використовується розширений фон панелі.</string>
+    <string name="inline_on_open_f551468d" formatted="false">На відкритому</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Виберіть, що відбувається, коли Essentials просить, щоб елемент відкрився. Це окремо від з\'явленого подання.</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">Після свайпа, щоб закрити</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">Проведення закриває вид. Елемент залишається збереженим, якщо ви також не виберете \"Видалити елемент\".</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">Коли панель відкриється</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">Запустіть дію, коли з\'явиться розширена панель, наприклад, повідомте Tasker, щоб оновити дані.</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">Коли панель закривається</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">Запустіть дію, коли розширена панель зникне. Це не означає, що збережений елемент був видалений.</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">Після автоматичного видалення</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">Виберіть, що робити, коли таймер видаляє елемент, наприклад повідомлення Tasker.</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">Про подання тексту</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker отримує текст у %ti_value. «Подія «Надіслати» також надсилає його в %value через TAPPED.</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">Виберіть, що відбувається, коли фон панелі натиснуто.</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">Запустіть дію, коли панель завантажується. Він може запуститися знову, якщо Essentials відтворить подання.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">Запустіть дію, коли панель зникне. Це не означає, що збережений елемент був видалений.</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">Виберіть дію, коли перемикач буде видалено, оскільки термін його служби закінчився.</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">Непідтримувані поля</string>
+    <string name="inline_check_field_1_s_7c59a4e9">Перевірка “%1$s”.</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">Перевірте записи списку.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">Забагато даних. Використовуйте менші зображення або розділіть групу.</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">Занадто багато полів, щоб відправити.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">Недійсний токен.</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">Непідтримувані поля: %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">Невідомий тип: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">Ідентифікатор компактної смуги не може починатися з brief. або attach..</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">Ідентифікатор перемикача не може містити =.</string>
+    <string name="builder_shared_colors">Спільні кольори</string>
+    <string name="builder_panel_gestures">Перегляд жестів</string>
+    <string name="builder_haptics_item">Елемент вібрації</string>
+    <string name="builder_haptics_brief">Вібрації карт</string>
+    <string name="builder_haptics_attach">Панельні вібрації</string>
+    <string name="builder_haptics_option">Перемикач вібрації</string>
+    <string name="builder_haptic_pill">Компактний штрих-кран</string>
+    <string name="builder_haptic_line">Лінійний кран</string>
+    <string name="builder_haptic_card">Кранування картки</string>
+    <string name="builder_haptic_long">Тривале натискання</string>
+    <string name="builder_haptic_background">Фоновий дотик</string>
+    <string name="builder_haptic_button">Вібрація кнопки</string>
+    <string name="builder_haptic_switch">Перемикач перемикача</string>
+    <string name="builder_haptic_pill_help">Використовуйте налаштування вібрації острова, вимкніть вібрацію або виберіть свій власний візерунок.</string>
+    <string name="builder_haptic_line_help">Вібрація, коли лінія підглядає, постукується.</string>
+    <string name="builder_haptic_card_help">Вібрація при натисканні на цю оглядову карту.</string>
+    <string name="builder_haptic_long_help">Вібрація, коли цей елемент зберігається.</string>
+    <string name="builder_haptic_background_help">Вібрація при натисканні на розширений фон.</string>
+    <string name="builder_haptic_button_help">Встановіть вібрацію для всіх кнопок. Ви можете змінити його для кожної кнопки окремо.</string>
+    <string name="builder_haptic_switch_help">Вібрація при зміні стану перемикача.</string>
+</resources>
