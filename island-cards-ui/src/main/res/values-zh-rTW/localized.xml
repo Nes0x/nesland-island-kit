@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">無法讀取設定。 檢查JSON。</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">編輯器</string>
+    <string name="builder_step_content">內容</string>
+    <string name="builder_step_options">選項</string>
+    <string name="builder_step_export">匯出</string>
+    <string name="builder_next">下一步</string>
+    <string name="builder_test">島上測試</string>
+    <string name="builder_test_short">測試</string>
+    <string name="builder_exit">出口建置工具</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">變更順序</string>
+    <string name="builder_drag_order_hint">拖動把手來更改順序,然後儲存。</string>
+    <string name="builder_order_unnamed_item">元素 %1$d</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">變更您語言中的應用程式文字。 您的變更會持續在此裝置上進行。</string>
+    <string name="local_translation_edit_mode">按住控制或標籤來翻譯它</string>
+    <string name="local_translation_visible">使用我的翻譯</string>
+    <string name="local_translation_count">您的變更:%1$d</string>
+    <string name="local_translation_english">英文原稿</string>
+    <string name="local_translation_value">您的翻譯</string>
+    <string name="local_translation_invalid">保留所有格式標記並輸入一些文字。</string>
+    <string name="local_translation_reset">還原原始文字</string>
+    <string name="local_translation_reset_all">還原所有原始文字</string>
+    <string name="local_translation_reset_confirm">移除您目前語言的變更?</string>
+    <string name="local_translation_sequential">一個接一個翻譯</string>
+    <string name="local_translation_progress">%1$d 中 %2$d</string>
+    <string name="local_translation_next">儲存,接著</string>
+    <string name="local_translation_previous">上一頁</string>
+    <string name="local_translation_skip">略過</string>
+    <string name="local_translation_complete">你到達了目錄的盡頭。</string>
+    <string name="local_translation_done">完成</string>
+    <string name="local_translation_export">匯出我的翻譯</string>
+    <string name="local_translation_exported">翻譯已儲存</string>
+    <string name="local_translation_export_error">無法儲存檔案</string>
+    <string name="local_translation_github">在 GitHub 上做出貢獻</string>
+    <string name="local_translation_github_info">匯出您的 XML 檔案,並在 GitHub 上開啟專案,以存取您的權限。 建立您自己的分叉並提取請求。 只有你決定提交什麼。</string>
+    <string name="local_translation_browser_error">無法開啟 GitHub</string>
+    <string name="local_translation_missing_only">僅缺少的捆綁式翻譯</string>
+    <string name="local_translation_missing_entry">應用程式中缺少翻譯</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">系統</string>
+    <string name="theme_light">淺色</string>
+    <string name="theme_dark">深色</string>
+    <string name="plugin_event_support">所選事件會啟動工作。可用的事件取決於顯示島的應用程式。</string>
+    <string name="plugin_optional_filters">將欄位留空以匹配任何數值。</string>
+    <string name="plugin_kind">元素類型</string>
+    <string name="plugin_all">全部</string>
+    <string name="plugin_key">元素識別碼</string>
+    <string name="plugin_identifier">按鈕或切換識別碼</string>
+    <string name="plugin_open_builder">開啟編輯器</string>
+    <string name="plugin_task_variables">任務變數</string>
+    <string name="plugin_save">儲存於 Tasker</string>
+    <string name="plugin_event_type">事件類型</string>
+    <string name="plugin_event_open_description">Essentials 要求開啟該元素。 它的視野可能仍然隱藏著。</string>
+    <string name="plugin_event_view_description">重新開啟視圖可能會再次觸發事件。 關閉它會保存該元素。</string>
+    <string name="plugin_event_dismiss_description">視線以手勢關閉。 該元素仍可被儲存。</string>
+    <string name="plugin_event_timeout_description">計時器因這種觀點而畫下句點。 該元素仍可被儲存。</string>
+    <string name="plugin_event_expire_description">當時間耗盡時,該元素已被移除。</string>
+    <string name="plugin_event_any_description">為每個匹配事件執行任務。</string>
+    <string name="plugin_query_prompt">您想查看什麼?</string>
+    <string name="plugin_choose_query">選擇一個查詢</string>
+    <string name="plugin_active_entry_description">一個元素在儲存時仍處於活動狀態,即使隱藏時亦然。</string>
+    <string name="color_custom">客製化顏色</string>
+    <string name="color_hue">色調</string>
+    <string name="color_saturation">飽和度</string>
+    <string name="color_brightness">亮度</string>
+    <string name="color_opacity">不透明</string>
+    <string name="color_fine_adjust">精細調整</string>
+    <string name="color_hex">HEX 顏色</string>
+    <string name="color_apply">使用顏色</string>
+    <string name="color_use_variable">使用變數</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">輸入變數名稱,例如 %1$s。 在此行動之前,請將其設定為 Tasker 為其中一個數值。\n%2$s</string>
+    <string name="variable_list_hint">您可以輸入變數名稱,例如 %1$s。 將其設定為 Tasker 至類似此 JSON 的陣列。\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">輸入 %status 等名稱,並將其設定為 Tasker 中的「已準備」等文字。</string>
+    <string name="variable_id_hint" formatted="false">使用諸如 %element_id 之類的變數。 在 Tasker 中,將其設定為該元素的確切 ID。</string>
+    <string name="variable_progress_hint" formatted="false">使用從 0 到 100 的整個數字,且沒有百分比符號。 例如,%BATT 會提供電池電量。</string>
+    <string name="variable_priority_hint" formatted="false">Essentials 使用從 11 到 100 的全數。 例如,將 %priority 設定為 30。</string>
+    <string name="variable_height_hint" formatted="false">使用沒有 dp 尾碼的整個數字。 例如,將 %height 設定為 120。</string>
+    <string name="variable_seconds_hint" formatted="false">使用完整秒。 例如,將 %seconds 設定為 60 為 1 分鐘。</string>
+    <string name="variable_peek_hint" formatted="false">將 %duration 等變數設定為 0,或將 1000 到 8000 的整個數字,例如。 2000 度 2 秒鐘。</string>
+    <string name="variable_decimal_hint" formatted="false">使用毫秒和十進位點。 例如,將 %pulse 設定為 500.5。</string>
+    <string name="variable_emoji_hint" formatted="false">例如,在此處輸入 %symbol 並設定為 🔋 為 Tasker。</string>
+    <string name="variable_json_hint" formatted="false">在 JSON 中,將變數名稱放入引號中。 例如,使用 {\\\"text\\\":\\\"%BATT\\\"} 來顯示電池電量。</string>
+    <string name="color_tasker_variable">Tasker 變數</string>
+    <string name="color_tasker_variable_hint" formatted="false">輸入變數,例如 %card_color。 當 Tasker 執行此任務時,變數需要像 #1E88E5 這樣的色彩代碼。</string>
+    <string name="palette_custom">客製化</string>
+    <string name="palette_forest">森林</string>
+    <string name="palette_ocean">海洋</string>
+    <string name="palette_lavender">薰衣草</string>
+    <string name="palette_rose">蘿絲</string>
+    <string name="palette_graphite">石墨</string>
+    <string name="palette_system">系統顏色</string>
+    <string name="choose_form_color_for">為 %1$s 選擇顏色</string>
+    <string name="form_color_default">預設</string>
+    <string name="form_color_host">Essentials 背景</string>
+    <string name="form_color_transparent">透明</string>
+    <string name="builder_mode_item_description">相機旁的一個小元件,例如電池電量。</string>
+    <string name="builder_mode_brief_description">一張可開啟包含按鈕頁面的概覽卡片。</string>
+    <string name="builder_mode_attach_description">音樂播放器下方的面板。</string>
+    <string name="builder_mode_option_description">Essentials 的切換,當其狀態變化時,會告訴 Tasker。</string>
+    <string name="builder_mode_action_description">控制島,例如透過擴充緊湊型棒或移除元件。</string>
+    <string name="builder_choice_default">預設</string>
+    <string name="builder_choice_yes">是的</string>
+    <string name="builder_choice_no">不</string>
+    <string name="builder_choice_accent">島口音</string>
+    <string name="builder_choice_warning">警示顏色</string>
+    <string name="builder_choice_original_colors">原始圖示顏色</string>
+    <string name="builder_choice_dynamic">動態</string>
+    <string name="builder_choice_pinned">被釘上</string>
+    <string name="preview_audio_fallback">當沒有曲目標題時</string>
+    <string name="preview_audio_track">曲目「%1$s」</string>
+    <string name="plugin_island_action">島行動</string>
+    <string name="plugin_island_query">取得資訊</string>
+    <string name="query_installed">Essentials 已安裝嗎?</string>
+    <string name="query_connected">與 Essentials 的連接</string>
+    <string name="query_version">Essentials 版本</string>
+    <string name="query_fork">檢查是否已安裝舊版</string>
+    <string name="query_active">元素是否處於活動狀態?</string>
+    <string name="query_items">列出活動元素</string>
+    <string name="plugin_json">自訂 JSON</string>
+    <string name="plugin_anyevent">島事件</string>
+    <string name="event_any">任何活動</string>
+    <string name="event_tap">輕觸</string>
+    <string name="event_card_tap">點選概覽卡</string>
+    <string name="event_long">長按</string>
+    <string name="event_background_tap">檢視已點選的背景</string>
+    <string name="event_open">開放請求來自 Essentials</string>
+    <string name="event_button">按下按鈕</string>
+    <string name="event_input">已提交文字</string>
+    <string name="event_page">頁面已變更</string>
+    <string name="event_switch">切換已變更</string>
+    <string name="event_shown">已顯示檢視</string>
+    <string name="event_hidden">檢視消失</string>
+    <string name="event_dismiss">因手勢而被駁回</string>
+    <string name="event_timeout">查看已逾時</string>
+    <string name="event_expire">元素已過期</string>
+    <string name="plugin_installedstate">Essentials 已安裝</string>
+    <string name="plugin_connectedstate">Essentials 連線</string>
+    <string name="plugin_forkstate">已安裝舊版</string>
+    <string name="plugin_activestate">元素活動</string>
+    <string name="inline_flashlight_70396801" formatted="false">手電筒</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">移除手電筒的緊湊型桿</string>
+    <string name="inline_battery_c7c51a33" formatted="false">電池</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"電池\",\"line_end\":\"連接充電器\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"披薩\",\"line_end\":\"還剩12分鐘\",\"exp_title\":\"烤箱裡的披薩\",\"exp_progress\":\"40\",\"exp_buttons\":\"更多時間=more;完成=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"直播\",\"exp_body\":\"溪流才剛開始。\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"觀看=youtube@remove;稍後=later@collapse;關閉=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">備註</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"備註\",\"exp_title\":\"快速提示\",\"exp_input\":\"在這裡輸入…\",\"exp_input_button\":\"儲存\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">核對清單按鈕</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"今天\",\"subtitle\":\"3 項任務\",\"emoji\":\"📋\",\"exp_buttons\":\"重新整理=refresh;完成=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">光控</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"燈光\",\"subtitle\":\"點選以切換\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">追蹤詳情</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"賽道名稱\",\"exp_title\":\"歌詞\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">每日計畫</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"每日計畫\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"早晨\",\"exp_body\":\"準備任務\"},{\"exp_title\":\"下午\",\"exp_body\":\"檢查進度\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">緊湊型條狀和卡片一起使用</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"完成\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"每日計畫\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"靜音模式\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">%1$s 的 %2$s · %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">更正JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">跳過這些欄位</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">您想要創建什麼?</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">輸入以 % 開頭的變數名稱,例如 %BATT 以電池電量為開頭。 在外掛程式操作之前,請在 Tasker 中使用 Variable Set 以進行您自己的變數。</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">從範本開始</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">更多開始的方法</string>
+    <string name="inline_library_7fbb546c" formatted="false">圖書館</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">匯入 JSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">清晰的形式</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">包含 Nes0x 功能</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">開啟卡片頁面後,將採取更多行動</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">設定細節</string>
+    <string name="inline_active_fields_681a355f" formatted="false">包含欄位</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">顯示 JSON</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">僅限複製 JSON</string>
+    <string name="inline_templates_319428a4" formatted="false">範本</string>
+    <string name="inline_close_573daf18" formatted="false">關閉</string>
+    <string name="inline_label_39d86997" formatted="false">標籤</string>
+    <string name="inline_value_c0a60e09" formatted="false">價值</string>
+    <string name="inline_text_3f7b586c" formatted="false">文字</string>
+    <string name="inline_actions_7c98da5b" formatted="false">行動</string>
+    <string name="inline_remove_1eefacec" formatted="false">移除</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">新增欄位</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">新增輸入</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">新增頁面</string>
+    <string name="inline_add_button_b49ead73" formatted="false">新增按鈕</string>
+    <string name="inline_add_row_2a03a950" formatted="false">新增一行</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">輸入按鈕標籤</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">輸入列標籤</string>
+    <string name="inline_loaded_b73f304a" formatted="false">載入中。</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">跳過欄位</string>
+    <string name="inline_invalid_json_1_s_af89acca">無效 JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">選項 · %id = 開關 ID,%value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">長 · Tasker 若Essentials 處理長按時,則不會收到任何事件</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">點選 · 當卡片頁面開啟時</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">輸入 · %value = 提交的文字</string>
+    <string name="inline_empty_cbd61297" formatted="false">(空)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">網頁 · %value = 頁碼</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">選擇一個動作。</string>
+    <string name="inline_field_too_long">使用不超過%1$d字元。</string>
+    <string name="inline_collapse_46838b30" formatted="false">收合</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">展開</string>
+    <string name="inline_expanded_aeea3495" formatted="false">擴展</string>
+    <string name="inline_collapsed_3f545724" formatted="false">崩潰了</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker 變數</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">刪除具有此 ID 和 [輸入] 的元素。</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">移除此附加元件所儲存的元素。 所有類型都會移除其所有元素,而非島的其餘部分。</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">重新發佈已儲存的條目和選項。</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">儲存並傳送所有元素在一起。</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">要求Essentials開啟Tasker Island Integration。 兩款應用程式都必須允許從島上開啟。</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">使用島顏色。 採用自動色彩,可與封面藝術相匹配。</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">使用 Essentials 的警告顏色。</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">原始顏色會保留圖示不變。</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">顯示頁面</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">發送並展示</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">傳送與崩潰</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">執行順序中的操作</string>
+    <string name="action_sequence_add">新增操作</string>
+    <string name="action_sequence_empty">依照其應執行的順序新增動作。</string>
+    <string name="action_sequence_edit_text">編輯為文字</string>
+    <string name="action_sequence_hide_text">隱藏文字編輯器</string>
+    <string name="action_sequence_order_hint">動作從上到下進行。 使用箭頭來更改順序。</string>
+    <string name="action_sequence_variable_note">您的自動化應用程式會在動作執行前設定此變數。 可用的操作 · %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">加入 + 行動。 您也可以在 Tasker 中設定 %actions 為 callback 來傳送事件。</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">按鈕(最多 4 個)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker 在每台媒體上都收到%ti_id和%ti_value,即使沒有採取任何行動。</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">按鈕標籤</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">按鈕識別碼</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">值(可選)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">移除按鈕</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">標籤與值列。 編輯器會切換至 JSON 以用於標示或包含 ;或 = 的值。</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">移除一列</string>
+    <string name="inline_add_row_8184648e" formatted="false">新增一行</string>
+    <string name="inline_timer_077434ef" formatted="false">計時器</string>
+    <string name="inline_stream_1a753dd5" formatted="false">串流</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">幫助%1$s</string>
+    <string name="more_for">更多選項%1$s</string>
+    <string name="default_pill">預設(緊湊欄)</string>
+    <string name="keep_current">保持最新</string>
+    <string name="command_expand">要求Essentials開啟精簡列的擴充視野。 等待30秒後再再試一次。</string>
+    <string name="all_types">所有元素類型</string>
+    <string name="compatibility">Essentials 的其他版本</string>
+    <string name="portable_explanation">匯出時包含計時器和滑動操作。這些操作僅適用於相容的 Nes0x 版本。</string>
+    <string name="filters">過濾器</string>
+    <string name="filter_conflict">篩選條件與此事件不符。 清除它或選擇其他事件。</string>
+    <string name="switch_id">切換 ID</string>
+    <string name="query_result">結果 %1$s</string>
+    <string name="query_default_key">留空白以使用「default」的ID。</string>
+    <string name="cell_id">儲存格識別碼</string>
+    <string name="tasker_data">Tasker 資料</string>
+    <string name="choose_command">應該發生什麼事?</string>
+    <string name="edit_list_text">編輯為文字</string>
+    <string name="json_or_variable">JSON 或 Tasker 變數</string>
+    <string name="list_variable">%1$s 從變數中</string>
+    <string name="review_failed">無法完成。 在再次嘗試之前,請先檢查已儲存的元素。</string>
+    <string name="warn_both_hidden">緊湊的條形和線條都是隱藏的。 在選項中至少啟用一個。</string>
+    <string name="warn_expand_priority">兩個選項都已開啟。 打開面板時,優先於顯示該線路。</string>
+    <string name="after_send_variable_conflict">如果Tasker開啟兩個選項,則擴大的視圖將優先使用。</string>
+    <string name="warn_slots">圖示和第一個文字會填滿兩個插槽。 移除一個以顯示第二個文字。</string>
+    <string name="warn_cells">自訂儲存格取代標準的緊湊型條形文字與圖示。 移除細胞以恢復它們。</string>
+    <string name="warn_expanded">擴充的內容將會被跳過。 啟用擴充的檢視功能以使用它。</string>
+    <string name="warn_timer">計時器已關閉。 清除持續時間,或輸入 1-86400 秒以使用此動作。</string>
+    <string name="warn_swipe">透過滑動來開啟「關閉」以使用此操作。</string>
+    <string name="warn_page">頁面已關閉。 開啟它以使用頁面控制和操作。</string>
+    <string name="warn_expire">設定移除計時器。 沒有它,這個行動就不會發生。</string>
+    <string name="warn_pages">至少新增兩頁以使用頁面變更操作。</string>
+    <string name="warn_input">輸入提示,為面板新增文字欄位。</string>
+    <string name="builder_shape_wide">寬</string>
+    <string name="builder_shape_square">廣場</string>
+    <string name="brief_shape_preview">所選形狀的預覽</string>
+    <string name="template_group_phone">島</string>
+    <string name="template_group_brief">概覽卡片</string>
+    <string name="template_group_other">其他</string>
+    <string name="template_intro">選擇一個範例來填寫表單。 目前尚未寄出任何內容。</string>
+    <string name="template_live_battery">手機電池</string>
+    <string name="template_live_battery_desc">任務執行時顯示電量。</string>
+    <string name="template_charging_desc">顯示充電緊湊型條。 其 Tasker 的設定檔會在插入充電器時新增,並在拔掉電源時將其移除。</string>
+    <string name="template_brief_battery">方形電池卡</string>
+    <string name="template_brief_battery_desc">顯示手機電池於概覽中。 另加一張方形卡片,並並排顯示。</string>
+    <string name="template_room_climate">室溫</string>
+    <string name="template_room_climate_desc">從您自己的感測器顯示溫度。</string>
+    <string name="template_next_bus">下一次出發</string>
+    <string name="template_next_bus_desc">從您的時間表中顯示一條線號和等待時間。</string>
+    <string name="template_laundry">洗衣工作已經完成了</string>
+    <string name="template_laundry_desc">顯示洗衣完成後。 點選「完成」以移除卡片。</string>
+    <string name="template_flashlight_desc">按下 Tasker 鍵以切換火把。</string>
+    <string name="template_timer_desc">範例倒數。 從 Tasker 計時器重新整理以顯示實際進度。</string>
+    <string name="template_low_battery_desc">使用此樣本具有低電池型。</string>
+    <string name="template_buttons_desc">將按鈕事件傳送至刷新或清除清單等工作。</string>
+    <string name="template_pages_desc">顯示獨立的上午和下午頁面。</string>
+    <string name="template_light_desc">請在 Tasker 中操作概覽頁面,以切換燈光。</string>
+    <string name="template_note_desc">請在島上保留一份簡短的說明。</string>
+    <string name="template_stream_desc">當串流開始時,請顯示按鈕。 將它們連接到 Tasker 個人檔案。</string>
+    <string name="template_music_desc">在播放器中顯示比對曲目的額外內容。</string>
+    <string name="template_switch_desc">在 Tasker 中處理切換事件以變更設定。</string>
+    <string name="template_batch_desc">將一個緊湊的條形和一張概覽卡以一個Tasker操作方式發送。</string>
+    <string name="template_remove_desc">移除手電筒的緊湊型棒,而非Android手電筒。</string>
+    <string name="symbol_material">材質圖示</string>
+    <string name="symbol_custom_value">表情符號或Tasker變數</string>
+    <string name="symbol_apply">使用</string>
+    <string name="symbol_clear">移除圖示</string>
+    <string name="symbol_selected_icon">精選圖示</string>
+    <string name="symbol_custom_tab">客製化</string>
+    <string name="symbol_search">搜尋圖示</string>
+    <string name="symbol_search_hint">例如,電池或時鐘</string>
+    <string name="symbol_no_matches">沒有任何圖示能與該搜尋相符。</string>
+    <string name="builder_content_section">詳情</string>
+    <string name="builder_visibility_section">要展示什麼</string>
+    <string name="builder_haptic_default">預設</string>
+    <string name="builder_haptic_off">關</string>
+    <string name="builder_haptic_custom">客製化</string>
+    <string name="builder_haptic_intensity">強度:%1$d%%</string>
+    <string name="builder_haptic_type_subtle">細微之處</string>
+    <string name="builder_haptic_type_tick">滴答</string>
+    <string name="builder_haptic_type_click">按一下</string>
+    <string name="builder_haptic_type_double">雙倍</string>
+    <string name="builder_haptic_type_strong">強</string>
+    <string name="builder_haptic_type_rumble">隆隆</string>
+    <plurals name="symbol_result_count">
+        <item quantity="other">%1$d 個圖示</item>
+    </plurals>
+    <string name="template_profiles">Tasker 個人檔案</string>
+    <string name="profile_charging">充電指示燈</string>
+    <string name="image_size_field_warning">這張圖片太大,將會被跳過。 使用較小的圖像來保存它。</string>
+    <string name="image_size_variable_help" formatted="false">對於影像,請使用包含 Base64 資料的變數,例如 %image。 在 Tasker 中進行編碼之前,先調整大小或壓縮影像。</string>
+    <string name="line_hint_disabled">界線已經關閉了。 在發送後要求出示之前先啟用。</string>
+    <string name="builder_hint_tasker_value">Tasker 在任務執行時填入此內容。 預覽不會使用即時數值。</string>
+    <string name="line_hint_enable_after_send">允許一條線不會開啟它。 要簡要顯示,請在傳送後開啟「顯示行」,然後傳送該元素。</string>
+    <string name="line_hint_add_content">這條線上沒有任何內容可展示。 新增文字、緊湊的條形文字或圖示。</string>
+    <string name="line_hint_host_controls">若要顯示該行,請開啟 Essentials 中的「線窺探」。</string>
+    <string name="builder_pill_options">精簡列</string>
+    <string name="builder_brief_options">概覽卡片</string>
+    <string name="builder_expanded_options">擴充的檢視設定</string>
+    <string name="builder_brief_panel_options">開啟卡片時顯示的頁面</string>
+    <string name="builder_brief_custom_content">客製化卡片內容</string>
+    <string name="builder_pill_appearance">緊湊型條狀外觀</string>
+    <string name="builder_player_lighting">燈光效果</string>
+    <string name="builder_feedback_count">反饋(%1$d)</string>
+    <string name="builder_feedback_title">意見回饋</string>
+    <string name="builder_feedback_none">未發現任何問題。</string>
+    <string name="builder_feedback_fix">需要修復</string>
+    <string name="builder_feedback_display">顯示限制</string>
+    <string name="builder_feedback_results">近期結果</string>
+    <string name="builder_feedback_tips">好知道</string>
+    <string name="builder_expand_preview">擴大預覽</string>
+    <string name="builder_collapse_preview">崩潰預覽</string>
+    <string name="builder_preview_expanded">擴展</string>
+    <string name="builder_preview_collapsed">崩潰了</string>
+    <string name="symbol_source_emoji">表情符號</string>
+    <string name="symbol_source_image">圖像</string>
+    <string name="image_source_file">從檔案中</string>
+    <string name="image_source_web">從網頁</string>
+    <string name="image_source_variable">從 Tasker 變數</string>
+    <string name="image_source_choose_file">選擇圖片檔案</string>
+    <string name="image_source_link">直接圖片連結</string>
+    <string name="image_source_web_help">使用 HTTPS 連結來連結圖片本身。 該應用程式不會儲存個別的檔案。</string>
+    <string name="image_source_link_invalid">使用直接的 HTTPS 圖像連結。</string>
+    <string name="image_source_use_link">請使用連結中的圖片</string>
+    <string name="image_source_search_web">搜尋網頁</string>
+    <string name="image_source_no_browser">無法開啟瀏覽器。</string>
+    <string name="image_source_working">準備圖像…</string>
+    <string name="image_source_file_failed">無法開啟這張圖片。 請嘗試使用較小的檔案或其他格式。</string>
+    <string name="image_source_web_failed">選取的圖片</string>
+    <string name="image_source_selected">擴大視圖的圖像。 選擇一個檔案,使用網頁連結,或將 Tasker 變數設定為 Base64 圖像資料。</string>
+    <string name="symbol_image_value">Base64 圖像或變數</string>
+    <string name="symbol_image_help" formatted="false">貼上 Base64 圖像或輸入變數,例如 %icon。 在 Tasker 中,將其設定為 Base64 資料。</string>
+    <string name="symbol_image_invalid">無法讀取這張圖片。 檢查 Base64 或輸入 Tasker 變數。</string>
+    <string name="builder_back_to_all_options">返回選項</string>
+    <string name="builder_back_to_category">返回部分</string>
+    <string name="preview_interaction_pill">精簡列</string>
+    <string name="preview_interaction_line">文字列</string>
+    <string name="page_previous">上一頁</string>
+    <string name="page_next">下一步</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

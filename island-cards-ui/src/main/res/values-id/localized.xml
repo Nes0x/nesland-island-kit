@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">Tidak bisa membaca konfigurasi. Periksa JSON.</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">Editor</string>
+    <string name="builder_step_content">Konten</string>
+    <string name="builder_step_options">Opsi</string>
+    <string name="builder_step_export">Ekspor</string>
+    <string name="builder_preview">Pratinjau</string>
+    <string name="builder_next">Berikutnya</string>
+    <string name="builder_back">Kembali</string>
+    <string name="builder_test">Ujian di Pulau</string>
+    <string name="builder_test_short">Uji</string>
+    <string name="builder_exit">Pembangun keluar</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">Perubahan pesanan</string>
+    <string name="builder_drag_order_hint">Seret pegangan untuk mengubah urutan, lalu simpan.</string>
+    <string name="builder_order_unnamed_item">Elemen %1$d</string>
+    <string name="builder_order_save">Simpan</string>
+    <string name="builder_drag_reorder">Drag untuk mengubah pesanan</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">Ubah teks aplikasi dalam bahasa Anda. Perubahan Anda tetap pada perangkat ini.</string>
+    <string name="local_translation_edit_mode">Tahan kontrol atau label untuk menerjemahkannya</string>
+    <string name="local_translation_visible">Gunakan terjemahan saya</string>
+    <string name="local_translation_count">Perubahan Anda: %1$d</string>
+    <string name="local_translation_english">Bahasa Inggris asli</string>
+    <string name="local_translation_value">Terjemahan Anda</string>
+    <string name="local_translation_invalid">Simpan semua penanda pemformatan dan masukkan beberapa teks.</string>
+    <string name="local_translation_reset">Mengembalikan teks asli</string>
+    <string name="local_translation_reset_all">Mengembalikan semua teks asli</string>
+    <string name="local_translation_reset_confirm">Hapus perubahan Anda untuk bahasa saat ini?</string>
+    <string name="local_translation_sequential">Menerjemahkan satu per satu</string>
+    <string name="local_translation_progress">%1$d dari %2$d</string>
+    <string name="local_translation_next">Simpan dan selanjutnya</string>
+    <string name="local_translation_previous">Sebelumnya</string>
+    <string name="local_translation_skip">Lewati</string>
+    <string name="local_translation_complete">Anda mencapai akhir dari katalog.</string>
+    <string name="local_translation_done">Selesai</string>
+    <string name="local_translation_export">Ekspor terjemahan saya</string>
+    <string name="local_translation_exported">Terjemahan yang disimpan</string>
+    <string name="local_translation_export_error">Tidak bisa menyimpan file</string>
+    <string name="local_translation_github">Berkontribusi pada GitHub</string>
+    <string name="local_translation_github_info">Ekspor file Anda XML dan buka proyek pada GitHub jika Anda memiliki akses. Buat fork Anda sendiri dan menarik permintaan. Hanya Anda yang memutuskan apa yang harus diserahkan.</string>
+    <string name="local_translation_browser_error">Tidak bisa dibuka GitHub</string>
+    <string name="local_translation_missing_only">Hanya terjemahan yang dibundel yang hilang</string>
+    <string name="local_translation_missing_entry">Terjemahan yang hilang di aplikasi</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="plugin_event_support">Peristiwa yang dipilih memulai tugas Anda. Peristiwa yang tersedia bergantung pada aplikasi yang menampilkan pulau.</string>
+    <string name="plugin_optional_filters">Biarkan lapangan kosong untuk mencocokkan nilai apa pun.</string>
+    <string name="plugin_kind">Jenis elemen</string>
+    <string name="plugin_all">Semua</string>
+    <string name="plugin_key">ID elemen</string>
+    <string name="plugin_identifier">Tombol atau beralih ID</string>
+    <string name="plugin_open_builder">Buka editor</string>
+    <string name="plugin_task_variables">Variabel tugas</string>
+    <string name="plugin_save">Simpan dalam Tasker</string>
+    <string name="plugin_event_type">Jenis acara</string>
+    <string name="plugin_event_open_description">Essentials diminta untuk membuka elemen. Pandangannya mungkin masih tersembunyi.</string>
+    <string name="plugin_event_view_description">Membuka kembali tampilan dapat memicu peristiwa lagi. Menutupnya membuat elemen disimpan.</string>
+    <string name="plugin_event_dismiss_description">Pandangan itu ditutup dengan sebuah isyarat. Elemen tersebut masih bisa diselamatkan.</string>
+    <string name="plugin_event_timeout_description">Timer berakhir untuk pandangan ini. Elemen tersebut masih bisa diselamatkan.</string>
+    <string name="plugin_event_expire_description">Elemen itu dihapus ketika waktunya habis.</string>
+    <string name="plugin_event_any_description">Menjalankan tugas untuk setiap acara pencocokan.</string>
+    <string name="plugin_query_prompt">Apa yang ingin Anda periksa?</string>
+    <string name="plugin_choose_query">Pilih query</string>
+    <string name="plugin_active_entry_description">Unsur aktif saat disimpan dan tidak kedaluwarsa, bahkan ketika tersembunyi.</string>
+    <string name="color_custom">Warna khusus</string>
+    <string name="color_hue">Ulus</string>
+    <string name="color_saturation">Saturasi</string>
+    <string name="color_brightness">Kecerahan</string>
+    <string name="color_opacity">Opgain</string>
+    <string name="color_fine_adjust">Penyesuaian yang baik</string>
+    <string name="color_hex">Warna HEX</string>
+    <string name="color_apply">Gunakan warna</string>
+    <string name="color_use_variable">Gunakan variabel</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">Masukkan nama variabel seperti %1$s. Sebelum tindakan ini, masukkanTasker ke salah satu nilai ini.\n%2$s</string>
+    <string name="variable_list_hint">Anda bisa memasukkan nama variabel seperti %1$s. Atur dalamTasker ke array JSON seperti ini.\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">Masukkan nama seperti %status dan atur ke teks seperti Ready in Tasker.</string>
+    <string name="variable_id_hint" formatted="false">Gunakan variabel seperti %element_id. DalamTasker, mengaturnya ke ID yang tepat dari elemen.</string>
+    <string name="variable_progress_hint" formatted="false">Gunakan seluruh nomor dari 0 hingga 100 tanpa tanda persen. Misalnya, %BATT memberikan tingkat baterai.</string>
+    <string name="variable_priority_hint" formatted="false">Essentials menggunakan seluruh angka dari 11 sampai 100. Misalnya, atur%priority hingga 30.</string>
+    <string name="variable_height_hint" formatted="false">Gunakan seluruh nomor tanpa dp akhiran. Misalnya, atur%height hingga 120.</string>
+    <string name="variable_seconds_hint" formatted="false">Gunakan seluruh detik. Misalnya, atur %seconds hingga 60 selama satu menit.</string>
+    <string name="variable_peek_hint" formatted="false">Atur variabel seperti %duration hingga 0 atau seluruh angka dari 1000 hingga 8000, misalnya. 2000 untuk 2 detik.</string>
+    <string name="variable_decimal_hint" formatted="false">Gunakan milidetik dan titik desimal. Misalnya, atur %pulse hingga 500,5.</string>
+    <string name="variable_emoji_hint" formatted="false">Misalnya, masukkan %symbol di sini dan atur ke 🔋 dalam Tasker.</string>
+    <string name="variable_json_hint" formatted="false">Dalam JSON, masukkan nama variabel dalam kutipan. Misalnya, gunakan {\\\"text\\\":\\\"%BATT\\\"} untuk menunjukkan tingkat baterai.</string>
+    <string name="color_tasker_variable">Tasker variabel</string>
+    <string name="color_tasker_variable_hint" formatted="false">Masukkan variabel seperti %card_color. Ketika Tasker menjalankan tugas, variabel membutuhkan kode warna seperti #1E88E5.</string>
+    <string name="palette_custom">Kustom</string>
+    <string name="palette_forest">Hutan</string>
+    <string name="palette_ocean">Lautan</string>
+    <string name="palette_lavender">Lavender</string>
+    <string name="palette_rose">Mawar</string>
+    <string name="palette_graphite">Grafit</string>
+    <string name="palette_system">Warna sistem</string>
+    <string name="choose_form_color_for">Pilih warna untuk %1$s</string>
+    <string name="form_color_default">Default</string>
+    <string name="form_color_host">Essentials latar belakang</string>
+    <string name="form_color_transparent">Transparan</string>
+    <string name="main_cancel">Batal</string>
+    <string name="builder_mode_item_description">Elemen kecil oleh kamera, seperti tingkat baterai.</string>
+    <string name="builder_mode_brief_description">Kartu ikhtisar yang dapat membuka halaman dengan tombol.</string>
+    <string name="builder_mode_attach_description">Sebuah panel di bawah pemutar musik.</string>
+    <string name="builder_mode_option_description">Saklar di Essentials yang menceritakan Tasker ketika negara berubah.</string>
+    <string name="builder_mode_action_description">Mengendalikan Pulau, misalnya dengan memperluas bar kompak atau menghapus elemen.</string>
+    <string name="builder_choice_default">Default</string>
+    <string name="builder_choice_yes">Ya</string>
+    <string name="builder_choice_no">Tidak</string>
+    <string name="builder_choice_accent">Aksen pulau</string>
+    <string name="builder_choice_warning">Warna peringatan</string>
+    <string name="builder_choice_original_colors">Warna ikon asli</string>
+    <string name="builder_choice_dynamic">Dinamis</string>
+    <string name="builder_choice_pinned">Ditemplak</string>
+    <string name="preview_audio_fallback">Ketika tidak ada pertandingan judul trek</string>
+    <string name="preview_audio_track">Untuk trek “%1$s”</string>
+    <string name="plugin_island_action">Aksi Pulau</string>
+    <string name="plugin_island_query">Dapatkan informasi</string>
+    <string name="query_installed">Apakah Essentials diinstal?</string>
+    <string name="query_connected">Koneksi ke Essentials</string>
+    <string name="query_version">Essentials versi</string>
+    <string name="query_fork">Periksa apakah versi lama terinstal</string>
+    <string name="query_active">Apakah elemen aktif?</string>
+    <string name="query_items">Daftar elemen aktif</string>
+    <string name="plugin_json">Kustom JSON</string>
+    <string name="plugin_anyevent">Peristiwa pulau</string>
+    <string name="event_any">Setiap peristiwa</string>
+    <string name="event_tap">Ketuk</string>
+    <string name="event_card_tap">Ketuk pada kartu ikhtisar</string>
+    <string name="event_background_tap">Lihat latar belakang yang disadap</string>
+    <string name="event_open">Buka permintaan dari Essentials</string>
+    <string name="event_button">Tombol menekan</string>
+    <string name="event_input">Teks yang dikirimkan</string>
+    <string name="event_page">Halaman berubah</string>
+    <string name="event_switch">Peralihan berubah</string>
+    <string name="event_shown">Pemandangan muncul</string>
+    <string name="event_hidden">Lihat menghilang</string>
+    <string name="event_dismiss">Diberhentikan oleh gerakan</string>
+    <string name="event_timeout">Lihat waktu keluar</string>
+    <string name="event_expire">Elemen kedaluwarsa</string>
+    <string name="plugin_installedstate">Essentials dipasang</string>
+    <string name="plugin_connectedstate">Essentials terhubung</string>
+    <string name="plugin_forkstate">Versi lama terinstal</string>
+    <string name="plugin_activestate">Elemen aktif</string>
+    <string name="inline_flashlight_70396801" formatted="false">Senter</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">Hapus senter senter kompak bar</string>
+    <string name="inline_battery_c7c51a33" formatted="false">Baterai</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"Baterai\",\"line_end\":\"Hubungkan charger\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"Pizza\",\"line_end\":\"12 menit tersisa\",\"exp_title\":\"Pizza dalam oven\",\"exp_progress\":\"40\",\"exp_buttons\":\"Lebih banyak waktu=more;Selesai=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"Streaming langsung\",\"exp_body\":\"Aliran baru saja dimulai.\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"Tonton=youtube@remove;Kemudian=later@collapse;Tutup=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">Catatan</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"Catatan\",\"exp_title\":\"Catatan cepat\",\"exp_input\":\"Ketik di sini…\",\"exp_input_button\":\"Simpan\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">Tombol daftar periksa</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"Hari ini\",\"subtitle\":\"3 tugas\",\"emoji\":\"📋\",\"exp_buttons\":\"Penyegaran=refresh;Selesai=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">Kontrol cahaya</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"Lampu\",\"subtitle\":\"Ketuk untuk beralih\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">Lacak detail</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"Judul lagu\",\"exp_title\":\"Lirik\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">Rencana harian</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Rencana harian\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"Pagi hari\",\"exp_body\":\"Mempersiapkan tugas\"},{\"exp_title\":\"Sore hari\",\"exp_body\":\"Periksa kemajuan\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">Compact bar dan kartu bersama-sama</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"Selesai\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Rencana harian\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"Mode diam\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">Langkah %1$s dari %2$s · %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">Benar JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">Melewati bidang-bidang ini</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">Apa yang ingin Anda ciptakan?</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">Masukkan nama variabel yang dimulai dengan %, seperti %BATT untuk tingkat baterai. Untuk variabel Anda sendiri, gunakan Variable Set di Tasker sebelum aksi plugin.</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">Mulai dengan template</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">Lebih banyak cara untuk memulai</string>
+    <string name="inline_library_7fbb546c" formatted="false">Perpustakaan</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">Impor JSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">Bentuk yang jelas</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">Sertakan fitur Nes0x</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">Lebih banyak tindakan setelah membuka halaman kartu</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">Detail konfigurasi</string>
+    <string name="inline_active_fields_681a355f" formatted="false">Bidang termasuk</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">Pertunjukan JSON</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">Salin JSON hanya</string>
+    <string name="inline_templates_319428a4" formatted="false">Templat</string>
+    <string name="inline_close_573daf18" formatted="false">Tutup</string>
+    <string name="inline_label_39d86997" formatted="false">Label</string>
+    <string name="inline_value_c0a60e09" formatted="false">Nilai</string>
+    <string name="inline_text_3f7b586c" formatted="false">Teks</string>
+    <string name="inline_actions_7c98da5b" formatted="false">Tindakan</string>
+    <string name="inline_remove_1eefacec" formatted="false">Hapus</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">Tambahkan lapangan</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">Tambahkan entri</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">Tambahkan halaman</string>
+    <string name="inline_add_button_b49ead73" formatted="false">Tambahkan tombol</string>
+    <string name="inline_add_row_2a03a950" formatted="false">Tambahkan baris</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">Masukkan label tombol</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">Masukkan label baris</string>
+    <string name="inline_loaded_b73f304a" formatted="false">Dimuat.</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">Bidang yang dilewati</string>
+    <string name="inline_invalid_json_1_s_af89acca">Tidak sah JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">opsi · %id = beralih ID, %value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">panjang · Tasker tidak menerima acara jika Essentials menangani pers yang panjang</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">ketuk · saat halaman kartu dibuka</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">masukan · %value = teks yang dikirimkan</string>
+    <string name="inline_empty_cbd61297" formatted="false">(kosong)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">halaman · %value = nomor halaman</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">Pilih sebuah tindakan.</string>
+    <string name="inline_field_too_long">Gunakan tidak lebih dari %1$d karakter.</string>
+    <string name="inline_collapse_46838b30" formatted="false">Kehancuran</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">Memperluas</string>
+    <string name="inline_expanded_aeea3495" formatted="false">Diperluas</string>
+    <string name="inline_collapsed_3f545724" formatted="false">Runtuh</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker variabel</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">Menghapus elemen dengan ID dan jenis ini.</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">Menghilangkan elemen yang disimpan oleh add-on ini. Semua jenis menghilangkan semua elemennya, bukan sisa Pulau.</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">Menerbit ulang menyimpan entri dan opsi.</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">Menyimpan dan mengirimkan semua elemen bersama-sama.</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">Meminta Essentials untuk membuka Tasker Island Integration. Kedua aplikasi harus mengizinkan pembukaannya dari Pulau.</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">Menggunakan warna pulau. Dengan warna otomatis, itu bisa cocok dengan cover art.</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">Menggunakan warna peringatan dari Essentials.</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">Warna asli membuat ikon tidak berubah.</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">Halaman pamer</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">Mengirim dan menunjukkan</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">Mengirim dan runtuh</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">Tindakan dalam perintah eksekusi</string>
+    <string name="action_sequence_add">Tambahkan tindakan</string>
+    <string name="action_sequence_empty">Tambahkan tindakan dalam urutan yang harus mereka jalankan.</string>
+    <string name="action_sequence_edit_text">Edit sebagai teks</string>
+    <string name="action_sequence_hide_text">Sembunyikan editor teks</string>
+    <string name="action_sequence_order_hint">Tindakan berjalan dari atas ke bawah. Gunakan panah untuk mengubah urutan.</string>
+    <string name="action_sequence_variable_note">Aplikasi otomatisasi Anda menetapkan variabel ini sebelum aksi berjalan. Tindakan yang tersedia · %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">Bergabunglah dengan tindakan dengan +. Anda juga dapat mengatur %actions ke callback dalam Tasker untuk mengirim suatu peristiwa.</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">Tombol (hingga 4)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker menerima %ti_id dan %ti_value pada setiap pers, bahkan tanpa tindakan.</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">Label kancing</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">Tombol ID</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">Nilai (opsional)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">Hapus tombol</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">Label dan nilai baris. Editor beralih ke JSON untuk label atau nilai yang mengandung ; atau =.</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">Hapus baris</string>
+    <string name="inline_add_row_8184648e" formatted="false">Tambahkan baris</string>
+    <string name="inline_timer_077434ef" formatted="false">Timer</string>
+    <string name="inline_stream_1a753dd5" formatted="false">Aliran</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">Bantuan untuk %1$s</string>
+    <string name="more_for">Lebih banyak pilihan untuk %1$s</string>
+    <string name="default_pill">Default (kompak bar)</string>
+    <string name="keep_current">Pertahankan arus</string>
+    <string name="command_expand">Meminta Essentials untuk membuka tampilan bilah kompak yang diperluas. Tunggu 30 detik sebelum mencoba lagi.</string>
+    <string name="all_types">Semua jenis elemen</string>
+    <string name="compatibility">Versi lain dari Essentials</string>
+    <string name="portable_explanation">Sertakan tindakan pengatur waktu dan geser saat mengekspor. Tindakan ini hanya berfungsi di versi Nes0x yang kompatibel.</string>
+    <string name="filters">Filter</string>
+    <string name="filter_conflict">Filter tidak sesuai dengan acara ini. Jelaskan atau pilih acara lain.</string>
+    <string name="switch_id">Beralih ID</string>
+    <string name="query_result">Hasil dalam %1$s</string>
+    <string name="query_default_key">Biarkan kosong untuk menggunakan ID “default”.</string>
+    <string name="cell_id">ID Sel</string>
+    <string name="tasker_data">Tasker data</string>
+    <string name="choose_command">Apa yang harus terjadi?</string>
+    <string name="edit_list_text">Edit sebagai teks</string>
+    <string name="json_or_variable">JSON atau Tasker variabel</string>
+    <string name="list_variable">%1$s dari suatu variabel</string>
+    <string name="review_failed">Tidak bisa selesai. Periksa elemen yang disimpan sebelum mencoba lagi.</string>
+    <string name="warn_both_hidden">Kedua bar kompak dan garis tersembunyi. Aktifkan setidaknya satu di Options.</string>
+    <string name="warn_expand_priority">Kedua pilihan itu aktif. Membuka panel mengambil prioritas di atas menunjukkan garis.</string>
+    <string name="after_send_variable_conflict">Jika Tasker mengaktifkan kedua opsi, pandangan yang diperluas menjadi prioritas.</string>
+    <string name="warn_slots">Ikon dan teks pertama mengisi kedua slot. Hapus satu untuk menunjukkan teks kedua.</string>
+    <string name="warn_cells">Sel khusus menggantikan teks dan ikon bar kompak standar. Hapus sel untuk mengembalikannya.</string>
+    <string name="warn_expanded">Konten yang diperluas akan dilewati. Aktifkan pandangan yang diperluas untuk menggunakannya.</string>
+    <string name="warn_timer">Timer sudah tidak aktif. Bersihkan durasi atau masukkan 1-8400 detik untuk menggunakan tindakan ini.</string>
+    <string name="warn_swipe">Hidupkan Close dengan menggesek untuk menggunakan tindakan ini.</string>
+    <string name="warn_page">Halamannya tidak aktif. Nyalakan untuk menggunakan kontrol halaman dan tindakan.</string>
+    <string name="warn_expire">Atur timer penghapusan. Tanpa itu, tindakan ini tidak akan berjalan.</string>
+    <string name="warn_pages">Tambahkan setidaknya dua halaman untuk menggunakan tindakan perubahan halaman.</string>
+    <string name="warn_input">Masukkan prompt untuk menambahkan bidang teks ke panel.</string>
+    <string name="builder_shape_wide">Lebar</string>
+    <string name="builder_shape_square">Persegi</string>
+    <string name="brief_shape_preview">Pratinjau bentuk yang dipilih</string>
+    <string name="template_group_phone">Pulau</string>
+    <string name="template_group_brief">Ikhtisar kartu</string>
+    <string name="template_group_other">Lainnya</string>
+    <string name="template_intro">Pilih contoh untuk mengisi formulir. Belum ada yang dikirim.</string>
+    <string name="template_live_battery">Baterai telepon</string>
+    <string name="template_live_battery_desc">Menunjukkan tingkat baterai saat tugas berjalan.</string>
+    <string name="template_charging_desc">Tampilkan bar kompak pengisian. Profilnya Tasker menambahkannya ketika Anda mencolokkan pengisi daya dan menghapusnya saat Anda mencabutnya.</string>
+    <string name="template_brief_battery">Kartu baterai persegi</string>
+    <string name="template_brief_battery_desc">Menunjukkan baterai ponsel dalam Ikhtisar. Tambahkan kartu persegi lain untuk menunjukkan mereka berdampingan.</string>
+    <string name="template_room_climate">Suhu kamar</string>
+    <string name="template_room_climate_desc">Tampilkan suhu dari sensor Anda sendiri.</string>
+    <string name="template_next_bus">Keberangkatan berikutnya</string>
+    <string name="template_next_bus_desc">Tampilkan nomor baris dan waktu tunggu dari jadwal Anda.</string>
+    <string name="template_laundry">Laundry sudah dilakukan</string>
+    <string name="template_laundry_desc">Menunjukkan ketika cucian selesai. Ketuk Selesai untuk menghapus kartu.</string>
+    <string name="template_flashlight_desc">Tangankan ketukan di Tasker untuk beralih obor.</string>
+    <string name="template_timer_desc">Contoh hitung mundur. Menyegarkannya dari timer Tasker untuk menunjukkan kemajuan nyata.</string>
+    <string name="template_low_battery_desc">Gunakan sampel ini dengan profil baterai rendah.</string>
+    <string name="template_buttons_desc">Kirim acara tombol ke tugas-tugas seperti menyegarkan atau membersihkan daftar.</string>
+    <string name="template_pages_desc">Tampilkan halaman pagi dan sore yang terpisah.</string>
+    <string name="template_light_desc">Menangani ketukan halaman ikhtisar di Tasker untuk beralih cahaya.</string>
+    <string name="template_note_desc">Simpan catatan singkat yang tersedia di Pulau.</string>
+    <string name="template_stream_desc">Tampilkan tombol saat streaming dimulai. Hubungkan mereka ke profil Tasker.</string>
+    <string name="template_music_desc">Tampilkan konten tambahan untuk trek yang cocok di pemain.</string>
+    <string name="template_switch_desc">Menangani acara saklar di Tasker untuk mengubah pengaturan.</string>
+    <string name="template_batch_desc">Kirim bar kompak dan kartu ikhtisar dalam satu Tasker tindakan.</string>
+    <string name="template_remove_desc">Lepaskan senter senter compact bar, bukan obor Android.</string>
+    <string name="symbol_material">Ikon bahan</string>
+    <string name="symbol_custom_value">Emoji atau Tasker variabel</string>
+    <string name="symbol_apply">Gunakan</string>
+    <string name="symbol_clear">Menghapus ikon</string>
+    <string name="symbol_selected_icon">Ikon yang dipilih</string>
+    <string name="symbol_custom_tab">Kustom</string>
+    <string name="symbol_search">Ikon pencari</string>
+    <string name="symbol_search_hint">Misalnya, baterai atau jam</string>
+    <string name="symbol_no_matches">Tidak ada ikon yang cocok dengan pencarian itu.</string>
+    <string name="builder_content_section">Detail</string>
+    <string name="builder_haptic_default">Default</string>
+    <string name="builder_haptic_off">Nonaktif</string>
+    <string name="builder_haptic_custom">Kustom</string>
+    <string name="builder_haptic_intensity">Intensitas: %1$d%%</string>
+    <string name="builder_haptic_type_subtle">Halus</string>
+    <string name="builder_haptic_type_tick">Tick</string>
+    <string name="builder_haptic_type_click">Klik</string>
+    <string name="builder_haptic_type_double">Ganda</string>
+    <string name="builder_haptic_type_strong">Kuat</string>
+    <string name="builder_haptic_type_rumble">Gemuruh</string>
+    <plurals name="symbol_result_count">
+        <item quantity="other">%1$d ikon</item>
+    </plurals>
+    <string name="template_profiles">Tasker profil</string>
+    <string name="profile_charging">Indikator pengisian daya</string>
+    <string name="image_size_field_warning">Gambar ini terlalu besar dan akan dilewati. Gunakan gambar yang lebih kecil untuk menyimpannya.</string>
+    <string name="image_size_variable_help" formatted="false">Untuk gambar, gunakan variabel seperti %image yang berisi Base64 data. Resize atau kompres gambar sebelum encoding di Tasker.</string>
+    <string name="line_hint_disabled">Garisnya tidak aktif. Aktifkan sebelum meminta untuk menunjukkannya setelah mengirim.</string>
+    <string name="builder_hint_tasker_value">Tasker mengisi ini ketika tugas berjalan. Pratinjau tidak menggunakan nilai-nilai hidup.</string>
+    <string name="line_hint_enable_after_send">Membiarkan garis tidak membukanya. Untuk menunjukkannya secara singkat, nyalakan “Tampilkan setelah mengirim”, lalu kirim elemen.</string>
+    <string name="line_hint_add_content">Tidak ada yang bisa ditunjukkan di telepon. Tambahkan baris teks, teks bar kompak, atau ikon.</string>
+    <string name="line_hint_host_controls">Agar garis muncul, nyalakan \"Line peek\" di Essentials.</string>
+    <string name="builder_pill_options">Bilah ringkas</string>
+    <string name="builder_brief_options">Kartu Ikhtisar</string>
+    <string name="builder_expanded_options">Pengaturan tampilan yang diperluas</string>
+    <string name="builder_brief_panel_options">Halaman yang ditampilkan saat membuka kartu</string>
+    <string name="builder_brief_custom_content">Konten kartu khusus</string>
+    <string name="builder_pill_appearance">Tampilan bar kompak</string>
+    <string name="builder_player_lighting">Efek pencahayaan</string>
+    <string name="builder_feedback_count">Umpan balik (%1$d)</string>
+    <string name="builder_feedback_title">Masukan</string>
+    <string name="builder_feedback_none">Tidak ada masalah yang ditemukan.</string>
+    <string name="builder_feedback_fix">Perlu memperbaiki</string>
+    <string name="builder_feedback_display">Batas tampilan</string>
+    <string name="builder_feedback_results">Hasil terbaru</string>
+    <string name="builder_feedback_tips">Baik untuk mengetahui</string>
+    <string name="builder_expand_preview">Memperluas pratinjau</string>
+    <string name="builder_collapse_preview">Pratinjau keruntuhan</string>
+    <string name="builder_preview_collapsed">Runtuh</string>
+    <string name="symbol_source_emoji">Emoji</string>
+    <string name="symbol_source_image">Gambar</string>
+    <string name="image_source_file">Dari sebuah file</string>
+    <string name="image_source_web">Dari Web</string>
+    <string name="image_source_variable">Dari variabel Tasker</string>
+    <string name="image_source_choose_file">Pilih file gambar</string>
+    <string name="image_source_link">Tautan gambar langsung</string>
+    <string name="image_source_web_help">Gunakan tautan HTTPS ke gambar itu sendiri. Aplikasi ini tidak menyimpan file terpisah.</string>
+    <string name="image_source_link_invalid">Gunakan link gambar HTTPS langsung.</string>
+    <string name="image_source_use_link">Gunakan gambar dari link</string>
+    <string name="image_source_search_web">Cari web</string>
+    <string name="image_source_no_browser">Tidak bisa membuka browser.</string>
+    <string name="image_source_working">Mempersiapkan gambar …</string>
+    <string name="image_source_file_failed">Tidak bisa membuka gambar ini. Coba file yang lebih kecil atau format lain.</string>
+    <string name="image_source_web_failed">Gambar yang dipilih</string>
+    <string name="image_source_selected">Gambar untuk pandangan yang diperluas. Pilih file, gunakan tautan web atau atur data gambar variabel Tasker ke Base64.</string>
+    <string name="symbol_image_value">Base64 gambar atau variabel</string>
+    <string name="symbol_image_help" formatted="false">Pasta gambar Base64 atau masukkan variabel seperti %icon. Pada tahun Tasker, letakkan ke data Base64.</string>
+    <string name="symbol_image_invalid">Tidak bisa membaca gambar ini. Periksa Base64 atau masukkan variabel Tasker.</string>
+    <string name="builder_back_to_all_options">Kembali ke pilihan</string>
+    <string name="builder_back_to_category">Kembali ke bagian</string>
+    <string name="preview_interaction_pill">Bilah ringkas</string>
+    <string name="preview_interaction_line">Garis teks</string>
+    <string name="page_previous">Sebelumnya</string>
+    <string name="page_next">Berikutnya</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

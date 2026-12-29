@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">Не вдалося прочитати конфігурацію. Перевірте JSON.</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">Редактор</string>
+    <string name="builder_step_content">Вміст</string>
+    <string name="builder_step_options">Параметри</string>
+    <string name="builder_step_export">Експорт</string>
+    <string name="builder_next">Далі</string>
+    <string name="builder_test">Тест на острові</string>
+    <string name="builder_test_short">Перевірити</string>
+    <string name="builder_exit">Екзит-білдер</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">Змінити порядок</string>
+    <string name="builder_drag_order_hint">Перетягніть маркери, щоб змінити порядок, а потім збережіть.</string>
+    <string name="builder_order_unnamed_item">Елемент %1$d</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">Змініть текст програми на своїй мові. Ваші зміни залишаються на цьому пристрої.</string>
+    <string name="local_translation_edit_mode">Тримайте елемент керування або підпис для його перекладу</string>
+    <string name="local_translation_visible">Використовуйте мої переклади</string>
+    <string name="local_translation_count">Ваші зміни: %1$d</string>
+    <string name="local_translation_english">Англійська оригінальна</string>
+    <string name="local_translation_value">Ваш переклад</string>
+    <string name="local_translation_invalid">Зберігайте всі маркери форматування та вводьте текст.</string>
+    <string name="local_translation_reset">Відновлення оригінального тексту</string>
+    <string name="local_translation_reset_all">Відновлення всього оригінального тексту</string>
+    <string name="local_translation_reset_confirm">Видаліть зміни для поточної мови?</string>
+    <string name="local_translation_sequential">Перекласти один за одним</string>
+    <string name="local_translation_progress">%1$d від %2$d</string>
+    <string name="local_translation_next">Зберегти і наступний</string>
+    <string name="local_translation_previous">Попередній</string>
+    <string name="local_translation_skip">Пропустити</string>
+    <string name="local_translation_complete">Ви дійшли до кінця каталогу.</string>
+    <string name="local_translation_done">Готово</string>
+    <string name="local_translation_export">Експортуйте мої переклади</string>
+    <string name="local_translation_exported">Переклади збережені</string>
+    <string name="local_translation_export_error">Не вдалося зберегти файл</string>
+    <string name="local_translation_github">Внесок на GitHub</string>
+    <string name="local_translation_github_info">Експортуйте свій файл XML і відкрийте проект на GitHub, якщо у вас є доступ. Створіть свій власний запит на розельку та тягу. Тільки ви вирішуєте, що подавати.</string>
+    <string name="local_translation_browser_error">Не вдалося відкрити GitHub</string>
+    <string name="local_translation_missing_only">Тільки відсутні пакетні переклади</string>
+    <string name="local_translation_missing_entry">Відсутній переклад в додатку</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">Система</string>
+    <string name="theme_light">Світла</string>
+    <string name="theme_dark">Темна</string>
+    <string name="plugin_event_support">Вибрана подія запускає завдання. Доступні події залежать від застосунку, що показує острівець.</string>
+    <string name="plugin_optional_filters">Залиште поле порожнім, щоб відповідати будь-якому значенню.</string>
+    <string name="plugin_kind">Тип елемента</string>
+    <string name="plugin_all">Всі</string>
+    <string name="plugin_key">Ідентифікатор елемента</string>
+    <string name="plugin_identifier">Кнопка або ідентифікатор перемикача</string>
+    <string name="plugin_open_builder">Відкрити редактор</string>
+    <string name="plugin_task_variables">Змінні завдання</string>
+    <string name="plugin_save">Зберегти в Tasker</string>
+    <string name="plugin_event_type">Тип події</string>
+    <string name="plugin_event_open_description">Essentials попросили відкрити елемент. Її погляд все ще може бути прихований.</string>
+    <string name="plugin_event_view_description">Повторне відкриття перегляду може знову викликати подію. Закриття його зберігає елемент збереженим.</string>
+    <string name="plugin_event_dismiss_description">Вид був закритий жестом. Елемент все ще може бути збережений.</string>
+    <string name="plugin_event_timeout_description">Таймер закінчився для цієї точки зору. Елемент все ще може бути збережений.</string>
+    <string name="plugin_event_expire_description">Елемент був вилучений, коли його час закінчився.</string>
+    <string name="plugin_event_any_description">Запускає завдання для кожної відповідної події.</string>
+    <string name="plugin_query_prompt">Що ви хочете перевірити?</string>
+    <string name="plugin_choose_query">Виберіть запит</string>
+    <string name="plugin_active_entry_description">Елемент активний, зберігаючись і не закінчився, навіть коли він прихований.</string>
+    <string name="color_custom">Нестандартний колір</string>
+    <string name="color_hue">Хюе</string>
+    <string name="color_saturation">Насичення</string>
+    <string name="color_brightness">Яскравість</string>
+    <string name="color_opacity">Непрозорість</string>
+    <string name="color_fine_adjust">Тонкі коригування</string>
+    <string name="color_hex">HEX колір</string>
+    <string name="color_apply">Використовуйте колір</string>
+    <string name="color_use_variable">Використовуйте змінну</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">Введіть ім\'я змінної, наприклад %1$s. Перед цією дією встановіть її Tasker на одне з цих значень.\n%2$s</string>
+    <string name="variable_list_hint">Ви можете ввести ім\'я змінної, наприклад %1$s. Встановіть його в Tasker на масив JSON, як цей.\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">Введіть таке ім\'я, як %status, і встановіть його на текст, наприклад Ready in Tasker.</string>
+    <string name="variable_id_hint" formatted="false">Використовуйте таку змінну, як %element_id. У Tasker встановіть його на точний ідентифікатор елемента.</string>
+    <string name="variable_progress_hint" formatted="false">Використовуйте ціле число від 0 до 100 без знака відсотка. Наприклад, %BATT дає рівень заряду акумулятора.</string>
+    <string name="variable_priority_hint" formatted="false">Essentials використовує цілі числа від 11 до 100. Наприклад, встановіть %priority до 30.</string>
+    <string name="variable_height_hint" formatted="false">Використовуйте ціле число без суфікса dp. Наприклад, встановіть %height на 120.</string>
+    <string name="variable_seconds_hint" formatted="false">Використовуйте цілі секунди. Наприклад, встановити %seconds до 60 протягом однієї хвилини.</string>
+    <string name="variable_peek_hint" formatted="false">Встановіть змінну, таку як %duration до 0 або ціле число від 1000 до 8000, наприклад 2000 на 2 секунди.</string>
+    <string name="variable_decimal_hint" formatted="false">Використовуйте мілісекунди і десятковий знак. Наприклад, встановіть %pulse до 500,5.</string>
+    <string name="variable_emoji_hint" formatted="false">Наприклад, введіть %symbol тут і встановіть його на 🔋 у Tasker.</string>
+    <string name="variable_json_hint" formatted="false">У JSON, поставити імена змінних в лапках. Наприклад, використовуйте {\\\"text\\\":\\\"%BATT\\\"} для показу рівня заряду акумулятора.</string>
+    <string name="color_tasker_variable">Tasker змінна</string>
+    <string name="color_tasker_variable_hint" formatted="false">Введіть змінну, таку як %card_color. Коли Tasker виконує завдання, змінній потрібен колірний код, такий як #1E88E5.</string>
+    <string name="palette_custom">Custom</string>
+    <string name="palette_forest">Ліс</string>
+    <string name="palette_ocean">Океан</string>
+    <string name="palette_lavender">Лаванда</string>
+    <string name="palette_rose">Троянда</string>
+    <string name="palette_graphite">Графіт</string>
+    <string name="palette_system">Системні кольори</string>
+    <string name="choose_form_color_for">Виберіть колір для %1$s</string>
+    <string name="form_color_default">За замовчуванням</string>
+    <string name="form_color_host">Essentials фон</string>
+    <string name="form_color_transparent">Прозорий</string>
+    <string name="builder_mode_item_description">Невеликий елемент за допомогою камери, наприклад, рівень заряду акумулятора.</string>
+    <string name="builder_mode_brief_description">Оглядова картка, яка може відкривати сторінку з кнопками.</string>
+    <string name="builder_mode_attach_description">Панель під музичним програвачем.</string>
+    <string name="builder_mode_option_description">Перемикач у Essentials, який повідомляє Tasker, коли його стан змінюється.</string>
+    <string name="builder_mode_action_description">Керуйте островом, наприклад, розширюючи компактну планку або видаляючи елемент.</string>
+    <string name="builder_choice_default">За замовчуванням</string>
+    <string name="builder_choice_yes">Так</string>
+    <string name="builder_choice_no">Ні</string>
+    <string name="builder_choice_accent">Острівний акцент</string>
+    <string name="builder_choice_warning">Колір оповіщення</string>
+    <string name="builder_choice_original_colors">Оригінальний колір ікони</string>
+    <string name="builder_choice_dynamic">Динамічний</string>
+    <string name="builder_choice_pinned">Закріплений</string>
+    <string name="preview_audio_fallback">Коли немає треку заголовка матчів</string>
+    <string name="preview_audio_track">Для треку “%1$s”</string>
+    <string name="plugin_island_action">Острівна дія</string>
+    <string name="plugin_island_query">Отримати інформацію</string>
+    <string name="query_installed">Чи встановлено Essentials?</string>
+    <string name="query_connected">Підключення до Essentials</string>
+    <string name="query_version">Essentials версія</string>
+    <string name="query_fork">Перевірити наявність старішої версії</string>
+    <string name="query_active">Чи активний елемент?</string>
+    <string name="query_items">Список активних елементів</string>
+    <string name="plugin_json">Спеціальний JSON</string>
+    <string name="plugin_anyevent">Подія острівця</string>
+    <string name="event_any">Будь-яка подія</string>
+    <string name="event_tap">Дотик</string>
+    <string name="event_card_tap">Натисніть на оглядову картку</string>
+    <string name="event_long">Тривале натискання</string>
+    <string name="event_background_tap">Переглянути фон торкнувся</string>
+    <string name="event_open">Відкритий запит від Essentials</string>
+    <string name="event_button">Кнопка натиснута</string>
+    <string name="event_input">Текст подано</string>
+    <string name="event_page">Сторінка змінена</string>
+    <string name="event_switch">Перемикач змінено</string>
+    <string name="event_shown">Вид з\'явився</string>
+    <string name="event_hidden">Вид зник</string>
+    <string name="event_dismiss">Відкинуто жестом</string>
+    <string name="event_timeout">Перегляд тайм-аут</string>
+    <string name="event_expire">Елемент закінчився</string>
+    <string name="plugin_installedstate">Essentials встановлено</string>
+    <string name="plugin_connectedstate">Essentials з\'єднаний</string>
+    <string name="plugin_forkstate">Установлено старішу версію</string>
+    <string name="plugin_activestate">Елемент активний</string>
+    <string name="inline_flashlight_70396801" formatted="false">Ліхтарик</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">Зніміть компактну планку ліхтарика</string>
+    <string name="inline_battery_c7c51a33" formatted="false">Акумулятор</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"Акумулятор\",\"line_end\":\"Підключіть зарядний пристрій\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"Піца\",\"line_end\":\"12 хв ліворуч\",\"exp_title\":\"Піца в духовці\",\"exp_progress\":\"40\",\"exp_buttons\":\"Більше часу=more;Готово=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"Пряма трансляція\",\"exp_body\":\"Потік тільки почався.\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"Дивитися=youtube@remove;Пізніше=later@collapse;Закрити=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">Примітка</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"Примітка\",\"exp_title\":\"Швидка примітка\",\"exp_input\":\"Введіть тут…\",\"exp_input_button\":\"Зберегти\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">Кнопки контрольного списку</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"Сьогодні\",\"subtitle\":\"3 завдання\",\"emoji\":\"📋\",\"exp_buttons\":\"Освіжити=refresh;Готово=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">Управління світлом</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"Світло\",\"subtitle\":\"Торкніться, щоб перемикати\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">Відстежуйте деталі</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"Назва треку\",\"exp_title\":\"Тексти пісень\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">Щоденний план</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Щоденний план\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"Ранок\",\"exp_body\":\"Підготовка завдань\"},{\"exp_title\":\"Післяобідній час\",\"exp_body\":\"Перевірте прогрес\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">Компактний бар і карта разом</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"Готово\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Щоденний план\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"Безшумний режим\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">Крок %1$s %2$s · %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">Правильно JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">Пропустити ці поля</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">Що б ви хотіли створити?</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">Введіть ім\'я змінної, починаючи з %, наприклад %BATT для рівня акумулятора. Для власних змінних використовуйте Variable Set у Tasker перед дією плагіна.</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">Почніть з шаблону</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">Більше способів почати</string>
+    <string name="inline_library_7fbb546c" formatted="false">Бібліотека</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">Імпорт JSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">Чітка форма</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">Додати функції Nes0x</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">Більше дій після відкриття сторінки картки</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">Деталі конфігурації</string>
+    <string name="inline_active_fields_681a355f" formatted="false">Поля включені</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">Шоу JSON</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">Копіювати JSON тільки</string>
+    <string name="inline_templates_319428a4" formatted="false">Шаблони</string>
+    <string name="inline_close_573daf18" formatted="false">Закрити</string>
+    <string name="inline_label_39d86997" formatted="false">Етикетка</string>
+    <string name="inline_value_c0a60e09" formatted="false">Значення</string>
+    <string name="inline_text_3f7b586c" formatted="false">Текст</string>
+    <string name="inline_actions_7c98da5b" formatted="false">Дії</string>
+    <string name="inline_remove_1eefacec" formatted="false">Видалити</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">Додати поле</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">Додати запис</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">Додати сторінку</string>
+    <string name="inline_add_button_b49ead73" formatted="false">Додати кнопку</string>
+    <string name="inline_add_row_2a03a950" formatted="false">Додати рядок</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">Введіть мітки кнопок</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">Введіть підписи рядків</string>
+    <string name="inline_loaded_b73f304a" formatted="false">Завантажений.</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">Пропущені поля</string>
+    <string name="inline_invalid_json_1_s_af89acca">Недійсний JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">варіант · %id = ідентифікатор перемикача, %value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">long · Tasker не отримує жодної події, якщо Essentials обробляє довгий прес</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">натисніть · коли відкриється сторінка картки</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">вхід · %value = надісланий текст</string>
+    <string name="inline_empty_cbd61297" formatted="false">(порожній)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">сторінка · %value = номер сторінки</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">Виберіть дію.</string>
+    <string name="inline_field_too_long">Використовуйте не більше %1$d символів.</string>
+    <string name="inline_collapse_46838b30" formatted="false">Згорнути</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">Розгорнути</string>
+    <string name="inline_expanded_aeea3495" formatted="false">Розширений</string>
+    <string name="inline_collapsed_3f545724" formatted="false">Зруйновано</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker змінна</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">Видаляє елемент за допомогою цього ідентифікатора та типу.</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">Видаляє елементи, збережені цим доповненням. Всі типи видаляють всі його елементи, а не решту острова.</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">Перевидання збережених записів і опцій.</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">Зберігає і відправляє всі елементи разом.</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">Прохання Essentials відкрити Tasker Island Integration. Обидва додатки повинні дозволити відкрити його з острова.</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">Використовує острівний колір. З автоматичними кольорами він може відповідати обкладинці.</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">Використовує колір попередження від Essentials.</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">Оригінальні кольори залишають іконку незмінною.</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">Показати сторінку</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">Відправити і показати</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">Відправити і зруйнувати</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">Дії в порядку виконання</string>
+    <string name="action_sequence_add">Додати дію</string>
+    <string name="action_sequence_empty">Додайте дії в тому порядку, в якому вони повинні виконати.</string>
+    <string name="action_sequence_edit_text">Редагувати як текст</string>
+    <string name="action_sequence_hide_text">Приховати текстовий редактор</string>
+    <string name="action_sequence_order_hint">Дії проходять зверху вниз. Використовуйте стрілки, щоб змінити порядок.</string>
+    <string name="action_sequence_variable_note">Ваша програма автоматизації встановлює цю змінну до запуску дії. Доступні дії · %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">Приєднуйтесь до дій з +. Ви також можете встановити %actions на callback у Tasker, щоб надіслати подію.</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">Кнопки (до 4)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker отримує %ti_id і %ti_value на кожну пресу, навіть без дії.</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">Кнопковий лейбл</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">Кнопка ID</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">Значення (необов\'язково)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">Вилучити кнопку</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">Етикетка та рядки значень. Редактор перемикається на JSON для міток або значень, що містять ; або =.</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">Видалити рядок</string>
+    <string name="inline_add_row_8184648e" formatted="false">Додати рядок</string>
+    <string name="inline_timer_077434ef" formatted="false">Таймер</string>
+    <string name="inline_stream_1a753dd5" formatted="false">Потік</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">Допомога для %1$s</string>
+    <string name="more_for">Більше варіантів для %1$s</string>
+    <string name="default_pill">За замовчуванням (компактна панель)</string>
+    <string name="keep_current">Зберігайте актуальність</string>
+    <string name="command_expand">Прохання Essentials відкрити розширений вигляд компактної смуги. Зачекайте 30 секунд, перш ніж спробувати ще раз.</string>
+    <string name="all_types">Всі типи елементів</string>
+    <string name="compatibility">Інші версії Essentials</string>
+    <string name="portable_explanation">Додати до експорту дії таймера й жести гортання. Вони працюють лише в сумісних версіях Nes0x.</string>
+    <string name="filters">Фільтри</string>
+    <string name="filter_conflict">Фільтр не відповідає цій події. Очистити його або вибрати іншу подію.</string>
+    <string name="switch_id">Перемикач ідентифікатора</string>
+    <string name="query_result">Результат в %1$s</string>
+    <string name="query_default_key">Залиште порожнім, щоб використовувати ідентифікатор “default”.</string>
+    <string name="cell_id">Ідентифікатор стільникового зв\'язку</string>
+    <string name="tasker_data">Tasker дані</string>
+    <string name="choose_command">Що має статися?</string>
+    <string name="edit_list_text">Редагувати як текст</string>
+    <string name="json_or_variable">JSON або Tasker змінна</string>
+    <string name="list_variable">%1$s від змінної</string>
+    <string name="review_failed">Не зміг закінчити. Перевірте збережені елементи, перш ніж спробувати ще раз.</string>
+    <string name="warn_both_hidden">І компактний бар, і лінія приховані. Увімкніть принаймні один у варіантах.</string>
+    <string name="warn_expand_priority">Обидва варіанти увімкнені. Відкриття панелі має пріоритет над показом лінії.</string>
+    <string name="after_send_variable_conflict">Якщо Tasker вмикає обидва параметри, розширений вигляд має пріоритет.</string>
+    <string name="warn_slots">Іконка і перший текст заповнюють обидва слоти. Вилучіть один, щоб показати другий текст.</string>
+    <string name="warn_cells">Спеціальні комірки замінюють стандартний компактний текст і значок. Видаліть клітинки, щоб відновити їх.</string>
+    <string name="warn_expanded">Розширений контент буде пропущено. Увімкніть розширений вигляд, щоб використовувати його.</string>
+    <string name="warn_timer">Таймер вимкнений. Очистіть тривалість або введіть 1-86400 секунд, щоб скористатися цією дією.</string>
+    <string name="warn_swipe">Увімкніть Close, проводячи пальцем, щоб скористатися цією дією.</string>
+    <string name="warn_page">Сторінка вимкнена. Увімкніть його, щоб використовувати елементи керування та дії сторінок.</string>
+    <string name="warn_expire">Встановіть таймер видалення. Без нього ця дія не буде.</string>
+    <string name="warn_pages">Додайте принаймні дві сторінки, щоб скористатися дією зміни сторінки.</string>
+    <string name="warn_input">Введіть підказку, щоб додати текстове поле на панель.</string>
+    <string name="builder_shape_wide">Широкий</string>
+    <string name="builder_shape_square">Площа</string>
+    <string name="brief_shape_preview">Попередній перегляд вибраної фігури</string>
+    <string name="template_group_brief">Оглядові картки</string>
+    <string name="template_group_other">Інше</string>
+    <string name="template_intro">Виберіть приклад для заповнення форми. Поки що нічого не відправлено.</string>
+    <string name="template_live_battery">Телефон батареї</string>
+    <string name="template_live_battery_desc">Показати рівень заряду батареї під час виконання завдання.</string>
+    <string name="template_charging_desc">Показати компактну планку зарядки. Його профіль Tasker додає його під час підключення зарядного пристрою та видаляє його під час відключення.</string>
+    <string name="template_brief_battery">Квадратна карта акумулятора</string>
+    <string name="template_brief_battery_desc">Показує акумулятор телефону в огляді. Додайте ще одну квадратну картку, щоб показати їх поруч.</string>
+    <string name="template_room_climate">Кімнатна температура</string>
+    <string name="template_room_climate_desc">Покажіть температуру з власного датчика.</string>
+    <string name="template_next_bus">Наступний виїзд</string>
+    <string name="template_next_bus_desc">Покажіть номер рядка та час очікування з розкладу.</string>
+    <string name="template_laundry">Пральня готова</string>
+    <string name="template_laundry_desc">Показує, коли прання закінчено. Торкніться Готово, щоб видалити картку.</string>
+    <string name="template_flashlight_desc">Обробіть кран у Tasker, щоб перемикати факел.</string>
+    <string name="template_timer_desc">Приклад зворотного відліку. Оновіть його з таймера Tasker, щоб показати реальний прогрес.</string>
+    <string name="template_low_battery_desc">Використовуйте цей зразок з низькоакументним профілем.</string>
+    <string name="template_buttons_desc">Надсилайте події з кнопками до таких завдань, як оновлення або очищення списку.</string>
+    <string name="template_pages_desc">Показати окремі ранкові та післяобідні сторінки.</string>
+    <string name="template_light_desc">Обробіть сторінку огляду Tasker, щоб переключити світло.</string>
+    <string name="template_note_desc">Тримайте коротку примітку, доступну на острові.</string>
+    <string name="template_stream_desc">Показати кнопки, коли починається потік. Підключіть їх до профілю Tasker.</string>
+    <string name="template_music_desc">Показати додатковий вміст для відповідної доріжки в програвачі.</string>
+    <string name="template_switch_desc">Обробіть подію перемикача в Tasker, щоб змінити налаштування.</string>
+    <string name="template_batch_desc">Надішліть компактну панель і оглядову картку в одній дії Tasker.</string>
+    <string name="template_remove_desc">Зніміть компактну смугу ліхтарика, а не факел Android.</string>
+    <string name="symbol_material">Матеріал ікони</string>
+    <string name="symbol_custom_value">Емодзі або Tasker змінна</string>
+    <string name="symbol_apply">Використання</string>
+    <string name="symbol_clear">Вилучити значок</string>
+    <string name="symbol_selected_icon">Вибрана піктограма</string>
+    <string name="symbol_custom_tab">Custom</string>
+    <string name="symbol_search">Пошук іконок</string>
+    <string name="symbol_search_hint">Наприклад, акумулятор або годинник</string>
+    <string name="symbol_no_matches">Жодні піктограми не відповідають цьому пошуку.</string>
+    <string name="builder_content_section">Деталі</string>
+    <string name="builder_visibility_section">Що показати</string>
+    <string name="builder_haptic_default">За замовчуванням</string>
+    <string name="builder_haptic_off">Вимк.</string>
+    <string name="builder_haptic_custom">Custom</string>
+    <string name="builder_haptic_intensity">Інтенсивність: %1$d%%</string>
+    <string name="builder_haptic_type_subtle">Тонкий</string>
+    <string name="builder_haptic_type_tick">Тік</string>
+    <string name="builder_haptic_type_click">Натисніть</string>
+    <string name="builder_haptic_type_double">Подвійний</string>
+    <string name="builder_haptic_type_strong">Сильні</string>
+    <string name="builder_haptic_type_rumble">Гуркіт</string>
+    <plurals name="symbol_result_count">
+        <item quantity="one">%1$d значок</item>
+        <item quantity="few">%1$d значки</item>
+        <item quantity="many">%1$d значків</item>
+        <item quantity="other">%1$d значків</item>
+    </plurals>
+    <string name="template_profiles">Tasker Профілі</string>
+    <string name="profile_charging">Індикатор зарядки</string>
+    <string name="image_size_field_warning">Це зображення занадто велике і буде пропущено. Використовуйте менше зображення, щоб зберегти його.</string>
+    <string name="image_size_variable_help" formatted="false">Для зображень використовуйте змінну, таку як %image, що містить дані Base64. Змініть розмір або стисніть зображення перед його кодуванням у Tasker.</string>
+    <string name="line_hint_disabled">Лінія вимкнена. Увімкніть його, перш ніж просити показати його після надсилання.</string>
+    <string name="builder_hint_tasker_value">Tasker заповнює це, коли завдання виконується. У попередньому перегляді не використовуються живі цінності.</string>
+    <string name="line_hint_enable_after_send">Дозволити лінію не відкривати його. Щоб показати його коротко, увімкніть «Показати рядок після відправки», а потім надішліть елемент.</string>
+    <string name="line_hint_add_content">На лінії немає чого показувати. Додайте текст рядка, компактний текст смуги або піктограму.</string>
+    <string name="line_hint_host_controls">Щоб лінія з\'явилася, увімкніть \"Line peek\" у Essentials.</string>
+    <string name="builder_pill_options">Компактна панель</string>
+    <string name="builder_brief_options">Картка огляду</string>
+    <string name="builder_expanded_options">Розширені налаштування перегляду</string>
+    <string name="builder_brief_panel_options">Сторінка відображається при відкритті картки</string>
+    <string name="builder_brief_custom_content">Користувацький вміст картки</string>
+    <string name="builder_pill_appearance">Компактний зовнішній вигляд бару</string>
+    <string name="builder_player_lighting">Світлові ефекти</string>
+    <string name="builder_feedback_count">Зворотній зв\'язок (%1$d)</string>
+    <string name="builder_feedback_title">Повідомлення</string>
+    <string name="builder_feedback_none">Проблем не знайдено.</string>
+    <string name="builder_feedback_fix">Потребує фіксації</string>
+    <string name="builder_feedback_display">Обмеження відображення</string>
+    <string name="builder_feedback_results">Останні результати</string>
+    <string name="builder_feedback_tips">Приємно знати</string>
+    <string name="builder_expand_preview">Розгорнути попередній перегляд</string>
+    <string name="builder_collapse_preview">Згорнути попередній перегляд</string>
+    <string name="builder_preview_expanded">Розширений</string>
+    <string name="builder_preview_collapsed">Зруйновано</string>
+    <string name="symbol_source_emoji">Смайли</string>
+    <string name="symbol_source_image">Зображення</string>
+    <string name="image_source_file">З файлу</string>
+    <string name="image_source_web">З Інтернету</string>
+    <string name="image_source_variable">З змінної Tasker</string>
+    <string name="image_source_choose_file">Виберіть файл зображення</string>
+    <string name="image_source_link">Пряме посилання на зображення</string>
+    <string name="image_source_web_help">Використовуйте посилання HTTPS на саме зображення. Додаток не зберігає окремий файл.</string>
+    <string name="image_source_link_invalid">Використовуйте пряме посилання на зображення HTTPS.</string>
+    <string name="image_source_use_link">Використовуйте зображення з посилання</string>
+    <string name="image_source_search_web">Пошук в Інтернеті</string>
+    <string name="image_source_no_browser">Не вдалося відкрити браузер.</string>
+    <string name="image_source_working">Підготовка зображення…</string>
+    <string name="image_source_file_failed">Не вдалося відкрити це зображення. Спробуйте менший файл або інший формат.</string>
+    <string name="image_source_web_failed">Зображення вибрано</string>
+    <string name="image_source_selected">Зображення для розширеного перегляду. Виберіть файл, скористайтеся веб-посиланням або встановіть змінну Tasker на Base64 дані зображення.</string>
+    <string name="symbol_image_value">Base64 зображення або змінна</string>
+    <string name="symbol_image_help" formatted="false">Вставте зображення Base64 або введіть змінну, наприклад %icon. У Tasker, встановити його на Base64 дані.</string>
+    <string name="symbol_image_invalid">Не вдалося прочитати це зображення. Перевірте Base64 або введіть змінну Tasker.</string>
+    <string name="builder_back_to_all_options">Повернутися до варіантів</string>
+    <string name="builder_back_to_category">Повернутися до розділу</string>
+    <string name="preview_interaction_pill">Компактна панель</string>
+    <string name="preview_interaction_line">Рядок</string>
+    <string name="page_previous">Попередній</string>
+    <string name="page_next">Далі</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

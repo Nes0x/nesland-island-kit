@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">Không thể đọc được cấu hình. Kiểm tra JSON.</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">Trình chỉnh sửa</string>
+    <string name="builder_step_content">Nội dung</string>
+    <string name="builder_step_options">Tùy chọn</string>
+    <string name="builder_step_export">Xuất</string>
+    <string name="builder_next">Tiếp theo</string>
+    <string name="builder_test">Thử nghiệm trên đảo</string>
+    <string name="builder_test_short">Thử</string>
+    <string name="builder_exit">Thoát khỏi xây dựng</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">Thay đổi thứ tự</string>
+    <string name="builder_drag_order_hint">Kéo tay cầm để thay đổi thứ tự, sau đó lưu.</string>
+    <string name="builder_order_unnamed_item">Yếu tố %1$d</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">Thay đổi văn bản ứng dụng bằng ngôn ngữ của bạn. Thay đổi của bạn ở lại trên thiết bị này.</string>
+    <string name="local_translation_edit_mode">Giữ một điều khiển hoặc nhãn để dịch nó</string>
+    <string name="local_translation_visible">Sử dụng bản dịch của tôi</string>
+    <string name="local_translation_count">Thay đổi của bạn: %1$d</string>
+    <string name="local_translation_english">Tiếng Anh gốc</string>
+    <string name="local_translation_value">Bản dịch của bạn</string>
+    <string name="local_translation_invalid">Giữ tất cả các điểm đánh dấu định dạng và nhập một số văn bản.</string>
+    <string name="local_translation_reset">Khôi phục văn bản gốc</string>
+    <string name="local_translation_reset_all">Khôi phục tất cả văn bản gốc</string>
+    <string name="local_translation_reset_confirm">Xóa các thay đổi của bạn cho ngôn ngữ hiện tại?</string>
+    <string name="local_translation_sequential">Dịch từng cái một</string>
+    <string name="local_translation_progress">%1$d của %2$d</string>
+    <string name="local_translation_next">Tiết kiệm và tiếp theo</string>
+    <string name="local_translation_previous">Previous</string>
+    <string name="local_translation_skip">Bỏ qua</string>
+    <string name="local_translation_complete">Bạn đã đến cuối danh mục.</string>
+    <string name="local_translation_done">Xong</string>
+    <string name="local_translation_export">Xuất khẩu bản dịch của tôi</string>
+    <string name="local_translation_exported">Bản dịch được lưu</string>
+    <string name="local_translation_export_error">Không thể lưu tập tin</string>
+    <string name="local_translation_github">Đóng góp vào GitHub</string>
+    <string name="local_translation_github_info">Xuất tệp XML của bạn và mở dự án vào GitHub nếu bạn có quyền truy cập. Tạo ngã ba của riêng bạn và kéo yêu cầu. Chỉ có bạn quyết định những gì để nộp.</string>
+    <string name="local_translation_browser_error">Không thể mở GitHub</string>
+    <string name="local_translation_missing_only">Chỉ thiếu các bản dịch đi kèm</string>
+    <string name="local_translation_missing_entry">Thiếu bản dịch trong ứng dụng</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">Hệ thống</string>
+    <string name="theme_light">Sáng</string>
+    <string name="theme_dark">Tối</string>
+    <string name="plugin_event_support">Sự kiện đã chọn sẽ bắt đầu tác vụ của bạn. Các sự kiện có sẵn tùy thuộc vào ứng dụng hiển thị đảo.</string>
+    <string name="plugin_optional_filters">Để trống một trường để phù hợp với bất kỳ giá trị nào.</string>
+    <string name="plugin_kind">Loại phần tử</string>
+    <string name="plugin_all">Tất cả</string>
+    <string name="plugin_key">ID phần tử</string>
+    <string name="plugin_identifier">Nút hoặc chuyển đổi ID</string>
+    <string name="plugin_open_builder">Mở trình chỉnh sửa</string>
+    <string name="plugin_task_variables">Các biến tác vụ</string>
+    <string name="plugin_save">Lưu trong Tasker</string>
+    <string name="plugin_event_type">Loại sự kiện</string>
+    <string name="plugin_event_open_description">Essentials yêu cầu mở yếu tố. Quan điểm của nó có thể vẫn còn bị che giấu.</string>
+    <string name="plugin_event_view_description">Mở lại chế độ xem có thể kích hoạt sự kiện một lần nữa. Đóng nó giữ cho phần tử được lưu.</string>
+    <string name="plugin_event_dismiss_description">Quang cảnh được đóng lại bằng một cử chỉ. Yếu tố vẫn có thể được lưu lại.</string>
+    <string name="plugin_event_timeout_description">Bộ đếm thời gian kết thúc cho quan điểm này. Yếu tố vẫn có thể được lưu lại.</string>
+    <string name="plugin_event_expire_description">Nguyên tố đã bị loại bỏ khi hết thời gian.</string>
+    <string name="plugin_event_any_description">Chạy nhiệm vụ cho mỗi sự kiện phù hợp.</string>
+    <string name="plugin_query_prompt">Anh muốn kiểm tra cái gì?</string>
+    <string name="plugin_choose_query">Chọn một truy vấn</string>
+    <string name="plugin_active_entry_description">Một phần tử hoạt động trong khi được lưu và chưa hết hạn, ngay cả khi ẩn.</string>
+    <string name="color_custom">Màu tùy chỉnh</string>
+    <string name="color_hue">Huế</string>
+    <string name="color_saturation">Bão Hòa</string>
+    <string name="color_opacity">Opacity</string>
+    <string name="color_fine_adjust">Điều chỉnh tốt</string>
+    <string name="color_hex">Màu sắc HEX</string>
+    <string name="color_apply">Sử dụng màu sắc</string>
+    <string name="color_use_variable">Sử dụng biến</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">Nhập một tên biến đổi như %1$s. Trước hành động này, hãy đặt nó vào Tasker thành một trong những giá trị này.\n%2$s</string>
+    <string name="variable_list_hint">Bạn có thể nhập một tên biến như %1$s. Đặt nó trong Tasker thành một mảng JSON như thế này.\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">Nhập một tên như %status và đặt nó thành văn bản như Ready in Tasker.</string>
+    <string name="variable_id_hint" formatted="false">Sử dụng một biến như %element_id. Trong Tasker, đặt nó thành ID chính xác của phần tử.</string>
+    <string name="variable_progress_hint" formatted="false">Sử dụng toàn bộ số từ 0 đến 100 mà không có dấu phần trăm. Ví dụ, %BATT cho mức pin.</string>
+    <string name="variable_priority_hint" formatted="false">Essentials sử dụng toàn bộ số từ 11 đến 100. Ví dụ, thiết lập %priority đến 30.</string>
+    <string name="variable_height_hint" formatted="false">Sử dụng một số toàn bộ mà không có hậu tố dp. Ví dụ, thiết lập %height đến 120.</string>
+    <string name="variable_seconds_hint" formatted="false">Sử dụng cả giây. Ví dụ, đặt %seconds thành 60 trong một phút.</string>
+    <string name="variable_peek_hint" formatted="false">Đặt một biến như %duration thành 0 hoặc toàn bộ số từ 1000 đến 8000, ví dụ: 2000 trong 2 giây.</string>
+    <string name="variable_decimal_hint" formatted="false">Sử dụng mili giây và dấu thập phân. Ví dụ, thiết lập %pulse đến 500.5.</string>
+    <string name="variable_emoji_hint" formatted="false">Ví dụ, nhập %symbol ở đây và đặt nó thành 🔋 trong Tasker.</string>
+    <string name="variable_json_hint" formatted="false">Trong JSON, đặt tên biến trong dấu ngoặc kép. Ví dụ, sử dụng {\\\"text\\\":\\\"%BATT\\\"} để hiển thị mức pin.</string>
+    <string name="color_tasker_variable">Tasker biến đổi</string>
+    <string name="color_tasker_variable_hint" formatted="false">Nhập một biến như %card_color. Khi Tasker chạy nhiệm vụ, biến cần một mã màu như #1E88E5.</string>
+    <string name="palette_custom">Tùy chỉnh</string>
+    <string name="palette_forest">Rừng</string>
+    <string name="palette_ocean">Đại dương</string>
+    <string name="palette_lavender">Hoa oải hương</string>
+    <string name="palette_rose">Hoa hồng</string>
+    <string name="palette_graphite">Graphite</string>
+    <string name="palette_system">Màu hệ thống</string>
+    <string name="choose_form_color_for">Chọn màu cho %1$s</string>
+    <string name="form_color_default">Mặc định</string>
+    <string name="form_color_host">Essentials nền</string>
+    <string name="form_color_transparent">Trong suốt</string>
+    <string name="builder_mode_item_description">Một yếu tố nhỏ của máy ảnh, chẳng hạn như mức pin.</string>
+    <string name="builder_mode_brief_description">Một thẻ tổng quan có thể mở một trang với các nút.</string>
+    <string name="builder_mode_attach_description">Một bảng điều khiển bên dưới máy nghe nhạc.</string>
+    <string name="builder_mode_option_description">Một công tắc trong Essentials cho biết Tasker khi trạng thái của nó thay đổi.</string>
+    <string name="builder_mode_action_description">Kiểm soát đảo, ví dụ bằng cách mở rộng một thanh nhỏ gọn hoặc loại bỏ một phần tử.</string>
+    <string name="builder_choice_default">Mặc định</string>
+    <string name="builder_choice_yes">Vâng</string>
+    <string name="builder_choice_no">Không</string>
+    <string name="builder_choice_accent">Điểm nhấn đảo</string>
+    <string name="builder_choice_warning">Màu cảnh báo</string>
+    <string name="builder_choice_original_colors">Màu biểu tượng ban đầu</string>
+    <string name="builder_choice_dynamic">Năng động</string>
+    <string name="builder_choice_pinned">Ghim</string>
+    <string name="preview_audio_fallback">Khi không có trận đấu tiêu đề theo dõi</string>
+    <string name="preview_audio_track">Đối với ca khúc “%1$s”</string>
+    <string name="plugin_island_action">Hành động trên đảo</string>
+    <string name="plugin_island_query">Nhận thông tin</string>
+    <string name="query_installed">Có Essentials được cài đặt không?</string>
+    <string name="query_connected">Kết nối với Essentials</string>
+    <string name="query_version">Essentials Phiên bản</string>
+    <string name="query_fork">Kiểm tra phiên bản cũ</string>
+    <string name="query_active">Một phần tử có hoạt động không?</string>
+    <string name="query_items">Danh sách các phần tử hoạt động</string>
+    <string name="plugin_json">Tùy chỉnh JSON</string>
+    <string name="plugin_anyevent">Sự kiện trên đảo</string>
+    <string name="event_any">Sự kiện nào</string>
+    <string name="event_tap">Nhấn</string>
+    <string name="event_card_tap">Chạm vào thẻ tổng quan</string>
+    <string name="event_background_tap">Xem nền khai thác</string>
+    <string name="event_open">Yêu cầu mở từ Essentials</string>
+    <string name="event_button">Nút nhấn</string>
+    <string name="event_input">Văn bản gửi</string>
+    <string name="event_page">Trang thay đổi</string>
+    <string name="event_switch">Chuyển đổi thay đổi</string>
+    <string name="event_shown">Xem xuất hiện</string>
+    <string name="event_hidden">View biến mất</string>
+    <string name="event_dismiss">Bị bác bỏ bởi cử chỉ</string>
+    <string name="event_timeout">Xem thời gian ra ngoài</string>
+    <string name="event_expire">Yếu tố hết hạn</string>
+    <string name="plugin_installedstate">Essentials cài đặt</string>
+    <string name="plugin_connectedstate">Essentials kết nối</string>
+    <string name="plugin_forkstate">Đã cài đặt phiên bản cũ</string>
+    <string name="plugin_activestate">Yếu tố hoạt động</string>
+    <string name="inline_flashlight_70396801" formatted="false">Đèn pin</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">Tháo thanh compact đèn pin</string>
+    <string name="inline_battery_c7c51a33" formatted="false">Pin</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"Pin\",\"line_end\":\"Kết nối bộ sạc\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"Pizza\",\"line_end\":\"12 phút còn lại\",\"exp_title\":\"Pizza trong lò nướng\",\"exp_progress\":\"40\",\"exp_buttons\":\"Thêm thời gian=more;Xong=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"Phát trực tiếp\",\"exp_body\":\"Dòng suối vừa mới bắt đầu.\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"Xem=youtube@remove;Sau này=later@collapse;Đóng=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">Lưu ý</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"Lưu ý\",\"exp_title\":\"Lưu ý nhanh\",\"exp_input\":\"Gõ vào đây…\",\"exp_input_button\":\"Lưu\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">Nút danh sách kiểm tra</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"Hôm nay\",\"subtitle\":\"3 nhiệm vụ\",\"emoji\":\"📋\",\"exp_buttons\":\"Làm mới=refresh;Xong=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">Kiểm soát ánh sáng</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"Đèn\",\"subtitle\":\"Chạm để chuyển đổi\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">Theo dõi chi tiết</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"Theo dõi tiêu đề\",\"exp_title\":\"Lời bài hát\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">Kế hoạch hàng ngày</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Kế hoạch hàng ngày\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"Buổi sáng\",\"exp_body\":\"Chuẩn bị nhiệm vụ\"},{\"exp_title\":\"Buổi chiều\",\"exp_body\":\"Kiểm tra tiến độ\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">Nhỏ gọn thanh và thẻ với nhau</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"Xong\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Kế hoạch hàng ngày\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"Chế độ im lặng\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">Bước %1$s của %2$s · %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">Đúng JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">Bỏ qua những lĩnh vực này</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">Bạn muốn tạo ra những gì?</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">Nhập một tên biến bắt đầu bằng %, chẳng hạn như %BATT cho mức pin. Đối với các biến của riêng bạn, hãy sử dụng Variable Set trong Tasker trước hành động của plugin.</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">Bắt đầu với một template</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">Thêm nhiều cách để bắt đầu</string>
+    <string name="inline_library_7fbb546c" formatted="false">Thư viện</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">Nhập khẩu JSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">Hình thức rõ ràng</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">Thêm các tính năng của Nes0x</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">Thêm hành động sau khi mở trang thẻ</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">Chi tiết cấu hình</string>
+    <string name="inline_active_fields_681a355f" formatted="false">Fields bao gồm</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">Chương trình JSON</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">Bản sao JSON chỉ</string>
+    <string name="inline_templates_319428a4" formatted="false">Mẫu</string>
+    <string name="inline_close_573daf18" formatted="false">Đóng</string>
+    <string name="inline_label_39d86997" formatted="false">Nhãn</string>
+    <string name="inline_value_c0a60e09" formatted="false">Giá trị</string>
+    <string name="inline_text_3f7b586c" formatted="false">Văn Bản</string>
+    <string name="inline_actions_7c98da5b" formatted="false">Hành động</string>
+    <string name="inline_remove_1eefacec" formatted="false">Gỡ bỏ</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">Thêm trường</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">Thêm entry</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">Thêm trang</string>
+    <string name="inline_add_button_b49ead73" formatted="false">Thêm nút</string>
+    <string name="inline_add_row_2a03a950" formatted="false">Thêm hàng</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">Nhập nhãn nút</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">Nhập nhãn hàng</string>
+    <string name="inline_loaded_b73f304a" formatted="false">Nạp đạn.</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">Bỏ qua cánh đồng</string>
+    <string name="inline_invalid_json_1_s_af89acca">Không hợp lệ JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">tùy chọn · %id = chuyển đổi ID, %value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">dài · Tasker không nhận được sự kiện nếu Essentials xử lý báo chí dài</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">tap · khi trang thẻ mở ra</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">input · %value = văn bản gửi</string>
+    <string name="inline_empty_cbd61297" formatted="false">(trống rỗng)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">trang · %value = số trang</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">Chọn một hành động.</string>
+    <string name="inline_field_too_long">Không sử dụng nhiều hơn %1$d ký tự.</string>
+    <string name="inline_collapse_46838b30" formatted="false">Sụp Đổ</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">Mở rộng</string>
+    <string name="inline_expanded_aeea3495" formatted="false">Mở rộng</string>
+    <string name="inline_collapsed_3f545724" formatted="false">Sụp đổ</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker biến đổi</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">Xóa phần tử bằng ID này và nhập.</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">Xóa các phần tử thuộc loại đã chọn mà tiện ích này đã lưu. “Tất cả các loại” chỉ xóa các phần tử của tiện ích này, không ảnh hưởng đến phần còn lại của đảo.</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">Tái xuất bản các mục và tùy chọn đã lưu.</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">Lưu và gửi tất cả các yếu tố với nhau.</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">Yêu cầu Essentials mở Tasker Island Integration. Cả hai ứng dụng phải cho phép mở nó từ đảo.</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">Sử dụng màu đảo. Với màu sắc tự động, nó có thể phù hợp với nghệ thuật bìa.</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">Sử dụng màu cảnh báo từ Essentials.</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">Màu gốc để lại biểu tượng không thay đổi.</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">Hiển thị trang</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">Gửi và trình diễn</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">Gửi và sụp đổ</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">Hành động theo thứ tự thực hiện</string>
+    <string name="action_sequence_empty">Thêm hành động theo thứ tự họ nên chạy.</string>
+    <string name="action_sequence_edit_text">Chỉnh sửa dưới dạng văn bản</string>
+    <string name="action_sequence_hide_text">Ẩn trình soạn thảo văn bản</string>
+    <string name="action_sequence_order_hint">Hành động chạy từ trên xuống dưới. Sử dụng các mũi tên để thay đổi thứ tự.</string>
+    <string name="action_sequence_variable_note">Ứng dụng tự động hóa của bạn đặt biến này trước khi hành động chạy. Các hành động có sẵn · %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">Tham gia các hành động với +. Bạn cũng có thể đặt %actions đến callback trong Tasker để gửi một sự kiện.</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">Nút (lên đến 4)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker nhận %ti_id và %ti_value trên mọi báo chí, ngay cả khi không có hành động.</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">Nhãn nút</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">ID nút</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">Giá trị (tùy chọn)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">Xóa nút</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">Ghi nhãn và giá trị hàng. Trình chỉnh sửa chuyển sang JSON cho các nhãn hoặc giá trị có chứa ; hoặc =.</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">Loại bỏ hàng</string>
+    <string name="inline_add_row_8184648e" formatted="false">Thêm hàng</string>
+    <string name="inline_timer_077434ef" formatted="false">Bộ đếm thời gian</string>
+    <string name="inline_stream_1a753dd5" formatted="false">Stream</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">Trợ giúp cho %1$s</string>
+    <string name="more_for">Nhiều lựa chọn hơn cho %1$s</string>
+    <string name="default_pill">Mặc định (nhỏ gọn thanh)</string>
+    <string name="keep_current">Giữ hiện tại</string>
+    <string name="command_expand">Yêu cầu Essentials để mở chế độ xem mở rộng của thanh nhỏ gọn. Đợi 30 giây trước khi thử lại.</string>
+    <string name="all_types">Tất cả các loại phần tử</string>
+    <string name="compatibility">Các phiên bản khác của Essentials</string>
+    <string name="portable_explanation">Đưa các thao tác hẹn giờ và vuốt vào bản xuất. Các thao tác này chỉ hoạt động trên phiên bản Nes0x tương thích.</string>
+    <string name="filters">Bộ lọc</string>
+    <string name="filter_conflict">Một bộ lọc không phù hợp với sự kiện này. Xóa nó hoặc chọn một sự kiện khác.</string>
+    <string name="switch_id">Chuyển đổi ID</string>
+    <string name="query_result">Kết quả trong %1$s</string>
+    <string name="query_default_key">Để trống để sử dụng ID “default”.</string>
+    <string name="cell_id">ID di động</string>
+    <string name="tasker_data">Tasker dữ liệu</string>
+    <string name="choose_command">Chuyện gì nên xảy ra?</string>
+    <string name="edit_list_text">Chỉnh sửa dưới dạng văn bản</string>
+    <string name="json_or_variable">JSON hoặc Tasker biến</string>
+    <string name="list_variable">%1$s từ một biến</string>
+    <string name="review_failed">Không thể kết thúc. Kiểm tra các yếu tố đã lưu trước khi thử lại.</string>
+    <string name="warn_both_hidden">Cả hai thanh nhỏ gọn và dòng được ẩn. Bật ít nhất một trong Tùy chọn.</string>
+    <string name="warn_expand_priority">Cả hai lựa chọn đều được bật. Mở bảng điều khiển được ưu tiên hơn hiển thị dòng.</string>
+    <string name="after_send_variable_conflict">Nếu Tasker bật cả hai tùy chọn, chế độ xem mở rộng sẽ được ưu tiên.</string>
+    <string name="warn_slots">Biểu tượng và văn bản đầu tiên lấp đầy cả hai khe. Xóa một để hiển thị văn bản thứ hai.</string>
+    <string name="warn_cells">Các ô tùy chỉnh thay thế văn bản và biểu tượng thanh nhỏ gọn tiêu chuẩn. Loại bỏ các tế bào để khôi phục chúng.</string>
+    <string name="warn_expanded">Nội dung mở rộng sẽ được bỏ qua. Bật chế độ xem mở rộng để sử dụng nó.</string>
+    <string name="warn_timer">Bộ đếm thời gian đã tắt. Xóa thời lượng hoặc nhập 1-86400 giây để sử dụng hành động này.</string>
+    <string name="warn_swipe">Bật Close bằng cách vuốt để sử dụng hành động này.</string>
+    <string name="warn_page">Trang đã tắt. Bật nó để sử dụng điều khiển trang và hành động.</string>
+    <string name="warn_expire">Đặt bộ hẹn giờ loại bỏ. Nếu không có nó, hành động này sẽ không chạy.</string>
+    <string name="warn_pages">Thêm ít nhất hai trang để sử dụng hành động thay đổi trang.</string>
+    <string name="warn_input">Nhập lời nhắc để thêm một trường văn bản vào bảng điều khiển.</string>
+    <string name="builder_shape_wide">Rộng</string>
+    <string name="builder_shape_square">Quảng trường</string>
+    <string name="brief_shape_preview">Xem trước hình dạng đã chọn</string>
+    <string name="template_group_phone">Đảo</string>
+    <string name="template_group_brief">Tổng quan thẻ</string>
+    <string name="template_group_other">Khác</string>
+    <string name="template_intro">Chọn một ví dụ để điền vào biểu mẫu. Chưa có gì được gửi đi.</string>
+    <string name="template_live_battery">Pin điện thoại</string>
+    <string name="template_live_battery_desc">Hiển thị mức pin khi nhiệm vụ chạy.</string>
+    <string name="template_charging_desc">Hiển thị một thanh nhỏ gọn sạc. Hồ sơ Tasker của nó thêm nó khi bạn cắm bộ sạc và loại bỏ nó khi bạn rút phích cắm.</string>
+    <string name="template_brief_battery">Thẻ pin vuông</string>
+    <string name="template_brief_battery_desc">Hiển thị pin điện thoại trong Tổng quan. Thêm một thẻ vuông khác để hiển thị chúng cạnh nhau.</string>
+    <string name="template_room_climate">Nhiệt độ phòng</string>
+    <string name="template_room_climate_desc">Hiển thị nhiệt độ từ cảm biến của riêng bạn.</string>
+    <string name="template_next_bus">Khởi hành tiếp theo</string>
+    <string name="template_next_bus_desc">Hiển thị số dòng và thời gian chờ từ thời gian biểu của bạn.</string>
+    <string name="template_laundry">Giặt ủi xong rồi</string>
+    <string name="template_laundry_desc">Hiển thị khi giặt xong. Chạm vào Xong để xóa thẻ.</string>
+    <string name="template_flashlight_desc">Xử lý một vòi nước trong Tasker để chuyển đổi ngọn đuốc.</string>
+    <string name="template_timer_desc">Ví dụ đếm ngược. Làm mới nó từ một Tasker hẹn giờ để hiển thị tiến bộ thực sự.</string>
+    <string name="template_low_battery_desc">Sử dụng mẫu này với một hồ sơ pin thấp.</string>
+    <string name="template_buttons_desc">Gửi các sự kiện nút cho các tác vụ như làm mới hoặc xóa danh sách.</string>
+    <string name="template_pages_desc">Hiển thị các trang buổi sáng và buổi chiều riêng biệt.</string>
+    <string name="template_light_desc">Xử lý trang tổng quan chạm vào trong Tasker để bật tắt đèn.</string>
+    <string name="template_note_desc">Giữ một lưu ý ngắn có sẵn trên đảo.</string>
+    <string name="template_stream_desc">Hiển thị các nút khi một luồng bắt đầu. Kết nối chúng với một hồ sơ Tasker.</string>
+    <string name="template_music_desc">Hiển thị nội dung bổ sung cho một bản nhạc phù hợp trong trình phát.</string>
+    <string name="template_switch_desc">Xử lý một sự kiện chuyển đổi trong Tasker để thay đổi cài đặt.</string>
+    <string name="template_batch_desc">Gửi một thanh nhỏ gọn và một thẻ tổng quan trong một Tasker hành động.</string>
+    <string name="template_remove_desc">Tháo thanh compact đèn pin, không phải ngọn đuốc Android.</string>
+    <string name="symbol_material">Biểu tượng vật liệu</string>
+    <string name="symbol_custom_value">Biểu tượng cảm xúc hoặc Tasker biến</string>
+    <string name="symbol_apply">Sử dụng</string>
+    <string name="symbol_clear">Xóa biểu tượng</string>
+    <string name="symbol_selected_icon">Biểu tượng đã chọn</string>
+    <string name="symbol_custom_tab">Tùy chỉnh</string>
+    <string name="symbol_search">Tìm kiếm biểu tượng</string>
+    <string name="symbol_search_hint">Ví dụ như pin hoặc đồng hồ</string>
+    <string name="symbol_no_matches">Không có biểu tượng nào khớp với tìm kiếm đó.</string>
+    <string name="builder_content_section">Chi tiết</string>
+    <string name="builder_haptic_default">Mặc định</string>
+    <string name="builder_haptic_off">Tắt</string>
+    <string name="builder_haptic_custom">Tùy chỉnh</string>
+    <string name="builder_haptic_intensity">Cường độ: %1$d%%</string>
+    <string name="builder_haptic_type_subtle">Tinh tế</string>
+    <string name="builder_haptic_type_tick">Đánh dấu</string>
+    <string name="builder_haptic_type_click">Click vào đây</string>
+    <string name="builder_haptic_type_double">Đôi</string>
+    <string name="builder_haptic_type_strong">Mạnh mẽ</string>
+    <string name="builder_haptic_type_rumble">Rumble</string>
+    <plurals name="symbol_result_count">
+        <item quantity="one">%1$d biểu tượng</item>
+        <item quantity="other">%1$d biểu tượng</item>
+    </plurals>
+    <string name="template_profiles">Tasker hồ sơ</string>
+    <string name="profile_charging">Chỉ báo sạc</string>
+    <string name="image_size_field_warning">Hình ảnh này quá lớn và sẽ bị bỏ qua. Sử dụng một hình ảnh nhỏ hơn để giữ nó.</string>
+    <string name="image_size_variable_help" formatted="false">Đối với hình ảnh, sử dụng một biến như %image chứa Base64 dữ liệu. Thay đổi kích thước hoặc nén hình ảnh trước khi mã hóa nó trong Tasker.</string>
+    <string name="line_hint_disabled">Đường dây đã tắt. Kích hoạt nó trước khi yêu cầu hiển thị nó sau khi gửi.</string>
+    <string name="builder_hint_tasker_value">Tasker điền vào khi nhiệm vụ chạy. Bản xem trước không sử dụng giá trị trực tiếp.</string>
+    <string name="line_hint_enable_after_send">Cho phép một dòng không mở nó. Để hiển thị ngắn gọn, hãy bật “Hiển thị dòng sau khi gửi”, sau đó gửi phần tử.</string>
+    <string name="line_hint_add_content">Không có gì để hiển thị trên đường dây. Thêm văn bản dòng, văn bản thanh nhỏ gọn hoặc một biểu tượng.</string>
+    <string name="line_hint_host_controls">Để dòng xuất hiện, hãy bật “Line peek” trong Essentials.</string>
+    <string name="builder_pill_options">Thanh thu gọn</string>
+    <string name="builder_brief_options">Tổng quan thẻ</string>
+    <string name="builder_expanded_options">Cài đặt dạng xem mở rộng</string>
+    <string name="builder_brief_panel_options">Trang hiển thị khi mở thẻ</string>
+    <string name="builder_brief_custom_content">Nội dung thẻ tùy chỉnh</string>
+    <string name="builder_pill_appearance">Xuất hiện thanh nhỏ gọn</string>
+    <string name="builder_player_lighting">Hiệu ứng ánh sáng</string>
+    <string name="builder_feedback_count">Phản hồi (%1$d)</string>
+    <string name="builder_feedback_title">Phản hồi</string>
+    <string name="builder_feedback_none">Không tìm thấy vấn đề gì.</string>
+    <string name="builder_feedback_fix">Cần sửa chữa</string>
+    <string name="builder_feedback_display">Giới hạn hiển thị</string>
+    <string name="builder_feedback_results">Kết quả gần đây</string>
+    <string name="builder_feedback_tips">Tốt để biết</string>
+    <string name="builder_expand_preview">Mở rộng xem trước</string>
+    <string name="builder_collapse_preview">Xem trước sụp đổ</string>
+    <string name="builder_preview_collapsed">Sụp đổ</string>
+    <string name="symbol_source_emoji">Biểu tượng cảm xúc</string>
+    <string name="symbol_source_image">Hình ảnh</string>
+    <string name="image_source_file">Từ một tập tin</string>
+    <string name="image_source_web">Từ web</string>
+    <string name="image_source_variable">Từ một biến Tasker</string>
+    <string name="image_source_choose_file">Chọn tập tin hình ảnh</string>
+    <string name="image_source_link">Liên kết hình ảnh trực tiếp</string>
+    <string name="image_source_web_help">Sử dụng liên kết HTTPS đến chính hình ảnh. Ứng dụng không lưu một tệp riêng biệt.</string>
+    <string name="image_source_link_invalid">Sử dụng liên kết hình ảnh HTTPS trực tiếp.</string>
+    <string name="image_source_use_link">Sử dụng hình ảnh từ link</string>
+    <string name="image_source_search_web">Tìm kiếm trên web</string>
+    <string name="image_source_no_browser">Không thể mở một trình duyệt.</string>
+    <string name="image_source_working">Chuẩn bị hình ảnh…</string>
+    <string name="image_source_file_failed">Không thể mở hình ảnh này. Hãy thử một tập tin nhỏ hơn hoặc một định dạng khác.</string>
+    <string name="image_source_web_failed">Hình ảnh được chọn</string>
+    <string name="image_source_selected">Hình ảnh cho tầm nhìn mở rộng. Chọn một tệp, sử dụng một liên kết web hoặc đặt một biến Tasker thành Base64 dữ liệu hình ảnh.</string>
+    <string name="symbol_image_value">Base64 hình ảnh hoặc biến</string>
+    <string name="symbol_image_help" formatted="false">Dán một hình ảnh Base64 hoặc nhập một biến như %icon. Trong Tasker, hãy đặt nó vào dữ liệu Base64.</string>
+    <string name="symbol_image_invalid">Không thể đọc được hình ảnh này. Kiểm tra Base64 hoặc nhập một biến Tasker.</string>
+    <string name="builder_back_to_all_options">Trở lại các tùy chọn</string>
+    <string name="builder_back_to_category">Quay lại phần</string>
+    <string name="preview_interaction_pill">Thanh thu gọn</string>
+    <string name="preview_interaction_line">Dòng văn bản</string>
+    <string name="page_previous">Previous</string>
+    <string name="page_next">Tiếp theo</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

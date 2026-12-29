@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">Ένα JSON αντικείμενο περιέχει το ίδιο πεδίο δύο φορές. Διατηρήστε μία αξία για κάθε πεδίο.</string>
+    <string name="document_invalid">Ελέγξτε τη δομή και τη φωλιά με φύτρωση του JSON.</string>
+    <string name="stored_list_unreadable">Η αποθηκωμένη λίστα δεν μπορούσε να διαβαστεί. Έμεινε αμετάβλητο.</string>
+    <string name="invalid_action_target">Ελέγξτε τη δράση, τον τύπο στοιχείου και την ταυτότητα μετά από μεταβλητή αντικατάσταση.</string>
+    <string name="list_limit">%1$s · Χρησιμοποιήστε έως %2$d καταχωρήσεις.</string>
+    <string name="list_invalid_entry">%1$s · Έλεγχος καταχώρησης %2$d.</string>
+    <string name="list_token">%1$s Απομακρύνουν το διακριτικό πρόσβασης από την είσοδο %2$d.</string>
+    <string name="list_missing_label">%1$s · Προσθήκη ετικέτας στην είσοδο %2$d.</string>
+    <string name="list_nested_command">Αφαιρέστε την εντολή ή την κενή ομάδα από την είσοδο %1$d.</string>
+    <string name="document_too_large">Το αρχείο είναι πολύ μεγάλο. Εισάγετε λιγότερα στοιχεία κάθε φορά.</string>
+    <string name="document_missing">Εισάγετε ή πάστα JSON πρώτα.</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">Εμφάνιση σε μια κάψουλα</string>
+    <string name="native_element_presentation_help">Χρησιμοποιήστε τη ρύθμιση πηγής, ενεργοποιήστε ή απενεργοποιήστε αυτήν την επιλογή ή ή εισαγάγετε μια μεταβλητή (inherit, on, off, true, false, 1 or 0). Το κεντρικό νησιωτικό περιβάλλον πρέπει να είναι σε εξέλιξη.</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">Αποστολή εκδήλωσης</string>
+    <string name="builder_action_ignore">Αγνοήστε</string>
+    <string name="builder_action_default">Essentials συμπεριφορά</string>
+    <string name="builder_action_remove">Αφαιρέστε το στοιχείο</string>
+    <string name="builder_action_peek">Ατάκα επίδειξης</string>
+    <string name="builder_action_keep_alive">Κρατήστε το πάνελ ανοιχτό περισσότερο</string>
+    <string name="builder_action_clear">Αφαιρέστε τα όλα</string>
+    <string name="builder_action_open_app">Ανοιχτή εφαρμογή</string>
+    <string name="builder_action_republish">Ξαναγείθεμε τα αποθηκευμένα στοιχεία</string>
+    <string name="builder_action_batch">Στείλτε στοιχεία μαζί</string>
+    <string name="invalid_button_action">Ελέγξτε τις ενέργειες για το κουμπί %1$d.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Αποστολή Tasker το συμβάν, το στοιχείο το είδος, το αναγνωριστικό και τα επιπλέον δεδομένα.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">Κλείστε τη διευρυμένη σελίδα προβολής ή επισκόπησης χωρίς να καταργήσετε το στοιχείο.</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">Μην διεξάγετε δράση. Από μόνη της, η Skip δεν χρησιμοποιεί την προεπιλεγμένη δράση Essentials.</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Χρήση Essentials προεπιλογές. Επεκτείνετε μια συμπαγή μπάρα με θέα ή ανοίξτε μια κάρτα επισκόπησης.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">Επεκτείνετε αυτό το στοιχείο. Χρήση expand:key για διαφορετικό στοιχείο. Από μια συμπαγή μπάρα, expand:brief μόνο ανοίγει την καθημερινή επισκόπηση.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">Κλείστε την τρέχουσα προβολή ή τη σελίδα επισκόπηση. Το αποθηκευμένο στοιχείο μπορεί να εμφανιστεί και πάλι.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">Αφαίρεση αυτού του στοιχείου και ενημερώστε Essentials.</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">Δείξτε τη γραμμή εν συντομία. Περιμένετε 10 δευτερόλεπτα πριν προσπαθήσετε ξανά.</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">Κρατήστε το τρέχον πάνελ ανοιχτό λίγο περισσότερο.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">Αφαιρέστε όλα τα αποθηκευμένα στοιχεία, τις κάρτες, τις συνημμένες και τις επιλογές.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">Ανοιχτό Tasker Island Integration αν επιτραπεί. Διαφορετικά, στείλτε ένα γεγονός στο Tasker.</string>
+    <string name="inline_pill_4b10a36b" formatted="false">Μικρή γραμμή</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">Κάρτα επισκόπησης</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">Ηχητικό εξάρτημα</string>
+    <string name="inline_switch_b512e941" formatted="false">Διακόπτης</string>
+    <string name="inline_command_58bbd39f" formatted="false">Διοίκηση</string>
+    <string name="inline_action_e2921b20" formatted="false">Δράση</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">Επιλέξτε τι πρέπει να κάνετε με τα στοιχεία του νησιού, όπως η επέκταση μιας συμπαγούς φραγμού ή η αφαίρεση μιας κάρτας.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">Τύπος στοιχείου</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">Επιλέξτε το είδος του στοιχείου για να ελέγξετε. Για να αφαιρέσετε όλα, αφήστε το κενό να περιλαμβάνει κάθε τύπο.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">Ταυτότητα του στοιχείου</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">Εισάγετε την ταυτότητα του στοιχείου που θέλετε να ελέγξετε.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">Στοιχεία που πρέπει να στείλετε</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">Προσθέστε 1 έως 23 στοιχεία για να αποθηκεύσετε και στείλτε μαζί.</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">Διάρκεια γραμμής (ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">Εισάγετε 1000 έως 8000 ms (1 έως 8 δευτερόλεπτα). Αφήστε το κενό για 5 δευτερόλεπτα ή μπείτε στο 0 για να χρησιμοποιήσετε τη ρύθμιση Essentials.</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">Πρόχειρο πρόσβασης</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent χρειάζεται ένα διακριτικό, εκτός αν επιτρέπετε εντολές χωρίς ένα.</string>
+    <string name="inline_general_4847f71b" formatted="false">Στρατηγός</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">Δώστε στο στοιχείο μια ταυτότητα όπως η μπαταρία. Επαναχρησιμοποίηση αυτού του αναγνωριστικού για να το ενημερώσετε.</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">Επιπλέον δεδομένα για Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker λαμβάνει αυτό το κείμενο στο %ti_data με το συμβάν.</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">Αυτόματη αφαίρεση</string>
+    <string name="builder_update_item">Η ενημέρωση ενός στοιχείου</string>
+    <string name="builder_pill_position_priority">Θέση και τάξη</string>
+    <string name="builder_brief_page">Σελίδα κάρτας επισκόπησης</string>
+    <string name="builder_view_pages">Προβολή σελίδων</string>
+    <string name="builder_view_input">Εισαγωγή κειμένου</string>
+    <string name="builder_view_events">Δείτε εκδηλώσεις</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">Αφαιρέστε μετά (ες)</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">Εισάγετε 0 για να απενεργοποιήσετε την αυτόματη αφαίρεση. Ένα κενό πεδίο διατηρεί το χρονοδιακόπτερο σε μερικές ενημερώσεις και το καθαρίζει στην αντικατάσταση.</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">Ενημερώστε μόνο τα πεδία που συμπληρώνετε</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">Κρατήστε τα πεδία που δεν αλλάζετε. Απενεργοποιήστε αυτό για να αντικαταστήσετε ολόκληρο το στοιχείο.</string>
+    <string name="inline_emoji_icon_85c7ffb2">Εικόνα</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">Επιλέξτε ένα εικονίδιο για τη συμπαγή μπάρα. Μια κουκκίδα σηματοδοτεί μια κενή συμπαγή μπάρα μόνο στην προεπισκόπηση.</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">Προσαρμοσμένο εικονίδιο</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">Επικολλήστε ένα Base64-εγκωδικοποιημένο PNG για να αντικαταστήσετε το συμπαγές emoji μπαρ.</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">Συμπαγές κείμενο γκλαδέσκαλου</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">Κείμενο από την κάμερα, όπως το 85% ή η μεταβλητή Tasker %BATT. Ένα εικονίδιο παίρνει ένα από τα δύο σημεία στο συμπαγές μπαρ.</string>
+    <string name="inline_second_text_d894398a" formatted="false">Δεύτερο κείμενο</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">Πρόσθετο συμπαγές κείμενο μπαρ. Διαθέσιμο όταν το εικονίδιο και το πρώτο κείμενο δεν γεμίζουν ήδη και τα δύο κελιά.</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">Προεπιλεγμένο χρώμα εικονιδίων για τη διάταξη γραμμής και συνήθειας</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">Χρησιμοποιούνται για εικονίδια διάταξης γραμμής και συνήθειας χωρίς το δικό τους χρώμα. Το συμπαγές εικονίδιο μπαρ έχει ξεχωριστή ρύθμιση.</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">Πρώτη απόχρωση κειμένου</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Ορισμένες εκδόσεις του Essentials χρησιμοποιούν πάντα το χρώμα του θέματος.</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">Δεύτερη απόχρωση κειμένου</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">Συμπαγής απόχρωση εικονιδίων μπαρ</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">Τα υλικά εικονίδια χρησιμοποιούν την έμφαση του νησιού από προεπιλογή. Οι Emoji και οι επικολλημένες εικόνες κρατούν τα αρχικά τους χρώματα.</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">Πρώτο κείμενο μόνο όταν μόνο</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">Δείξτε το πρώτο κείμενο μόνο όταν αυτό το στοιχείο εμφανίζεται μόνο στο νησί.</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">Δεύτερο κείμενο μόνο όταν μόνο</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">Δείξτε το δεύτερο κείμενο μόνο όταν αυτό το στοιχείο εμφανίζεται μόνο στο νησί.</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">Είδωλο μόνο όταν μόνη</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">Δείξτε το εικονίδιο μόνο όταν αυτό το στοιχείο εμφανίζεται μόνο στο νησί.</string>
+    <string name="inline_show_pill_809940d5" formatted="false">Εμφάνιση συμπαγούς φραγμού</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">Κρύψτε τη συμπαγή μπάρα δίπλα στην κάμερα. Μπορείτε ακόμα να ζητήσετε από το Essentials να δείξετε τη γραμμή του ή να ανοίξετε το πάνελ του.</string>
+    <string name="inline_placement_33536f11" formatted="false">Τοποθέτηση</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">Καρφιτσωμένες συμπαγείς ράβδοι μένουν κοντά στην κάμερα. Δυναμικές συμπαγείς ράβδοι χρησιμοποιούν τον διαθέσιμο χώρο.</string>
+    <string name="inline_priority_b6bcf758" formatted="false">Προτεραιότητα</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">Εισάγετε 11 έως 100 (προεπιλογή 30). Οι χαμηλότεροι αριθμοί έρχονται πρώτα, εκτός αν ορίσετε μια παραγγελία στο Essentials.</string>
+    <string name="inline_override_priority_87440d88" formatted="false">Προτεραιότητα παράκαμψης</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">Εισάγετε προτεραιότητα από 11 έως 100 για να παρακάμψετε την παραγγελία σας στο Essentials. Οι χαμηλότεροι αριθμοί έρχονται πρώτοι.</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">Κοντά σε σύρσιμο από το σύρσιμο</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">Σύρετε για να κλείσετε το πάνελ. Το στοιχείο παραμένει αποθηκευμένο εκτός αν έχετε επίσης μια ενέργεια αφαίρεσης στοιχείων.</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">Προσαρμοσμένη συμπαγής διάταξη μπαρ</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">Συμπαγή περιεχόμενα σημεία μπαρ</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">Προσθέστε ένα ή δύο πεδία με κείμενο, ένα εικονίδιο ή και τα δύο. Αυτό αντικαθιστά το κανονικό συμπαγές κείμενο και εικονίδιο μπαρ.</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">Ρυθμίσεις γραμμών</string>
+    <string name="inline_show_line_475147c5" formatted="false">Αφήστε τη γραμμή</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">Η γραμμή είναι μια σύντομη, ευρύτερη προεπισκόπηση δίπλα στην κάμερα. Επιτρέποντάς το να μην το ανοίγει αυτόματα.</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">Απόχρωση εικονιδίων γραμμής</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">Αλλάξτε την απόχρωση εικονιδίων στο ευρύτερο μπαρ. Χωρίς παράκαμψη, χρησιμοποιείται η προεπιλεγμένη απόχρωση εικονιδίων.</string>
+    <string name="inline_line_emoji_abc35213">Εικόνα γραμμής</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">Αφήστε το κενό για να χρησιμοποιήσετε το συμπαγές εικονίδιο της μπάρα.</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">Εικόστο γραμμής συνήθειας</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">Ένα έθιμο Base64 PNG αντικαθιστά το emoji γραμμής. Χωρίς αυτό, χρησιμοποιείται το emoji γραμμής ή το συμπαγές εικονίδιο μπαρ.</string>
+    <string name="inline_line_start_34fe97da" formatted="false">Κείμενο στην αριστερά</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">Κείμενο στα αριστερά της γραμμής. Αφήστε το κενό για να χρησιμοποιήσετε το συμπαγές κείμενο της μπάρες.</string>
+    <string name="inline_line_end_1df16211" formatted="false">Κείμενο στα δεξιά</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">Επιπλέον πληροφορίες στα δεξιά της γραμμής.</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">Show line μετά την αποστολή</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Ζητήστε Essentials να δείξετε τη γραμμή μετά την αποστολή. Περιμένετε 10 δευτερόλεπτα μεταξύ των αιτημάτων. Η επέκταση έχει προτεραιότητα.</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">Επεκτείνεται μετά την αποστολή</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">Ζητήστε Essentials να ανοίξετε το πάνελ μετά την αποστολή. Ενεργοποιήστε πρώτα την διευρυνόμενη προβολή και περιμένετε 30 δευτερόλεπτα μεταξύ των προσπαθειών.</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">Τίτλος καρτών</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">Τίτλος που εμφανίζεται στη σειρά των καρτών.</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">Υπότιτλος</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">Επιπλέον κείμενο στην κάρτα. Η θέση του εξαρτάται από το σχήμα της κάρτας.</string>
+    <string name="inline_card_shape_sdk">Σχήμα καρτών</string>
+    <string name="inline_card_shape_help_sdk">Δώστε σε κάθε κάρτα ένα μοναδικό αναγνωριστικό. Το σύνολο σχήματος στο Essentials → Νησί → Επισκόπηση → Ενότητα → Ενότητα → Η επεξεργασία ισχύει για όλες τις κάρτες από αυτό το πρόσθετο.</string>
+    <string name="inline_draw_card_content">Προσαρμοσμένο περιεχόμενο καρτών</string>
+    <string name="inline_draw_card_content_help">Προσθέστε έναν τίτλο, περιγραφή, εικόνα ή γραμμή προόδου, ακόμη και χωρίς σελίδα. Απαιτεί υποστήριξη για σχήματα καρτών.</string>
+    <string name="inline_card_tap_action_sdk">Αντί να ανοίξει η σελίδα της κάρτας</string>
+    <string name="inline_card_tap_action_help_sdk">Στις εκδόσεις του Essentials, τα σχήματα της κάρτας υποστήριξης, αυτό αντικαθιστά το άνοιγμα της σελίδας. Το «Send event» ειδοποιεί Tasker και κλείνει το Overview.</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">Επισκόπηση της κάρτας εμφάνισης</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">Emoji στα αριστερά της κάρτας, όπως η πενιχτορίχευση.</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">Επικολλήστε ένα Base64-εγκωδικοποιημένο PNG για να αντικαταστήσετε το emoji στα αριστερά της κάρτας.</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">Κείμενο δεξιάς</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">Κείμενο που εμφανίζεται στα δεξιά της κάρτας.</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">Σωστό εικονίδιο</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">Δεξιά εικόνα.</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">Προσαρμοσμένο δεξιό εικονίδιο</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 Δεξιό εικονίδιο.</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">Αριστερό εικονίδιο απόχρωση</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">Αλλάξτε τη απόχρωση του αριστερού εικονιδίου της κάρτας. Το κείμενο εξακολουθεί να ακολουθεί το θέμα Essentials.</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">Σωστή απόχρωση εικονιδίων</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">Δεξιά εικόνα απόχρωση. Χρησιμοποιεί το κείμενο Essentials χρώματα.</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">Εναλλακτικός τίτλος</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">Χρησιμοποιείται όταν ο τίτλος της κάρτας είναι κενός.</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">Ανοίγοντας την κάρτα επισκόπησης</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">Ανοίξτε μια σελίδα όταν πατάτε</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">Προσθέστε μια σελίδα με χώρο για κουμπιά, είσοδο και περισσότερες λεπτομέρειες. Η απενεργοποίηση της σελίδας διατηρεί την κάρτα ορατή.</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">Όταν ανοίγει η σελίδα της κάρτας</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">Επιλέξτε αν θα ειδοποιήσετε Tasker όταν ανοίξει η σελίδα. Για να χρησιμοποιήσετε κουμπιά ή να εισαγάγετε κείμενο, κρατήστε τη σελίδα ανοιχτή.</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">Χρήση κεφαλίδων καρτών χρήσης</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">Χρησιμοποιήστε τον τίτλο της κάρτας ή τον υπότιτλο όταν μια σελίδα δεν έχει τίτλο ή περιγραφή.</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">Εκκίνηση της σελίδας ύψος</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">Εισάγετε 80 έως 640 dp. Η σελίδα ξεκινά από το 240 dp με προσαρμοσμένο περιεχόμενο ή 96 dp χωρίς αυτό. Essentials μπορεί να το επανασχεδιάσει.</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">Συνέντευξη παρακάτω παίκτης</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">Τίτλος πίστας</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">Εισάγετε τον πλήρη τίτλο. Οι κρούσνοι και οι χώροι σε κάθε άκρο δεν έχουν σημασία. Αφήστε το κενό να χρησιμοποιήσετε αυτό το πάνελ όταν δεν ταιριάζει κανένας άλλος.</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">Χρόνος μεταξύ των παλμών (ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">Εισάγετε 250-2000 ms. Τα μικρότερα διαστήματα κάνουν τη λάμψη να σπατάλησε γρηγορότερα.</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">Pulse αντιστάθμιση (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">Ρυθμίστε πρώτα το παλμικό διάστημα. Για να μετατοπιστεί ο παλμός, Essentials χρειάζεται τη θέση αναπαραγωγής.</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">Κινούμενα φώτα</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">Σβήσε τα κινούμενα σημεία του φωτός. Η λάμψη μπορεί ακόμα να σσποκάρει μέχρι το ρυθμό.</string>
+    <string name="inline_option_16dc3084">Σάπτοπ λειτουργίας ησυχητικής λειτουργίας</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">Ετικέτα διακόπτη</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">Κείμενο που εμφανίζεται δίπλα στον διακόπτη.</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">Εναλλακτική ονομασία</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">Εμφανίζεται όταν λείπει η ετικέτα διακόπτη. Εάν και τα δύο πεδία είναι κενά, χρησιμοποιείται το αναγνωριστικό.</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">Αρχική κατάσταση</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">Επιλέξτε την αρχική κατάσταση. Κάθε αλλαγή στέλνει μια εκδήλωση στο Tasker.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">Προβολή στοιχείου</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">Διευρυμένη άποψη</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">Ενεργοποίηση ενός μεγαλύτερου πάνελ που μπορεί να ανοίξει σε μια συμπαγή βρύση ή εντολή μπαρ. Προσθέστε κείμενο, εικόνες, πρόοδο και κουμπιά.</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">Πόσο καιρό παραμένει ανοιχτό το πάνελ</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">Διευρυμένος χρονοδιακόπτη προβολής (ες)</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">Εισάγετε 1 έως 86400 δευτερόλεπτα, αφήστε κενό για το χρονεξίονο Essentials χρονοδιακόπτη ή μπείτε στο 0 για να το απενεργοποιήσετε. Το πάνελ κλείνει όταν τελειώνει ο χρόνος εκτός αν ορίσετε άλλη ενέργεια.</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">Όταν τελειώνει ο χρονοδιακόπτης</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">Επιλέξτε τι θα συμβεί όταν τελειώνει ο χρόνος. Αν δεν επιλέξετε μια ενέργεια, το πάνελ καταρρέει.</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">Προβολή περιεχομένου</string>
+    <string name="inline_large_emoji_icon_7f0e846f">Ισχέουσα κεφαλίδας</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">Είδωλο πάνω από το περιεχόμενο του πάνελ.</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">Προβολή τίτλου</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">Κείμενο στην κορυφή του πάνελ.</string>
+    <string name="inline_view_description_91892d02" formatted="false">Προβολή περιγραφής</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">Εισάγετε μια περιγραφή ή χρησιμοποιήστε μια Tasker μεταβλητή, όπως η τρέχουσα θερμοκρασία.</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">Εικόνα πάνελ</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">Εικόνα για τη διευρυμένη προβολή. Επιλέξτε ένα αρχείο, χρησιμοποιήστε έναν σύνδεσμο ιστού ή ορίστε μια Tasker μεταβλητή στα Base64 δεδομένα εικόνας.</string>
+    <string name="inline_progress_118079a6" formatted="false">Πρόοδος (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">Προοδεία τιμή γραμμής από 0 έως 100, π.χ. επίπεδο μπαταρίας ή πρόοδος εργασιών.</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">Ταμπέλος προόδου</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">Αυτή η ετικέτα εμφανίζεται πάνω από το μπαρ σε σελίδες που δείχνουν πρόοδο.</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">Γραμμές πληροφόρησης</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">Προσθέστε μια ετικέτα και μια τιμή, για παράδειγμα Θερμοκρασία: 21°C.</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">Σελίδες περιεχομένου</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">Προσθέστε έως και οκτώ σελίδες που πλοηγούνται με κουμπιά. Το καθένα μπορεί να έχει τον δικό του τίτλο, κείμενο, εικόνα, πρόοδο, emoji και σειρές.</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">Στην αλλαγή σελίδας</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker παίρνει τον αριθμό σελίδας στο %ti_value, ξεκινώντας από το 1. Το “Send event” το στέλνει επίσης σε %value μέσω TAPPED.</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">Υπόδειξη εισαγωγής κειμένου</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">Εισάγετε μια υπόδειξη, όπως Προσθέστε μια σημείωση, για να εμφανίσετε ένα πεδίο κειμένου. Το Tasker το κωδικό σήμα λαμβάνει το υποβληθέν κείμενο στο %ti_value.</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">Ταμπέλα κουμπί εισόδου κειμένου</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">Αφήστε το κενό να χρησιμοποιήσετε το \"Εντάξει\". Το κουμπί και το κλειδί Done υποβάλλουν το κείμενο.</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">Καθαρό μετά την αποστολή</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">Επιλέξτε αν θα καθαρίσετε το κείμενο μετά την υποβολή.</string>
+    <string name="inline_buttons_b1d42693" formatted="false">Κουμπιά</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">Προβολή κουμπιών</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">Κουμπώματα ανά σειρά</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">Επιλέξτε τον μέγιστο αριθμό κουμπιών ανά γραμμή. Η προεπιλογή είναι δύο σε σελίδες επισκόπησης και τέσσερις σε άλλα πάνελ.</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">Εμφάνιση και μέγεθος</string>
+    <string name="inline_height_dp_84464c55" formatted="false">Ύψος (dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">Ρυθμίστε το ύψος στο 80-640 dp, ή 40-240 dp για ένα πρόσθετο ήχου. Ένα ξεχωριστό ύψος σελίδας επισκόπησης έχει προτεραιότητα.</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">Προβολή χρώματος φόντου</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">Διαλέξτε ένα χρώμα ή εισαγάγετε έναν κωδικό όπως #101820. Essentials το φόντο χρησιμοποιεί τα χρώματα του νησιού.</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">Προβολή χρώματος κειμένου</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">Αφήστε το κενό για αυτόματη αντίθεση ή επιλέξτε ένα χρώμα, όπως #FFFFFF.</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">Χρώμα προφοράς</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">Στοιχείο, πρόοδος και χρώμα κουμπιού, π.χ. #FF5722.</string>
+    <string name="inline_gestures_fb680a14" formatted="false">Νησιεγάτες χειρονομίες</string>
+    <string name="inline_tap_1b5e4516" formatted="false">Πατήστε το συμπαγές μπαρ</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">Επιλέξτε τι συμβαίνει όταν πατάτε τη συμπαγή μπάρα. Αυτό δεν αλλάζει αυτό που κάνει η παταξίματα της γραμμής.</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">Παρατεταμένο πάτημα</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">Επιλέξτε τι συμβαίνει όταν κρατάτε το στοιχείο. Στη συμπαγή φραγάδα, μια δράση μακράς πίεσης που έχει οριστεί στο Essentials έχει προτεραιότητα.</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">Παύση φόντοτος</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">Επιλέξτε τι συμβαίνει όταν το διευρυμένο φόντο του πάνελ αξιοποιείται.</string>
+    <string name="inline_on_open_f551468d" formatted="false">Στο άνοιγμα</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Επιλέξτε τι συμβαίνει όταν Essentials ζητά να ανοίξει το στοιχείο. Αυτό είναι ξεχωριστό από την προβολή που εμφανίζεται.</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">Αφού σύρθηκε για να κλείσει</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">Το Swiping κλείνει τη θέα. Το στοιχείο παραμένει αποθηκευμένο εκτός αν επιλέξετε και «Αφαιρέστε το στοιχείο».</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">Όταν ανοίγει το πάνελ</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">Εκτελέστε μια ενέργεια όταν εμφανιστεί το διευρυμένο πάνελ, π.χ. ειδοποιήστε Tasker για την ανανέωση των δεδομένων.</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">Όταν κλείνει το πάνελ</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">Εκτελέστε μια ενέργεια όταν το διευρυμένο πάνελ εξαφανίζεται. Αυτό δεν σημαίνει ότι το αποθηκευμένο στοιχείο διαγράφηκε.</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">Μετά την αυτόματη αφαίρεση</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">Επιλέξτε τι πρέπει να κάνετε όταν το χρονεικ δίκτυο αφαιρεί το στοιχείο, όπως η ειδοποίηση Tasker.</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">Σχετικά με την υποβολή κειμένου</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker παίρνει το κείμενο στο %ti_value. Το “Send event” το στέλνει επίσης σε %value μέσω TAPPED.</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">Επιλέξτε τι συμβαίνει όταν το φόντο του πάνελ είναι χτυπημένο.</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">Εκτελέστε μια ενέργεια όταν φορτωθεί το πάνελ. Μπορεί να τρέξει ξανά αν Essentials αναδημιουργήσει τη θέα.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">Τρέξτε μια ενέργεια όταν το πάνελ εξαφανίζεται. Αυτό δεν σημαίνει ότι το αποθηκευμένο στοιχείο διαγράφηκε.</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">Επιλέξτε μια ενέργεια όταν αφαιρεθεί ο διακόπτης επειδή έληγε η διάρκεια ζωής του.</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">Μη υποστηριζόμενα πεδία</string>
+    <string name="inline_check_field_1_s_7c59a4e9">Ελέγξτε το “%1$s”.</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">Ελέγξτε τις καταχωρήσεις της λίστας.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">Πάρα πολλά δεδομένα. Χρησιμοποιήστε μικρότερες εικόνες ή χωρίστε την ομάδα.</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">Πάρα πολλά πεδία για να στείλετε.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">Άκυρο διακριτικό.</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">Μη υποστηριζόμενα πεδία: %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">Άγνωστος τύπος: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">Η ταυτότητα μιας συμπαγούς φραγμένης μπάρας δεν μπορεί να ξεκινήσει με brief. ή attach..</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">Ένα αναγνωριστικό διακόπτη δεν μπορεί να περιέχει =.</string>
+    <string name="builder_shared_colors">Κοινόχρηστα χρώματα</string>
+    <string name="builder_panel_gestures">Δείτε χειρονομίες</string>
+    <string name="builder_haptics_item">Δονήσεις στοιχείων</string>
+    <string name="builder_haptics_brief">Βραβευμένες με τις κάρτες</string>
+    <string name="builder_haptics_attach">Βαθμοδέσμοι πάνελ</string>
+    <string name="builder_haptics_option">Διακόπτης δόνησης</string>
+    <string name="builder_haptic_pill">Συμπαγής πάτημα γκλαδέσκαλων</string>
+    <string name="builder_haptic_line">Πατήστε γραμμής</string>
+    <string name="builder_haptic_card">Πατήστε Κάρτας</string>
+    <string name="builder_haptic_long">Παρατεταμένο πάτημα</string>
+    <string name="builder_haptic_background">Παύση φόντοτος</string>
+    <string name="builder_haptic_button">Βαθμός κουμπιού</string>
+    <string name="builder_haptic_switch">Αλλαγή εναλλαγής</string>
+    <string name="builder_haptic_pill_help">Χρησιμοποιήστε τις ρυθμίσεις δόνησης του νησιού, απενεργοποιήσετε τη δόνηση ή επιλέξτε το δικό σας μοτίβο.</string>
+    <string name="builder_haptic_line_help">Δόνηση όταν η γραμμή γεμίζει.</string>
+    <string name="builder_haptic_card_help">Δόνηση όταν αυτή η κάρτα επισκόπησης είναι πατημένη.</string>
+    <string name="builder_haptic_long_help">Δόνηση όταν κρατείται αυτό το στοιχείο.</string>
+    <string name="builder_haptic_background_help">Δόνηση όταν το διευρυμένο φόντο αξιοποιείται.</string>
+    <string name="builder_haptic_button_help">Ρυθμίστε τη δόνηση για όλα τα κουμπιά. Μπορείτε να το αλλάξετε για κάθε κουμπί ξεχωριστά.</string>
+    <string name="builder_haptic_switch_help">Δόνηση όταν αλλάζει ο διακόπτης δηλώνει.</string>
+</resources>

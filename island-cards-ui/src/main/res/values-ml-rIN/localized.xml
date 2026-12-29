@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">എന്റെ രൂപം വായിക്കാൻ കഴിഞ്ഞില്ല. ഇത് പരിശോധിക്കുക JSON.</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">എഡിറ്റർ</string>
+    <string name="builder_step_content">ഉള്ളടക്കം</string>
+    <string name="builder_step_options">ഓപ്ഷനുകൾ</string>
+    <string name="builder_step_export">എക്‌സ്‌പോർട്ട്</string>
+    <string name="builder_preview">പ്രിവ്യൂ</string>
+    <string name="builder_next">അടുത്തത്</string>
+    <string name="builder_back">പിന്നോട്ട്</string>
+    <string name="builder_test">ദ്വീപിലെ ടെസ്റ്റ്</string>
+    <string name="builder_test_short">പരിശോധിക്കുക</string>
+    <string name="builder_exit">എക്സിറ്റ് ബിൽഡർ</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">ഓർഡർ മാറ്റുക</string>
+    <string name="builder_drag_order_hint">ഓർഡർ മാറ്റുന്നതിന് ഹാൻഡിലുകൾ വലിച്ചിടുക, തുടർന്ന് സംരക്ഷിക്കുക.</string>
+    <string name="builder_order_unnamed_item">ഘടകം %1$d</string>
+    <string name="builder_order_save">സൂക്ഷിക്കുക</string>
+    <string name="builder_drag_reorder">ഓർഡർ മാറ്റുന്നതിന് ഡ്രാഗ്</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">നിങ്ങളുടെ ഭാഷയിലെ അപ്ലിക്കേഷൻ ടെക്സ്റ്റ് മാറ്റുക. നിങ്ങളുടെ മാറ്റങ്ങൾ ഈ ഉപകരണത്തിൽ നിലനിൽക്കും.</string>
+    <string name="local_translation_edit_mode">വിവർത്തനം ചെയ്യാൻ ഒരു നിയന്ത്രണമോ ലേബലോ കൈവശം വയ്ക്കുക</string>
+    <string name="local_translation_visible">എന്റെ വിവർത്തനങ്ങൾ ഉപയോഗിക്കുക</string>
+    <string name="local_translation_count">നിങ്ങളുടെ മാറ്റങ്ങൾഃ %1$d</string>
+    <string name="local_translation_english">ഇംഗ്ലീഷ് ഒറിജിനൽ</string>
+    <string name="local_translation_value">നിങ്ങളുടെ പരിഭാഷ</string>
+    <string name="local_translation_invalid">എല്ലാ ഫോർമാറ്റിംഗ് മാർക്കറുകളും സൂക്ഷിക്കുക, കുറച്ച് ടെക്സ്റ്റ് നൽകുക.</string>
+    <string name="local_translation_reset">യഥാർത്ഥ വാചകം പുനഃസ്ഥാപിക്കുക</string>
+    <string name="local_translation_reset_all">എല്ലാ യഥാർത്ഥ വാചകവും പുനഃസ്ഥാപിക്കുക</string>
+    <string name="local_translation_reset_confirm">നിലവിലെ ഭാഷയ്ക്കായി നിങ്ങളുടെ മാറ്റങ്ങൾ നീക്കം ചെയ്യണോ?</string>
+    <string name="local_translation_sequential">ഓരോന്നായി പരിഭാഷപ്പെടുത്തുക</string>
+    <string name="local_translation_progress">%1$d %2$d</string>
+    <string name="local_translation_next">സംരക്ഷിക്കുക, അടുത്തത്</string>
+    <string name="local_translation_previous">മുന് കാലങ്ങള്</string>
+    <string name="local_translation_skip">ഒഴിവാക്കുക</string>
+    <string name="local_translation_complete">നിങ്ങൾ കാറ്റലോഗിന്റെ അവസാനത്തിൽ എത്തി.</string>
+    <string name="local_translation_done">കഴിഞ്ഞു</string>
+    <string name="local_translation_export">എന്റെ വിവർത്തനങ്ങൾ കയറ്റുമതി ചെയ്യുക</string>
+    <string name="local_translation_exported">പരിഭാഷകൾ സംരക്ഷിച്ചു</string>
+    <string name="local_translation_export_error">ഫയല് സംരക്ഷിക്കുവാന് സാധ്യമായില്ല</string>
+    <string name="local_translation_github">സംഭാവന ചെയ്യുക GitHub</string>
+    <string name="local_translation_github_info">നിങ്ങളുടെ XML ഫയൽ കയറ്റുമതി ചെയ്യുകയും നിങ്ങൾക്ക് ആക്സസ് ഉണ്ടെങ്കിൽ GitHub ൽ പ്രോജക്റ്റ് തുറക്കുകയും ചെയ്യുക. നിങ്ങളുടെ സ്വന്തം ഫോർക്ക് സൃഷ്ടിച്ച് അഭ്യർത്ഥന പിൻവലിക്കുക. എന്ത് ചെയ്യണമെന്ന് മാത്രം തീരുമാനിക്കുന്നത്.</string>
+    <string name="local_translation_browser_error">തുറക്കാൻ കഴിഞ്ഞില്ല GitHub</string>
+    <string name="local_translation_missing_only">നഷ്ടപ്പെട്ട ബണ്ടിൽ വിവർത്തനങ്ങൾ മാത്രം</string>
+    <string name="local_translation_missing_entry">അപ്ലിക്കേഷനിൽ വിവർത്തനം കാണാതായി</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">സിസ്റ്റം</string>
+    <string name="theme_light">ലൈറ്റ്</string>
+    <string name="theme_dark">ഡാർക്ക്</string>
+    <string name="plugin_event_support">തിരഞ്ഞെടുത്ത ഇവന്റ് നിങ്ങളുടെ ടാസ്‌ക് ആരംഭിക്കും. ലഭ്യമായ ഇവന്റുകൾ ഐലൻഡ് കാണിക്കുന്ന ആപ്പിനെ ആശ്രയിച്ചിരിക്കും.</string>
+    <string name="plugin_optional_filters">ഏതെങ്കിലും മൂല്യവുമായി പൊരുത്തപ്പെടുന്നതിന് ഒരു ഫീൽഡ് ശൂന്യമായി വിടുക.</string>
+    <string name="plugin_kind">മൂലക തരം</string>
+    <string name="plugin_all">എല്ലാം</string>
+    <string name="plugin_key">എലമെന്റ് ഐഡി</string>
+    <string name="plugin_identifier">ബട്ടൺ അല്ലെങ്കിൽ ഐഡി മാറ്റുക</string>
+    <string name="plugin_open_builder">എഡിറ്റർ തുറക്കുക</string>
+    <string name="plugin_task_variables">ടാസ്ക് വേരിയബിളുകൾ</string>
+    <string name="plugin_save">ഒഴിവാക്കുക Tasker</string>
+    <string name="plugin_event_type">ഇവന്റ് തരം</string>
+    <string name="plugin_event_open_description">Essentials ഘടകം തുറക്കാൻ ആവശ്യപ്പെട്ടു. അതിന്റെ കാഴ്ച ഇപ്പോഴും മറഞ്ഞിരിക്കാം.</string>
+    <string name="plugin_event_view_description">കാഴ്ച വീണ്ടും തുറക്കുന്നത് ഇവന്റ് വീണ്ടും പ്രവർത്തനക്ഷമമാക്കും. ഇത് അടയ്ക്കുന്നത് ഘടകം സംരക്ഷിക്കുന്നു.</string>
+    <string name="plugin_event_dismiss_description">ആ കാഴ്ച ഒരു ആംഗ്യത്തോടെ അടച്ചു. ഘടകം ഇപ്പോഴും സംരക്ഷിക്കപ്പെടാം.</string>
+    <string name="plugin_event_timeout_description">ഈ കാഴ്ചയ്ക്കായി ടൈമർ അവസാനിച്ചു. ഘടകം ഇപ്പോഴും സംരക്ഷിക്കപ്പെടാം.</string>
+    <string name="plugin_event_expire_description">സമയം തീർന്നപ്പോൾ ആ ഘടകം നീക്കം ചെയ്തു.</string>
+    <string name="plugin_event_any_description">ഓരോ മത്സരത്തിനും അനുയോജ്യമായ ജോലിയാണ്.</string>
+    <string name="plugin_query_prompt">നിങ്ങൾ എന്താണ് പരിശോധിക്കാൻ ആഗ്രഹിക്കുന്നത്?</string>
+    <string name="plugin_choose_query">ഒരു ചോദ്യം തിരഞ്ഞെടുക്കുക</string>
+    <string name="plugin_active_entry_description">ഒരു ഘടകം സംരക്ഷിക്കപ്പെടുമ്പോഴും കാലഹരണപ്പെടാതെയും പ്രവർത്തിക്കുന്നു, മറഞ്ഞിരിക്കുന്നപ്പോൾ പോലും.</string>
+    <string name="color_custom">കസ്റ്റം നിറം</string>
+    <string name="color_hue">ഹു</string>
+    <string name="color_saturation">സാച്ചുറേഷൻ</string>
+    <string name="color_brightness">തെളിച്ചം</string>
+    <string name="color_opacity">അപര് തൃത്വം</string>
+    <string name="color_fine_adjust">മികച്ച ക്രമീകരണങ്ങൾ</string>
+    <string name="color_hex">ഹെക്സ് നിറം</string>
+    <string name="color_apply">നിറം ഉപയോഗിക്കുക</string>
+    <string name="color_use_variable">വേരിയബിൾ ഉപയോഗിക്കുക</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">%1$s പോലുള്ള ഒരു വേരിയബിൾ പേര് നൽകുക. ഈ പ്രവർത്തനത്തിന് മുമ്പ്, ഈ മൂല്യങ്ങളിലൊന്നിലേക്ക് Tasker ഇത് സജ്ജമാക്കുക.\n%2$s</string>
+    <string name="variable_list_hint">നിങ്ങൾക്ക് ഒരു വേരിയബിൾ പേര് നൽകാം %1$s. ഇത് Tasker ഇതുപോലുള്ള ഒരു JSON അറേയിലേക്ക് സജ്ജമാക്കുക.\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">%status പോലുള്ള ഒരു പേര് നൽകുക, അത് തയ്യാറാക്കുന്നത് പോലുള്ള വാചകത്തിലേക്ക് സജ്ജമാക്കുക Tasker.</string>
+    <string name="variable_id_hint" formatted="false">%element_id പോലുള്ള ഒരു വേരിയബിൾ ഉപയോഗിക്കുക. Tasker ൽ, മൂലകത്തിന്റെ കൃത്യമായ ഐഡിയിലേക്ക് ഇത് സജ്ജമാക്കുക.</string>
+    <string name="variable_progress_hint" formatted="false">ഒരു ശതമാനം ചിഹ്നമില്ലാതെ 0 മുതൽ 100 വരെ മുഴുവൻ സംഖ്യയും ഉപയോഗിക്കുക. ഉദാഹരണത്തിന്, %BATT ബാറ്ററി നില നൽകുന്നു.</string>
+    <string name="variable_priority_hint" formatted="false">Essentials 11 മുതൽ 100 വരെയുള്ള മുഴുവൻ സംഖ്യകളും ഉപയോഗിക്കുന്നു. ഉദാഹരണത്തിന്, സെറ്റ് %priority മുതൽ 30 വരെ.</string>
+    <string name="variable_height_hint" formatted="false">dp സഫിക്സ് ഇല്ലാതെ ഒരു മുഴുവൻ സംഖ്യയും ഉപയോഗിക്കുക. ഉദാഹരണത്തിന്, സെറ്റ് %height മുതൽ 120 വരെ.</string>
+    <string name="variable_seconds_hint" formatted="false">മുഴുവൻ സെക്കൻഡുകളും ഉപയോഗിക്കുക. ഉദാഹരണത്തിന്, ഒരു മിനിറ്റ് %seconds മുതൽ 60 വരെ സജ്ജമാക്കുക.</string>
+    <string name="variable_peek_hint" formatted="false">%duration മുതൽ 0 വരെ അല്ലെങ്കിൽ 1000 മുതൽ 8000 വരെ ഒരു മുഴുവൻ സംഖ്യ പോലുള്ള ഒരു വേരിയബിൾ സജ്ജമാക്കുക, ഉദാ. 2000 സെക്കന്റ്.</string>
+    <string name="variable_decimal_hint" formatted="false">മില്ലിസെക്കൻഡും ദശാംശ പോയിന്റും ഉപയോഗിക്കുക. ഉദാഹരണത്തിന്, സെറ്റ് %pulse മുതൽ 500.5 വരെ.</string>
+    <string name="variable_emoji_hint" formatted="false">ഉദാഹരണത്തിന്, ഇവിടെ പ്രവേശിക്കുക %symbol 🔋 Tasker ൽ സജ്ജമാക്കുക.</string>
+    <string name="variable_json_hint" formatted="false">JSON ൽ, ഉദ്ധരണികളിൽ വേരിയബിൾ പേരുകൾ ഇടുക. ഉദാഹരണത്തിന്, ബാറ്ററി നില കാണിക്കാൻ {\\\"text\\\":\\\"%BATT\\\"} ഉപയോഗിക്കുക.</string>
+    <string name="color_tasker_variable">Tasker വേരിയബിൾ</string>
+    <string name="color_tasker_variable_hint" formatted="false">%card_color പോലുള്ള ഒരു വേരിയബിൾ നൽകുക. Tasker ടാസ്ക് പ്രവർത്തിപ്പിക്കുമ്പോൾ, വേരിയബിളിന് #1E88E5 പോലുള്ള വർണ്ണ കോഡ് ആവശ്യമാണ്.</string>
+    <string name="palette_custom">കസ്റ്റം</string>
+    <string name="palette_forest">കാട്</string>
+    <string name="palette_ocean">സമുദ്രം</string>
+    <string name="palette_lavender">ലാവെൻഡർ</string>
+    <string name="palette_rose">റോസ്</string>
+    <string name="palette_graphite">ഗ്രാഫൈറ്റ്</string>
+    <string name="palette_system">സിസ്റ്റം നിറങ്ങൾ</string>
+    <string name="choose_form_color_for">നിറം തിരഞ്ഞെടുക്കുക %1$s</string>
+    <string name="form_color_default">ഡിഫോൾട്ട്</string>
+    <string name="form_color_host">Essentials പശ്ചാത്തലം</string>
+    <string name="form_color_transparent">സുതാര്യം</string>
+    <string name="main_cancel">റദ്ദാക്കുക</string>
+    <string name="builder_mode_item_description">ബാറ്ററി ലെവൽ പോലുള്ള ക്യാമറയുടെ ഒരു ചെറിയ ഘടകം.</string>
+    <string name="builder_mode_brief_description">ബട്ടണുകൾ ഉപയോഗിച്ച് ഒരു പേജ് തുറക്കാൻ കഴിയുന്ന ഒരു അവലോകന കാർഡ്.</string>
+    <string name="builder_mode_attach_description">സംഗീത നാടകത്തിന് താഴെ ഒരു പാനൽ.</string>
+    <string name="builder_mode_option_description">Essentials അതിന്റെ സംസ്ഥാനം മാറുമ്പോൾ പറയുന്ന ഒരു സ്വിച്ച് Tasker.</string>
+    <string name="builder_mode_action_description">ഉദാഹരണത്തിന്, ഒരു കോംപാക്റ്റ് ബാർ വിപുലീകരിക്കുന്നതിലൂടെയോ ഒരു ഘടകം നീക്കം ചെയ്യുന്നതിലൂടെയോ ദ്വീപ് നിയന്ത്രിക്കുക.</string>
+    <string name="builder_choice_default">ഡിഫോൾട്ട്</string>
+    <string name="builder_choice_yes">അതെ</string>
+    <string name="builder_choice_no">ഇല്ല</string>
+    <string name="builder_choice_accent">ദ്വീപ് ആക്സന്റ്</string>
+    <string name="builder_choice_warning">അലേർട്ട് നിറം</string>
+    <string name="builder_choice_original_colors">യഥാർത്ഥ ഐക്കൺ നിറം</string>
+    <string name="builder_choice_dynamic">ചലനാത്മകം</string>
+    <string name="builder_choice_pinned">പിൻ ചെയ്ത</string>
+    <string name="preview_audio_fallback">ട്രാക്ക് ടൈറ്റിൽ മത്സരങ്ങൾ ഇല്ലാത്തപ്പോൾ</string>
+    <string name="preview_audio_track">ട്രാക്കിനായി “%1$s”</string>
+    <string name="plugin_island_action">ദ്വീപ് പ്രവർത്തനം</string>
+    <string name="plugin_island_query">വിവരങ്ങൾ നേടുക</string>
+    <string name="query_installed">Essentials ഇൻസ്റ്റാൾ ചെയ്തിട്ടുണ്ടോ?</string>
+    <string name="query_connected">ബന്ധപ്പെട്ട ബന്ധം Essentials</string>
+    <string name="query_version">Essentials പതിപ്പ്</string>
+    <string name="query_fork">പഴയ പതിപ്പ് ഇൻസ്റ്റാൾ ചെയ്തിട്ടുണ്ടോ എന്ന് പരിശോധിക്കുക</string>
+    <string name="query_active">ഒരു ഘടകം സജീവമാണോ?</string>
+    <string name="query_items">സജീവ ഘടകങ്ങൾ പട്ടികപ്പെടുത്തുക</string>
+    <string name="plugin_json">ആചാരം JSON</string>
+    <string name="plugin_anyevent">ഐലൻഡ് ഇവന്റ്</string>
+    <string name="event_any">ഏത് സംഭവവും</string>
+    <string name="event_tap">ടാപ്പ് ചെയ്യുക</string>
+    <string name="event_card_tap">ഒരു ഓവർവ്യൂ കാർഡിൽ ടാപ്പുചെയ്യുക</string>
+    <string name="event_long">അമർത്തിപ്പിടിക്കുക</string>
+    <string name="event_background_tap">കാണുക പശ്ചാത്തലം ടാപ്പുചെയ്തു</string>
+    <string name="event_open">തുറന്ന അഭ്യർത്ഥന Essentials</string>
+    <string name="event_button">ബട്ടൺ അമർത്തി</string>
+    <string name="event_input">പ്രസിദ്ധീകരിച്ച ടെക്സ്റ്റ്</string>
+    <string name="event_page">പേജ് മാറ്റി</string>
+    <string name="event_switch">സ്വിച്ച് മാറ്റി</string>
+    <string name="event_shown">കാഴ്ച പ്രത്യക്ഷപ്പെട്ടു</string>
+    <string name="event_hidden">കാഴ്ച അപ്രത്യക്ഷമായി</string>
+    <string name="event_dismiss">ആംഗ്യം കാണിച്ചു</string>
+    <string name="event_timeout">സമയം ഔട്ട് കാണുക</string>
+    <string name="event_expire">മൂലകം കാലഹരണപ്പെട്ടു</string>
+    <string name="plugin_installedstate">Essentials ഇൻസ്റ്റാൾ ചെയ്തു</string>
+    <string name="plugin_connectedstate">Essentials ബന്ധിപ്പിച്ചിരിക്കുന്നു</string>
+    <string name="plugin_forkstate">പഴയ പതിപ്പ് ഇൻസ്റ്റാൾ ചെയ്തിട്ടുണ്ട്</string>
+    <string name="plugin_activestate">ഘടകം സജീവം</string>
+    <string name="inline_flashlight_70396801" formatted="false">ഫ്ലാഷ്ലൈറ്റ്</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">ഫ്ലാഷ്ലൈറ്റ് കോംപാക്റ്റ് ബാർ നീക്കം ചെയ്യുക</string>
+    <string name="inline_battery_c7c51a33" formatted="false">ബാറ്ററി</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"ബാറ്ററി\",\"line_end\":\"ചാർജർ കണക്ട് ചെയ്യുക\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"പിസ്സ\",\"line_end\":\"12 മിനിറ്റ് ഇടത്\",\"exp_title\":\"അടുപ്പിൽ പിസ്സ\",\"exp_progress\":\"40\",\"exp_buttons\":\"കൂടുതൽ സമയം=more;കഴിഞ്ഞു=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"ലൈവ് സ്ട്രീം\",\"exp_body\":\"ഒഴുക്ക് തുടങ്ങിയിട്ടേയുള്ളൂ.\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"കാണുക=youtube@remove;പിന്നീട്=later@collapse;അടയ്‌ക്കുക=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">കുറിപ്പ്</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"കുറിപ്പ്\",\"exp_title\":\"പെട്ടെന്നുള്ള കുറിപ്പ്\",\"exp_input\":\"ഇവിടെ ടൈപ്പ് ചെയ്യുക…\",\"exp_input_button\":\"സൂക്ഷിക്കുക\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">ചെക്ക്ലിസ്റ്റ് ബട്ടണുകൾ</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"ഇന്ന്\",\"subtitle\":\"3 ചുമതലകൾ\",\"emoji\":\"📋\",\"exp_buttons\":\"പുതുക്കുക=refresh;കഴിഞ്ഞു=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">ലൈറ്റ് നിയന്ത്രണം</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"വെളിച്ചം\",\"subtitle\":\"ടോഗിൾ ചെയ്യാൻ ടാപ്പുചെയ്യുക\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">ട്രാക്ക് വിശദാംശങ്ങൾ</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"ട്രാക്ക് ശീർഷകം\",\"exp_title\":\"വരികൾ\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">പ്രതിദിന പദ്ധതി</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"പ്രതിദിന പദ്ധതി\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"പ്രഭാതം\",\"exp_body\":\"ചുമതലകൾ തയ്യാറാക്കുക\"},{\"exp_title\":\"ഉച്ചകഴിഞ്ഞ്\",\"exp_body\":\"പുരോഗതി പരിശോധിക്കുക\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">കോംപാക്റ്റ് ബാറും കാർഡും ഒരുമിച്ച്</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"കഴിഞ്ഞു\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"പ്രതിദിന പദ്ധതി\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"നിശബ്ദ മോഡ്\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">ഘട്ടം %1$s %2$s %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">ശരിയായ JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">ഈ ഫീൽഡുകൾ ഒഴിവാക്കുക</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">നിങ്ങൾ സൃഷ്ടിക്കാൻ എന്താണ് ആഗ്രഹിക്കുന്നത്?</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">ബാറ്ററി ലെവലിനായി %BATT പോലുള്ള % മുതൽ ആരംഭിക്കുന്ന ഒരു വേരിയബിൾ പേര് നൽകുക. നിങ്ങളുടെ സ്വന്തം വേരിയബിളുകൾക്കായി, പ്ലഗിൻ പ്രവർത്തനത്തിന് മുമ്പ് Tasker Variable Set ഉപയോഗിക്കുക.</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">ഒരു ടെംപ്ലേറ്റ് ഉപയോഗിച്ച് ആരംഭിക്കുക</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">ആരംഭിക്കുന്നതിനുള്ള കൂടുതൽ വഴികൾ</string>
+    <string name="inline_library_7fbb546c" formatted="false">ലൈബ്രറി</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">ഇറക്കുമതിJSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">വ്യക്തമായ ഫോം</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">Nes0x ഫീച്ചറുകൾ ഉൾപ്പെടുത്തുക</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">കാർഡ് പേജ് തുറന്നതിന് ശേഷം കൂടുതൽ പ്രവർത്തനങ്ങൾ</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">കോൺഫിഗറേഷൻ വിശദാംശങ്ങൾ</string>
+    <string name="inline_active_fields_681a355f" formatted="false">ഉള് പ്പെട്ട വയലുകള്</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">പ്രദർശനംJSON</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">പകർപ്പ് മാത്രം JSON</string>
+    <string name="inline_templates_319428a4" formatted="false">ടെംപ്ലേറ്റുകൾ</string>
+    <string name="inline_close_573daf18" formatted="false">അടയ്‌ക്കുക</string>
+    <string name="inline_label_39d86997" formatted="false">ലേബൽ</string>
+    <string name="inline_value_c0a60e09" formatted="false">മൂല്യം</string>
+    <string name="inline_text_3f7b586c" formatted="false">ടെക്സ്റ്റ്</string>
+    <string name="inline_actions_7c98da5b" formatted="false">പ്രവർത്തനങ്ങൾ</string>
+    <string name="inline_remove_1eefacec" formatted="false">നീക്കം ചെയ്യുക</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">ഫീൽഡ് ചേർക്കുക</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">എൻട്രി ചേർക്കുക</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">പേജ് ചേര് ക്കുക</string>
+    <string name="inline_add_button_b49ead73" formatted="false">ബട്ടണ് ചേര് ക്കുക</string>
+    <string name="inline_add_row_2a03a950" formatted="false">വരി ചേർക്കുക</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">ബട്ടൺ ലേബലുകൾ നൽകുക</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">വരി ലേബലുകൾ നൽകുക</string>
+    <string name="inline_loaded_b73f304a" formatted="false">ലോഡ് ചെയ്തു.</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">ഒഴിവാക്കപ്പെട്ട വയലുകൾ</string>
+    <string name="inline_invalid_json_1_s_af89acca">JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">ഓപ്ഷൻ · %id = സ്വിച്ച് ഐഡി, %value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">ലോംഗ് · Tasker ന് Essentials നീണ്ട പ്രസ്സ് കൈകാര്യം ചെയ്താൽ ഒരു ഇവന്റും ലഭിക്കില്ല</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">കാർഡ് പേജ് തുറക്കുമ്പോൾ ടാപ്പുചെയ്യുക ·</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">ഇൻപുട്ട് · %value = സമർപ്പിച്ച വാചകം</string>
+    <string name="inline_empty_cbd61297" formatted="false">(ശൂന്യം)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">പേജ് · %value = പേജ് നമ്പർ</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">ഒരു പ്രവർത്തനം തിരഞ്ഞെടുക്കുക.</string>
+    <string name="inline_field_too_long">%1$d പ്രതീകങ്ങളിൽ കൂടുതൽ ഉപയോഗിക്കരുത്.</string>
+    <string name="inline_collapse_46838b30" formatted="false">തകര് ച്ച</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">വിപുലീകരിക്കുക</string>
+    <string name="inline_expanded_aeea3495" formatted="false">വിപുലീകരിച്ചു</string>
+    <string name="inline_collapsed_3f545724" formatted="false">തകര് ന്നു</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker വേരിയബിൾ</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">ഈ ഐഡി ഉപയോഗിച്ച് ഘടകം ഇല്ലാതാക്കുകയും ടൈപ്പുചെയ്യുകയും ചെയ്യുന്നു.</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">ഈ ആഡ്-ഓൺ ഉപയോഗിച്ച് സംരക്ഷിച്ച ഘടകങ്ങൾ നീക്കംചെയ്യുന്നു. എല്ലാ തരങ്ങളും അതിന്റെ എല്ലാ ഘടകങ്ങളും നീക്കംചെയ്യുന്നു, ദ്വീപിന്റെ ബാക്കി ഭാഗങ്ങളല്ല.</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">റിപ്പബ്ലിഷുകൾ എൻട്രികളും ഓപ്ഷനുകളും സംരക്ഷിച്ചു.</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">എല്ലാ ഘടകങ്ങളും ഒരുമിച്ച് അയയ്ക്കുകയും അയയ്ക്കുകയും ചെയ്യുന്നു.</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">Essentials തുറക്കാൻ ആവശ്യപ്പെടുന്നു Tasker Island Integration. രണ്ട് ആപ്ലിക്കേഷനുകളും ദ്വീപിൽ നിന്ന് അത് തുറക്കാൻ അനുവദിക്കണം.</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">ദ്വീപിന്റെ നിറം ഉപയോഗിക്കുക. ഓട്ടോമാറ്റിക് നിറങ്ങൾ ഉപയോഗിച്ച്, അത് കവർ ആർട്ട് പൊരുത്തപ്പെടും കഴിയും.</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">മുന്നറിയിപ്പ് നിറം ഉപയോഗിക്കുക Essentials.</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">യഥാർത്ഥ നിറങ്ങൾ ഐക്കൺ മാറ്റമില്ലാതെ വിടുന്നു.</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">പേജ് കാണിക്കുക</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">അയയ്ക്കുക, ഷോ ചെയ്യുക</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">അയയ്ക്കുകയും തകരുകയും ചെയ്യുക</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">വധശിക്ഷാ ക്രമത്തിൽ നടപടികൾ</string>
+    <string name="action_sequence_add">പ്രവർത്തനം ചേർക്കുക</string>
+    <string name="action_sequence_empty">അവർ പ്രവർത്തിപ്പിക്കേണ്ട ക്രമത്തിൽ പ്രവർത്തനങ്ങൾ ചേർക്കുക.</string>
+    <string name="action_sequence_edit_text">ടെക്സ്റ്റ് ആയി എഡിറ്റുചെയ്യുക</string>
+    <string name="action_sequence_hide_text">ടെക്സ്റ്റ് എഡിറ്റർ മറയ്ക്കുക</string>
+    <string name="action_sequence_order_hint">പ്രവർത്തനങ്ങൾ മുകളിൽ നിന്ന് താഴേക്ക് പോകുന്നു. ഓർഡർ മാറ്റാൻ അമ്പടയാളങ്ങൾ ഉപയോഗിക്കുക.</string>
+    <string name="action_sequence_variable_note">പ്രവർത്തനം പ്രവർത്തിപ്പിക്കുന്നതിന് മുമ്പ് നിങ്ങളുടെ ഓട്ടോമേഷൻ അപ്ലിക്കേഷൻ ഈ വേരിയബിൾ സജ്ജമാക്കുന്നു. ലഭ്യമായ പ്രവർത്തനങ്ങൾ %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">പ്രവർത്തനങ്ങൾ + ഉപയോഗിച്ച് ചേർക്കുക. ഇവന്റ് അയയ്‌ക്കാൻ Tasker എന്ന ആപ്പിൽ %actions എന്നതിന്റെ മൂല്യം callback എന്നും സജ്ജമാക്കാം.</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">ബട്ടണുകൾ (4 വരെ)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker %ti_id, %ti_value എല്ലാ പ്രസ്സുകളിലും, ഒരു പ്രവർത്തനവുമില്ലാതെ പോലും ലഭിക്കുന്നു.</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">ബട്ടൺ ലേബൽ</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">ബട്ടൺ ഐഡി</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">മൂല്യം (ഓപ്ഷണൽ)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">ബട്ടണ് നീക്കം ചെയ്യുക</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">ലേബലും മൂല്യങ്ങളും. എഡിറ്റർ JSON ലേബലുകൾ അല്ലെങ്കിൽ മൂല്യങ്ങൾക്കായി മാറുന്നു; അല്ലെങ്കിൽ =.</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">വരി നീക്കം ചെയ്യുക</string>
+    <string name="inline_add_row_8184648e" formatted="false">വരി ചേർക്കുക</string>
+    <string name="inline_timer_077434ef" formatted="false">ടൈമര്</string>
+    <string name="inline_stream_1a753dd5" formatted="false">സ്ട്രീം</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">സഹായം %1$s</string>
+    <string name="more_for">കൂടുതൽ ഓപ്ഷനുകൾ %1$s</string>
+    <string name="default_pill">സ്ഥിരസ്ഥിതി (കോംപാക്റ്റ് ബാർ)</string>
+    <string name="keep_current">നിലവിലെ നിലനിർത്തുക</string>
+    <string name="command_expand">കോംപാക്റ്റ് ബാറിന്റെ വിപുലീകരിച്ച കാഴ്ച തുറക്കാൻ Essentials ആവശ്യപ്പെടുന്നു. വീണ്ടും ശ്രമിക്കുന്നതിന് മുമ്പ് 30 സെക്കൻഡ് കാത്തിരിക്കുക.</string>
+    <string name="all_types">എല്ലാ മൂലക തരങ്ങളും</string>
+    <string name="compatibility">മറ്റ് പതിപ്പുകൾ Essentials</string>
+    <string name="portable_explanation">എക്‌സ്‌പോർട്ടിൽ ടൈമർ, സ്വൈപ്പ് പ്രവർത്തനങ്ങൾ ഉൾപ്പെടുത്തുക. ഇവ അനുയോജ്യമായ Nes0x പതിപ്പുകളിൽ മാത്രമേ പ്രവർത്തിക്കൂ.</string>
+    <string name="filters">ഫിൽട്ടറുകൾ</string>
+    <string name="filter_conflict">ഒരു ഫിൽറ്റർ ഈ ഇവന്റുമായി പൊരുത്തപ്പെടുന്നില്ല. ഇത് മായ്ക്കുക അല്ലെങ്കിൽ മറ്റൊരു ഇവന്റ് തിരഞ്ഞെടുക്കുക.</string>
+    <string name="switch_id">ഐഡി മാറ്റുക</string>
+    <string name="query_result">ഫലം %1$s</string>
+    <string name="query_default_key">ഐഡി ഉപയോഗിക്കാൻ ശൂന്യമായി വിടുക “default”.</string>
+    <string name="cell_id">സെല് ഐഡി</string>
+    <string name="tasker_data">Tasker ഡാറ്റ</string>
+    <string name="choose_command">എന്താണ് സംഭവിക്കേണ്ടത്?</string>
+    <string name="edit_list_text">ടെക്സ്റ്റ് ആയി എഡിറ്റുചെയ്യുക</string>
+    <string name="json_or_variable">JSON അല്ലെങ്കിൽ Tasker വേരിയബിൾ</string>
+    <string name="list_variable">%1$s ഒരു വേരിയബിളിൽ നിന്ന്</string>
+    <string name="review_failed">അത് പൂര് ത്തിയാക്കാന് കഴിഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കുന്നതിന് മുമ്പ് സംരക്ഷിച്ച ഘടകങ്ങൾ പരിശോധിക്കുക.</string>
+    <string name="warn_both_hidden">കോംപാക്ട് ബാറും ലൈനും മറച്ചിരിക്കുന്നു. കുറഞ്ഞത് ഒരു ഓപ്ഷനെങ്കിലും ഇൻസ്റ്റാൾ ചെയ്യുക.</string>
+    <string name="warn_expand_priority">രണ്ട് ഓപ്ഷനുകളും ഇപ്പോൾ നിലവിലുണ്ട്. ലൈൻ കാണിക്കുന്നതിന് പാനൽ മുൻഗണന നൽകുന്നു.</string>
+    <string name="after_send_variable_conflict">Tasker രണ്ട് ഓപ്ഷനുകളും ഓണാക്കുകയാണെങ്കിൽ, വിപുലീകരിച്ച കാഴ്ചയ്ക്ക് മുൻഗണന നൽകുന്നു.</string>
+    <string name="warn_slots">ഐക്കണും ആദ്യ വാചകവും രണ്ട് സ്ലോട്ടുകളും പൂരിപ്പിക്കുന്നു. രണ്ടാമത്തെ വാചകം കാണിക്കാൻ ഒരെണ്ണം നീക്കം ചെയ്യുക.</string>
+    <string name="warn_cells">കസ്റ്റം സെല്ലുകൾ സ്റ്റാൻഡേർഡ് കോംപാക്റ്റ് ബാർ ടെക്സ്റ്റും ഐക്കണും മാറ്റിസ്ഥാപിക്കുന്നു. അവ പുനഃസ്ഥാപിക്കാൻ സെല്ലുകൾ നീക്കം ചെയ്യുക.</string>
+    <string name="warn_expanded">വിപുലീകരിച്ച ഉള്ളടക്കം ഒഴിവാക്കപ്പെടും. ഇത് ഉപയോഗിക്കാൻ വിപുലീകരിച്ച കാഴ്ച പ്രാപ്തമാക്കുക.</string>
+    <string name="warn_timer">ടൈമർ ഓഫാണ്. ഈ പ്രവർത്തനം ഉപയോഗിക്കുന്നതിന് ദൈർഘ്യം മായ്ക്കുക അല്ലെങ്കിൽ 1-86400 സെക്കൻഡ് നൽകുക.</string>
+    <string name="warn_swipe">ഈ പ്രവർത്തനം ഉപയോഗിക്കുന്നതിന് സ്വൈപ്പുചെയ്യുന്നതിലൂടെ അടുത്തായി തിരിയുക.</string>
+    <string name="warn_page">പേജ് ഓഫായി. പേജ് നിയന്ത്രണങ്ങളും പ്രവർത്തനങ്ങളും ഉപയോഗിക്കാൻ ഇത് ഓണാക്കുക.</string>
+    <string name="warn_expire">ഒരു നീക്കംചെയ്യൽ സമയം സജ്ജമാക്കുക. ഇത് കൂടാതെ, ഈ പ്രവർത്തനം പ്രവർത്തിക്കില്ല.</string>
+    <string name="warn_pages">പേജ് മാറ്റൽ പ്രവർത്തനം ഉപയോഗിക്കുന്നതിന് കുറഞ്ഞത് രണ്ട് പേജുകളെങ്കിലും ചേർക്കുക.</string>
+    <string name="warn_input">പാനലിലേക്ക് ഒരു ടെക്സ്റ്റ് ഫീൽഡ് ചേർക്കുന്നതിന് ഒരു പ്രോംപ്റ്റ് നൽകുക.</string>
+    <string name="builder_shape_wide">വിശാലമായ</string>
+    <string name="builder_shape_square">ചതുരം</string>
+    <string name="brief_shape_preview">തിരഞ്ഞെടുത്ത രൂപത്തിന്റെ പ്രിവ്യൂ</string>
+    <string name="template_group_phone">ഐലൻഡ്</string>
+    <string name="template_group_brief">കാർഡുകൾ അവലോകനം ചെയ്യുക</string>
+    <string name="template_group_other">മറ്റു ചില</string>
+    <string name="template_intro">ഫോം പൂരിപ്പിക്കുന്നതിന് ഒരു ഉദാഹരണം തിരഞ്ഞെടുക്കുക. ഇതുവരെ ഒന്നും അയച്ചിട്ടില്ല.</string>
+    <string name="template_live_battery">ഫോൺ ബാറ്ററി</string>
+    <string name="template_live_battery_desc">ടാസ്ക് പ്രവർത്തിക്കുമ്പോൾ ബാറ്ററി ലെവൽ കാണിക്കുക.</string>
+    <string name="template_charging_desc">ഒരു ചാർജിംഗ് കോംപാക്റ്റ് ബാർ കാണിക്കുക. അതിന്റെ Tasker നിങ്ങൾ ചാർജറിൽ പ്ലഗ് ഇൻ ചെയ്യുമ്പോൾ പ്രൊഫൈൽ അത് ചേർക്കുകയും നിങ്ങൾ അൺപ്ലഗ് ചെയ്യുമ്പോൾ അത് നീക്കംചെയ്യുകയും ചെയ്യുന്നു.</string>
+    <string name="template_brief_battery">സ്ക്വയർ ബാറ്ററി കാർഡ്</string>
+    <string name="template_brief_battery_desc">ഓവർവ്യൂവിൽ ഫോൺ ബാറ്ററി പ്രദർശിപ്പിക്കുക. മറ്റൊരു സ്ക്വയർ കാർഡ് ചേർക്കുക, അവ ഒരു വശത്ത് കാണിക്കുന്നു.</string>
+    <string name="template_room_climate">റൂം താപനില</string>
+    <string name="template_room_climate_desc">നിങ്ങളുടെ സ്വന്തം സെൻസറിൽ നിന്ന് ഒരു താപനില കാണിക്കുക.</string>
+    <string name="template_next_bus">അടുത്ത യാത്ര</string>
+    <string name="template_next_bus_desc">ഒരു ലൈൻ നമ്പർ കാണിക്കുകയും നിങ്ങളുടെ ടൈംടേബിളിൽ നിന്ന് സമയം കാത്തിരിക്കുകയും ചെയ്യുക.</string>
+    <string name="template_laundry">അലക്കും ചെയ്തു</string>
+    <string name="template_laundry_desc">അലക്കുകൾ എപ്പോൾ പ്രവർത്തിക്കുന്നു എന്ന് കാണിക്കുന്നു. കാർഡ് ഊരിമാറ്റാൻ ചെയ്ത ഒരു കാര്യം.</string>
+    <string name="template_flashlight_desc">ടോർച്ച് ടോഗിൾ ചെയ്യുന്നതിന് Tasker ഒരു ടാപ്പ് കൈകാര്യം ചെയ്യുക.</string>
+    <string name="template_timer_desc">ഉദാഹരണം കണക്ക്. യഥാർത്ഥ പുരോഗതി കാണിക്കുന്നതിന് ഒരു Tasker ദൈർഘ്യത്തിൽ നിന്ന് ഇത് പുതുക്കുക.</string>
+    <string name="template_low_battery_desc">കുറഞ്ഞ ബാറ്ററി പ്രൊഫൈൽ ഉപയോഗിച്ച് ഈ സാമ്പിൾ ഉപയോഗിക്കുക.</string>
+    <string name="template_buttons_desc">ഒരു ലിസ്റ്റ് പുതുക്കുകയോ മായ്ക്കുകയോ പോലുള്ള ടാസ്ക്കുകളിലേക്ക് ബട്ടൺ ഇവന്റുകൾ അയയ്ക്കുക.</string>
+    <string name="template_pages_desc">രാവിലെയും വൈകുന്നേരവും വ്യത്യസ്ത പേജുകൾ കാണിക്കുക.</string>
+    <string name="template_light_desc">ഒരു വെളിച്ചം ടോഗിൾ ചെയ്യുന്നതിന് Tasker ലെ അവലോകന പേജ് ടാപ്പ് കൈകാര്യം ചെയ്യുക.</string>
+    <string name="template_note_desc">ദ്വീപിൽ ഒരു ചെറിയ കുറിപ്പ് ലഭ്യമാണ്.</string>
+    <string name="template_stream_desc">ഒരു സ്ട്രീം ആരംഭിക്കുമ്പോൾ ബട്ടണുകൾ കാണിക്കുക. അവയെ ഒരു പ്രൊഫൈലിലേക്ക് ബന്ധിപ്പിക്കുക Tasker.</string>
+    <string name="template_music_desc">കളിക്കാരനിൽ പൊരുത്തപ്പെടുന്ന ട്രാക്കിനായി അധിക ഉള്ളടക്കം കാണിക്കുക.</string>
+    <string name="template_switch_desc">ഒരു ക്രമീകരണം മാറ്റുന്നതിന് Tasker ൽ ഒരു സ്വിച്ച് ഇവന്റ് കൈകാര്യം ചെയ്യുക.</string>
+    <string name="template_batch_desc">ഒരു കോംപാക്റ്റ് ബാറും ഒരു അവലോകന കാർഡും ഒരു Tasker പ്രവർത്തനത്തിൽ അയയ്ക്കുക.</string>
+    <string name="template_remove_desc">ഫ്ലാഷ്ലൈറ്റ് കോംപാക്റ്റ് ബാർ നീക്കം ചെയ്യുക, Android ടോർച്ച് അല്ല.</string>
+    <string name="symbol_material">മെറ്റീരിയൽ ഐക്കണുകൾ</string>
+    <string name="symbol_custom_value">ഇമോജി അല്ലെങ്കിൽ Tasker വേരിയബിൾ</string>
+    <string name="symbol_apply">ഉപയോഗിക്കുക</string>
+    <string name="symbol_clear">ചിഹ്നം നീക്കം ചെയ്യുക</string>
+    <string name="symbol_selected_icon">തിരഞ്ഞെടുത്ത ചിഹ്നം</string>
+    <string name="symbol_custom_tab">കസ്റ്റം</string>
+    <string name="symbol_search">തിരയൽ ഐക്കണുകൾ</string>
+    <string name="symbol_search_hint">ഉദാഹരണത്തിന്, ബാറ്ററി അല്ലെങ്കിൽ ക്ലോക്ക്</string>
+    <string name="symbol_no_matches">ആ തിരയലുമായി ഐക്കണുകൾ പൊരുത്തപ്പെടുന്നില്ല.</string>
+    <string name="builder_content_section">വിശദാംശങ്ങൾ</string>
+    <string name="builder_visibility_section">എന്താണ് പ്രദർശിപ്പിക്കേണ്ടത്</string>
+    <string name="builder_haptic_default">ഡിഫോൾട്ട്</string>
+    <string name="builder_haptic_off">ഓഫ്</string>
+    <string name="builder_haptic_custom">കസ്റ്റം</string>
+    <string name="builder_haptic_intensity">തീവ്രത: %1$d%%</string>
+    <string name="builder_haptic_type_subtle">സൂക്ഷ്മമായ</string>
+    <string name="builder_haptic_type_tick">ടിക്ക്</string>
+    <string name="builder_haptic_type_click">ക്ലിക്ക് ചെയ്യുക</string>
+    <string name="builder_haptic_type_double">ഇരട്ട</string>
+    <string name="builder_haptic_type_strong">ശക്തമായ</string>
+    <string name="builder_haptic_type_rumble">റംബിൾ</string>
+    <plurals name="symbol_result_count">
+        <item quantity="one">%1$d ചിഹ്നം</item>
+        <item quantity="other">%1$d ഐക്കണുകൾ</item>
+    </plurals>
+    <string name="template_profiles">Tasker പ്രൊഫൈലുകൾ</string>
+    <string name="profile_charging">ചാർജിംഗ് ഇൻഡിക്കേറ്റർ</string>
+    <string name="image_size_field_warning">ഈ ചിത്രം വളരെ വലുതാണ്, അത് ഒഴിവാക്കപ്പെടും. അത് സൂക്ഷിക്കാൻ ഒരു ചെറിയ ചിത്രം ഉപയോഗിക്കുക.</string>
+    <string name="image_size_variable_help" formatted="false">ഇമേജുകൾക്കായി, Base64 ഡാറ്റ അടങ്ങിയ %image പോലുള്ള ഒരു വേരിയബിൾ ഉപയോഗിക്കുക. Tasker ൽ എൻകോഡ് ചെയ്യുന്നതിന് മുമ്പ് ചിത്രം വലുപ്പം മാറ്റുകയോ കംപ്രസ് ചെയ്യുകയോ ചെയ്യുക.</string>
+    <string name="line_hint_disabled">ലൈൻ ഓഫ് ചെയ്തു. അയച്ചതിന് ശേഷം അത് കാണിക്കാൻ ആവശ്യപ്പെടുന്നതിന് മുമ്പ് ഇത് പ്രവർത്തനക്ഷമമാക്കുക.</string>
+    <string name="builder_hint_tasker_value">Tasker ചുമതല പ്രവർത്തിക്കുമ്പോൾ ഇത് പൂരിപ്പിക്കുന്നു. പ്രിവ്യൂ ലൈവ് മൂല്യങ്ങൾ ഉപയോഗിക്കുന്നില്ല.</string>
+    <string name="line_hint_enable_after_send">ഒരു ലൈൻ അനുവദിക്കുന്നത് അത് തുറക്കില്ല. ഇത് ഹ്രസ്വമായി കാണിക്കുന്നതിന്, “അയച്ചതിനുശേഷം ലൈൻ കാണിക്കുക” ഓണാക്കുക, തുടർന്ന് ഘടകം അയയ്ക്കുക.</string>
+    <string name="line_hint_add_content">ലൈനിൽ പ്രദർശിപ്പിക്കാൻ ഒന്നുമില്ല. ലൈൻ ടെക്സ്റ്റ്, കോംപാക്റ്റ് ബാർ ടെക്സ്റ്റ് അല്ലെങ്കിൽ ഒരു ഐക്കൺ ചേർക്കുക.</string>
+    <string name="line_hint_host_controls">ലൈൻ പ്രത്യക്ഷപ്പെടുന്നതിന്, Essentials ൽ “ലൈൻ പീക്ക്” ഓണാക്കുക.</string>
+    <string name="builder_pill_options">ചെറിയ ബാർ</string>
+    <string name="builder_brief_options">അവലോകനം കാർഡ്</string>
+    <string name="builder_expanded_options">വിപുലീകരിച്ച കാഴ്ച ക്രമീകരണങ്ങൾ</string>
+    <string name="builder_brief_panel_options">കാർഡ് തുറക്കുമ്പോൾ കാണിച്ചിരിക്കുന്ന പേജ്</string>
+    <string name="builder_brief_custom_content">കസ്റ്റം കാർഡ് ഉള്ളടക്കം</string>
+    <string name="builder_pill_appearance">കോംപാക്റ്റ് ബാർ രൂപം</string>
+    <string name="builder_player_lighting">ലൈറ്റിംഗ് ഇഫക്റ്റുകൾ</string>
+    <string name="builder_feedback_count">ഫീഡ്ബാക്ക് (%1$d</string>
+    <string name="builder_feedback_title">ഫീഡ്‌ബാക്ക്</string>
+    <string name="builder_feedback_none">പ്രശ് നങ്ങളൊന്നും കണ്ടെത്തിയില്ല.</string>
+    <string name="builder_feedback_fix">ആവശ്യങ്ങൾ പരിഹരിക്കുന്നു</string>
+    <string name="builder_feedback_display">പരിധികൾ പ്രദർശിപ്പിക്കുക</string>
+    <string name="builder_feedback_results">സമീപകാല ഫലങ്ങൾ</string>
+    <string name="builder_feedback_tips">അറിഞ്ഞതിൽ സന്തോഷം</string>
+    <string name="builder_expand_preview">പ്രിവ്യൂ വിപുലീകരിക്കുക</string>
+    <string name="builder_collapse_preview">തകർന്ന പ്രിവ്യൂ</string>
+    <string name="builder_preview_expanded">വിപുലീകരിച്ചു</string>
+    <string name="builder_preview_collapsed">തകര് ന്നു</string>
+    <string name="symbol_source_emoji">ഇമോജി</string>
+    <string name="symbol_source_image">ചിത്രം</string>
+    <string name="image_source_file">ഒരു ഫയലില് നിന്ന്</string>
+    <string name="image_source_web">വെബിൽ നിന്ന്</string>
+    <string name="image_source_variable">ഒരു വേരിയബിൾ മുതൽ Tasker</string>
+    <string name="image_source_choose_file">ഇമേജ് ഫയല് തെരഞ്ഞെടുക്കുക</string>
+    <string name="image_source_link">നേരിട്ടുള്ള ഇമേജ് ലിങ്ക്</string>
+    <string name="image_source_web_help">ഇമേജിലേക്ക് ഒരു HTTPS ലിങ്ക് ഉപയോഗിക്കുക. അപ്ലിക്കേഷൻ ഒരു പ്രത്യേക ഫയൽ സംരക്ഷിക്കുന്നില്ല.</string>
+    <string name="image_source_link_invalid">നേരിട്ടുള്ള HTTPS ഇമേജ് ലിങ്ക് ഉപയോഗിക്കുക.</string>
+    <string name="image_source_use_link">ലിങ്കിൽ നിന്ന് ചിത്രം ഉപയോഗിക്കുക</string>
+    <string name="image_source_search_web">വെബ് തിരയുക</string>
+    <string name="image_source_no_browser">ഒരു ബ്രൌസർ തുറക്കാൻ കഴിയില്ല.</string>
+    <string name="image_source_working">ചിത്രം തയ്യാറാക്കൽ-</string>
+    <string name="image_source_file_failed">ഈ ചിത്രം തുറക്കാൻ കഴിഞ്ഞില്ല. ഒരു ചെറിയ ഫയൽ അല്ലെങ്കിൽ മറ്റൊരു ഫോർമാറ്റ് ശ്രമിക്കുക.</string>
+    <string name="image_source_web_failed">ചിത്രം തെരഞ്ഞെടുത്തു</string>
+    <string name="image_source_selected">വിപുലീകരിച്ച കാഴ്ചയ്ക്കായി ചിത്രം. ഒരു ഫയൽ തിരഞ്ഞെടുക്കുക, ഒരു വെബ് ലിങ്ക് ഉപയോഗിക്കുക അല്ലെങ്കിൽ Base64 ഇമേജ് ഡാറ്റയിലേക്ക് Tasker വേരിയബിൾ സജ്ജമാക്കുക.</string>
+    <string name="symbol_image_value">Base64 ചിത്രം അല്ലെങ്കിൽ വേരിയബിൾ</string>
+    <string name="symbol_image_help" formatted="false">Base64 ഒരു ചിത്രം ഒട്ടിക്കുക അല്ലെങ്കിൽ %icon പോലുള്ള ഒരു വേരിയബിൾ നൽകുക. Tasker ൽ, ഇത് Base64 ഡാറ്റയിലേക്ക് സജ്ജമാക്കുക.</string>
+    <string name="symbol_image_invalid">ഈ ചിത്രം വായിക്കാൻ കഴിഞ്ഞില്ല. Base64 പരിശോധിക്കുക അല്ലെങ്കിൽ ഒരു Tasker വേരിയബിൾ നൽകുക.</string>
+    <string name="builder_back_to_all_options">ഓപ്ഷനുകളിലേക്ക് മടങ്ങുക</string>
+    <string name="builder_back_to_category">വിഭാഗത്തിലേക്ക് മടങ്ങുക</string>
+    <string name="preview_interaction_pill">ചെറിയ ബാർ</string>
+    <string name="preview_interaction_line">ടെക്സ്റ്റ് ലൈൻ</string>
+    <string name="page_previous">മുന് കാലങ്ങള്</string>
+    <string name="page_next">അടുത്തത്</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

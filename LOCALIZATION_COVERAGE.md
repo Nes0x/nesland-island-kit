@@ -1,12 +1,14 @@
 # Shared locale coverage
 
-Exact English and Polish matches, or unambiguous English phrases and common controls, reuse vetted translations from Nesland. Missing text falls back to English; this does not imply full translation.
+Nesland and Tasker Island Integration use the same editor translations in 41 locales. Each locale covers 273 entries in `island-cards-core` and 383 in `island-cards-ui`, including the icon count plural. Six JSON templates are excluded because they contain Tasker commands.
+
+English and Polish are the primary languages. The other 39 locales combine community contributions and machine-assisted translations. Coverage measures the presence of resources. Native speaker review and on-device layout checks are still useful.
+
+Edit `localized.xml` or the relevant feature file in each language folder. The import script keeps these translations and writes compatible matches from Nesland to `shared_compatible_strings.xml`. Only those imported entries are counted below.
 
 | Module | Imported entries across community languages |
 | --- | ---: |
 | island-cards-core | 150 |
 | island-cards-ui | 227 |
 | island-tasker-plugin | 0 |
-| TaskerIslandIntegration | 126 |
-
-The shared editor adds five manually maintained labels in each of the 39 community locales. These 195 entries are separate from imported strings. Review idiom and wrapping on devices before claiming complete language support.
+| TaskerIslandIntegration | 102 |

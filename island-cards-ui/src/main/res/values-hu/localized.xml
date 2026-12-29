@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">Nem sikerült elolvasni a konfigurációt. Ellenőrizze a JSON.</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">Szerkesztő</string>
+    <string name="builder_step_content">Tartalom</string>
+    <string name="builder_step_options">Beállítások</string>
+    <string name="builder_step_export">Exportálás</string>
+    <string name="builder_next">Tovább</string>
+    <string name="builder_test">Teszt a szigeten</string>
+    <string name="builder_test_short">Tesztelés</string>
+    <string name="builder_exit">Kilépés építő</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">Rend módosítása</string>
+    <string name="builder_drag_order_hint">Húzza a fogantyúkat a sorrend megváltoztatásához, majd mentse.</string>
+    <string name="builder_order_unnamed_item">Elem %1$d</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">Módosítsa az alkalmazás szövegét az Ön nyelvén. A módosítások ezen az eszközön maradnak.</string>
+    <string name="local_translation_edit_mode">Tartsa lenyomva a vezérlőt vagy a címkét a fordításhoz</string>
+    <string name="local_translation_visible">Használd a fordításaimat</string>
+    <string name="local_translation_count">A módosítások: %1$d</string>
+    <string name="local_translation_english">Angol eredeti</string>
+    <string name="local_translation_value">A fordítás</string>
+    <string name="local_translation_invalid">Tartsa meg az összes formázási jelölőt, és írjon be néhány szöveget.</string>
+    <string name="local_translation_reset">Eredeti szöveg visszaállítása</string>
+    <string name="local_translation_reset_all">Az összes eredeti szöveg visszaállítása</string>
+    <string name="local_translation_reset_confirm">Távolítsa el a módosításokat az aktuális nyelvhez?</string>
+    <string name="local_translation_sequential">Fordítsd le egyenként</string>
+    <string name="local_translation_progress">%1$d %2$d</string>
+    <string name="local_translation_next">Mentés és következő</string>
+    <string name="local_translation_previous">Előző</string>
+    <string name="local_translation_skip">Kihagyás</string>
+    <string name="local_translation_complete">Elérted a katalógus végét.</string>
+    <string name="local_translation_done">Kész</string>
+    <string name="local_translation_export">A fordítások exportálása</string>
+    <string name="local_translation_exported">Elmentett fordítások</string>
+    <string name="local_translation_export_error">Nem sikerült menteni a fájlt</string>
+    <string name="local_translation_github">Hozzájárulás GitHub</string>
+    <string name="local_translation_github_info">Exportálja a XML fájlt, és nyissa meg a projektet a GitHub -en, ha van hozzáférése. Hozzon létre saját villát és húzókérést. Csak te döntöd el, hogy mit nyújts be.</string>
+    <string name="local_translation_browser_error">Nem sikerült kinyitni GitHub</string>
+    <string name="local_translation_missing_only">Csak hiányzó csomagban lévő fordítások</string>
+    <string name="local_translation_missing_entry">Hiányzó fordítás az alkalmazásban</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">Rendszer</string>
+    <string name="theme_light">Világos</string>
+    <string name="theme_dark">Sötét</string>
+    <string name="plugin_event_support">A kiválasztott esemény elindítja a feladatot. Az elérhető események a szigetet megjelenítő alkalmazástól függenek.</string>
+    <string name="plugin_optional_filters">Hagyjon üresen egy mezőt, hogy bármilyen értéknek megfeleljen.</string>
+    <string name="plugin_kind">Elem típusa</string>
+    <string name="plugin_all">Minden</string>
+    <string name="plugin_key">Elemazonosító</string>
+    <string name="plugin_identifier">Gomb vagy kapcsoló azonosító</string>
+    <string name="plugin_open_builder">Szerkesztő megnyitása</string>
+    <string name="plugin_task_variables">Feladatváltozók</string>
+    <string name="plugin_save">Mentés Tasker</string>
+    <string name="plugin_event_type">Esemény típusa</string>
+    <string name="plugin_event_open_description">Essentials kérte, hogy nyissa ki az elemet. A kilátás még mindig rejtve lehet.</string>
+    <string name="plugin_event_view_description">A nézet újbóli megnyitása ismét elindíthatja az eseményt. Zárása megtartja az elemet.</string>
+    <string name="plugin_event_dismiss_description">A kilátást egy gesztus zárta le. Az elem még mindig menthető.</string>
+    <string name="plugin_event_timeout_description">Az időzítő véget ért ehhez a nézethez. Az elem még mindig menthető.</string>
+    <string name="plugin_event_expire_description">Az elemet eltávolították, amikor lejárt az ideje.</string>
+    <string name="plugin_event_any_description">Futtatja a feladatot minden egyes eseményhez.</string>
+    <string name="plugin_query_prompt">Mit akarsz ellenőrizni?</string>
+    <string name="plugin_choose_query">Válasszon lekérdezést</string>
+    <string name="plugin_active_entry_description">Egy elem aktív, miközben elmentik és le nem járnak, még akkor is, ha rejtve vannak.</string>
+    <string name="color_custom">Egyedi szín</string>
+    <string name="color_hue">Színárnyalat</string>
+    <string name="color_saturation">Telítettség</string>
+    <string name="color_brightness">Fényesség</string>
+    <string name="color_opacity">Átláthatatlanság</string>
+    <string name="color_fine_adjust">Finom beállítások</string>
+    <string name="color_hex">HEX szín</string>
+    <string name="color_apply">Szín használata</string>
+    <string name="color_use_variable">Használjon változót</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">Adjon meg egy változónevet, például %1$s. A művelet előtt állítsa be Tasker-be ezen értékek egyikére.\n%2$s</string>
+    <string name="variable_list_hint">Megadhat egy változónevet, például %1$s. Állítsa be Tasker egy ilyen JSON tömbbe.\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">Adjon meg egy nevet, például %status, és állítsa olyan szövegre, mint a Ready in Tasker.</string>
+    <string name="variable_id_hint" formatted="false">Használjon olyan változót, mint a %element_id. A Tasker-ban állítsa az elem pontos azonosítójára.</string>
+    <string name="variable_progress_hint" formatted="false">Használjon egy egész számot 0-tól 100-ig százalékjel nélkül. Például az %BATT megadja az akkumulátor töltöttségi szintjét.</string>
+    <string name="variable_priority_hint" formatted="false">Essentials egész számokat használ 11-től 100-ig. Állítsa például a %priority értéket 30-ra.</string>
+    <string name="variable_height_hint" formatted="false">Használjon egy egész számot a dp utótag nélkül. Például állítsa a %height-et 120-ra.</string>
+    <string name="variable_seconds_hint" formatted="false">Használjon egész másodperceket. Például állítsa az %seconds-et 60-ra egy percre.</string>
+    <string name="variable_peek_hint" formatted="false">Állítson be egy olyan változót, mint az %duration 0-ra vagy egy egész szám 1000-ről 8000-re, pl. 2000 2 másodpercig.</string>
+    <string name="variable_decimal_hint" formatted="false">Használjon ezredmásodperceket és egy tizedesvesszőt. Állítsa például az %pulse értéket 500,5-re.</string>
+    <string name="variable_emoji_hint" formatted="false">Például írja be az %symbol szót itt, és állítsa 🔋-ra Tasker-ban.</string>
+    <string name="variable_json_hint" formatted="false">A JSON-ben tegye a változóneveket idézőjelekbe. Például használja a {\\\"text\\\":\\\"%BATT\\\"} gombot az akkumulátor töltöttségi szintjének megjelenítéséhez.</string>
+    <string name="color_tasker_variable">Tasker változó</string>
+    <string name="color_tasker_variable_hint" formatted="false">Adjon meg egy változót, például %card_color. Amikor a Tasker futtatja a feladatot, a változónak szüksége van egy színkódra, például #1E88E5.</string>
+    <string name="palette_custom">Egyedi</string>
+    <string name="palette_forest">Erdő</string>
+    <string name="palette_ocean">Óceán</string>
+    <string name="palette_lavender">Levendula</string>
+    <string name="palette_rose">Rose-tól</string>
+    <string name="palette_graphite">Grafit</string>
+    <string name="palette_system">Rendszerszínek</string>
+    <string name="choose_form_color_for">Válasszon színt a %1$s</string>
+    <string name="form_color_default">Alapértelmezett</string>
+    <string name="form_color_host">Essentials háttér</string>
+    <string name="form_color_transparent">Átlátható</string>
+    <string name="builder_mode_item_description">Egy kis elem a fényképezőgép mellett, például az akkumulátor töltöttségi szintje.</string>
+    <string name="builder_mode_brief_description">Egy áttekintő kártya, amely gombokkal nyithatja meg az oldalt.</string>
+    <string name="builder_mode_attach_description">Egy panel a zenelejátszó alatt.</string>
+    <string name="builder_mode_option_description">Egy kapcsoló Essentials, amely Tasker-t mond, amikor az állapota megváltozik.</string>
+    <string name="builder_mode_action_description">Irányítsd a szigetet, például egy kompakt rúd bővítésével vagy egy elem eltávolításával.</string>
+    <string name="builder_choice_default">Alapértelmezett</string>
+    <string name="builder_choice_yes">Igen</string>
+    <string name="builder_choice_no">Nem</string>
+    <string name="builder_choice_accent">Sziget akcentus</string>
+    <string name="builder_choice_warning">Riasztás színe</string>
+    <string name="builder_choice_original_colors">Eredeti ikon szín</string>
+    <string name="builder_choice_dynamic">Dinamikus</string>
+    <string name="builder_choice_pinned">Rögzítve</string>
+    <string name="preview_audio_fallback">Amikor nincs pályacím egyezés</string>
+    <string name="preview_audio_track">A „%1$s” számhoz</string>
+    <string name="plugin_island_action">Sziget akció</string>
+    <string name="plugin_island_query">Információk beszerzése</string>
+    <string name="query_installed">Telepítve van Essentials?</string>
+    <string name="query_connected">Csatlakozás Essentials</string>
+    <string name="query_version">Essentials verzió</string>
+    <string name="query_fork">Régebbi verzió keresése</string>
+    <string name="query_active">Egy elem aktív?</string>
+    <string name="query_items">Aktív elemek listája</string>
+    <string name="plugin_json">Egyéni JSON</string>
+    <string name="plugin_anyevent">Szigetesemény</string>
+    <string name="event_any">Bármilyen esemény</string>
+    <string name="event_tap">Koppintás</string>
+    <string name="event_card_tap">Érintse meg az áttekintő kártyát</string>
+    <string name="event_long">Hosszú érintés</string>
+    <string name="event_background_tap">Háttér megtekintése koppintva</string>
+    <string name="event_open">Nyílt kérés Essentials</string>
+    <string name="event_button">Megnyomva a gomb</string>
+    <string name="event_input">Beküldött szöveg</string>
+    <string name="event_page">Oldal megváltozott</string>
+    <string name="event_switch">A váltás megváltozott</string>
+    <string name="event_shown">Megjelent a nézet</string>
+    <string name="event_hidden">A nézet eltűnt</string>
+    <string name="event_dismiss">Elutasítva a gesztus</string>
+    <string name="event_timeout">Időzített megtekintés</string>
+    <string name="event_expire">Elem lejárt</string>
+    <string name="plugin_installedstate">Essentials telepített</string>
+    <string name="plugin_connectedstate">Essentials csatlakoztatva</string>
+    <string name="plugin_forkstate">Régebbi verzió telepítve</string>
+    <string name="plugin_activestate">Elem aktív</string>
+    <string name="inline_flashlight_70396801" formatted="false">Zseblámpa</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">Távolítsa el a zseblámpa kompakt rúdját</string>
+    <string name="inline_battery_c7c51a33" formatted="false">Akkumulátor</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"Akkumulátor\",\"line_end\":\"Csatlakoztassa a töltőt\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"Pizza\",\"line_end\":\"12 perc balra\",\"exp_title\":\"Pizza a sütőben\",\"exp_progress\":\"40\",\"exp_buttons\":\"Több idő=more;Kész=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"Élő közvetítés\",\"exp_body\":\"A patak csak most kezdődött.\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"Megnézés=youtube@remove;Később=later@collapse;Bezárás=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">Megjegyzés</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"Megjegyzés\",\"exp_title\":\"Gyors megjegyzés\",\"exp_input\":\"Írd be itt…\",\"exp_input_button\":\"Mentés\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">Ellenőrzőlista gombok</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"Ma\",\"subtitle\":\"3 feladat\",\"emoji\":\"📋\",\"exp_buttons\":\"Frissítés=refresh;Kész=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">Fényvezérlés</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"Lámpa\",\"subtitle\":\"Koppintson a gombra a kapcsolóhoz\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">Nyomvonal részletei</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"Pálya címe\",\"exp_title\":\"Dalszövegek\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">Napi terv</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Napi terv\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"Reggel\",\"exp_body\":\"Feladatok előkészítése\"},{\"exp_title\":\"Délután\",\"exp_body\":\"Ellenőrizze az előrehaladást\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">Kompakt rúd és kártya együtt</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"Kész\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Napi terv\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"Csendes üzemmód\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">%1$s lépés %2$s · %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">Helyes JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">Hagyd ki ezeket a mezőket</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">Mit szeretnél alkotni?</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">Adjon meg egy változónevet a %-től kezdve, például %BATT az akkumulátor töltöttségi szintjén. A saját változók esetében használja a Variable Set parancsot a Tasker mezőben a bővítmény művelete előtt.</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">Kezdje egy sablonnal</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">Több módja a kezdésnek</string>
+    <string name="inline_library_7fbb546c" formatted="false">Könyvtár</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">Behozatal JSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">Tiszta forma</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">Nes0x-funkciók hozzáadása</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">További műveletek a kártyaoldal megnyitása után</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">Konfigurációs részletek</string>
+    <string name="inline_active_fields_681a355f" formatted="false">Mezők mellékelve</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">JSON Megjelenítés</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">Másolás JSON csak</string>
+    <string name="inline_templates_319428a4" formatted="false">Sablonok</string>
+    <string name="inline_close_573daf18" formatted="false">Bezárás</string>
+    <string name="inline_label_39d86997" formatted="false">Címke</string>
+    <string name="inline_value_c0a60e09" formatted="false">Érték</string>
+    <string name="inline_text_3f7b586c" formatted="false">Szöveg</string>
+    <string name="inline_actions_7c98da5b" formatted="false">Akciók</string>
+    <string name="inline_remove_1eefacec" formatted="false">Eltávolítás</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">Mező hozzáadása</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">Bejegyzés hozzáadása</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">Oldal hozzáadása</string>
+    <string name="inline_add_button_b49ead73" formatted="false">Hozzáadás gomb</string>
+    <string name="inline_add_row_2a03a950" formatted="false">Sor hozzáadása</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">Adja meg a gombcímkéket</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">Adja meg a sorcímkéket</string>
+    <string name="inline_loaded_b73f304a" formatted="false">Betöltve.</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">Kihagyott mezők</string>
+    <string name="inline_invalid_json_1_s_af89acca">Érvénytelen JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">opció · %id = kapcsolóazonosító, %value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">long · Tasker nem kap eseményt, ha Essentials kezeli a hosszú megnyomás</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">Koppintson a · elemre, amikor megnyílik a kártyaoldal</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">bemenet · %value = beküldött szöveg</string>
+    <string name="inline_empty_cbd61297" formatted="false">(üres)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">oldal · %value = oldalszám</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">Válassz egy műveletet.</string>
+    <string name="inline_field_too_long">Ne használjon több, mint %1$d karaktert.</string>
+    <string name="inline_collapse_46838b30" formatted="false">Összeomlás</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">Bővítse</string>
+    <string name="inline_expanded_aeea3495" formatted="false">Bővített</string>
+    <string name="inline_collapsed_3f545724" formatted="false">Összeesett</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker változó</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">Ezzel az azonosítóval és típussal törli az elemet.</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">Eltávolítja a kiegészítő által mentett elemeket. Minden típus eltávolítja az összes elemét, nem pedig a sziget többi részét.</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">Újra közzéteszi a mentett bejegyzéseket és beállításokat.</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">Elmenti és elküldi az összes elemet együtt.</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">Kéri Essentials a megnyitást Tasker Island Integration. Mindkét alkalmazásnak lehetővé kell tennie a szigetről való megnyitást.</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">A sziget színét használja. Az automatikus színekkel illeszkedik a borítóhoz.</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">A figyelmeztető színt használja Essentials-től.</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">Az eredeti színek változatlanul hagyják az ikont.</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">Oldal megjelenítése</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">Küldés és show</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">Küldés és összeomlás</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">Műveletek a végrehajtási sorrendben</string>
+    <string name="action_sequence_add">Művelet hozzáadása</string>
+    <string name="action_sequence_empty">Adjon hozzá műveleteket abban a sorrendben, amelyet futtatniuk kell.</string>
+    <string name="action_sequence_edit_text">Szerkesztés szövegként</string>
+    <string name="action_sequence_hide_text">Szövegszerkesztő elrejtése</string>
+    <string name="action_sequence_order_hint">A műveletek felülről lefelé futnak. A sorrend megváltoztatásához használja a nyilakat.</string>
+    <string name="action_sequence_variable_note">Az automatizálási alkalmazás ezt a változót a művelet futtatása előtt állítja be. Rendelkezésre álló intézkedések · %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">Csatlakozás a +-hoz. Az %actions beállítást callback értékre is beállíthatja a Tasker-ban egy esemény elküldéséhez.</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">Gombok (legfeljebb 4)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker minden sajtóban megkapja a %ti_id és a %ti_value értéket, még cselekvés nélkül is.</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">Gomb címke</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">Gomb azonosító</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">Érték (opcionális)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">Eltávolítás gomb</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">Címke- és értéksorok. A szerkesztő JSON-re vált a ; vagy =-ot tartalmazó címkék vagy értékek esetében.</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">Sor eltávolítása</string>
+    <string name="inline_add_row_8184648e" formatted="false">Sor hozzáadása</string>
+    <string name="inline_timer_077434ef" formatted="false">Időzítő</string>
+    <string name="inline_stream_1a753dd5" formatted="false">Stream</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">Segítség a %1$s</string>
+    <string name="more_for">További lehetőségek %1$s</string>
+    <string name="default_pill">Alapértelmezett (kompakt sáv)</string>
+    <string name="keep_current">Tartsa naprakészen</string>
+    <string name="command_expand">Kéri Essentials, hogy nyissa meg a kompakt sáv kibővített nézetét. Várjon 30 másodpercet, mielőtt újra próbálkozna.</string>
+    <string name="all_types">Minden elemtípus</string>
+    <string name="compatibility">Az Essentials egyéb változatai</string>
+    <string name="portable_explanation">Az időzítő és a húzás műveleteinek exportálása is. Ezek csak a Nes0x kompatibilis verzióiban működnek.</string>
+    <string name="filters">Szűrők</string>
+    <string name="filter_conflict">A szűrő nem egyezik meg ezzel az eseménysel. Törölje, vagy válasszon másik eseményt.</string>
+    <string name="switch_id">Kapcsoló azonosító</string>
+    <string name="query_result">Eredmény %1$s</string>
+    <string name="query_default_key">Hagyja üresen az „default” azonosító használatát.</string>
+    <string name="cell_id">Cellaazonosító</string>
+    <string name="tasker_data">Tasker adatok</string>
+    <string name="choose_command">Mi történjen?</string>
+    <string name="edit_list_text">Szerkesztés szövegként</string>
+    <string name="json_or_variable">JSON vagy Tasker változó</string>
+    <string name="list_variable">%1$s változóból</string>
+    <string name="review_failed">Nem tudtam befejezni. Ellenőrizze a mentett elemeket, mielőtt újra megpróbálná.</string>
+    <string name="warn_both_hidden">Mind a kompakt rúd, mind a vonal rejtve van. Engedélyezzen legalább egyet az Opciókban.</string>
+    <string name="warn_expand_priority">Mindkét lehetőség be van kapcsolva. A panel megnyitása elsőbbséget élvez a vonal megjelenítésével szemben.</string>
+    <string name="after_send_variable_conflict">Ha a Tasker mindkét beállítást bekapcsolja, a kibővített nézet elsőbbséget élvez.</string>
+    <string name="warn_slots">Az ikon és az első szöveg kitölti mindkét helyet. A második szöveg megjelenítéséhez távolítsa el az egyiket.</string>
+    <string name="warn_cells">Az egyéni cellák helyettesítik a szabványos kompakt sáv szövegét és ikonját. Távolítsa el a cellákat, hogy helyreállítsa őket.</string>
+    <string name="warn_expanded">A kibővített tartalom ki lesz hagyva. Engedélyezze a kibővített nézet használatát.</string>
+    <string name="warn_timer">Az időzítő ki van kapcsolva. Törölje az időtartamot, vagy adjon meg 1-86400 másodpercet a művelet használatához.</string>
+    <string name="warn_swipe">A művelet használatához kapcsolja be a Bezárás pöccintéssel lehetőséget.</string>
+    <string name="warn_page">Az oldal ki van kapcsolva. Kapcsolja be az oldalvezérlők és -műveletek használatához.</string>
+    <string name="warn_expire">Állítson be egy eltávolító időzítőt. Enélkül ez az akció nem fog lezajlani.</string>
+    <string name="warn_pages">Adjon hozzá legalább két oldalt az oldalmódosítási művelet használatához.</string>
+    <string name="warn_input">Adjon meg egy felszólítást, hogy adjon hozzá egy szövegmezőt a panelhez.</string>
+    <string name="builder_shape_wide">Széles</string>
+    <string name="builder_shape_square">Négyzet</string>
+    <string name="brief_shape_preview">A kijelölt alakzat előnézete</string>
+    <string name="template_group_brief">Áttekintő kártyák</string>
+    <string name="template_group_other">Egyéb</string>
+    <string name="template_intro">Válasszon egy példát az űrlap kitöltéséhez. Még semmit sem küldtek.</string>
+    <string name="template_live_battery">Telefon akkumulátor</string>
+    <string name="template_live_battery_desc">A feladat lejártakor mutassa meg az akkumulátor töltöttségi szintjét.</string>
+    <string name="template_charging_desc">Mutasson egy töltő kompakt sávot. Tasker profilja hozzáadja, amikor csatlakoztatja a töltőt, és eltávolítja, amikor kihúz.</string>
+    <string name="template_brief_battery">Négyzet alakú akkumulátor kártya</string>
+    <string name="template_brief_battery_desc">A telefon akkumulátorát mutatja az Áttekintésben. Adjon hozzá egy másik négyzet alakú kártyát, hogy egymás mellett mutassa őket.</string>
+    <string name="template_room_climate">Szobahőmérséklet</string>
+    <string name="template_room_climate_desc">Mutasson egy hőmérsékletet a saját érzékelőjétől.</string>
+    <string name="template_next_bus">Következő indulás</string>
+    <string name="template_next_bus_desc">Mutasson egy sorszámot és várakozási időt a menetrendből.</string>
+    <string name="template_laundry">A mosás kész</string>
+    <string name="template_laundry_desc">Megmutatja, ha a mosás befejeződött. Koppintson a Kész elemre a kártya eltávolításához.</string>
+    <string name="template_flashlight_desc">Kezelje a Tasker koppintást a fáklya átkapcsolásához.</string>
+    <string name="template_timer_desc">Példa visszaszámlálás. Frissítse fel egy Tasker időzítőből, hogy valódi előrehaladást mutasson.</string>
+    <string name="template_low_battery_desc">Használja ezt a mintát alacsony akkumulátorprofillal.</string>
+    <string name="template_buttons_desc">Küldjön gombos eseményeket olyan feladatokra, mint például a lista frissítése vagy törlése.</string>
+    <string name="template_pages_desc">Mutasson külön reggeli és délutáni oldalakat.</string>
+    <string name="template_light_desc">Kezelje az áttekintő oldalt érintse meg a Tasker gombot a fény váltásához.</string>
+    <string name="template_note_desc">Tartson egy rövid megjegyzést a szigeten.</string>
+    <string name="template_stream_desc">Gombok megjelenítése, amikor egy adatfolyam elindul. Csatlakoztassa őket egy Tasker profilhoz.</string>
+    <string name="template_music_desc">Mutasson extra tartalmat a megfelelő zeneszámhoz a lejátszóban.</string>
+    <string name="template_switch_desc">Kezelje a kapcsoló eseményét a Tasker -ben a beállítás módosításához.</string>
+    <string name="template_batch_desc">Küldjön egy kompakt sávot és egy áttekintő kártyát egy Tasker műveletben.</string>
+    <string name="template_remove_desc">Távolítsa el a zseblámpa kompakt sávját, ne a Android fáklyát.</string>
+    <string name="symbol_material">Anyag ikonok</string>
+    <string name="symbol_custom_value">Emoji vagy Tasker változó</string>
+    <string name="symbol_apply">Használat</string>
+    <string name="symbol_clear">Eltávolítás ikon</string>
+    <string name="symbol_selected_icon">Kiválasztott ikon</string>
+    <string name="symbol_custom_tab">Egyedi</string>
+    <string name="symbol_search">Keresés ikonok</string>
+    <string name="symbol_search_hint">Például az akkumulátor vagy az óra</string>
+    <string name="symbol_no_matches">Egyetlen ikon sem egyezik a kereséssel.</string>
+    <string name="builder_content_section">Részletek</string>
+    <string name="builder_visibility_section">Mit kell mutatni</string>
+    <string name="builder_haptic_default">Alapértelmezett</string>
+    <string name="builder_haptic_off">Ki</string>
+    <string name="builder_haptic_custom">Egyedi</string>
+    <string name="builder_haptic_intensity">Intenzitás: %1$d%%</string>
+    <string name="builder_haptic_type_subtle">Finom</string>
+    <string name="builder_haptic_type_tick">Kullancs</string>
+    <string name="builder_haptic_type_click">Kattintson</string>
+    <string name="builder_haptic_type_double">Dupla</string>
+    <string name="builder_haptic_type_strong">Erős</string>
+    <string name="builder_haptic_type_rumble">Rumble</string>
+    <plurals name="symbol_result_count">
+        <item quantity="one">%1$d ikon</item>
+        <item quantity="other">%1$d ikon</item>
+    </plurals>
+    <string name="template_profiles">Tasker profilok</string>
+    <string name="profile_charging">Töltésjelző</string>
+    <string name="image_size_field_warning">Ez a kép túl nagy, és kihagyják. Használjon kisebb képet, hogy megtartsa.</string>
+    <string name="image_size_variable_help" formatted="false">Képek esetén használjon olyan változót, mint a %image, amely Base64 adatokat tartalmaz. Méretezze át vagy tömörítse a képet, mielőtt kódolná a Tasker mezőbe.</string>
+    <string name="line_hint_disabled">A vonal ki van kapcsolva. Engedélyezze, mielőtt megkérné, hogy mutassa meg a küldés után.</string>
+    <string name="builder_hint_tasker_value">Tasker kitölti ezt, amikor a feladat fut. Az előnézet nem használ élő értékeket.</string>
+    <string name="line_hint_enable_after_send">Ha megengedsz egy vonalat, az nem nyitja meg. Ha röviden szeretné megjeleníteni, kapcsolja be a „Sor megjelenítése küldés után” lehetőséget, majd küldje el az elemet.</string>
+    <string name="line_hint_add_content">Nincs semmi, amit meg lehetne mutatni a vonalon. Adjon hozzá sorszöveget, kompakt sávszöveget vagy ikont.</string>
+    <string name="line_hint_host_controls">Ahhoz, hogy a vonal megjelenjen, kapcsolja be a „Line peek” Essentials-ben.</string>
+    <string name="builder_pill_options">Kompakt sáv</string>
+    <string name="builder_brief_options">Áttekintő kártya</string>
+    <string name="builder_expanded_options">Kibővített nézet beállításai</string>
+    <string name="builder_brief_panel_options">A kártya megnyitásakor megjelenő oldal</string>
+    <string name="builder_brief_custom_content">Egyedi kártyatartalom</string>
+    <string name="builder_pill_appearance">Kompakt rúd megjelenése</string>
+    <string name="builder_player_lighting">Világítási hatások</string>
+    <string name="builder_feedback_count">Visszajelzés (%1$d)</string>
+    <string name="builder_feedback_title">Visszajelzés</string>
+    <string name="builder_feedback_none">Nem találtak problémát.</string>
+    <string name="builder_feedback_fix">Meg kell javítani</string>
+    <string name="builder_feedback_display">Kijelzőkorlátok</string>
+    <string name="builder_feedback_results">Legutóbbi eredmények</string>
+    <string name="builder_feedback_tips">Jó tudni</string>
+    <string name="builder_expand_preview">Az előnézet kiterjesztése</string>
+    <string name="builder_collapse_preview">Összecsukás előnézet</string>
+    <string name="builder_preview_expanded">Bővített</string>
+    <string name="builder_preview_collapsed">Összeesett</string>
+    <string name="symbol_source_emoji">Emoji</string>
+    <string name="symbol_source_image">Kép</string>
+    <string name="image_source_file">Egy fájlból</string>
+    <string name="image_source_web">A webről</string>
+    <string name="image_source_variable">Egy Tasker változóból</string>
+    <string name="image_source_choose_file">Képfájl kiválasztása</string>
+    <string name="image_source_link">Közvetlen kép link</string>
+    <string name="image_source_web_help">Használjon HTTPS-hivatkozást magára a képre. Az alkalmazás nem ment külön fájlt.</string>
+    <string name="image_source_link_invalid">Használjon közvetlen HTTPS-képhivatkozást.</string>
+    <string name="image_source_use_link">Kép használata a hivatkozásból</string>
+    <string name="image_source_search_web">Keresés az interneten</string>
+    <string name="image_source_no_browser">Nem sikerült megnyitni a böngészőt.</string>
+    <string name="image_source_working">Kép előkészítése…</string>
+    <string name="image_source_file_failed">Nem sikerült megnyitni ezt a képet. Próbáljon ki egy kisebb fájlt vagy más formátumot.</string>
+    <string name="image_source_web_failed">Kép kiválasztva</string>
+    <string name="image_source_selected">Kép a kibővített nézethez. Válasszon ki egy fájlt, használjon webes hivatkozást, vagy állítson be egy Tasker változót Base64 képadatra.</string>
+    <string name="symbol_image_value">Base64 kép vagy változó</string>
+    <string name="symbol_image_help" formatted="false">Illessze be a Base64 képet, vagy adjon meg egy változót, például %icon. A Tasker-ban állítsa a Base64 adatokra.</string>
+    <string name="symbol_image_invalid">Nem tudtam elolvasni ezt a képet. Ellenőrizze az Base64 vagy adja meg a Tasker változót.</string>
+    <string name="builder_back_to_all_options">Vissza a lehetőségekhez</string>
+    <string name="builder_back_to_category">Vissza a szakaszhoz</string>
+    <string name="preview_interaction_pill">Kompakt sáv</string>
+    <string name="preview_interaction_line">Szövegsor</string>
+    <string name="page_previous">Előző</string>
+    <string name="page_next">Tovább</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

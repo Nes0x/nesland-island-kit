@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">Konfiguraatiota ei voitu lukea. Tarkista JSON.</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">Muokkain</string>
+    <string name="builder_step_content">Sisältö</string>
+    <string name="builder_step_options">Valinnat</string>
+    <string name="builder_step_export">Vie</string>
+    <string name="builder_next">Seuraava</string>
+    <string name="builder_test">Testi saarella</string>
+    <string name="builder_test_short">Testaa</string>
+    <string name="builder_exit">Poistu rakennustyökalu</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">Muuta järjestystä</string>
+    <string name="builder_drag_order_hint">Muuta järjestystä vetämällä kahvoja ja tallenna.</string>
+    <string name="builder_order_unnamed_item">Alkuaine %1$d</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">Muuta sovelluksen tekstiä omalla kielelläsi. Muutokset pysyvät tässä laitteessa.</string>
+    <string name="local_translation_edit_mode">Pidä säädin tai etiketti sen kääntämiseksi</string>
+    <string name="local_translation_visible">Käytä käännöksiäni</string>
+    <string name="local_translation_count">Sinun muutokset: %1$d</string>
+    <string name="local_translation_english">Englanti alkuperäinen</string>
+    <string name="local_translation_value">Sinun käännöksesi</string>
+    <string name="local_translation_invalid">Säilytä kaikki muotoilumerkit ja kirjoita tekstiä.</string>
+    <string name="local_translation_reset">Alkuperäisen tekstin palauttaminen</string>
+    <string name="local_translation_reset_all">Palauta kaikki alkuperäinen teksti</string>
+    <string name="local_translation_reset_confirm">Poistaa muutokset nykyiselle kielelle?</string>
+    <string name="local_translation_sequential">Käännä yksi kerrallaan</string>
+    <string name="local_translation_progress">%1$d %2$d</string>
+    <string name="local_translation_next">Tallenna ja seuraava</string>
+    <string name="local_translation_previous">Edellinen</string>
+    <string name="local_translation_skip">Ohita</string>
+    <string name="local_translation_complete">Pääsit luettelon loppuun.</string>
+    <string name="local_translation_done">Valmis</string>
+    <string name="local_translation_export">Viekää käännökseni</string>
+    <string name="local_translation_exported">Käännökset tallennettu</string>
+    <string name="local_translation_export_error">Tiedostoa ei voitu tallentaa</string>
+    <string name="local_translation_github">Osallistuminen GitHub</string>
+    <string name="local_translation_github_info">Vie XML -tiedosto ja avaa projekti GitHub, jos sinulla on käyttöoikeus. Luo oma haarukka ja vedä pyyntö. Vain sinä päätät, mitä lähetät.</string>
+    <string name="local_translation_browser_error">Ei voinut avautua GitHub</string>
+    <string name="local_translation_missing_only">Vain puuttuvat niputetut käännökset</string>
+    <string name="local_translation_missing_entry">Puuttuva käännös sovelluksessa</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">Järjestelmä</string>
+    <string name="theme_light">Vaalea</string>
+    <string name="theme_dark">Tumma</string>
+    <string name="plugin_event_support">Valittu tapahtuma käynnistää tehtävän. Käytettävissä olevat tapahtumat riippuvat saarekkeen näyttävästä sovelluksesta.</string>
+    <string name="plugin_optional_filters">Jätä kenttä tyhjäksi vastaamaan mitä tahansa arvoa.</string>
+    <string name="plugin_kind">Elementtityyppi</string>
+    <string name="plugin_all">Kaikki</string>
+    <string name="plugin_key">Elementtitunnus</string>
+    <string name="plugin_identifier">Painike tai kytkintunnus</string>
+    <string name="plugin_open_builder">Avaa muokkain</string>
+    <string name="plugin_task_variables">Tehtävämuuttujat</string>
+    <string name="plugin_save">Tallenna sisään Tasker</string>
+    <string name="plugin_event_type">Tapahtuman tyyppi</string>
+    <string name="plugin_event_open_description">Essentials pyydetään avaamaan elementti. Sen näkemys voi olla edelleen piilossa.</string>
+    <string name="plugin_event_view_description">Näkymän uudelleen avaaminen voi käynnistää tapahtuman uudelleen. Sen sulkeminen pitää elementin tallennettuna.</string>
+    <string name="plugin_event_dismiss_description">Näkymä suljettiin eleellä. Elementti voidaan vielä pelastaa.</string>
+    <string name="plugin_event_timeout_description">Ajastin päättyi tähän näkemykseen. Elementti voidaan vielä pelastaa.</string>
+    <string name="plugin_event_expire_description">Elementti poistettiin, kun sen aika loppui.</string>
+    <string name="plugin_event_any_description">Suorittaa tehtävän jokaiselle vastaavalle tapahtumalle.</string>
+    <string name="plugin_query_prompt">Mitä haluat tarkistaa?</string>
+    <string name="plugin_choose_query">Valitse kysely</string>
+    <string name="plugin_active_entry_description">Elementti on aktiivinen, kun se on tallennettu ja vanhentumaton, vaikka se olisi piilotettu.</string>
+    <string name="color_custom">Mukautettu väri</string>
+    <string name="color_hue">Hue -kappale</string>
+    <string name="color_saturation">Kylläisyys</string>
+    <string name="color_brightness">Kirkkaus</string>
+    <string name="color_opacity">Peittävyys</string>
+    <string name="color_fine_adjust">Hienosäätöjä</string>
+    <string name="color_hex">HEX väri</string>
+    <string name="color_apply">Käytä väriä</string>
+    <string name="color_use_variable">Käytä muuttujaa</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">Kirjoita muuttujan nimi, kuten %1$s. Ennen tätä toimenpidettä aseta se Tasker johonkin näistä arvoista.\n%2$s</string>
+    <string name="variable_list_hint">Voit kirjoittaa muuttujan nimen, kuten %1$s. Aseta se Tasker tämän kaltaiseen JSON toistokuvioon.\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">Kirjoita nimi, kuten %status, ja aseta se tekstiksi, kuten Ready in Tasker.</string>
+    <string name="variable_id_hint" formatted="false">Käytä muuttujaa, kuten %element_id. Aseta se Tasker elementin tarkan tunnuksen mukaan.</string>
+    <string name="variable_progress_hint" formatted="false">Käytä kokonaislukua 0-100 ilman prosentuaalisen merkin. Esimerkiksi %BATT antaa akun varaustason.</string>
+    <string name="variable_priority_hint" formatted="false">Essentials käyttää kokonaislukuja 11-100. Esimerkiksi aseta %priority-30.</string>
+    <string name="variable_height_hint" formatted="false">Käytä kokonaislukua ilman dp jälkiliitteitä. Esimerkiksi asetettu %height arvoon 120.</string>
+    <string name="variable_seconds_hint" formatted="false">Käytä kokonaisia sekunteja. Aseta esimerkiksi %seconds:ksi 60:een yhden minuutin ajan.</string>
+    <string name="variable_peek_hint" formatted="false">Aseta muuttuja, kuten %duration, 0 tai kokonainen luku 1000-8000, esim. 2000 2 sekuntia.</string>
+    <string name="variable_decimal_hint" formatted="false">Käytä millisekunteja ja desimaalipiste. Esimerkiksi aseta %pulse-500,5.</string>
+    <string name="variable_emoji_hint" formatted="false">Kirjoita esimerkiksi %symbol tähän ja aseta se kohtaan 🔋 Tasker.</string>
+    <string name="variable_json_hint" formatted="false">Vuonna JSON, laita muuttujien nimet lainausmerkkeihin. Käytä esimerkiksi {\\\"text\\\":\\\"%BATT\\\"} akun varaustason näyttämiseen.</string>
+    <string name="color_tasker_variable">Tasker muuttuja</string>
+    <string name="color_tasker_variable_hint" formatted="false">Kirjoita muuttuja, kuten %card_color. Kun Tasker suorittaa tehtävän, muuttuja tarvitsee värikoodin, kuten #1E88E5.</string>
+    <string name="palette_custom">Mukautettu</string>
+    <string name="palette_forest">Metsä</string>
+    <string name="palette_ocean">Valtameri</string>
+    <string name="palette_lavender">Laventeli</string>
+    <string name="palette_rose">Ruusu</string>
+    <string name="palette_graphite">Grafiitti</string>
+    <string name="palette_system">Järjestelmän värit</string>
+    <string name="choose_form_color_for">Valitse väri %1$s</string>
+    <string name="form_color_default">Oletus</string>
+    <string name="form_color_host">Essentials tausta</string>
+    <string name="form_color_transparent">Läpinäkyvä</string>
+    <string name="builder_mode_item_description">Pieni elementti kameran vieressä, kuten akun varaustaso.</string>
+    <string name="builder_mode_brief_description">Yleiskatsauskortti, joka voi avata sivun painikkeilla.</string>
+    <string name="builder_mode_attach_description">Paneeli musiikkisoittimen alapuolella.</string>
+    <string name="builder_mode_option_description">Vaihto Essentials:ssä, joka kertoo Tasker, kun sen tila muuttuu.</string>
+    <string name="builder_mode_action_description">Ohjaa saarta, esimerkiksi laajentamalla kompaktia palkkia tai poistamalla elementti.</string>
+    <string name="builder_choice_default">Oletus</string>
+    <string name="builder_choice_yes">Kyllä</string>
+    <string name="builder_choice_no">Ei</string>
+    <string name="builder_choice_accent">Saariaksentti</string>
+    <string name="builder_choice_warning">Hälytysväri</string>
+    <string name="builder_choice_original_colors">Alkuperäinen kuvakkeen väri</string>
+    <string name="builder_choice_dynamic">Dynaaminen</string>
+    <string name="builder_choice_pinned">Kiinnitetty</string>
+    <string name="preview_audio_fallback">Kun ei kappaleen otsikko vastaa</string>
+    <string name="preview_audio_track">Kappaleelle ”%1$s”</string>
+    <string name="plugin_island_action">Saaritoiminta</string>
+    <string name="plugin_island_query">Hanki tietoa</string>
+    <string name="query_installed">Onko Essentials asennettu?</string>
+    <string name="query_connected">Yhteys Essentials</string>
+    <string name="query_version">Essentials versio</string>
+    <string name="query_fork">Tarkista, onko vanhempi versio asennettu</string>
+    <string name="query_active">Onko elementti aktiivinen?</string>
+    <string name="query_items">Aktiivisten elementtien luettelo</string>
+    <string name="plugin_json">Mukautettu JSON</string>
+    <string name="plugin_anyevent">Saarekkeen tapahtuma</string>
+    <string name="event_any">Mikä tahansa tapahtuma</string>
+    <string name="event_tap">Napautus</string>
+    <string name="event_card_tap">Napauta yleiskatsauskorttia</string>
+    <string name="event_long">Pitkä painallus</string>
+    <string name="event_background_tap">Näytä tausta napauttamalla</string>
+    <string name="event_open">Avoin pyyntö alkaen Essentials</string>
+    <string name="event_button">Nappia painetaan</string>
+    <string name="event_input">Toimitettu teksti</string>
+    <string name="event_page">Sivu muutettu</string>
+    <string name="event_switch">Kytkin muuttui</string>
+    <string name="event_shown">Näkymä ilmestyi</string>
+    <string name="event_hidden">Näkymä katosi</string>
+    <string name="event_dismiss">Hylätty eleellä</string>
+    <string name="event_timeout">Näytä aikakatkaistu</string>
+    <string name="event_expire">Elementti vanhentui</string>
+    <string name="plugin_installedstate">Essentials asennettu</string>
+    <string name="plugin_connectedstate">Essentials kytketty</string>
+    <string name="plugin_forkstate">Vanhempi versio asennettu</string>
+    <string name="plugin_activestate">Elementti aktiivinen</string>
+    <string name="inline_flashlight_70396801" formatted="false">Taskulamppu</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">Irrota taskulamppu kompakti palkki</string>
+    <string name="inline_battery_c7c51a33" formatted="false">Akku</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"Akku\",\"line_end\":\"Liitä laturi\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"Pizzaa\",\"line_end\":\"12 min jäljellä\",\"exp_title\":\"Pizzaa uunissa\",\"exp_progress\":\"40\",\"exp_buttons\":\"Enemmän aikaa=more;Valmis=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"Suora lähetys\",\"exp_body\":\"Virta vain alkoi.\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"Katso=youtube@remove;Myöhemmin=later@collapse;Sulje=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">Huomautus</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"Huomautus\",\"exp_title\":\"Pikaviesti\",\"exp_input\":\"Kirjoita tähän…\",\"exp_input_button\":\"Tallenna\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">Tarkistuslistan painikkeet</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"Tänään\",\"subtitle\":\"3 tehtävää\",\"emoji\":\"📋\",\"exp_buttons\":\"Virkistä=refresh;Valmis=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">Valon ohjaus</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"Valo\",\"subtitle\":\"Napauta vaihtaaksesi\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">Seuraa yksityiskohtia</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"Kappaleen otsikko\",\"exp_title\":\"Lyrics-ohjelma\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">Päivittäinen suunnitelma</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Päivittäinen suunnitelma\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"Aamu\",\"exp_body\":\"Valmistele tehtäviä\"},{\"exp_title\":\"Iltapäivä\",\"exp_body\":\"Tarkista edistyminen\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">Kompakti palkki ja kortti yhdessä</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"Valmis\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Päivittäinen suunnitelma\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"Hiljainen tila\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">Vaihe %1$s, %2$s · %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">Oikein JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">Ohita nämä kentät</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">Mitä haluaisit luoda?</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">Anna muuttujan nimi, joka alkaa %:llä, kuten %BATT akun varaustasolle. Omien muuttujien osalta käytä Variable Set Tasker:ssä ennen laajennustoimintoa.</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">Aloita mallin avulla</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">Lisää tapoja aloittaa</string>
+    <string name="inline_library_7fbb546c" formatted="false">Kirjasto</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">Tuonti JSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">Selkeä muoto</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">Sisällytä Nes0x-ominaisuudet</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">Lisää toimintoja korttisivun avaamisen jälkeen</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">Konfiguraatiotiedot</string>
+    <string name="inline_active_fields_681a355f" formatted="false">Kentät mukana</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">Näytä JSON</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">Vain kopio JSON</string>
+    <string name="inline_templates_319428a4" formatted="false">Mallipohjat</string>
+    <string name="inline_close_573daf18" formatted="false">Sulje</string>
+    <string name="inline_label_39d86997" formatted="false">Etiketti</string>
+    <string name="inline_value_c0a60e09" formatted="false">Arvo</string>
+    <string name="inline_text_3f7b586c" formatted="false">Teksti</string>
+    <string name="inline_actions_7c98da5b" formatted="false">Toimet</string>
+    <string name="inline_remove_1eefacec" formatted="false">Poista</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">Kentän lisääminen</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">Lisää merkintä</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">Sivun lisääminen</string>
+    <string name="inline_add_button_b49ead73" formatted="false">Lisää painike</string>
+    <string name="inline_add_row_2a03a950" formatted="false">Lisää rivi</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">Syötä painikkeen otsikot</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">Syötä riviotsikot</string>
+    <string name="inline_loaded_b73f304a" formatted="false">Ladattu.</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">Ohitetut kentät</string>
+    <string name="inline_invalid_json_1_s_af89acca">Virheellinen JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">vaihtoehto · %id = kytkintunnus, %value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">pitkä · Tasker ei saa tapahtumaa, jos Essentials käsittelee pitkää puristinta</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">Napauta · kun korttisivu avautuu</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">syöttö · %value = lähetetty teksti</string>
+    <string name="inline_empty_cbd61297" formatted="false">(tyhjä)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">sivu · %value = sivunumero</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">Valitse toiminto.</string>
+    <string name="inline_field_too_long">Käytä enintään %1$d merkkejä.</string>
+    <string name="inline_collapse_46838b30" formatted="false">Romahdus</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">Laajenna</string>
+    <string name="inline_expanded_aeea3495" formatted="false">Laajennettu</string>
+    <string name="inline_collapsed_3f545724" formatted="false">Romahti</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker muuttuja</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">Poistaa elementin tällä tunnuksella ja tyypillä.</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">Poistaa tämän lisäosan tallentamat elementit. Kaikki tyypit poistavat kaikki sen elementit, ei muu saari.</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">Julkaisee uudelleen tallennetut merkinnät ja vaihtoehdot.</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">Tallentaa ja lähettää kaikki elementit yhteen.</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">Pyytää Essentials avaamaan Tasker Island Integration. Molempien sovellusten on sallittava sen avaaminen saarelta.</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">Käyttää saaren väriä. Automaattisilla väreillä se voi vastata kansitaidetta.</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">Käyttää varoitusväriä Essentials.</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">Alkuperäiset värit jättävät kuvakkeen muuttumattomaksi.</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">Näytä sivu</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">Lähetä ja näytä</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">Lähetä ja romahtaa</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">Toimet suoritusjärjestyksessä</string>
+    <string name="action_sequence_add">Lisää toiminto</string>
+    <string name="action_sequence_empty">Lisää toimintoja siinä järjestyksessä, jota niiden pitäisi suorittaa.</string>
+    <string name="action_sequence_edit_text">Muokkaa tekstinä</string>
+    <string name="action_sequence_hide_text">Piilota tekstieditori</string>
+    <string name="action_sequence_order_hint">Toiminnot kulkevat ylhäältä alas. Käytä nuolia muuttaaksesi järjestystä.</string>
+    <string name="action_sequence_variable_note">Automaatiosovelluksesi asettaa tämän muuttujan ennen toiminnon suorittamista. Käytettävissä olevat toimet · %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">Yhdistä toiminnot +:n avulla. Voit myös asettaa %actions:n callback kohtaan Tasker tapahtuman lähettämiseksi.</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">Painikkeet (enintään 4)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker saa %ti_id ja %ti_value jokaisesta lehdistöstä, myös ilman toimenpidettä.</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">Painikkeiden etiketti</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">Painikkeen tunnus</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">Arvo (vapaaehtoinen)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">Poista painike</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">Merkki- ja arvorivit. Toimittaja vaihtaa kohtaan JSON merkinnät tai arvot, jotka sisältävät ; tai =.</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">Poista rivi</string>
+    <string name="inline_add_row_8184648e" formatted="false">Lisää rivi</string>
+    <string name="inline_timer_077434ef" formatted="false">Ajastin</string>
+    <string name="inline_stream_1a753dd5" formatted="false">Stream -virta</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">Apua %1$s</string>
+    <string name="more_for">Lisää vaihtoehtoja %1$s</string>
+    <string name="default_pill">Oletusarvo (kompakti palkki)</string>
+    <string name="keep_current">Pidä ajan tasalla</string>
+    <string name="command_expand">Pyytää Essentials avaamaan kompaktin baarin laajennetun näkymän. Odota 30 sekuntia ennen kuin yrität uudelleen.</string>
+    <string name="all_types">Kaikki elementtityypit</string>
+    <string name="compatibility">Muut versiot Essentials</string>
+    <string name="portable_explanation">Sisällytä ajastin- ja pyyhkäisytoiminnot vientiin. Ne toimivat vain yhteensopivissa Nes0x-versioissa.</string>
+    <string name="filters">Suodattimet</string>
+    <string name="filter_conflict">Suodatin ei vastaa tätä tapahtumaa. Tyhjennä se tai valitse toinen tapahtuma.</string>
+    <string name="switch_id">Vaihda ID-tunnusta</string>
+    <string name="query_result">Tulos vuonna %1$s</string>
+    <string name="query_default_key">Jätä tyhjäksi, jotta voit käyttää tunnusta ”default”.</string>
+    <string name="cell_id">Solun tunnus</string>
+    <string name="tasker_data">Tasker tiedot</string>
+    <string name="choose_command">Mitä pitäisi tapahtua?</string>
+    <string name="edit_list_text">Muokkaa tekstinä</string>
+    <string name="json_or_variable">JSON tai Tasker muuttuja</string>
+    <string name="list_variable">%1$s muuttujasta</string>
+    <string name="review_failed">En voinut lopettaa. Tarkista tallennetut elementit ennen kuin yrität uudelleen.</string>
+    <string name="warn_both_hidden">Sekä kompakti palkki että linja ovat piilossa. Ota käyttöön vähintään yksi vaihtoehdoissa.</string>
+    <string name="warn_expand_priority">Molemmat vaihtoehdot ovat käytössä. Paneelin avaaminen on etusijalla viivan näyttämiseen nähden.</string>
+    <string name="after_send_variable_conflict">Jos Tasker kytkee molemmat vaihtoehdot päälle, laajennettu näkymä on etusijalla.</string>
+    <string name="warn_slots">Kuvake ja ensimmäinen teksti täyttävät molemmat kolikkopelit. Poista yksi toisen tekstin näyttämiseksi.</string>
+    <string name="warn_cells">Mukautetut solut korvaavat tavallisen kompaktin palkkitekstin ja kuvakkeen. Poista solut palauttaaksesi ne.</string>
+    <string name="warn_expanded">Laajennettu sisältö ohitetaan. Ota laajennettu näkymä käyttöön.</string>
+    <string name="warn_timer">Ajastin on pois päältä. Tyhjennä kesto tai kirjoita 1-86400 sekuntia käyttääksesi tätä toimintoa.</string>
+    <string name="warn_swipe">Ota Sulje-toiminto käyttöön pyyhkäisemällä käyttääksesi tätä toimintoa.</string>
+    <string name="warn_page">Sivu on pois päältä. Ota se käyttöön, jos haluat käyttää sivun ohjausobjekteja ja toimintoja.</string>
+    <string name="warn_expire">Aseta poistoajastin. Ilman sitä tämä toiminta ei toimi.</string>
+    <string name="warn_pages">Lisää vähintään kaksi sivua, jotta voit käyttää sivunmuutostoimintoa.</string>
+    <string name="warn_input">Kirjoita kehote, johon haluat lisätä tekstikentän paneeliin.</string>
+    <string name="builder_shape_wide">Leveä</string>
+    <string name="builder_shape_square">Neliö</string>
+    <string name="brief_shape_preview">Valitun muodon esikatselu</string>
+    <string name="template_group_phone">Saareke</string>
+    <string name="template_group_brief">Yleiskatsauskortit</string>
+    <string name="template_group_other">Muut</string>
+    <string name="template_intro">Valitse esimerkki, jolla täytät lomakkeen. Mitään ei ole vielä lähetetty.</string>
+    <string name="template_live_battery">Puhelimen akku</string>
+    <string name="template_live_battery_desc">Näytä akun varaustaso, kun tehtävä suoritetaan.</string>
+    <string name="template_charging_desc">Näytä latauskompakti tanko. Sen Tasker profiili lisää sen, kun kytket laturin ja poistaa sen, kun irrotat pistokkeen.</string>
+    <string name="template_brief_battery">Neliömäinen akkukortti</string>
+    <string name="template_brief_battery_desc">Näyttää puhelimen akun yleiskatsauksessa. Lisää toinen neliökortti, jotta näet ne vierekkäin.</string>
+    <string name="template_room_climate">Huoneen lämpötila</string>
+    <string name="template_room_climate_desc">Näytä lämpötila omasta sensorista.</string>
+    <string name="template_next_bus">Seuraava lähtö</string>
+    <string name="template_next_bus_desc">Näytä rivinumero ja odota aikataulusta.</string>
+    <string name="template_laundry">Pyykki on valmis</string>
+    <string name="template_laundry_desc">Näyttää, kun pyykki on valmis. Poista kortti napauttamalla Valmis.</string>
+    <string name="template_flashlight_desc">Käsittele napautusta Tasker, jos haluat vaihtaa soihtua.</string>
+    <string name="template_timer_desc">Esimerkki lähtölaskenta. Päivitä se Tasker ajastimesta osoittamaan todellista edistystä.</string>
+    <string name="template_low_battery_desc">Käytä tätä näytettä matalan akun profiililla.</string>
+    <string name="template_buttons_desc">Lähetä painikkeen tapahtumia tehtäviin, kuten luettelon päivittämiseen tai tyhjentämiseen.</string>
+    <string name="template_pages_desc">Näytä erilliset aamu- ja iltapäiväsivut.</string>
+    <string name="template_light_desc">Käsittele yleiskatsaussivua napauttamalla Tasker vaihtaaksesi valoa.</string>
+    <string name="template_note_desc">Pidä lyhyt muistiinpano saatavilla saarella.</string>
+    <string name="template_stream_desc">Näytä painikkeet, kun virta alkaa. Yhdistä ne Tasker profiiliin.</string>
+    <string name="template_music_desc">Näytä lisäsisältöä vastaavaa kappaletta varten soittimessa.</string>
+    <string name="template_switch_desc">Käsittele kytkintapahtumaa Tasker muuttaaksesi asetusta.</string>
+    <string name="template_batch_desc">Lähetä kompakti palkki ja yleiskortti yhdellä Tasker toiminnolla.</string>
+    <string name="template_remove_desc">Irrota taskulamppu kompakti palkki, ei Android taskulamppu.</string>
+    <string name="symbol_material">Materiaalikuvakkeet</string>
+    <string name="symbol_custom_value">Emoji tai Tasker muuttuja</string>
+    <string name="symbol_apply">Käyttö</string>
+    <string name="symbol_clear">Poista kuvake</string>
+    <string name="symbol_selected_icon">Valittu kuvake</string>
+    <string name="symbol_custom_tab">Mukautettu</string>
+    <string name="symbol_search">Hakukuvakkeet</string>
+    <string name="symbol_search_hint">Esimerkiksi akku tai kello</string>
+    <string name="symbol_no_matches">Mitkään kuvakkeet eivät vastaa tätä hakua.</string>
+    <string name="builder_content_section">Yksityiskohdat</string>
+    <string name="builder_visibility_section">Mitä näyttää</string>
+    <string name="builder_haptic_default">Oletus</string>
+    <string name="builder_haptic_off">Pois</string>
+    <string name="builder_haptic_custom">Mukautettu</string>
+    <string name="builder_haptic_intensity">Intensiteetti: %1$d%%</string>
+    <string name="builder_haptic_type_subtle">Hienovarainen</string>
+    <string name="builder_haptic_type_tick">Tikki</string>
+    <string name="builder_haptic_type_click">Klikkaa</string>
+    <string name="builder_haptic_type_double">Kaksinkertainen</string>
+    <string name="builder_haptic_type_strong">Vahva</string>
+    <string name="builder_haptic_type_rumble">Rumblea</string>
+    <plurals name="symbol_result_count">
+        <item quantity="one">%1$d kuvake</item>
+        <item quantity="other">%1$d kuvakkeet</item>
+    </plurals>
+    <string name="template_profiles">Tasker Profiilit</string>
+    <string name="profile_charging">Latauksen mittari</string>
+    <string name="image_size_field_warning">Tämä kuva on liian suuri ja se ohitetaan. Käytä pienempää kuvaa pitääksesi sen.</string>
+    <string name="image_size_variable_help" formatted="false">Kuvien osalta käytä muuttujaa, kuten %image, joka sisältää Base64 tietoja. Muuta kuvan kokoa tai pakkaa ennen sen koodaamista Tasker.</string>
+    <string name="line_hint_disabled">Linja on pois päältä. Ota se käyttöön ennen kuin pyydät sen näyttämistä lähettämisen jälkeen.</string>
+    <string name="builder_hint_tasker_value">Tasker täyttää tämän, kun tehtävä suoritetaan. Esikatselussa ei käytetä live-arvoja.</string>
+    <string name="line_hint_enable_after_send">Viivan salliminen ei avaa sitä. Jos haluat näyttää sen lyhyesti, ota käyttöön \"Näytä rivi lähettämisen jälkeen\" ja lähetä sitten elementti.</string>
+    <string name="line_hint_add_content">Linjalla ei ole mitään näytettävää. Lisää rivitekstiä, kompaktia palkkitekstiä tai kuvaketta.</string>
+    <string name="line_hint_host_controls">Jos viiva näkyy, ota käyttöön ”Viivan kurkistus” kohdassa Essentials.</string>
+    <string name="builder_pill_options">Pieni palkki</string>
+    <string name="builder_brief_options">Yleiskatsauskortti</string>
+    <string name="builder_expanded_options">Laajennettu näkymän asetukset</string>
+    <string name="builder_brief_panel_options">Sivu näkyy kortin avaamisen yhteydessä</string>
+    <string name="builder_brief_custom_content">Mukautetun kortin sisältö</string>
+    <string name="builder_pill_appearance">Kompakti baarin ulkonäkö</string>
+    <string name="builder_player_lighting">Valaistustehosteet</string>
+    <string name="builder_feedback_count">Palaute (%1$d)</string>
+    <string name="builder_feedback_title">Palaute</string>
+    <string name="builder_feedback_none">Mitään ongelmia ei löytynyt.</string>
+    <string name="builder_feedback_fix">Tarvitsee korjausta</string>
+    <string name="builder_feedback_display">Näyttörajat</string>
+    <string name="builder_feedback_results">Viimeisimmät tulokset</string>
+    <string name="builder_feedback_tips">Hyvä tietää</string>
+    <string name="builder_expand_preview">Laajenna esikatselu</string>
+    <string name="builder_collapse_preview">Romahduksen esikatselu</string>
+    <string name="builder_preview_expanded">Laajennettu</string>
+    <string name="builder_preview_collapsed">Romahti</string>
+    <string name="symbol_source_emoji">Emoji</string>
+    <string name="symbol_source_image">Kuva</string>
+    <string name="image_source_file">Tiedostosta</string>
+    <string name="image_source_web">Verkosta</string>
+    <string name="image_source_variable">Tasker muuttujasta</string>
+    <string name="image_source_choose_file">Valitse kuvatiedosto</string>
+    <string name="image_source_link">Suora kuvalinkki</string>
+    <string name="image_source_web_help">Käytä HTTPS-linkkiä itse kuvaan. Sovellus ei tallenna erillistä tiedostoa.</string>
+    <string name="image_source_link_invalid">Käytä suoraa HTTPS-kuvalinkkiä.</string>
+    <string name="image_source_use_link">Käytä kuvaa linkistä</string>
+    <string name="image_source_search_web">Hae verkosta</string>
+    <string name="image_source_no_browser">Ei voitu avata selainta.</string>
+    <string name="image_source_working">Kuvan valmistelu…</string>
+    <string name="image_source_file_failed">Tätä kuvaa ei voinut avata. Kokeile pienempää tiedostoa tai muuta muotoa.</string>
+    <string name="image_source_web_failed">Kuva valittu</string>
+    <string name="image_source_selected">Kuva laajennettuun näkymään. Valitse tiedosto, käytä verkkolinkkiä tai aseta Tasker-muuttujaksi Base64 kuvatiedot.</string>
+    <string name="symbol_image_value">Base64 kuva tai muuttuja</string>
+    <string name="symbol_image_help" formatted="false">Liitä Base64 kuva tai kirjoita muuttuja, kuten %icon. Seuraavassa Tasker vahvistetaan Base64 tiedot.</string>
+    <string name="symbol_image_invalid">Tätä kuvaa ei voi lukea. Tarkista Base64 tai kirjoita Tasker muuttuja.</string>
+    <string name="builder_back_to_all_options">Takaisin vaihtoehtoihin</string>
+    <string name="builder_back_to_category">Takaisin osioon</string>
+    <string name="preview_interaction_pill">Pieni palkki</string>
+    <string name="preview_interaction_line">Tekstirivi</string>
+    <string name="page_previous">Edellinen</string>
+    <string name="page_next">Seuraava</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

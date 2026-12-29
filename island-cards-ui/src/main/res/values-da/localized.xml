@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">Kunne ikke læse konfigurationen. Tjek den JSON.</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">Editor</string>
+    <string name="builder_step_content">Indhold</string>
+    <string name="builder_step_options">Valg</string>
+    <string name="builder_step_export">Eksportér</string>
+    <string name="builder_next">Næste</string>
+    <string name="builder_test">Test på øen</string>
+    <string name="builder_test_short">Test</string>
+    <string name="builder_exit">Exit bygherre</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">Skift rækkefølge</string>
+    <string name="builder_drag_order_hint">Træk håndtagene for at ændre rækkefølgen, og gem derefter.</string>
+    <string name="builder_order_unnamed_item">Element %1$d</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">Ændre app-teksten på dit sprog. Dine ændringer forbliver på denne enhed.</string>
+    <string name="local_translation_edit_mode">Hold en kontrol eller etiket for at oversætte den</string>
+    <string name="local_translation_visible">Brug mine oversættelser</string>
+    <string name="local_translation_count">Dine ændringer: %1$d</string>
+    <string name="local_translation_english">Dansk original</string>
+    <string name="local_translation_value">Din oversættelse</string>
+    <string name="local_translation_invalid">Hold alle formateringsmarkører og indtast noget tekst.</string>
+    <string name="local_translation_reset">Gendan den oprindelige tekst</string>
+    <string name="local_translation_reset_all">Gendan al original tekst</string>
+    <string name="local_translation_reset_confirm">Fjern dine ændringer for det aktuelle sprog?</string>
+    <string name="local_translation_sequential">Oversæt en efter en</string>
+    <string name="local_translation_progress">%1$d af %2$d</string>
+    <string name="local_translation_next">Spar og næste</string>
+    <string name="local_translation_previous">Forrige</string>
+    <string name="local_translation_skip">Spring over</string>
+    <string name="local_translation_complete">Du nåede slutningen af kataloget.</string>
+    <string name="local_translation_done">Udført</string>
+    <string name="local_translation_export">Eksporter mine oversættelser</string>
+    <string name="local_translation_exported">Oversættelser gemt</string>
+    <string name="local_translation_export_error">Kunne ikke gemme filen</string>
+    <string name="local_translation_github">Bidrage om GitHub</string>
+    <string name="local_translation_github_info">Eksporter din XML fil og åbne projektet på GitHub, hvis du har adgang. Opret din egen gaffel og træk anmodning. Kun du beslutter, hvad du skal indsende.</string>
+    <string name="local_translation_browser_error">Kunne ikke åbne GitHub</string>
+    <string name="local_translation_missing_only">Kun manglende bundtede oversættelser</string>
+    <string name="local_translation_missing_entry">Manglende oversættelse i appen</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Lys</string>
+    <string name="theme_dark">Mørk</string>
+    <string name="plugin_event_support">Den valgte hændelse starter din opgave. De tilgængelige hændelser afhænger af den app, der viser øen.</string>
+    <string name="plugin_optional_filters">Lad et felt være tomt for at matche enhver værdi.</string>
+    <string name="plugin_kind">Elementtype</string>
+    <string name="plugin_all">Alt sammen</string>
+    <string name="plugin_key">Element-id</string>
+    <string name="plugin_identifier">Knap eller skift id</string>
+    <string name="plugin_open_builder">Åbn editoren</string>
+    <string name="plugin_task_variables">Objativt variabler</string>
+    <string name="plugin_save">Spar i Tasker</string>
+    <string name="plugin_event_type">Begivenhed type</string>
+    <string name="plugin_event_open_description">Essentials bad om at åbne elementet. Dens opfattelse kan stadig være skjult.</string>
+    <string name="plugin_event_view_description">Genåbning af visningen kan udløse begivenheden igen. Lukning af det holder elementet gemt.</string>
+    <string name="plugin_event_dismiss_description">Udsigten var lukket med en gestus. Elementet kan stadig reddes.</string>
+    <string name="plugin_event_timeout_description">Timeren sluttede for denne opfattelse. Elementet kan stadig reddes.</string>
+    <string name="plugin_event_expire_description">Elementet blev fjernet, da dens tid løb ud.</string>
+    <string name="plugin_event_any_description">Kører opgaven for hver matchende begivenhed.</string>
+    <string name="plugin_query_prompt">Hvad vil du tjekke?</string>
+    <string name="plugin_choose_query">Vælg en forespørgsel</string>
+    <string name="plugin_active_entry_description">Et element er aktivt, mens det er reddet og uudløbet, selv når det er skjult.</string>
+    <string name="color_custom">Brugerdefineret farve</string>
+    <string name="color_hue">I nærheden af Hue</string>
+    <string name="color_saturation">Mætning</string>
+    <string name="color_brightness">Lysstyrke</string>
+    <string name="color_opacity">Uigennemsigtighed</string>
+    <string name="color_fine_adjust">Fine justeringer</string>
+    <string name="color_hex">HEX farve</string>
+    <string name="color_apply">Brug farve</string>
+    <string name="color_use_variable">Brug variabel</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">Angiv et variabelt navn som %1$s. Inden denne handling skal den sætte den i Tasker til en af disse værdier.\n%2$s</string>
+    <string name="variable_list_hint">Du kan angive et variabelt navn som %1$s. Sæt den i Tasker til et JSON array som denne.\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">Angiv et navn som %status og sæt den til tekst som Ready i Tasker.</string>
+    <string name="variable_id_hint" formatted="false">Brug en variabel som %element_id. I Tasker skal den indstilles til det nøjagtige id af elementet.</string>
+    <string name="variable_progress_hint" formatted="false">Brug et helt tal fra 0 til 100 uden en procent tegn. For eksempel, %BATT giver batteriniveauet.</string>
+    <string name="variable_priority_hint" formatted="false">Essentials bruger hele tal fra 11 til 100. For eksempel, indstillet %priority til 30.</string>
+    <string name="variable_height_hint" formatted="false">Brug et helt tal uden det dp suffiks. For eksempel, fastsat %height til 120.</string>
+    <string name="variable_seconds_hint" formatted="false">Brug hele sekunder. For eksempel, indstillet %seconds til 60 i et minut.</string>
+    <string name="variable_peek_hint" formatted="false">Angiv en variabel som %duration til 0 eller et helt tal fra 1000 til 8000, fx 2000 i 2 sekunder.</string>
+    <string name="variable_decimal_hint" formatted="false">Brug millisekunder og et decimalpunkt. For eksempel, indstillet %pulse til 500.5.</string>
+    <string name="variable_emoji_hint" formatted="false">Angiv f.eks. %symbol her og sæt den til 🔋 i Tasker.</string>
+    <string name="variable_json_hint" formatted="false">I JSON skal du sætte variable navne i citater. Brug f.eks. {\\\"text\\\":\\\"%BATT\\\"} for at vise batteriniveauet.</string>
+    <string name="color_tasker_variable">Tasker variabel</string>
+    <string name="color_tasker_variable_hint" formatted="false">Indtast en variabel som %card_color. Når Tasker kører opgaven, skal variablen have en farvekode som ca. #1E88E5.</string>
+    <string name="palette_custom">Brugerdefineret</string>
+    <string name="palette_forest">Skov</string>
+    <string name="palette_ocean">I nærheden af Ocean</string>
+    <string name="palette_lavender">Lavendel</string>
+    <string name="palette_rose">I nærheden af Rose</string>
+    <string name="palette_graphite">Grafit</string>
+    <string name="palette_system">Systemfarver</string>
+    <string name="choose_form_color_for">Vælg farve for %1$s</string>
+    <string name="form_color_default">Standard</string>
+    <string name="form_color_host">Essentials baggrund</string>
+    <string name="form_color_transparent">Gennemsigtig</string>
+    <string name="builder_mode_item_description">Et lille element af kameraet, såsom batteriniveauet.</string>
+    <string name="builder_mode_brief_description">Et oversigtskort, der kan åbne en side med knapper.</string>
+    <string name="builder_mode_attach_description">Et panel under musikafspilleren.</string>
+    <string name="builder_mode_option_description">En switch i Essentials, der fortæller Tasker, når dens tilstand ændres.</string>
+    <string name="builder_mode_action_description">Styrøen, f.eks. ved at udvide en kompakt bar eller fjerne et element.</string>
+    <string name="builder_choice_default">Standard</string>
+    <string name="builder_choice_yes">Ja</string>
+    <string name="builder_choice_no">Nej</string>
+    <string name="builder_choice_accent">Øens accent</string>
+    <string name="builder_choice_warning">Advarsel farve</string>
+    <string name="builder_choice_original_colors">Original ikon farve</string>
+    <string name="builder_choice_dynamic">Dynamisk</string>
+    <string name="builder_choice_pinned">Fastgjort</string>
+    <string name="preview_audio_fallback">Når ingen track titel matcher</string>
+    <string name="preview_audio_track">For sporet \"%1$s\"</string>
+    <string name="plugin_island_action">I nærheden af Island Action</string>
+    <string name="plugin_island_query">Få oplysninger</string>
+    <string name="query_installed">Er Essentials installeret?</string>
+    <string name="query_connected">Tilslutning til Essentials</string>
+    <string name="query_version">Essentials version</string>
+    <string name="query_fork">Søg efter en ældre version</string>
+    <string name="query_active">Er et element aktivt?</string>
+    <string name="query_items">Liste over aktive elementer</string>
+    <string name="plugin_json">Brugerdefineret JSON</string>
+    <string name="plugin_anyevent">Hændelse på øen</string>
+    <string name="event_any">Enhver begivenhed</string>
+    <string name="event_tap">Tryk</string>
+    <string name="event_card_tap">Tryk på et oversigtskort</string>
+    <string name="event_long">Langt tryk</string>
+    <string name="event_background_tap">Se baggrundsspids</string>
+    <string name="event_open">Åben anmodning fra Essentials</string>
+    <string name="event_button">Knap presses</string>
+    <string name="event_input">Tekst indsendt</string>
+    <string name="event_page">Side ændret</string>
+    <string name="event_switch">Skift ændret</string>
+    <string name="event_shown">Udsigten dukkede op</string>
+    <string name="event_hidden">Udsigten forsvandt</string>
+    <string name="event_dismiss">Afvist af gestus</string>
+    <string name="event_timeout">Se timet ud</string>
+    <string name="event_expire">Elementet udløb</string>
+    <string name="plugin_installedstate">Essentials installeret</string>
+    <string name="plugin_connectedstate">Essentials Tilsluttes</string>
+    <string name="plugin_forkstate">Ældre version installeret</string>
+    <string name="plugin_activestate">Element aktiv</string>
+    <string name="inline_flashlight_70396801" formatted="false">I nærheden af Lommelygte</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">Fjern den kompakte bjælke til lommelygte</string>
+    <string name="inline_battery_c7c51a33" formatted="false">Batteri</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"Batteri\",\"line_end\":\"Tilslut oplader\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"I nærheden af Pizza\",\"line_end\":\"12 min tilbage\",\"exp_title\":\"Pizza i ovnen\",\"exp_progress\":\"40\",\"exp_buttons\":\"Mere tid=more;Udført=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"Livestream\",\"exp_body\":\"Strømmen er lige begyndt.\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"Se=youtube@remove;Senere=later@collapse;Luk=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">Bemærk!</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"Bemærk!\",\"exp_title\":\"Hurtig note\",\"exp_input\":\"Skriv her…\",\"exp_input_button\":\"Gem\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">Tjekliste knapper</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"I dag\",\"subtitle\":\"3 opgaver\",\"emoji\":\"📋\",\"exp_buttons\":\"Opdateret=refresh;Udført=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">Lys kontrol</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"Lys\",\"subtitle\":\"Tryk for at skifte\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">Spor detaljer</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"Spor titel\",\"exp_title\":\"Lyrics\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">Daglig plan</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Daglig plan\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"Morgenen\",\"exp_body\":\"Forbered opgaver\"},{\"exp_title\":\"Eftermiddagen\",\"exp_body\":\"Tjek fremskridt\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">Kompakt bar og kort sammen</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"Udført\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Daglig plan\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"Lydløs tilstand\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">Trin %1$s af %2$s · %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">Korrekt JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">Spring disse felter over</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">Hvad vil du gerne skabe?</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">Indtast et variabelt navn, der starter med %, f.eks. %BATT for batteriniveauet. For dine egne variabler, brug Variable Set i Tasker før plugin handling.</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">Start med en skabelon</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">Flere måder at starte på</string>
+    <string name="inline_library_7fbb546c" formatted="false">Bibliotek</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">Import JSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">Klar form</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">Medtag funktioner fra Nes0x</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">Flere handlinger efter åbning af kortsiden</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">Konfiguration detaljer</string>
+    <string name="inline_active_fields_681a355f" formatted="false">Felter inkluderet</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">Vis JSON</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">Kopier kun JSON</string>
+    <string name="inline_templates_319428a4" formatted="false">Skabeloner</string>
+    <string name="inline_close_573daf18" formatted="false">Luk</string>
+    <string name="inline_label_39d86997" formatted="false">Etiketten</string>
+    <string name="inline_value_c0a60e09" formatted="false">Værdi</string>
+    <string name="inline_text_3f7b586c" formatted="false">Tekst</string>
+    <string name="inline_actions_7c98da5b" formatted="false">Handlinger</string>
+    <string name="inline_remove_1eefacec" formatted="false">Fjern</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">Tilføj felt</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">Tilføjelse til indslæbning</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">Tilføj side</string>
+    <string name="inline_add_button_b49ead73" formatted="false">Tilføjelse af knappen</string>
+    <string name="inline_add_row_2a03a950" formatted="false">Tilføj række</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">Indtast knapetiketter</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">Indtast rækkeetiketter</string>
+    <string name="inline_loaded_b73f304a" formatted="false">Indlæst.</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">Skippede felter</string>
+    <string name="inline_invalid_json_1_s_af89acca">Ugyldig JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">· %id = skifte-ID, %value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">lang · Tasker modtager ingen begivenhed, hvis Essentials håndterer den lange presse</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">Tryk på, når kortsiden åbnes</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">input · %value = indsendt tekst</string>
+    <string name="inline_empty_cbd61297" formatted="false">(tomt)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">side · %value = sidetal</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">Vælg en handling.</string>
+    <string name="inline_field_too_long">Brug ikke mere end %1$d tegn.</string>
+    <string name="inline_collapse_46838b30" formatted="false">Sammenbrud</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">Udvid</string>
+    <string name="inline_expanded_aeea3495" formatted="false">Udvidet</string>
+    <string name="inline_collapsed_3f545724" formatted="false">Kollapset</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker variabel</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">Sletter elementet med dette id og type.</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">Fjerner elementer, der er gemt af denne tilføjelse. Alle typer fjerner alle sine elementer, ikke resten af øen.</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">Genudgiver gemte poster og muligheder.</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">Redde og sender alle elementer sammen.</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">Beds Essentials om at åbne Tasker Island Integration. Begge apps skal tillade åbning af det fra øen.</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">Bruger øens farve. Med automatiske farver kan det matche coveret kunst.</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">Bruger advarselsfarven fra Essentials.</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">Originale farver lader ikonet uændret.</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">Vis side</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">Send og vis</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">Send og sammenbrud</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">Foranstaltninger i fuldbyrdelsesordre</string>
+    <string name="action_sequence_add">Tilføj handling</string>
+    <string name="action_sequence_empty">Tilføj handlinger i den rækkefølge, de skal køre.</string>
+    <string name="action_sequence_edit_text">Rediger som tekst</string>
+    <string name="action_sequence_hide_text">Skjul tekst editor</string>
+    <string name="action_sequence_order_hint">Handlinger løber fra top til bund. Brug pilene til at ændre rækkefølgen.</string>
+    <string name="action_sequence_variable_note">Din automatiseringsapp sætter denne variabel, før handlingen løber. Tilgængelige aktioner · %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">Deltag i handlinger med +. Du kan også indstille %actions til callback i Tasker for at sende en begivenhed.</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">Knapperne (op til 4)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker modtager %ti_id og %ti_value på alle presse, selv uden en foranstaltning.</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">Knap etiket</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">Knap ID</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">Værdi (valgfrit)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">Fjern knappen</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">Etiket og værdi rækker. Redaktøren skifter til JSON for etiketter eller værdier, der indeholder ; eller =.</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">Fjern række</string>
+    <string name="inline_add_row_8184648e" formatted="false">Tilføj række</string>
+    <string name="inline_timer_077434ef" formatted="false">Timer</string>
+    <string name="inline_stream_1a753dd5" formatted="false">Stream</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">Hjælp til %1$s</string>
+    <string name="more_for">Flere muligheder for %1$s</string>
+    <string name="default_pill">Misligholdelse (kompakt bar)</string>
+    <string name="keep_current">Hold dig opdateret</string>
+    <string name="command_expand">Bedes Essentials om at åbne den kompakte bars udvidede udsigt. Vent 30 sekunder før du prøver igen.</string>
+    <string name="all_types">Alle element typer</string>
+    <string name="compatibility">Andre versioner af Essentials</string>
+    <string name="portable_explanation">Medtag handlinger for timer og stryg i eksporten. De virker kun i kompatible versioner af Nes0x.</string>
+    <string name="filters">Filtrerer</string>
+    <string name="filter_conflict">Et filter matcher ikke denne begivenhed. Ryd det eller vælg en anden begivenhed.</string>
+    <string name="switch_id">Skift ID</string>
+    <string name="query_result">Resultat i %1$s</string>
+    <string name="query_default_key">Lad det stå tomt for at bruge ID ”default”.</string>
+    <string name="cell_id">Celle ID</string>
+    <string name="tasker_data">Tasker data</string>
+    <string name="choose_command">Hvad skal der ske?</string>
+    <string name="edit_list_text">Rediger som tekst</string>
+    <string name="json_or_variable">JSON eller Tasker variabel</string>
+    <string name="list_variable">%1$s fra en variabel</string>
+    <string name="review_failed">Kunne ikke afslutte. Kontroller gemte elementer, før du prøver igen.</string>
+    <string name="warn_both_hidden">Både kompakt bar og linje er skjult. Aktiver mindst én i Optioner.</string>
+    <string name="warn_expand_priority">Begge muligheder er på. Åbning af panelet prioriteres over at vise linjen.</string>
+    <string name="after_send_variable_conflict">Hvis Tasker tænder begge muligheder, prioriteres det udvidede synspunkt.</string>
+    <string name="warn_slots">Ikonet og første tekst fylder begge slots. Fjern en for at vise den anden tekst.</string>
+    <string name="warn_cells">Brugerdefinerede celler erstatter standard kompakt stregtekst og ikon. Fjern cellerne for at genoprette dem.</string>
+    <string name="warn_expanded">Udvidet indhold vil blive sprunget over. Aktivér det udvidede syn at bruge den.</string>
+    <string name="warn_timer">Timeren er væk. Ryd varigheden eller indtast 1-86400 sekunder for at bruge denne handling.</string>
+    <string name="warn_swipe">Tænd for Luk ved at swipe til at bruge denne handling.</string>
+    <string name="warn_page">Siden er slukket. Tving den til at bruge sidekontroller og handlinger.</string>
+    <string name="warn_expire">Indstil en fjernelse timer. Uden den vil denne handling ikke køre.</string>
+    <string name="warn_pages">Tilføj mindst to sider for at bruge sideændringshandlingen.</string>
+    <string name="warn_input">Indtast en prompt for at tilføje et tekstfelt til panelet.</string>
+    <string name="builder_shape_wide">Bredt</string>
+    <string name="builder_shape_square">I nærheden af Square</string>
+    <string name="brief_shape_preview">Forhåndsvisning af den valgte form</string>
+    <string name="template_group_phone">Ø</string>
+    <string name="template_group_brief">Oversigt kort</string>
+    <string name="template_group_other">En anden</string>
+    <string name="template_intro">Vælg et eksempel for at udfylde formularen. Intet er sendt endnu.</string>
+    <string name="template_live_battery">Telefon batteri</string>
+    <string name="template_live_battery_desc">Vis batteriniveauet, når opgaven kører.</string>
+    <string name="template_charging_desc">Vis en kompakt stang på opladning. Dens Tasker-profil tilføjer den, når du tilslutter opladeren og fjerner den, når du trækker stikket ud.</string>
+    <string name="template_brief_battery">Kvadraset batteri kort</string>
+    <string name="template_brief_battery_desc">Viser telefonens batteri i Oversigt. Tilføj et andet firkantet kort for at vise dem side om side.</string>
+    <string name="template_room_climate">Værelsestemperatur</string>
+    <string name="template_room_climate_desc">Vis en temperatur fra din egen sensor.</string>
+    <string name="template_next_bus">Næste afgang</string>
+    <string name="template_next_bus_desc">Vis et linjenummer og venttid fra din tidsplan.</string>
+    <string name="template_laundry">Vasketøj er færdig</string>
+    <string name="template_laundry_desc">Viser, hvornår vasketøjet er færdigt. Tryk på Done for at fjerne kortet.</string>
+    <string name="template_flashlight_desc">Håndtag et tryk i Tasker for at skifte kløen.</string>
+    <string name="template_timer_desc">Eksempler på nedtælling. Genudgiv det fra en Tasker timer for at vise reelle fremskridt.</string>
+    <string name="template_low_battery_desc">Brug denne prøve med en lav-batteri profil.</string>
+    <string name="template_buttons_desc">Send knaphændelser til opgaver som opdatering eller rydning af en liste.</string>
+    <string name="template_pages_desc">Vis separate morgen- og eftermiddagssider.</string>
+    <string name="template_light_desc">Håndtag oversigtssiden tryk på Tasker for at skifte lys.</string>
+    <string name="template_note_desc">Hold en kort note tilgængelig på øen.</string>
+    <string name="template_stream_desc">Vis knapper når en strøm starter. Forbind dem til en Tasker profil.</string>
+    <string name="template_music_desc">Vis ekstra indhold til et matchende spor i afspillejen.</string>
+    <string name="template_switch_desc">Håndter en switch-hændelse i Tasker for at ændre en indstilling.</string>
+    <string name="template_batch_desc">Send en kompakt bar og et overblik kort i ét Tasker handling.</string>
+    <string name="template_remove_desc">Fjern den kompakte bjælke, ikke den Android lommelygte.</string>
+    <string name="symbol_material">Materiale ikoner</string>
+    <string name="symbol_custom_value">Emoji eller Tasker variabel</string>
+    <string name="symbol_apply">Brug af</string>
+    <string name="symbol_clear">Fjern ikon</string>
+    <string name="symbol_selected_icon">Valgt ikon</string>
+    <string name="symbol_custom_tab">Brugerdefineret</string>
+    <string name="symbol_search">Søg ikoner</string>
+    <string name="symbol_search_hint">For eksempel batteri eller ur</string>
+    <string name="symbol_no_matches">Ingen ikoner matcher den søgning.</string>
+    <string name="builder_content_section">Oplysninger</string>
+    <string name="builder_visibility_section">Hvad skal man se?</string>
+    <string name="builder_haptic_default">Standard</string>
+    <string name="builder_haptic_off">Fra</string>
+    <string name="builder_haptic_custom">Brugerdefineret</string>
+    <string name="builder_haptic_intensity">Intensitet: %1$d%%</string>
+    <string name="builder_haptic_type_subtle">Subtile</string>
+    <string name="builder_haptic_type_tick">I nærheden af Tick</string>
+    <string name="builder_haptic_type_click">Klik</string>
+    <string name="builder_haptic_type_double">Dobbelt</string>
+    <string name="builder_haptic_type_strong">Stærk</string>
+    <string name="builder_haptic_type_rumble">I nærheden af Rumble</string>
+    <plurals name="symbol_result_count">
+        <item quantity="one">%1$d ikon</item>
+        <item quantity="other">%1$d ikoner</item>
+    </plurals>
+    <string name="template_profiles">Tasker profiler</string>
+    <string name="profile_charging">Opladningsindikator</string>
+    <string name="image_size_field_warning">Billedet er for stort og vil blive sprunget over. Brug et mindre billede til at holde det.</string>
+    <string name="image_size_variable_help" formatted="false">Til billeder skal du bruge en variabel som %image indeholdende Base64 data. Genskøn eller komprimere billedet, inden det tilsluttes i Tasker.</string>
+    <string name="line_hint_disabled">Linjen er slukket. Aktiver det, før du beder om at vise det efter afsendelse.</string>
+    <string name="builder_hint_tasker_value">Tasker udfylder dette, når opgaven løber. Forhåndsvisningen bruger ikke live værdier.</string>
+    <string name="line_hint_enable_after_send">At tillade en linje åbner den ikke. For at vise det kort, skal du tænde \"Vis linje efter afsendelse\", og send derefter elementet.</string>
+    <string name="line_hint_add_content">Der er ikke noget at vise på linjen. Tilføj linjetekst, kompakt stregtekst eller et ikon.</string>
+    <string name="line_hint_host_controls">For at linjen skal vises, skal du tænde \"Line peek\" i Essentials.</string>
+    <string name="builder_pill_options">Kompakt bjælke</string>
+    <string name="builder_brief_options">Oversigt kort</string>
+    <string name="builder_expanded_options">Udvidelse af visningsindstillinger</string>
+    <string name="builder_brief_panel_options">Side vist ved åbning af kortet</string>
+    <string name="builder_brief_custom_content">Brugerdefineret kort indhold</string>
+    <string name="builder_pill_appearance">Kompakt bar udseende</string>
+    <string name="builder_player_lighting">Belysningseffekter</string>
+    <string name="builder_feedback_count">Feedback (%1$d)</string>
+    <string name="builder_feedback_title">Beskeder</string>
+    <string name="builder_feedback_none">Ingen problemer fundet.</string>
+    <string name="builder_feedback_fix">Behøver fastsættelse</string>
+    <string name="builder_feedback_display">Vise grænser</string>
+    <string name="builder_feedback_results">Seneste resultater</string>
+    <string name="builder_feedback_tips">Godt at vide</string>
+    <string name="builder_expand_preview">Udvid forhåndsvisning</string>
+    <string name="builder_collapse_preview">Forhåndsvisning af Collapse</string>
+    <string name="builder_preview_expanded">Udvidet</string>
+    <string name="builder_preview_collapsed">Kollapset</string>
+    <string name="symbol_source_emoji">I nærheden af Emoji</string>
+    <string name="symbol_source_image">Billede</string>
+    <string name="image_source_file">Fra en fil</string>
+    <string name="image_source_web">Fra internettet</string>
+    <string name="image_source_variable">Fra en Tasker variabel</string>
+    <string name="image_source_choose_file">Vælg billedfil</string>
+    <string name="image_source_link">Direkte billede link</string>
+    <string name="image_source_web_help">Brug et HTTPS-link til selve billedet. Appen gemmer ikke en separat fil.</string>
+    <string name="image_source_link_invalid">Brug et direkte HTTPS-billede link.</string>
+    <string name="image_source_use_link">Brug billede fra link</string>
+    <string name="image_source_search_web">Søg på nettet</string>
+    <string name="image_source_no_browser">Kunne ikke åbne en browser.</string>
+    <string name="image_source_working">Forberedelse af billede…</string>
+    <string name="image_source_file_failed">Kunne ikke åbne dette billede. Prøv en mindre fil eller et andet format.</string>
+    <string name="image_source_web_failed">Billedet er valgt</string>
+    <string name="image_source_selected">Billede til den udvidede udsigt. Vælg en fil, brug et link eller indstil en Tasker variabel til Base64 billeddata.</string>
+    <string name="symbol_image_value">Base64 billede eller variabel</string>
+    <string name="symbol_image_help" formatted="false">Indsæt et Base64 billede eller indtast en variabel, som er %icon. I Tasker skal den forelægges oplysningerne Base64.</string>
+    <string name="symbol_image_invalid">Jeg kunne ikke læse dette billede. Kontrollér den Base64 eller indtast en Tasker variabel.</string>
+    <string name="builder_back_to_all_options">Tilbage til muligheder</string>
+    <string name="builder_back_to_category">Tilbage til sektionen</string>
+    <string name="preview_interaction_pill">Kompakt bjælke</string>
+    <string name="preview_interaction_line">Linje af tekst</string>
+    <string name="page_previous">Forrige</string>
+    <string name="page_next">Næste</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

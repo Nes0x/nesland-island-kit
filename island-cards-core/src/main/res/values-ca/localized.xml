@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">Un objecte JSON conté el mateix camp dues vegades. Mantenir un valor per a cada camp.</string>
+    <string name="document_invalid">Comproveu l\'estructura i la nidificació JSON.</string>
+    <string name="stored_list_unreadable">La llista desades no s\'ha pogut llegir. Es va deixar sense canvis.</string>
+    <string name="invalid_action_target">Comproveu l\'acció, el tipus d\'element i l\'ID després de la substitució de variables.</string>
+    <string name="list_limit">%1$s · Utilitzar fins a %2$d entrades.</string>
+    <string name="list_invalid_entry">%1$s · Comprovar l\'entrada %2$d.</string>
+    <string name="list_token">%1$s · Eliminar el token d\'accés de l\'entrada %2$d.</string>
+    <string name="list_missing_label">%1$s · Afegir una etiqueta a l\'entrada %2$d.</string>
+    <string name="list_nested_command">Eliminar l\'ordre o grup niat de l\'entrada %1$d.</string>
+    <string name="document_too_large">L\'arxiu és massa gran. Importar menys elements a la vegada.</string>
+    <string name="document_missing">Introduïu o enganxeu JSON primer.</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">Espectacle en una càpsula</string>
+    <string name="native_element_presentation_help">Utilitzeu la configuració d\'origen, activar o desactivar aquesta opció o introduïu una variable (inherit, on, off, true, false, 1 or 0). L\'entorn principal de l\'illa ha d\'estar en marxa.</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">Enviar esdeveniment</string>
+    <string name="builder_action_ignore">Ignora</string>
+    <string name="builder_action_default">Essentials comportament</string>
+    <string name="builder_action_remove">Elimina l\' element</string>
+    <string name="builder_action_peek">Mostra la línia</string>
+    <string name="builder_action_keep_alive">Mantingueu el panell obert més temps</string>
+    <string name="builder_action_clear">Elimina tot</string>
+    <string name="builder_action_open_app">Obre l\'aplicació</string>
+    <string name="builder_action_republish">Reenviar elements desats</string>
+    <string name="builder_action_batch">Enviar elements junts</string>
+    <string name="invalid_button_action">Comproveu les accions del botó %1$d.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Enviar Tasker l\'esdeveniment, tipus d\'element, DNI i dades extres.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">Tanqueu la pàgina de visualització o de visió general ampliada sense eliminar l\'element.</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">No feu cap acció. Per si sol, Skip no utilitza l\'acció per defecte Essentials.</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Utilitzeu Essentials valors predeterminats. Amplieu una barra compacta amb una vista o obriu una targeta de visió general.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">Ampliar aquest element. Ús expand:key per a un element diferent. Des d\'una barra compacta, expand:brief només obre la visió general diària.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">Tanqueu la vista actual o la pàgina de visió general. L\'element guardat pot tornar a aparèixer.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">Elimina aquest element i actualitza Essentials.</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">Mostra la línia breument. Espereu 10 segons abans d\'intentar-ho de nou.</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">Mantingueu el panell actual obert una mica més.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">Elimina tots els elements desats, targetes, fitxers adjunts i opcions.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">Obert Tasker Island Integration si està permès. En cas contrari, envieu un esdeveniment a Tasker.</string>
+    <string name="inline_pill_4b10a36b" formatted="false">Barra compacta</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">Targeta de visió general</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">Adjunt d\'àudio</string>
+    <string name="inline_switch_b512e941" formatted="false">Interruptor</string>
+    <string name="inline_command_58bbd39f" formatted="false">Ordre</string>
+    <string name="inline_action_e2921b20" formatted="false">Acció</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">Trieu què fer amb els elements de l\'illa, com ara ampliar una barra compacta o treure una targeta.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">Tipus d\'element</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">Trieu el tipus d\'element a controlar. Per eliminar-ho tot, deixeu-ho en blanc per incloure tots els tipus.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">ID d\'element</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">Introduïu l\'identificador de l\'element que voleu controlar.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">Elements a enviar</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">Afegir 1 a 23 elements per guardar i enviar junts.</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">Durada de la línia (ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">Introduïu 1000 a 8000 ms (1 a 8 segons). Deixeu-ho en blanc durant 5 segons o introduïu 0 per utilitzar la configuració Essentials.</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">Token d\'accés</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent necessita un token a menys que permeteu ordres sense un.</string>
+    <string name="inline_general_4847f71b" formatted="false">General</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">Doneu a l\'element un identificador com la bateria. Reutilitza aquest identificador per actualitzar-lo.</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">Dades extres per Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker rep aquest text a %ti_data amb l\'esdeveniment.</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">Eliminació automàtica</string>
+    <string name="builder_update_item">Actualització d\'un element</string>
+    <string name="builder_pill_position_priority">Posició i ordre</string>
+    <string name="builder_brief_page">Pàgina de la targeta de visió general</string>
+    <string name="builder_view_pages">Veure pàgines</string>
+    <string name="builder_view_input">Entrada de text</string>
+    <string name="builder_view_events">Veure esdeveniments</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">Elimina després (s)</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">Introduïu 0 per desactivar l\'eliminació automàtica. Un camp en blanc manté el temporitzador en actualitzacions parcials i l\'esborra en substitució.</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">Actualitza només els camps que omples</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">Mantingueu els camps que no canvieu. Apagueu això per substituir tot l\'element.</string>
+    <string name="inline_emoji_icon_85c7ffb2">Icona</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">Trieu una icona per a la barra compacta. Un punt marca una barra compacta buida només a la vista prèvia.</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">Icona personalitzada</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">Enganxeu un Base64 codificat PNG per substituir l\'emoji de la barra compacta.</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">Text de la barra compacta</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">Text de la càmera, com ara 85% o la variable Tasker %BATT. Una icona pren un dels dos punts de la barra compacta.</string>
+    <string name="inline_second_text_d894398a" formatted="false">Segon text</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">Text de la barra compacta addicional. Disponible quan la icona i el primer text encara no omplen les dues cel·les.</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">Color d\'icona per defecte per a la línia i el disseny personalitzat</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">S\'utilitza per a icones de disseny de línia i personalitzats sense el seu propi color. La icona de la barra compacta té una configuració separada.</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">Primer tint de text</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Algunes versions de Essentials sempre utilitzen el color del text del tema.</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">Segon tint de text</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">Tint d\'icona de barra compacta</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">Les icones del material utilitzen l\'accent de l\'illa per defecte. L\'emoji i les imatges enganxades mantenen els seus colors originals.</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">Primer text només quan està sol</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">Mostra el primer text només quan aquest element es mostri sol a l\'illa.</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">Segon text només quan està sol</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">Mostra el segon text només quan aquest element es mostri sol a l\'illa.</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">Icona només quan està sol</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">Mostra la icona només quan aquest element es mostra sol a l\'illa.</string>
+    <string name="inline_show_pill_809940d5" formatted="false">Mostra la barra compacta</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">Ocultar la barra compacta per la càmera. Encara es pot demanar Essentials per mostrar la seva línia o obrir el seu panell.</string>
+    <string name="inline_placement_33536f11" formatted="false">Col·locació</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">Les barres compactes clavades es mantenen a prop de la càmera. Les barres compactes dinàmiques utilitzen l\'espai disponible.</string>
+    <string name="inline_priority_b6bcf758" formatted="false">Prioritat</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">Introduïu 11 a 100 (per defecte 30). Els números més baixos són el primer a menys que establiu una ordre a Essentials.</string>
+    <string name="inline_override_priority_87440d88" formatted="false">Prioritat d\'anul·lació</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">Introduïu una prioritat d\'11 a 100 per anul·lar la vostra comanda a Essentials. Els números més baixos són el primer.</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">Tancar lliscant</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">Feu lliscar el dit per tancar el panell. L\'element es manté desat a menys que també establiu una acció Elimina l\'element.</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">Disseny de la barra compacta personalitzada</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">Continguts de barra compacta</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">Afegir un o dos camps amb text, una icona, o tots dos. Això substitueix el text i la icona de la barra compacta regular.</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">Configuració de la línia</string>
+    <string name="inline_show_line_475147c5" formatted="false">Permet la línia</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">La línia és una vista prèvia breu i més àmplia al costat de la càmera. Permetre-ho no l\'obre automàticament.</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">Línia icona de tint</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">Canvieu el tint de la icona a la barra més ampla. Sense una substitució, s\'utilitza el tint d\'icona per defecte.</string>
+    <string name="inline_line_emoji_abc35213">Icona de línia</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">Deixeu-ho en blanc per utilitzar la icona de la barra compacta.</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">Icona de línia personalitzada</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">Un costum Base64 PNG substitueix l\'emoji de línia. Sense ell, s\'utilitza la línia emoji o icona de la barra compacta.</string>
+    <string name="inline_line_start_34fe97da" formatted="false">Text a l\'esquerra</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">Text a l\'esquerra de la línia. Deixeu-ho en blanc per utilitzar el text de la barra compacta.</string>
+    <string name="inline_line_end_1df16211" formatted="false">Text a la dreta</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">Informació addicional a la dreta de la línia.</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">Mostra la línia després de l\'enviament</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Demanar Essentials per mostrar la línia després de l\'enviament. Espereu 10 segons entre peticions. L\'expansió té prioritat.</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">Ampliar després de l\'enviament</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">Demanar Essentials per obrir el panell després de l\'enviament. Activeu la vista expandida primer i espereu 30 segons entre intents.</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">Títol de la targeta</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">Títol que es mostra a la fila de cartes.</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">Subtítol</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">Text extra a la targeta. La seva posició depèn de la forma de la targeta.</string>
+    <string name="inline_card_shape_sdk">Forma de targeta</string>
+    <string name="inline_card_shape_help_sdk">Dóna-li a cada targeta un document d\'identitat únic. La forma establerta a Essentials → Illa → Visió general → Seccions → Edita s\'aplica a totes les targetes d\'aquest complement.</string>
+    <string name="inline_draw_card_content">Contingut de la targeta personalitzada</string>
+    <string name="inline_draw_card_content_help">Afegir un títol, una descripció, una imatge o una barra de progrés, fins i tot sense una pàgina. Requereix suport per a les formes de la targeta.</string>
+    <string name="inline_card_tap_action_sdk">En lloc d\'obrir la pàgina de la targeta</string>
+    <string name="inline_card_tap_action_help_sdk">En versions de Essentials que suporten formes de targetes, això substitueix l\'obertura de la pàgina. “Enviar esdeveniment” notifica Tasker i tanca la visió general.</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">Aspecte de la targeta de visió</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">Emoji a l\'esquerra de la targeta, com 📅.</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">Enganxeu un Base64 codificat PNG per substituir l\'emoji de l\'esquerra de la targeta.</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">Text del costat dret</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">Text que es mostra a la dreta de la targeta.</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">Icona dreta</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">Icona dreta.</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">Icona dreta personalitzada</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 icona de la dreta.</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">Tint icona de l\'esquerra</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">Canviar el tint de la icona de l\'esquerra de la targeta. El text segueix el tema Essentials.</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">Tint d\'icona dreta</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">Tint d\'icona dreta. Text utilitza Essentials colors.</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">Títol alternatiu</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">S\'utilitza quan el títol de la targeta està en blanc.</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">Obrir la targeta de visió general</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">Obriu una pàgina quan toqueu</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">Afegir una pàgina amb espai per a botons, entrada i més detalls. Apagar la pàgina manté visible la targeta.</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">Quan s\'obre la pàgina de la targeta</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">Trieu si voleu notificar Tasker quan s\'obre la pàgina. Per utilitzar botons o introduir text, mantingueu la pàgina oberta.</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">Ús de la capçalera de la targeta</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">Utilitzeu el títol o el subtítol de la targeta quan una pàgina no tingui títol ni descripció.</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">Alçada de la pàgina inicial</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">Introduïu 80 a 640 dp. La pàgina comença a 240 dp amb contingut personalitzat o 96 dp sense ella. Essentials pot canviar la seva mida.</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">Arxiu adjunt per sota del jugador</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">Títol de la pista</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">Introduïu el títol complet. El cas i els espais a cada extrem no importen. Deixa en blanc l\'ús d\'aquest panell quan no coincideixi amb ningú més.</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">Temps entre polsos (ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">Introduïu 250-2000 ms. Els intervals més curts fan que el pols de brillantor sigui més ràpid.</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">Compensació de pols (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">Fixeu primer l\'interval de pols. Per canviar el pols, Essentials necessita la posició de reproducció.</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">Llums en moviment</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">Apagueu els punts de llum en moviment. La resplendor encara pot polsar al ritme.</string>
+    <string name="inline_option_16dc3084">Interruptor de mode tranquil</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">Etiqueta de commutació</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">Text que es mostra al costat de l\'interruptor.</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">Nom alternatiu</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">Es mostra quan falta l\'etiqueta de commutació. Si els dos camps estan en blanc, s\'utilitza l\'identificador.</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">Estat inicial</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">Trieu l\'estat inicial. Cada canvi envia un esdeveniment a Tasker.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">Vista d\'element</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">Vista ampliada</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">Habiliteu un panell més gran que es pugui obrir en un toc de barra compacte o una ordre. Afegir text, imatges, progrés i botons.</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">Quant de temps el panell roman obert</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">Temps de vista expandit (s)</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">Introduïu d\'1 a 86400 segons, deixeu-ho en blanc per al temporitzador Essentials o introduïu 0 per desactivar-lo. El panell es tanca quan s\'acaba el temps a menys que establiu una altra acció.</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">Quan el temporitzador s\'acaba</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">Trieu què passa quan s\'acaba el temps. Si no trieu una acció, el panell es col·lapsa.</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">Veure contingut</string>
+    <string name="inline_large_emoji_icon_7f0e846f">Icona de capçalera</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">Icona per sobre del contingut del panell.</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">Veure el títol</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">Text a la part superior del panell.</string>
+    <string name="inline_view_description_91892d02" formatted="false">Veure descripció</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">Introduïu una descripció o utilitzeu una variable Tasker, com ara la temperatura actual.</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">Imatge del panell</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">Imatge de la vista ampliada. Trieu un fitxer, utilitzeu un enllaç web o configureu una variable Tasker a Base64 dades d\'imatge.</string>
+    <string name="inline_progress_118079a6" formatted="false">Progrés (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">Valor de la barra de progrés de 0 a 100, per exemple, el nivell de bateria o el progrés de la tasca.</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">Etiqueta de progrés</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">Aquesta etiqueta apareix a sobre de la barra de les pàgines que mostren el progrés.</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">Files d\'informació</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">Afegir una etiqueta i un valor, per exemple Temperatura: 21 °C.</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">Pàgines de contingut</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">Afegir fins a vuit pàgines navegades amb botons. Cadascun pot tenir el seu propi títol, text, imatge, progrés, emoji i files.</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">En el canvi de pàgina</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker obté el número de pàgina a %ti_value, a partir d\'1. \"Enviar esdeveniment\" també l\'envia a %value a través de TAPPED.</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">Suggeriment d\'entrada de text</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">Introduïu una pista, com ara Afegir una nota, per mostrar un camp de text. El connector Tasker rep el text enviat a %ti_value.</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">Etiqueta de botó d\'entrada de text</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">Deixa en blanc per utilitzar “D’acord”. El botó i la tecla Feta presenten el text.</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">Esborrar després de l\'enviament</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">Trieu si voleu esborrar el text després de la presentació.</string>
+    <string name="inline_buttons_b1d42693" formatted="false">Botons</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">Veure botons</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">Botons per fila</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">Trieu el nombre màxim de botons per fila. El valor per defecte és de dos en pàgines de visió general i quatre en altres panells.</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">Aparença i mida</string>
+    <string name="inline_height_dp_84464c55" formatted="false">Alçada (dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">Establiu l\'alçada a 80-640 dp, o 40-240 dp per a un complement d\'àudio. Una alçada de pàgina general separada té prioritat.</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">Veure el color de fons</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">Trieu un color o introduïu un codi com #101820. Essentials fons utilitza els colors de l\'illa.</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">Veure el color del text</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">Deixa en blanc per al contrast automàtic o tria un color, com ara #FFFFFF.</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">Color d\'accent</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">Element, progrés i color del botó, per exemple. #FF5722.</string>
+    <string name="inline_gestures_fb680a14" formatted="false">Gestos de l\'illa</string>
+    <string name="inline_tap_1b5e4516" formatted="false">Toca la barra compacta</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">Trieu què passa quan toqueu la barra compacta. Això no canvia el que fa tocar la línia.</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">Pulsació llarga</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">Trieu què passa quan teniu l\'element. A la barra compacta, una acció de premsa llarga establerta a Essentials té prioritat.</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">Aixeta de fons</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">Trieu què passa quan es toca el fons del tauler ampliat.</string>
+    <string name="inline_on_open_f551468d" formatted="false">Obert</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Trieu què passa quan Essentials sol·licita que l\'element s\'obri. Això està separat de la vista que apareix.</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">Després de passar per tancar</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">Lliscar tanca la vista. L\'element es manté desat a menys que també trieu \"Eliminar element\".</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">Quan s\'obre el panell</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">Executeu una acció quan aparegui el panell ampliat, per exemple, notifiqueu Tasker per actualitzar les dades.</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">Quan el panell es tanca</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">Executar una acció quan el panell ampliat desapareix. Això no vol dir que l\'element desat s\'hagi eliminat.</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">Després de l\'eliminació automàtica</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">Trieu què fer quan el temporitzador elimina l\'element, com ara notificar Tasker.</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">Sobre la presentació de text</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker Obté el text a %ti_value. \"Enviar esdeveniment\" també l\'envia a %value a través de TAPPED.</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">Trieu què passa quan es toca el fons del tauler.</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">Executeu una acció quan el panell es carrega. Pot tornar a córrer si Essentials recrea la vista.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">Executar una acció quan el panell desapareix. Això no vol dir que l\'element desat s\'hagi eliminat.</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">Trieu una acció quan s\'elimina l\'interruptor perquè la seva vida útil va expirar.</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">Camps no suportats</string>
+    <string name="inline_check_field_1_s_7c59a4e9">Comproveu \"%1$s\".</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">Consulteu les entrades de la llista.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">Massa dades. Utilitzeu imatges més petites o dividiu el grup.</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">Massa camps per enviar.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">Token no vàlid.</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">Camps no suportats: %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">Tipus desconegut: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">L\'ID d\'una barra compacta no pot començar amb brief. o attach..</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">Un identificador de commutació no pot contenir =.</string>
+    <string name="builder_shared_colors">Colors compartits</string>
+    <string name="builder_panel_gestures">Veure gestos</string>
+    <string name="builder_haptics_item">Vibracions d\'elements</string>
+    <string name="builder_haptics_brief">Vibracions de targetes</string>
+    <string name="builder_haptics_attach">Vibracions del panell</string>
+    <string name="builder_haptics_option">Vibració de l\'interruptor</string>
+    <string name="builder_haptic_pill">Toc de barra compacte</string>
+    <string name="builder_haptic_line">Toc de línia</string>
+    <string name="builder_haptic_card">Toc de targeta</string>
+    <string name="builder_haptic_background">Aixeta de fons</string>
+    <string name="builder_haptic_button">Vibració del botó</string>
+    <string name="builder_haptic_switch">Canviar de commutació</string>
+    <string name="builder_haptic_pill_help">Utilitzeu la configuració de vibració de l\'illa, apagueu la vibració o trieu el vostre propi patró.</string>
+    <string name="builder_haptic_line_help">Vibració quan es toca el cop d\'ull de línia.</string>
+    <string name="builder_haptic_card_help">Vibració quan es toca aquesta targeta de visió general.</string>
+    <string name="builder_haptic_long_help">Vibració quan es manté aquest element.</string>
+    <string name="builder_haptic_background_help">Vibració quan es toca el fons ampliat.</string>
+    <string name="builder_haptic_button_help">Establir la vibració per a tots els botons. Podeu canviar-lo per cada botó per separat.</string>
+    <string name="builder_haptic_switch_help">Vibració quan el canvi canvia d\'estat.</string>
+</resources>

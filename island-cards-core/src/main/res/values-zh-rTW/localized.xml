@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">一個JSON物件包含相同的欄位兩次。 為每個欄位保留一個數值。</string>
+    <string name="document_invalid">檢查 JSON 結構與嵌套。</string>
+    <string name="stored_list_unreadable">儲存的清單無法讀取。 未動。</string>
+    <string name="invalid_action_target">在變數替換後,檢查動作、元素類型和ID。</string>
+    <string name="list_limit">%1$s · 最多使用 %2$d 條目。</string>
+    <string name="list_invalid_entry">%1$s · 檢查輸入 %2$d。</string>
+    <string name="list_token">%1$s · 從項目中移除存取權杖 %2$d。</string>
+    <string name="list_missing_label">%1$s · 為條目添加標籤 %2$d。</string>
+    <string name="list_nested_command">從輸入 %1$d 中移除命令或巢狀群組。</string>
+    <string name="document_too_large">檔案太大了。 一次匯入較少的元素。</string>
+    <string name="document_missing">請先輸入或貼上 JSON。</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">以膠囊呈現</string>
+    <string name="native_element_presentation_help">使用原始碼設定,開啟或關閉此選項,或輸入變數(inherit, on, off, true, false, 1 or 0)。 主要島的設置必須開啟。</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">發送活動</string>
+    <string name="builder_action_ignore">忽略</string>
+    <string name="builder_action_default">Essentials 行為</string>
+    <string name="builder_action_remove">移除元素</string>
+    <string name="builder_action_peek">顯示線</string>
+    <string name="builder_action_keep_alive">保持面板開啟時間更長</string>
+    <string name="builder_action_clear">移除全部</string>
+    <string name="builder_action_open_app">開啟應用程式</string>
+    <string name="builder_action_republish">重新傳送已儲存的元素</string>
+    <string name="builder_action_batch">將元素一起傳送</string>
+    <string name="invalid_button_action">檢查按鈕%1$d的操作。</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">傳送 Tasker 事件、元素類型、ID 和額外資料。</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">關閉擴充的檢視或概覽頁面,無需移除該元素。</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">請勿執行任何操作。 獨立操作,Skip 不會使用預設的 Essentials 操作。</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">使用 Essentials 預設值。 展開一個可視或開啟概覽卡的緊湊型列。</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">展開此元素。 針對不同元素使用 expand:key。 僅從緊湊的酒吧中,expand:brief 即可開啟每日概覽。</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">關閉目前的檢視或概覽頁面。 儲存的元素可以再次出現。</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">移除此元素並更新 Essentials。</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">簡要顯示該行。 等待10秒後再再試一次。</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">保持目前面板的開啟時間較長。</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">移除所有已儲存的元素、卡片、附件和選項。</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">如果允許,請開啟Tasker Island Integration。 否則,請將事件傳送至Tasker。</string>
+    <string name="inline_pill_4b10a36b" formatted="false">精簡列</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">概覽卡片</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">音訊附件</string>
+    <string name="inline_switch_b512e941" formatted="false">開關</string>
+    <string name="inline_command_58bbd39f" formatted="false">命令</string>
+    <string name="inline_action_e2921b20" formatted="false">行動</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">選擇使用 Island 元素的操作,例如擴充小型酒吧或移除卡片。</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">元素類型</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">選擇要控制的元素類型。 移除所有內容時,請留空以包含所有類型。</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">元素識別碼</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">輸入您要控制的元素的ID。</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">要傳送的元素</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">加入 1 到 23 個元素以儲存並一起傳送。</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">線路持續時間(ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">輸入 1000 至 8000 ms(1 至 8 秒)。 保持空白 5 秒,或輸入 0 以使用 Essentials 設定。</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">存取代幣</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent 需要一個憑證,除非您允許沒有命令的命令。</string>
+    <string name="inline_general_4847f71b" formatted="false">一般</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">將電池等元素輸入 ID。 重複使用此 ID 來更新它。</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">額外資料供Tasker使用</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker 在 %ti_data 中接收此文字與事件。</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">自動移除</string>
+    <string name="builder_update_item">更新一個元素</string>
+    <string name="builder_pill_position_priority">位置與順序</string>
+    <string name="builder_brief_page">卡片頁面概覽</string>
+    <string name="builder_view_pages">檢視頁面</string>
+    <string name="builder_view_input">文字輸入</string>
+    <string name="builder_view_events">查看事件</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">移除後(s)</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">輸入 0 以關閉自動移除。 空白欄位會保留部分更新時的計時器,並清除更換時的結果。</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">僅更新您填寫的欄位</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">保留您不變更的欄位。 關閉此功能以取代整個元件。</string>
+    <string name="inline_emoji_icon_85c7ffb2">圖示</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">為緊湊型列選擇圖示。 一個點僅在預覽中標記一個空的緊湊條。</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">自訂圖示</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">貼上Base64編碼的PNG來取代緊湊的條形表情符號。</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">緊湊條狀文字</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">由相機傳送文字,例如 85% 或 Tasker 變數 %BATT。 圖示佔據了緊湊酒吧中兩個位置之一。</string>
+    <string name="inline_second_text_d894398a" formatted="false">第二段文字</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">額外的緊湊條形文字。 當圖示和第一個文字尚未填滿兩個儲存格時,即可使用。</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">行與自訂版面配置的預設圖示顏色</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">用於線條和自訂版面配置圖示,且不含其自身顏色。 緊湊的條形圖示具有獨立的設定。</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">第一版文字色調</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Essentials 的某些版本總是使用主題文字顏色。</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">第二個文字色調</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">緊湊型條狀圖案</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">材質圖示預設會使用島的口音。 表情符號和貼上的圖片保留其原始色彩。</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">僅當單獨使用時,才會出現第一個文字</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">僅在島上單獨顯示此元素時,才會顯示第一個文字。</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">僅單獨使用時才提供第二條文字</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">僅在島上單獨顯示此元素時,才會顯示第二個文字。</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">僅限單獨使用時的圖示</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">僅在島上單獨顯示此元素時,才會顯示圖示。</string>
+    <string name="inline_show_pill_809940d5" formatted="false">顯示緊湊型吧台</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">將緊湊的桿子隱藏在相機旁。 您仍然可以要求 Essentials 顯示其線路或開啟面板。</string>
+    <string name="inline_placement_33536f11" formatted="false">實習</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">固定式緊湊型條材可放置於相機附近。 動態緊湊型條材採用可用空間。</string>
+    <string name="inline_priority_b6bcf758" formatted="false">優先事項</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">輸入 11 到 100(預設為 30)。 較低的數字會優先,除非您設定順序Essentials。</string>
+    <string name="inline_override_priority_87440d88" formatted="false">優先優先權</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">輸入 11 到 100 的優先順序,以Essentials 覆寫您的訂單。 較低的數字優先。</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">靠近處滑動</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">滑動以關閉面板。 除非您同時設定移除元素動作,否則元素會持續儲存。</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">客製化緊湊型吧台佈局</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">緊湊型條狀內容物</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">新增一個或兩個包含文字、圖示或兩者的欄位。 這取代了一般的緊湊條文字和圖示。</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">線路設定</string>
+    <string name="inline_show_line_475147c5" formatted="false">允許行列</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">這條線是相機旁簡短而寬的預覽。 不允許它不會自動開啟。</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">線條圖示色調</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">更換較寬條中的圖示色。 若無覆寫,預設的圖示色調便可使用。</string>
+    <string name="inline_line_emoji_abc35213">線條圖示</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">留空白以使用緊湊的條形圖示。</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">自訂線條圖示</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">自訂 Base64 PNG 取代了行表情符號。 沒有它,便會使用線條表情符號或緊湊的條形圖示。</string>
+    <string name="inline_line_start_34fe97da" formatted="false">左側的文字</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">文字位於行的左側。 留空白以使用緊湊的條形文字。</string>
+    <string name="inline_line_end_1df16211" formatted="false">右側的文字</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">線路右側的額外資訊。</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">傳送後顯示行</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">發送後請Essentials 出示該線路。 請求間隔 10 秒。 擴張將優先事項放在首位。</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">傳送後展開</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">發送後請 Essentials 開啟面板。 請先開啟「擴充」檢視,並在每次嘗試之間等待 30 秒。</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">卡片標題</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">卡片列中顯示的標題。</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">字幕</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">卡片上的額外文字。 其位置取決於卡片形狀。</string>
+    <string name="inline_card_shape_sdk">卡片形狀</string>
+    <string name="inline_card_shape_help_sdk">每張卡片都提供一張唯一的身分證。 設定於 Essentials → Island → 概觀 → 章節 → 編輯適用於此附加元件的所有卡片。</string>
+    <string name="inline_draw_card_content">客製化卡片內容</string>
+    <string name="inline_draw_card_content_help">即使沒有頁面,也請新增標題、描述、圖片或進度列。 需要支援卡片形狀。</string>
+    <string name="inline_card_tap_action_sdk">與其打開卡片頁面,更不要打開</string>
+    <string name="inline_card_tap_action_help_sdk">在支援卡片形狀的 Essentials 版本上,此版本將取代開啟頁面。 「傳送事件」通知 Tasker 並關閉概覽。</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">卡片外觀概覽</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">卡片左側的表情符號,例如 📅。</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">貼上Base64編碼PNG以取代卡片左側的表情符號。</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">右側文字</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">卡片右側顯示的文字。</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">右圖圖示</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">右圖圖示。</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">自訂右圖示</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 右圖示。</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">左側圖示色調</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">變更卡片左側圖示的色調。 文字仍然遵循 Essentials 主題。</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">右側圖示色調</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">右側圖示色調。 文字使用 Essentials 顏色。</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">替代標題</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">卡片標題空白時使用。</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">開啟概覽卡</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">點選時開啟頁面</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">新增一個頁面,包含按鈕、輸入及更多詳細資訊的空間。 關閉頁面可讓卡片保持可見。</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">當卡片頁面開啟時</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">選擇頁面開啟時是否通知 Tasker。 若要使用按鈕或輸入文字,請保持頁面開啟。</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">使用卡片標頭</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">當網頁沒有標題或描述時,請使用卡片標題或字幕。</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">起始頁面高度</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">輸入 80 到 640 dp。 網頁開頭為 240 dp,包含自訂內容,或 96 dp 未使用。 Essentials 可能會調整大小。</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">播放器下方附件</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">賽道名稱</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">輸入完整標題。 兩端的外殼和空間都不重要。 當其他配對時,請留空白以使用此面板。</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">脈衝之間的時間(ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">輸入 250-2000 ms。 較短的間隔讓光暈脈衝更快。</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">脈衝偏移 (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">請先設定脈衝間隔。 要切換脈衝,Essentials 需要播放位置。</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">移動燈</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">關閉發光的移動點。 光芒仍然可以隨著節奏而閃爍。</string>
+    <string name="inline_option_16dc3084">靜音模式切換</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">開關標籤</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">開關旁顯示的文字。</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">替代名稱</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">當切換標籤遺失時顯示。 如果兩個欄位均為空白,則使用識別碼。</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">初始狀態</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">選擇初始狀態。 每個變更都會傳送一個事件至 Tasker。</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">元素視圖</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">擴大視野</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">啟用一個較大的面板,以在緊湊的棒子上開啟,點選或命令即可。 新增文字、圖片、進度和按鈕。</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">面板保持開啟多久</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">擴大檢視計時器</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">輸入 1 到 86400 秒,在 Essentials 計時器上留空,或輸入 0 以關閉。 面板會在時間用完時關閉,除非您設定其他動作。</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">計時器結束時</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">選擇時間用盡時會發生什麼事。 如果不選擇動作,面板就會塌陷。</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">檢視內容</string>
+    <string name="inline_large_emoji_icon_7f0e846f">標頭圖示</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">面板內容上方的圖示。</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">查看標題</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">面板頂端的文字。</string>
+    <string name="inline_view_description_91892d02" formatted="false">查看描述</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">輸入描述或使用 Tasker 變數,例如目前溫度。</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">面板圖像</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">擴大視圖的圖像。 選擇一個檔案,使用網頁連結,或將 Tasker 變數設定為 Base64 圖像資料。</string>
+    <string name="inline_progress_118079a6" formatted="false">進展(%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">進度值從 0 到 100,例如電池電量或任務進度。</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">進度標籤</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">此標籤會顯示在顯示進度的頁面上列上方。</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">資訊列</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">新增標籤和數值,例如溫度:21°C。</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">內容頁面</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">最多可新增八個頁面,並使用按鈕瀏覽。 每個都可以擁有自己的標題、文字、圖像、進度、表情符號和行。</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">頁面變更</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker 取得 %ti_value 的頁碼,開頭為 1。 「傳送事件」也透過 %value 傳送 TAPPED。</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">文字輸入提示</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">輸入提示,例如「新增備註」以顯示文字欄位。 Tasker 外掛程式會接收 %ti_value 中提交的文字。</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">文字輸入按鈕標籤</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">留空白以使用「OK」。 按鈕和「完成」鍵都會提交文字。</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">發送後請清楚</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">提交後,請選擇是否清除文字。</string>
+    <string name="inline_buttons_b1d42693" formatted="false">按鈕</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">查看按鈕</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">每排按鈕</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">每列最多選擇按鈕數量。 預設為概覽頁面兩個,其他面板上則有四個。</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">外觀與尺寸</string>
+    <string name="inline_height_dp_84464c55" formatted="false">高度(dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">將高度設定為 80-640 dp,或 40-240 dp 以進行音訊附加功能。 獨立的概覽頁面高度將列為優先事項。</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">檢視背景顏色</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">選擇一種顏色,或輸入 #101820 等代碼。 Essentials 背景使用島顏色。</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">檢視文字顏色</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">為自動對比留空白,或選擇一種顏色,例如 #FFFFFF。</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">口音顏色</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">元素、進度與按鈕顏色,例如 #FF5722。</string>
+    <string name="inline_gestures_fb680a14" formatted="false">島手勢</string>
+    <string name="inline_tap_1b5e4516" formatted="false">輕觸緊湊條</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">點選小條時會發生什麼情況。 這不會改變點擊該行的作用。</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">長按</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">選擇握持該元素時會發生什麼情況。 在緊湊的條形桿上,以Essentials為核心的長按動作優先。</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">背景點擊</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">選擇當擴充面板背景被挖掘時會發生什麼情況。</string>
+    <string name="inline_on_open_f551468d" formatted="false">開放時</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">當 Essentials 要求該元素開啟時,請選擇該事件發生的情況。 這與出現的視圖是分開的。</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">滑動至關閉後</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">滑動會關閉視線。 除非您同時選擇「移除元素」,否則該元素會持續儲存。</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">當面板開啟時</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">當擴充的面板出現時,執行動作,例如通知 Tasker 以重新整理資料。</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">當面板關閉時</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">當擴充的面板消失時,執行動作。 這並不表示已儲存的元素已被刪除。</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">自動移除後</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">當計時器移除元素時,請選擇該做什麼,例如通知 Tasker。</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">提交文字時</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker 取得文字內容 %ti_value。 「傳送事件」也透過 %value 傳送 TAPPED。</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">選擇當面板背景被點擊時會發生什麼情況。</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">當面板載入時執行動作。 如果Essentials重新重現視圖,可能會再次運行。</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">當面板消失時執行動作。 這並不表示已儲存的元素已被刪除。</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">當開關因使用壽命過後而移除時,請選擇動作。</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">不支援的欄位</string>
+    <string name="inline_check_field_1_s_7c59a4e9">勾選「%1$s」。</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">檢查清單的條目。</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">資料太多。 使用較小的圖片或分割群組。</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">太多欄位無法傳送。</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">無效代幣。</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">不支援的欄位:%1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">未知類型:%1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">小型條的ID無法從brief.或[attach.開始。</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">交換器 ID 無法包含 =。</string>
+    <string name="builder_shared_colors">共用色彩</string>
+    <string name="builder_panel_gestures">查看手勢</string>
+    <string name="builder_haptics_item">元素振動</string>
+    <string name="builder_haptics_brief">卡片震動</string>
+    <string name="builder_haptics_attach">面板振動</string>
+    <string name="builder_haptics_option">切換振動</string>
+    <string name="builder_haptic_pill">緊湊型棒式觸控筆</string>
+    <string name="builder_haptic_line">線下敲擊</string>
+    <string name="builder_haptic_card">卡片點擊</string>
+    <string name="builder_haptic_long">長按</string>
+    <string name="builder_haptic_background">背景點擊</string>
+    <string name="builder_haptic_button">按鈕震動</string>
+    <string name="builder_haptic_switch">切換切換開關</string>
+    <string name="builder_haptic_pill_help">使用島振動設定,關閉振動或選擇您自己的模式。</string>
+    <string name="builder_haptic_line_help">當線材被竊聽時,會震動。</string>
+    <string name="builder_haptic_card_help">當此概覽卡被點閱時,會發出震動。</string>
+    <string name="builder_haptic_long_help">當此元素被保持時,會振動。</string>
+    <string name="builder_haptic_background_help">當擴充背景被挖掘時,會震動。</string>
+    <string name="builder_haptic_button_help">為所有按鈕設定振動。 您可以分別為每個按鈕進行變更。</string>
+    <string name="builder_haptic_switch_help">當開關改變狀態時,震動。</string>
+</resources>

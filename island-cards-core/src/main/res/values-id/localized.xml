@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">Sebuah JSON objek berisi bidang yang sama dua kali. Pertahankan satu nilai untuk setiap bidang.</string>
+    <string name="document_invalid">Periksa struktur JSON dan bersarang.</string>
+    <string name="stored_list_unreadable">Daftar yang disimpan tidak bisa dibaca. Itu dibiarkan tidak berubah.</string>
+    <string name="invalid_action_target">Periksa tindakan, jenis elemen dan ID setelah substitusi variabel.</string>
+    <string name="list_limit">%1$s · Gunakan hingga %2$d entri.</string>
+    <string name="list_invalid_entry">%1$s · Periksa entri %2$d.</string>
+    <string name="list_token">%1$s · Hapus token akses dari entri%2$d.</string>
+    <string name="list_missing_label">%1$s · Tambahkan label ke entri %2$d.</string>
+    <string name="list_nested_command">Lepaskan perintah atau kelompok bersarang dari masuk %1$d.</string>
+    <string name="document_too_large">File ini terlalu besar. Mengimpor lebih sedikit elemen pada satu waktu.</string>
+    <string name="document_missing">Masuk atau paste JSON pertama.</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">Tampilkan dalam kapsul</string>
+    <string name="native_element_presentation_help">Gunakan pengaturan sumber, nyalakan atau lepaskan opsi ini, atau masukkan variabel (inherit, on, off, true, false, 1 or 0). Pengaturan Pulau utama harus aktif.</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">Kirim acara</string>
+    <string name="builder_action_collapse">Kehancuran</string>
+    <string name="builder_action_ignore">Abaikan</string>
+    <string name="builder_action_default">Essentials perilaku</string>
+    <string name="builder_action_dismiss">Pemecatan</string>
+    <string name="builder_action_remove">Menghapus elemen</string>
+    <string name="builder_action_peek">Baris pertunjukan</string>
+    <string name="builder_action_keep_alive">Jaga panel tetap terbuka lebih lama</string>
+    <string name="builder_action_clear">Hapus semua</string>
+    <string name="builder_action_open_app">Buka aplikasi</string>
+    <string name="builder_action_republish">Menghabiskan kembali elemen yang disimpan</string>
+    <string name="builder_action_batch">Mengirimkan elemen bersama-sama</string>
+    <string name="invalid_button_action">Periksa tindakan untuk tombol %1$d.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Kirim Tasker acara, jenis elemen, ID dan data tambahan.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">Tutup halaman tampilan atau ikhtisar yang diperluas tanpa menghapus elemen.</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">Jangan menjalankan tindakan. Dengan sendirinya, Skip tidak menggunakan tindakan default Essentials.</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Gunakan Essentials default. Perluas bar kompak dengan tampilan atau buka kartu ikhtisar.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">Perluas elemen ini. Gunakan expand:key untuk elemen yang berbeda. Dari bar kompak, expand:brief saja membuka ikhtisar harian.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">Tutup halaman tampilan atau ikhtisar saat ini. Elemen yang disimpan dapat muncul lagi.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">Hapus elemen ini dan update Essentials.</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">Tampilkan baris sebentar. Tunggu 10 detik sebelum mencoba lagi.</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">Jaga panel saat ini terbuka sedikit lebih lama.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">Hapus semua elemen, kartu, lampiran, dan opsi yang disimpan.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">Buka Tasker Island Integration jika diperbolehkan. Jika tidak, kirim acara ke Tasker.</string>
+    <string name="inline_pill_4b10a36b" formatted="false">Bilah ringkas</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">Kartu Ikhtisar</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">Keterikatan audio</string>
+    <string name="inline_switch_b512e941" formatted="false">Beralih</string>
+    <string name="inline_command_58bbd39f" formatted="false">Komando</string>
+    <string name="inline_action_e2921b20" formatted="false">Aksi</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">Pilih apa yang harus dilakukan dengan elemen Pulau, seperti memperluas bar kompak atau menghapus kartu.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">Jenis elemen</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">Pilih jenis elemen untuk mengontrol. Untuk menghapus semua, biarkan kosong untuk menyertakan setiap jenis.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">ID elemen</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">Masukkan ID dari elemen yang ingin Anda kendalikan.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">Elemen untuk mengirim</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">Tambahkan 1 hingga 23 elemen untuk disimpan dan dikirim bersama.</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">Durasi baris (ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">Masukkan 1000 sampai 8000 ms (1 sampai 8 detik). Biarkan kosong selama 5 detik atau masukkan 0 untuk menggunakan pengaturan Essentials.</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">Akses token</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent membutuhkan token kecuali Anda mengizinkan perintah tanpa satu.</string>
+    <string name="inline_general_4847f71b" formatted="false">Jenderal</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">Berikan elemen ID seperti baterai. Gunakan kembali ID ini untuk memperbaruinya.</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">Data tambahan untuk Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker menerima teks ini di %ti_data dengan acara tersebut.</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">Penghapusan otomatis</string>
+    <string name="builder_update_item">Memperbarui elemen</string>
+    <string name="builder_pill_position_priority">Posisi dan urutan</string>
+    <string name="builder_brief_page">Ikhtisar halaman kartu</string>
+    <string name="builder_view_pages">Lihat halaman</string>
+    <string name="builder_view_input">Masukan teks</string>
+    <string name="builder_view_events">Lihat peristiwa</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">Hapus setelah (s)</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">Masukkan 0 untuk mematikan penghapusan otomatis. Bidang kosong membuat timer pada pembaruan parsial dan membersihkannya pada penggantian.</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">Update hanya bidang yang Anda isi</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">Pertahankan bidang yang tidak Anda ubah. Matikan ini untuk menggantikan seluruh elemen.</string>
+    <string name="inline_emoji_icon_85c7ffb2">Ikon</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">Pilih ikon untuk bilah kompak. Titik menandai bar kompak kosong hanya dalam pratinjau.</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">Ikon khusus</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">Paste Base64-encoded PNG untuk menggantikan emoji bar kompak.</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">Teks bar kompak</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">Teks oleh kamera, seperti 85% atau variabel Tasker %BATT. Ikon mengambil salah satu dari dua tempat di bar kompak.</string>
+    <string name="inline_second_text_d894398a" formatted="false">Teks kedua</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">Teks bar kompak tambahan. Tersedia saat ikon dan teks pertama belum mengisi kedua sel.</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">Warna ikon default untuk garis dan tata letak khusus</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">Digunakan untuk baris dan ikon tata letak kustom tanpa warna mereka sendiri. Ikon bilah kompak memiliki pengaturan terpisah.</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">Tint teks pertama</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Beberapa versi Essentials selalu menggunakan warna tema teks.</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">Warna teks kedua</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">Kombatan ikon bar kompak</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">Ikon material menggunakan aksen Pulau secara default. Emoji dan gambar yang disisipkan menjaga warna aslinya.</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">Teks pertama hanya ketika sendirian</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">Tampilkan teks pertama hanya ketika elemen ini ditampilkan sendiri di Pulau.</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">Teks kedua hanya ketika sendirian</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">Tampilkan teks kedua hanya ketika elemen ini ditampilkan sendirian di Pulau.</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">Ikon hanya ketika sendirian</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">Tampilkan ikon hanya ketika elemen ini ditampilkan sendiri di Pulau.</string>
+    <string name="inline_show_pill_809940d5" formatted="false">Tampilkan bar kompak</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">Menyembunyikan bar kompak oleh kamera. Anda masih bisa meminta Essentials untuk menunjukkan garis atau membuka panelnya.</string>
+    <string name="inline_placement_33536f11" formatted="false">Penempatan</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">Pinned kompak bar tetap dekat kamera. Dynamic compact bar menggunakan ruang yang tersedia.</string>
+    <string name="inline_priority_b6bcf758" formatted="false">Prioritas</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">Masukkan 11 sampai 100 (default 30). Angka yang lebih rendah datang pertama kecuali Anda menetapkan pesanan di Essentials.</string>
+    <string name="inline_override_priority_87440d88" formatted="false">Prioritas utama</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">Masukkan prioritas dari 11 hingga 100 untuk mengesampingkan pesanan Anda di Essentials. Angka yang lebih rendah datang lebih dulu.</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">Tutup dengan menggesek</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">Geser untuk menutup panel. Elemen tetap disimpan kecuali Anda juga mengatur tindakan elemen Hapus.</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">Tata letak bar kompak kustom</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">Konten bar kompak</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">Tambahkan satu atau dua bidang dengan teks, ikon, atau keduanya. Ini menggantikan teks dan ikon compact bar biasa.</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">Pengaturan baris</string>
+    <string name="inline_show_line_475147c5" formatted="false">Memungkinkan garis</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">Garis adalah pratinjau singkat dan lebih luas di sebelah kamera. Memungkinkannya tidak membukanya secara otomatis.</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">Garis ikon warna</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">Ubah warna ikon di bar yang lebih luas. Tanpa override, warna ikon default digunakan.</string>
+    <string name="inline_line_emoji_abc35213">Ikon baris</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">Biarkan kosong untuk menggunakan ikon compact bar.</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">Ikon baris khusus</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">Sebuah kustom Base64 PNG menggantikan garis emoji. Tanpa itu, emoji garis atau ikon bilah kompak digunakan.</string>
+    <string name="inline_line_start_34fe97da" formatted="false">Teks di sebelah kiri</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">Teks di sebelah kiri garis. Biarkan kosong untuk menggunakan teks bilah kompak.</string>
+    <string name="inline_line_end_1df16211" formatted="false">Teks di sebelah kanan</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">Informasi tambahan di sebelah kanan garis.</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">Tampilkan baris setelah mengirim</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Mintalah Essentials untuk menunjukkan garis setelah mengirim. Tunggu 10 detik di antara permintaan. Ekspansi menjadi prioritas.</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">Perluas setelah mengirim</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">Minta Essentials untuk membuka panel setelah mengirim. Nyalakan pandangan yang diperluas terlebih dahulu, dan tunggu 30 detik di antara upaya.</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">Judul kartu</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">Judul ditampilkan di baris kartu.</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">Subtitle</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">Teks tambahan pada kartu. Posisinya tergantung pada bentuk kartu.</string>
+    <string name="inline_card_shape_sdk">Bentuk kartu</string>
+    <string name="inline_card_shape_help_sdk">Berikan setiap kartu ID yang unik. Bentuknya diatur dalam Essentials → Pulau → Ikhtisar → Bagian → Edit berlaku untuk semua kartu dari add-on ini.</string>
+    <string name="inline_draw_card_content">Konten kartu khusus</string>
+    <string name="inline_draw_card_content_help">Tambahkan judul, deskripsi, gambar atau progress bar bahkan tanpa halaman. Memerlukan dukungan untuk bentuk kartu.</string>
+    <string name="inline_card_tap_action_sdk">Alih-alih membuka halaman kartu</string>
+    <string name="inline_card_tap_action_help_sdk">Pada versi Essentials yang mendukung bentuk kartu, ini menggantikan membuka halaman. \"Sendy event\" memberi tahu Tasker dan tutup Ikhtisar.</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">Tampilan kartu Ikhtisar</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">Emoji di sebelah kiri kartu, seperti 📅.</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">Paste Base64-encoded PNG untuk menggantikan emoji di sebelah kiri kartu.</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">Teks sisi kanan</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">Teks yang ditampilkan di sebelah kanan kartu.</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">Ikon yang tepat</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">Ikon yang tepat.</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">Ikon yang tepat kustom</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 Ikon yang tepat.</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">Ikon kiri tint</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">Ubah warna ikon kiri kartu. Teks masih mengikuti Essentials tema.</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">Ikon yang tepat berwarna</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">Ikon yang tepat. Teks menggunakan Essentials warna.</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">Judul alternatif</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">Digunakan saat judul kartu kosong.</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">Membuka kartu ikhtisar</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">Buka halaman saat disadap</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">Tambahkan halaman dengan ruang untuk tombol, input, dan detail lebih lanjut. Mematikan halaman membuat kartu terlihat.</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">Ketika halaman kartu terbuka</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">Pilih apakah akan memberi tahu Tasker saat halaman dibuka. Untuk menggunakan tombol atau memasukkan teks, tetap buka halaman.</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">Gunakan header kartu</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">Gunakan judul kartu atau subtitle ketika halaman tidak memiliki judul atau deskripsi.</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">Tinggi halaman awal</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">Masuk ke 80 sampai 640 dp. Halaman dimulai pada 240 dp dengan konten kustom atau 96 dp tanpa itu. Essentials dapat mengubah ukurannya.</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">Lampiran di bawah pemain</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">Judul lagu</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">Masukkan judul lengkapnya. Kasus dan ruang di kedua ujungnya tidak masalah. Biarkan kosong untuk menggunakan panel ini ketika tidak ada yang cocok.</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">Waktu antara pulsa (ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">Masuk 250-2000 ms. Interval yang lebih pendek membuat pulsa cahaya lebih cepat.</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">Pengimbangan pulsa (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">Atur interval pulsa terlebih dahulu. Untuk menggeser denyut nadi, Essentials membutuhkan posisi playback.</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">Lampu bergerak</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">Matikan tempat-tempat bergerak cahaya. Cahaya masih bisa berdenyut sampai ke denyut.</string>
+    <string name="inline_option_16dc3084">Peralihan mode yang tenang</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">Beralih label</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">Teks yang ditampilkan di samping saklar.</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">Nama alternatif</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">Ditunjukkan ketika label switch hilang. Jika kedua bidang itu kosong, pengidentifikasi digunakan.</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">Negara awal</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">Pilih keadaan awal. Setiap perubahan mengirimkan sebuah peristiwa ke Tasker.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">Tampilan elemen</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">Pandangan yang diperluas</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">Aktifkan panel yang lebih besar yang dapat membuka pada keran atau perintah bar kompak. Tambahkan teks, gambar, kemajuan dan tombol.</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">Berapa lama panel tetap terbuka</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">Memperluas pandangan timer (s)</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">Masukkan 1 sampai 86400 detik, biarkan kosong untuk Essentials timer atau masukkan 0 untuk mematikannya. Panel tutup ketika waktu habis kecuali Anda mengatur tindakan lain.</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">Ketika timer berakhir</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">Pilih apa yang terjadi ketika waktu habis. Jika Anda tidak memilih tindakan, panel runtuh.</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">Lihat konten</string>
+    <string name="inline_large_emoji_icon_7f0e846f">Ikon header</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">Ikon di atas konten panel.</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">Lihat judul</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">Teks di bagian atas panel.</string>
+    <string name="inline_view_description_91892d02" formatted="false">Lihat deskripsi</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">Masukkan deskripsi atau gunakan variabel Tasker, seperti suhu saat ini.</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">Gambar panel</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">Gambar untuk pandangan yang diperluas. Pilih file, gunakan tautan web atau atur data gambar variabel Tasker ke Base64.</string>
+    <string name="inline_progress_118079a6" formatted="false">Kemajuan (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">Nilai batang kemajuan dari 0 hingga 100, misalnya tingkat baterai atau kemajuan tugas.</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">Label kemajuan</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">Label ini muncul di atas bar pada halaman yang menunjukkan kemajuan.</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">Baris informasi</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">Tambahkan label dan nilai, misalnya Suhu: 21 °C.</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">Halaman konten</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">Tambahkan hingga delapan halaman yang dinavigasi dengan tombol. Masing-masing dapat memiliki judul sendiri, teks, gambar, kemajuan, emoji dan baris.</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">Pada perubahan halaman</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker mendapat nomor halaman di %ti_value, mulai dari 1. \"Sendy event\" juga mengirimkannya di %value via TAPPED.</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">Petunjuk masukan teks</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">Masukkan petunjuk, seperti Add a note, untuk menunjukkan bidang teks. Plugin Tasker menerima teks yang dikirimkan dalam %ti_value.</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">Label tombol input teks</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">Biarkan kosong untuk menggunakan \"OK\". Tombol dan tombol Done keduanya mengirimkan teks.</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">Jelas setelah mengirim</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">Pilih apakah akan menghapus teks setelah pengajuan.</string>
+    <string name="inline_buttons_b1d42693" formatted="false">Tombol</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">Lihat tombol</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">Tombol per baris</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">Pilih jumlah maksimum tombol per baris. Defaultnya adalah dua pada halaman ikhtisar dan empat di panel lain.</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">Penampilan dan ukuran</string>
+    <string name="inline_height_dp_84464c55" formatted="false">Tinggi (dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">Atur ketinggian ke 80-640 dp, atau 40-240 dp untuk audio add-on. Ketinggian halaman ikhtisar terpisah diprioritaskan.</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">Lihat warna latar belakang</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">Pilih warna atau masukkan kode seperti #101820. Essentials latar belakang menggunakan warna Pulau.</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">Lihat warna teks</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">Tinggalkan kosong untuk kontras otomatis atau pilih warna, seperti #FFFFFF.</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">Warna aksen</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">Elemen, kemajuan dan warna tombol, misalnya #FF5722.</string>
+    <string name="inline_gestures_fb680a14" formatted="false">Gerakan pulau</string>
+    <string name="inline_tap_1b5e4516" formatted="false">Ketuk bilah kompak</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">Pilih apa yang terjadi ketika Anda mengetuk bilah kompak. Ini tidak mengubah apa yang mengetuk garis lakukan.</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">Tekan lama</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">Pilih apa yang terjadi ketika Anda memegang elemen. Di bar kompak, aksi pers panjang yang ditetapkan Essentials diprioritaskan.</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">Tanya tanam latar belakang</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">Pilih apa yang terjadi ketika latar belakang panel yang diperluas disadap.</string>
+    <string name="inline_on_open_f551468d" formatted="false">Di tempat terbuka</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Pilih apa yang terjadi ketika Essentials meminta elemen terbuka. Ini terpisah dari pandangan yang muncul.</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">Setelah menggesek untuk menutup</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">Swiping menutup pandangan. Elemen tetap disimpan kecuali Anda juga memilih \"Keluarkan elemen\".</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">Ketika panel terbuka</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">Jalankan aksi ketika panel yang diperluas muncul, misalnya memberi tahu Tasker untuk menyegarkan data.</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">Ketika panel menutup</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">Jalankan tindakan ketika panel yang diperluas menghilang. Ini tidak berarti elemen yang disimpan telah dihapus.</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">Setelah penghapusan otomatis</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">Pilih apa yang harus dilakukan ketika timer menghapus elemen, seperti memberi tahu Tasker.</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">Pada pengiriman teks</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker mendapat teks di %ti_value. \"Sendy event\" juga mengirimkannya di %value via TAPPED.</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">Pilih apa yang terjadi ketika latar belakang panel disadap.</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">Jalankan tindakan ketika panel dimuat. Ini dapat berjalan lagi jika Essentials menciptakan kembali pandangan.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">Jalankan tindakan ketika panel menghilang. Ini tidak berarti elemen yang disimpan telah dihapus.</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">Pilih tindakan ketika saklar dihapus karena masa pakainya berakhir.</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">Bidang yang tidak didukung</string>
+    <string name="inline_check_field_1_s_7c59a4e9">Periksa \"%1$s\".</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">Periksa entri daftar.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">Terlalu banyak data. Gunakan gambar yang lebih kecil atau bagi kelompok.</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">Terlalu banyak bidang untuk dikirim.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">Token yang tidak valid.</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">Bidang yang tidak didukung: %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">Jenis yang tidak diketahui: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">ID dari bar kompak tidak dapat dimulai dengan brief. atau attach..</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">Sebuah switch ID tidak dapat berisi =.</string>
+    <string name="builder_shared_colors">Warna yang dibagikan</string>
+    <string name="builder_panel_gestures">Lihat gerakan</string>
+    <string name="builder_haptics_item">Getaran elemen</string>
+    <string name="builder_haptics_brief">Getaran kartu</string>
+    <string name="builder_haptics_attach">Getaran panel</string>
+    <string name="builder_haptics_option">Beralih getaran</string>
+    <string name="builder_haptic_pill">Ketuk bar kompak</string>
+    <string name="builder_haptic_line">Ketuk garis</string>
+    <string name="builder_haptic_card">Ketuk kartu</string>
+    <string name="builder_haptic_background">Tanya tanam latar belakang</string>
+    <string name="builder_haptic_button">Getaran tombol</string>
+    <string name="builder_haptic_switch">Beralih toggle</string>
+    <string name="builder_haptic_pill_help">Gunakan pengaturan getaran Pulau, matikan getaran atau pilih pola Anda sendiri.</string>
+    <string name="builder_haptic_line_help">Getaran ketika garis mengintip disadap.</string>
+    <string name="builder_haptic_card_help">Getaran saat kartu ikhtisar ini disadap.</string>
+    <string name="builder_haptic_long_help">Getaran ketika elemen ini dipegang.</string>
+    <string name="builder_haptic_background_help">Getaran ketika latar belakang yang diperluas disadap.</string>
+    <string name="builder_haptic_button_help">Atur getaran untuk semua tombol. Anda dapat mengubahnya untuk setiap tombol secara terpisah.</string>
+    <string name="builder_haptic_switch_help">Getaran ketika pergantian berubah keadaan.</string>
+</resources>

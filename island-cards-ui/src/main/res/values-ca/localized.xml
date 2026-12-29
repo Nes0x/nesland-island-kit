@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">No s\' ha pogut llegir la configuració. Comproveu el JSON.</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">Editor</string>
+    <string name="builder_step_content">Contingut</string>
+    <string name="builder_step_options">Opcions</string>
+    <string name="builder_step_export">Exporta</string>
+    <string name="builder_next">Següent</string>
+    <string name="builder_test">Prova a l\'illa</string>
+    <string name="builder_test_short">Prova</string>
+    <string name="builder_exit">Constructor de sortida</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">Canviar l\'ordre</string>
+    <string name="builder_drag_order_hint">Arrossegueu les manetes per canviar l\'ordre i, a continuació, deseu-les.</string>
+    <string name="builder_order_unnamed_item">Element %1$d</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">Canviar el text de l\'aplicació en el teu idioma. Els canvis es mantenen en aquest dispositiu.</string>
+    <string name="local_translation_edit_mode">Mantingueu un control o una etiqueta per traduir-lo</string>
+    <string name="local_translation_visible">Utilitza les meves traduccions</string>
+    <string name="local_translation_count">Els teus canvis: %1$d</string>
+    <string name="local_translation_english">Anglès original</string>
+    <string name="local_translation_value">La teva traducció</string>
+    <string name="local_translation_invalid">Mantingueu tots els marcadors de format i introduïu una mica de text.</string>
+    <string name="local_translation_reset">Restaurar el text original</string>
+    <string name="local_translation_reset_all">Restaurar tot el text original</string>
+    <string name="local_translation_reset_confirm">Elimina els canvis per a l\'idioma actual?</string>
+    <string name="local_translation_sequential">Traduir un per un</string>
+    <string name="local_translation_progress">%1$d de %2$d</string>
+    <string name="local_translation_next">Guardar i següent</string>
+    <string name="local_translation_previous">Anterior</string>
+    <string name="local_translation_skip">Omet</string>
+    <string name="local_translation_complete">Has arribat al final del catàleg.</string>
+    <string name="local_translation_done">Fet</string>
+    <string name="local_translation_export">Exporta les meves traduccions</string>
+    <string name="local_translation_exported">Traduccions desades</string>
+    <string name="local_translation_export_error">No s\' ha pogut desar el fitxer</string>
+    <string name="local_translation_github">Contribuir a GitHub</string>
+    <string name="local_translation_github_info">Exporta el teu arxiu XML i obre el projecte a GitHub si tens accés. Creeu la vostra pròpia sol·licitud de forquilla i tracció. Només tu decideixes què presentar.</string>
+    <string name="local_translation_browser_error">No s\' ha pogut obrir GitHub</string>
+    <string name="local_translation_missing_only">Només falten traduccions agrupades</string>
+    <string name="local_translation_missing_entry">Falta la traducció a l\'app</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Clar</string>
+    <string name="theme_dark">Fosc</string>
+    <string name="plugin_event_support">L’esdeveniment seleccionat inicia la tasca. Els esdeveniments disponibles depenen de l’aplicació que mostra l’illa.</string>
+    <string name="plugin_optional_filters">Deixa un camp en blanc perquè coincideixi amb qualsevol valor.</string>
+    <string name="plugin_kind">Tipus d\'element</string>
+    <string name="plugin_all">Tots</string>
+    <string name="plugin_key">ID d\'element</string>
+    <string name="plugin_identifier">Botó o interruptor ID</string>
+    <string name="plugin_open_builder">Obre l’editor</string>
+    <string name="plugin_task_variables">Variables de tasques</string>
+    <string name="plugin_save">Desa en Tasker</string>
+    <string name="plugin_event_type">Tipus d\'esdeveniment</string>
+    <string name="plugin_event_open_description">Essentials va demanar obrir l\'element. La seva visió encara pot estar oculta.</string>
+    <string name="plugin_event_view_description">La reobertura de la vista pot tornar a activar l\'esdeveniment. Tancar-lo manté l\'element guardat.</string>
+    <string name="plugin_event_dismiss_description">La vista es va tancar amb un gest. L\'element encara es pot guardar.</string>
+    <string name="plugin_event_timeout_description">El temporitzador va acabar per a aquest punt de vista. L\'element encara es pot guardar.</string>
+    <string name="plugin_event_expire_description">L\'element es va eliminar quan el seu temps es va acabar.</string>
+    <string name="plugin_event_any_description">Executa la tasca per a cada esdeveniment coincident.</string>
+    <string name="plugin_query_prompt">Què vols comprovar?</string>
+    <string name="plugin_choose_query">Trieu una consulta</string>
+    <string name="plugin_active_entry_description">Un element està actiu mentre està desat i sense caducar, fins i tot quan està ocult.</string>
+    <string name="color_custom">Color personalitzat</string>
+    <string name="color_hue">Hue</string>
+    <string name="color_saturation">Saturació</string>
+    <string name="color_brightness">Brillantor</string>
+    <string name="color_opacity">Opacitat</string>
+    <string name="color_fine_adjust">Ajustos de multa</string>
+    <string name="color_hex">Color HEX</string>
+    <string name="color_apply">Utilitza el color</string>
+    <string name="color_use_variable">Utilitza la variable</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">Introduïu un nom de variable com ara %1$s. Abans d\'aquesta acció, establir-la en Tasker a un d\'aquests valors.\n%2$s</string>
+    <string name="variable_list_hint">Podeu introduir un nom de variable com ara %1$s. Establiu-lo a Tasker a una matriu JSON com aquesta.\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">Introduïu un nom com %status i configureu-lo a text com Ready in Tasker.</string>
+    <string name="variable_id_hint" formatted="false">Utilitza una variable com %element_id. A Tasker, establir-lo a l\'identificador exacte de l\'element.</string>
+    <string name="variable_progress_hint" formatted="false">Utilitzeu un nombre sencer de 0 a 100 sense un signe percentual. Per exemple, %BATT dóna el nivell de bateria.</string>
+    <string name="variable_priority_hint" formatted="false">Essentials Utilitza nombres sencers d\'11 a 100. Per exemple, conjunt %priority a 30.</string>
+    <string name="variable_height_hint" formatted="false">Utilitzeu un nombre sencer sense el sufix dp. Per exemple, establir %height a 120.</string>
+    <string name="variable_seconds_hint" formatted="false">Utilitza segons sencers. Per exemple, establir %seconds a 60 durant un minut.</string>
+    <string name="variable_peek_hint" formatted="false">Establir una variable com %duration a 0 o un nombre sencer de 1000 a 8000, per exemple. 2000 durant 2 segons.</string>
+    <string name="variable_decimal_hint" formatted="false">Utilitza mil·lisegons i un punt decimal. Per exemple, establir %pulse a 500.5.</string>
+    <string name="variable_emoji_hint" formatted="false">Per exemple, introduïu %symbol aquí i configureu-lo a 🔋 a Tasker.</string>
+    <string name="variable_json_hint" formatted="false">En JSON, poseu noms de variables en cometes. Per exemple, utilitzeu {\\\"text\\\":\\\"%BATT\\\"} per mostrar el nivell de bateria.</string>
+    <string name="color_tasker_variable">Tasker variable</string>
+    <string name="color_tasker_variable_hint" formatted="false">Introduïu una variable com ara %card_color. Quan Tasker executa la tasca, la variable necessita un codi de color com #1E88E5.</string>
+    <string name="palette_custom">Personalitzat</string>
+    <string name="palette_forest">Bosc</string>
+    <string name="palette_ocean">L\' oceà</string>
+    <string name="palette_lavender">Lavanda</string>
+    <string name="palette_rose">Rosa</string>
+    <string name="palette_graphite">Grafit</string>
+    <string name="palette_system">Colors del sistema</string>
+    <string name="choose_form_color_for">Trieu el color per %1$s</string>
+    <string name="form_color_default">Per defecte</string>
+    <string name="form_color_host">Essentials fons</string>
+    <string name="form_color_transparent">Transparent</string>
+    <string name="builder_mode_item_description">Un petit element per la càmera, com el nivell de bateria.</string>
+    <string name="builder_mode_brief_description">Una targeta de visió general que pot obrir una pàgina amb botons.</string>
+    <string name="builder_mode_attach_description">Un panell per sota del reproductor de música.</string>
+    <string name="builder_mode_option_description">Un canvi en Essentials que diu Tasker quan el seu estat canvia.</string>
+    <string name="builder_mode_action_description">Controlar l\'illa, per exemple, mitjançant l\'ampliació d\'una barra compacta o l\'eliminació d\'un element.</string>
+    <string name="builder_choice_default">Per defecte</string>
+    <string name="builder_choice_yes">Sí</string>
+    <string name="builder_choice_no">No</string>
+    <string name="builder_choice_accent">Accent de l\'illa</string>
+    <string name="builder_choice_warning">Color d\'alerta</string>
+    <string name="builder_choice_original_colors">Color icona original</string>
+    <string name="builder_choice_dynamic">Dinàmica</string>
+    <string name="builder_choice_pinned">Pinat</string>
+    <string name="preview_audio_fallback">Quan no hi ha partits de títol de pista</string>
+    <string name="preview_audio_track">Per a la pista \"%1$s\"</string>
+    <string name="plugin_island_action">Acció de l\'illa</string>
+    <string name="plugin_island_query">Obtenir informació</string>
+    <string name="query_installed">Està instal·lat Essentials?</string>
+    <string name="query_connected">Connexió amb Essentials</string>
+    <string name="query_version">Essentials versió</string>
+    <string name="query_fork">Comprova si hi ha una versió antiga</string>
+    <string name="query_active">És un element actiu?</string>
+    <string name="query_items">Llista d\'elements actius</string>
+    <string name="plugin_json">Personalitzat JSON</string>
+    <string name="plugin_anyevent">Esdeveniment de l’illa</string>
+    <string name="event_any">Qualsevol esdeveniment</string>
+    <string name="event_tap">Toc</string>
+    <string name="event_card_tap">Toca una targeta de visió general</string>
+    <string name="event_background_tap">Veure el fons tocat</string>
+    <string name="event_open">Sol·licitud oberta des de Essentials</string>
+    <string name="event_button">Botó premsat</string>
+    <string name="event_input">Text presentat</string>
+    <string name="event_page">Canvi de pàgina</string>
+    <string name="event_switch">Canviar</string>
+    <string name="event_shown">Visualització apareguda</string>
+    <string name="event_hidden">La vista ha desaparegut</string>
+    <string name="event_dismiss">Acomiadat pel gest</string>
+    <string name="event_timeout">Veure cronometrat</string>
+    <string name="event_expire">L\'element caducat</string>
+    <string name="plugin_installedstate">Essentials instal·lat</string>
+    <string name="plugin_connectedstate">Essentials connectat</string>
+    <string name="plugin_forkstate">Versió antiga instal·lada</string>
+    <string name="plugin_activestate">Element actiu</string>
+    <string name="inline_flashlight_70396801" formatted="false">Llanterna</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">Traieu la barra compacta de la llanterna</string>
+    <string name="inline_battery_c7c51a33" formatted="false">Bateria</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"Bateria\",\"line_end\":\"Connecta el carregador\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"Pizza\",\"line_end\":\"12 minuts a l\'esquerra\",\"exp_title\":\"Pizza al forn\",\"exp_progress\":\"40\",\"exp_buttons\":\"Més temps=more;Fet=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"Transmissió en directe\",\"exp_body\":\"El riu acaba de començar.\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"Mira=youtube@remove;Més tard=later@collapse;Tanca=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">Nota</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"Nota\",\"exp_title\":\"Nota ràpida\",\"exp_input\":\"Escriviu aquí…\",\"exp_input_button\":\"Desa\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">Botons de llista de comprovació</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"Avui\",\"subtitle\":\"3 tasques\",\"emoji\":\"📋\",\"exp_buttons\":\"Actualització=refresh;Fet=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">Control de llum</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"Llum\",\"subtitle\":\"Toca per activar\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">Detalls del seguiment</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"Títol de la pista\",\"exp_title\":\"Lletres\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">Pla diari</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Pla diari\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"Matí\",\"exp_body\":\"Preparar tasques\"},{\"exp_title\":\"Tarda\",\"exp_body\":\"Comprova el progrés\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">Barra compacta i targeta junts</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"Fet\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Pla diari\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"Mode silenciós\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">Pas %1$s de %2$s · %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">Correcte JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">Omet aquests camps</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">Què t\'agradaria crear?</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">Introduïu un nom variable que comenci per %, com ara %BATT per al nivell de bateria. Per a les vostres pròpies variables, utilitzeu Variable Set a Tasker abans de l\'acció del connector.</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">Comenceu amb una plantilla</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">Més maneres de començar</string>
+    <string name="inline_library_7fbb546c" formatted="false">Biblioteca</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">Importació JSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">Forma clara</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">Inclou les funcions de Nes0x</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">Més accions després d\'obrir la pàgina de la targeta</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">Detalls de la configuració</string>
+    <string name="inline_active_fields_681a355f" formatted="false">Camps inclosos</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">Mostra JSON</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">Còpia JSON només</string>
+    <string name="inline_templates_319428a4" formatted="false">Plantilles</string>
+    <string name="inline_close_573daf18" formatted="false">Tanca</string>
+    <string name="inline_label_39d86997" formatted="false">Etiqueta</string>
+    <string name="inline_value_c0a60e09" formatted="false">Valor</string>
+    <string name="inline_text_3f7b586c" formatted="false">Text</string>
+    <string name="inline_actions_7c98da5b" formatted="false">Accions</string>
+    <string name="inline_remove_1eefacec" formatted="false">Elimina</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">Afegeix un camp</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">Afegir entrada</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">Afegir pàgina</string>
+    <string name="inline_add_button_b49ead73" formatted="false">Afegeix un botó</string>
+    <string name="inline_add_row_2a03a950" formatted="false">Afegeix una fila</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">Introduïu les etiquetes dels botons</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">Introduïu les etiquetes de les files</string>
+    <string name="inline_loaded_b73f304a" formatted="false">Carregat.</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">Camps saltats</string>
+    <string name="inline_invalid_json_1_s_af89acca">No vàlid JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">opció · %id = switch ID, %value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">llarg · Tasker no rep cap esdeveniment si Essentials gestiona la premsa llarga</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">toqueu · quan s\'obre la pàgina de la targeta</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">entrada · %value = text enviat</string>
+    <string name="inline_empty_cbd61297" formatted="false">(buit)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">pàgina · %value = número de pàgina</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">Trieu una acció.</string>
+    <string name="inline_field_too_long">No utilitzeu més que %1$d caràcters.</string>
+    <string name="inline_collapse_46838b30" formatted="false">Col·lapse</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">Ampliació</string>
+    <string name="inline_expanded_aeea3495" formatted="false">Ampliació</string>
+    <string name="inline_collapsed_3f545724" formatted="false">Col·lapsat</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker variable</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">Elimina l\'element amb aquest ID i tipus.</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">Elimina els elements desats per aquest complement. Tot tipus elimina tots els seus elements, no la resta de l\'illa.</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">Reedició d\'entrades i opcions desades.</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">Desa i envia tots els elements junts.</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">Demana Essentials per obrir Tasker Island Integration. Les dues aplicacions han de permetre obrir-lo des de l\'illa.</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">Utilitza el color de l\'illa. Amb els colors automàtics, pot coincidir amb l\'art de la coberta.</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">Utilitza el color d\'advertència de Essentials.</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">Els colors originals deixen la icona sense canvis.</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">Mostra la pàgina</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">Enviar i mostrar</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">Enviar i col·lapsar</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">Accions en ordre d\'execució</string>
+    <string name="action_sequence_add">Afegeix acció</string>
+    <string name="action_sequence_empty">Afegir accions en l\'ordre en què s\'han d\'executar.</string>
+    <string name="action_sequence_edit_text">Edita com a text</string>
+    <string name="action_sequence_hide_text">Oculta l\' editor de text</string>
+    <string name="action_sequence_order_hint">Les accions van de dalt a baix. Utilitzeu les fletxes per canviar l\'ordre.</string>
+    <string name="action_sequence_variable_note">L\'aplicació d\'automatització estableix aquesta variable abans que s\'executi l\'acció. Accions disponibles · %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">Uneix-te a les accions amb +. També podeu establir %actions a callback a Tasker per enviar un esdeveniment.</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">Botons (fins a 4)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker rep %ti_id i %ti_value en cada premsa, fins i tot sense acció.</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">Etiqueta de botó</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">ID de botó</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">Valor (opcional)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">Elimina el botó</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">Etiquetes i files de valor. L\'editor canvia a JSON per a etiquetes o valors que contenen ; o =.</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">Elimina la fila</string>
+    <string name="inline_add_row_8184648e" formatted="false">Afegeix una fila</string>
+    <string name="inline_timer_077434ef" formatted="false">Temporitzador</string>
+    <string name="inline_stream_1a753dd5" formatted="false">Corrent</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">Ajuda per %1$s</string>
+    <string name="more_for">Més opcions per a %1$s</string>
+    <string name="default_pill">Per defecte (bar compacta)</string>
+    <string name="keep_current">Mantenir l\'actual</string>
+    <string name="command_expand">Demana Essentials per obrir la vista ampliada de la barra compacta. Espereu 30 segons abans d\'intentar-ho de nou.</string>
+    <string name="all_types">Tots els tipus d\'elements</string>
+    <string name="compatibility">Altres versions de Essentials</string>
+    <string name="portable_explanation">Inclou les accions del temporitzador i de lliscament a l’exportació. Només funcionen amb versions compatibles de Nes0x.</string>
+    <string name="filters">Filtres</string>
+    <string name="filter_conflict">Un filtre no coincideix amb aquest esdeveniment. Esborreu-ho o trieu un altre esdeveniment.</string>
+    <string name="switch_id">Interruptor d\'identificació</string>
+    <string name="query_result">Resultat en %1$s</string>
+    <string name="query_default_key">Deixa en blanc l’ús de l’ID “default”.</string>
+    <string name="cell_id">ID de cel·la</string>
+    <string name="tasker_data">Tasker Dades</string>
+    <string name="choose_command">Què hauria de passar?</string>
+    <string name="edit_list_text">Edita com a text</string>
+    <string name="json_or_variable">JSON o Tasker variable</string>
+    <string name="list_variable">%1$s a partir d\'una variable</string>
+    <string name="review_failed">No s\'ha pogut acabar. Comproveu els elements desats abans de tornar-ho a intentar.</string>
+    <string name="warn_both_hidden">Tant la barra compacta com la línia estan ocults. Habilita almenys un en les opcions.</string>
+    <string name="warn_expand_priority">Les dues opcions estan en marxa. L\'obertura del panell té prioritat sobre mostrar la línia.</string>
+    <string name="after_send_variable_conflict">Si Tasker activa les dues opcions, la vista ampliada té prioritat.</string>
+    <string name="warn_slots">La icona i el primer text omplen les dues ranures. Traieu-ne un per mostrar el segon text.</string>
+    <string name="warn_cells">Les cel·les personalitzades substitueixen el text i la icona de la barra compacta estàndard. Traieu les cel·les per restaurar-les.</string>
+    <string name="warn_expanded">S\'ometrà el contingut ampliat. Permet que la vista ampliada l\'utilitzi.</string>
+    <string name="warn_timer">El temporitzador està apagat. Esborreu la durada o introduïu 1-86400 segons per utilitzar aquesta acció.</string>
+    <string name="warn_swipe">Activeu Tanca el lliscament per utilitzar aquesta acció.</string>
+    <string name="warn_page">La pàgina està apagada. Activeu-lo per utilitzar els controls i les accions de la pàgina.</string>
+    <string name="warn_expire">Establir un temporitzador d\'eliminació. Sense això, aquesta acció no s\'executarà.</string>
+    <string name="warn_pages">Afegir com a mínim dues pàgines per utilitzar l\'acció de canvi de pàgina.</string>
+    <string name="warn_input">Introduïu una sol·licitud per afegir un camp de text al tauler.</string>
+    <string name="builder_shape_wide">Àmplia</string>
+    <string name="builder_shape_square">Plaça</string>
+    <string name="brief_shape_preview">Vista prèvia de la forma seleccionada</string>
+    <string name="template_group_brief">Targetes de visió general</string>
+    <string name="template_group_other">Altres</string>
+    <string name="template_intro">Trieu un exemple per omplir el formulari. Encara no s\'ha enviat res.</string>
+    <string name="template_live_battery">Bateria de telèfon</string>
+    <string name="template_live_battery_desc">Mostra el nivell de bateria quan s\'executa la tasca.</string>
+    <string name="template_charging_desc">Mostra una barra compacta de càrrega. El seu perfil Tasker l\'afegeix quan connecteu el carregador i el retireu quan el desconnecteu.</string>
+    <string name="template_brief_battery">Targeta de bateria quadrada</string>
+    <string name="template_brief_battery_desc">Mostra la bateria del telèfon en Visió general. Afegir una altra targeta quadrada per mostrar-los un al costat de l\'altre.</string>
+    <string name="template_room_climate">Temperatura ambient</string>
+    <string name="template_room_climate_desc">Mostra una temperatura des del teu propi sensor.</string>
+    <string name="template_next_bus">Pròxima sortida</string>
+    <string name="template_next_bus_desc">Mostra un número de línia i temps d\'espera des del teu horari.</string>
+    <string name="template_laundry">La bugaderia està feta</string>
+    <string name="template_laundry_desc">Es mostra quan s\'ha acabat la bugaderia. Toca Fet per eliminar la targeta.</string>
+    <string name="template_flashlight_desc">Manejar un toc a Tasker per alternar la torxa.</string>
+    <string name="template_timer_desc">Compte enrere d\'exemple. Refrescar d\'un temporitzador Tasker per mostrar un progrés real.</string>
+    <string name="template_low_battery_desc">Utilitzeu aquesta mostra amb un perfil de bateria baixa.</string>
+    <string name="template_buttons_desc">Enviar esdeveniments de botons a tasques com refrescar o esborrar una llista.</string>
+    <string name="template_pages_desc">Mostra pàgines separades de matí i tarda.</string>
+    <string name="template_light_desc">Gestiona la pàgina de visió general que toca Tasker per activar una llum.</string>
+    <string name="template_note_desc">Guarda una breu nota disponible a l\'illa.</string>
+    <string name="template_stream_desc">Mostra els botons quan comença un stream. Connecteu-los a un perfil Tasker.</string>
+    <string name="template_music_desc">Mostra contingut addicional per a una pista de concordança en el jugador.</string>
+    <string name="template_switch_desc">Gestioneu un esdeveniment de commutació a Tasker per canviar una configuració.</string>
+    <string name="template_batch_desc">Envia una barra compacta i una targeta de visió general en una acció Tasker.</string>
+    <string name="template_remove_desc">Traieu la barra compacta de la llanterna, no la torxa Android.</string>
+    <string name="symbol_material">Icones de material</string>
+    <string name="symbol_custom_value">Emoji o Tasker variable</string>
+    <string name="symbol_apply">Ús</string>
+    <string name="symbol_clear">Elimina la icona</string>
+    <string name="symbol_selected_icon">Icona seleccionada</string>
+    <string name="symbol_custom_tab">Personalitzat</string>
+    <string name="symbol_search">Icones de cerca</string>
+    <string name="symbol_search_hint">Per exemple, la bateria o el rellotge</string>
+    <string name="symbol_no_matches">No hi ha icones que coincideixin amb aquesta cerca.</string>
+    <string name="builder_content_section">Detalls</string>
+    <string name="builder_visibility_section">Què mostrar</string>
+    <string name="builder_haptic_default">Per defecte</string>
+    <string name="builder_haptic_off">Desactivat</string>
+    <string name="builder_haptic_custom">Personalitzat</string>
+    <string name="builder_haptic_intensity">Intensitat: %1$d%%</string>
+    <string name="builder_haptic_type_subtle">Subtil</string>
+    <string name="builder_haptic_type_tick">Paparra</string>
+    <string name="builder_haptic_type_click">Feu clic a</string>
+    <string name="builder_haptic_type_double">Doble</string>
+    <string name="builder_haptic_type_strong">Fort</string>
+    <string name="builder_haptic_type_rumble">Rumble</string>
+    <plurals name="symbol_result_count">
+        <item quantity="one">%1$d icona</item>
+        <item quantity="many">%1$d icones</item>
+        <item quantity="other">%1$d icones</item>
+    </plurals>
+    <string name="template_profiles">Tasker Perfils</string>
+    <string name="profile_charging">Indicador de càrrega</string>
+    <string name="image_size_field_warning">Aquesta imatge és massa gran i es saltarà. Utilitzeu una imatge més petita per mantenir-la.</string>
+    <string name="image_size_variable_help" formatted="false">Per a les imatges, utilitzeu una variable com %image que contingui Base64 dades. Canviar la mida o comprimir la imatge abans de codificar-la en Tasker.</string>
+    <string name="line_hint_disabled">La línia està apagada. Habilita-ho abans de demanar-te que ho mostri després d\'enviar-lo.</string>
+    <string name="builder_hint_tasker_value">Tasker omple això quan s\'executa la tasca. La vista prèvia no utilitza valors en viu.</string>
+    <string name="line_hint_enable_after_send">Permetre una línia no l\'obre. Per mostrar-lo breument, activeu \"Show line after send\", i envieu l\'element.</string>
+    <string name="line_hint_add_content">No hi ha res a mostrar en la línia. Afegeix text de línia, text de la barra compacta o una icona.</string>
+    <string name="line_hint_host_controls">Perquè aparegui la línia, activa el “Line peek” a Essentials.</string>
+    <string name="builder_pill_options">Barra compacta</string>
+    <string name="builder_brief_options">Targeta de visió general</string>
+    <string name="builder_expanded_options">Arranjament de la vista ampliat</string>
+    <string name="builder_brief_panel_options">Pàgina que es mostra en obrir la targeta</string>
+    <string name="builder_brief_custom_content">Contingut de la targeta personalitzada</string>
+    <string name="builder_pill_appearance">Aspecte de barra compacta</string>
+    <string name="builder_player_lighting">Efectes d\'il·luminació</string>
+    <string name="builder_feedback_count">Comentaris (%1$d)</string>
+    <string name="builder_feedback_title">Avisos</string>
+    <string name="builder_feedback_none">No s\'han trobat problemes.</string>
+    <string name="builder_feedback_fix">Necessitats de fixació</string>
+    <string name="builder_feedback_display">Límits de visualització</string>
+    <string name="builder_feedback_results">Resultats recents</string>
+    <string name="builder_feedback_tips">És bo saber-ho</string>
+    <string name="builder_expand_preview">Ampliar la vista prèvia</string>
+    <string name="builder_collapse_preview">Previsualització del col·lapse</string>
+    <string name="builder_preview_expanded">Ampliació</string>
+    <string name="builder_preview_collapsed">Col·lapsat</string>
+    <string name="symbol_source_emoji">Emoji</string>
+    <string name="symbol_source_image">Imatge</string>
+    <string name="image_source_file">D\'un fitxer</string>
+    <string name="image_source_web">Des de la web</string>
+    <string name="image_source_variable">A partir d\'una Tasker variable</string>
+    <string name="image_source_choose_file">Trieu el fitxer d\' imatge</string>
+    <string name="image_source_link">Enllaç d\'imatge directa</string>
+    <string name="image_source_web_help">Utilitzeu un enllaç HTTPS a la pròpia imatge. L\'aplicació no desa un fitxer separat.</string>
+    <string name="image_source_link_invalid">Utilitzeu un enllaç directe d\'imatge HTTPS.</string>
+    <string name="image_source_use_link">Utilitzar la imatge des de l\'enllaç</string>
+    <string name="image_source_search_web">Cerca a la web</string>
+    <string name="image_source_no_browser">No s\' ha pogut obrir un navegador.</string>
+    <string name="image_source_working">Preparació de la imatge…</string>
+    <string name="image_source_file_failed">No s\'ha pogut obrir aquesta imatge. Proveu un fitxer més petit o un altre format.</string>
+    <string name="image_source_web_failed">Imatge seleccionada</string>
+    <string name="image_source_selected">Imatge de la vista ampliada. Trieu un fitxer, utilitzeu un enllaç web o configureu una variable Tasker a Base64 dades d\'imatge.</string>
+    <string name="symbol_image_value">Base64 imatge o variable</string>
+    <string name="symbol_image_help" formatted="false">Enganxeu una imatge Base64 o introduïu una variable com %icon. En Tasker, establir-lo a les dades Base64.</string>
+    <string name="symbol_image_invalid">No he pogut llegir aquesta imatge. Comproveu el Base64 o introduïu una variable Tasker.</string>
+    <string name="builder_back_to_all_options">Tornar a les opcions</string>
+    <string name="builder_back_to_category">Tornar a la secció</string>
+    <string name="preview_interaction_pill">Barra compacta</string>
+    <string name="preview_interaction_line">Línia de text</string>
+    <string name="page_previous">Anterior</string>
+    <string name="page_next">Següent</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

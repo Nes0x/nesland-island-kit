@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">Kon nie die konfigurasie lees nie. Kyk na die JSON.</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">Redigeerder</string>
+    <string name="builder_step_content">Inhoud</string>
+    <string name="builder_step_options">Opsies</string>
+    <string name="builder_step_export">Voer uit</string>
+    <string name="builder_next">Volgende</string>
+    <string name="builder_test">Toets op eiland</string>
+    <string name="builder_test_short">Toets</string>
+    <string name="builder_exit">Verlaat bouer</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">Verander bestelling</string>
+    <string name="builder_drag_order_hint">Sleep die handvatsels om die bestelling te verander, dan red.</string>
+    <string name="builder_order_unnamed_item">Element %1$d</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">Verander die app teks in jou taal. Jou veranderinge bly op hierdie toestel.</string>
+    <string name="local_translation_edit_mode">Hou \'n beheer of etiket om dit te vertaal</string>
+    <string name="local_translation_visible">Gebruik my vertalings</string>
+    <string name="local_translation_count">Jou veranderinge: %1$d</string>
+    <string name="local_translation_english">Engels oorspronklike</string>
+    <string name="local_translation_value">Jou vertaling</string>
+    <string name="local_translation_invalid">Hou alle formateringsmerkers en voer \'n paar teks in.</string>
+    <string name="local_translation_reset">Herstel oorspronklike teks</string>
+    <string name="local_translation_reset_all">Herstel alle oorspronklike teks</string>
+    <string name="local_translation_reset_confirm">Verwyder jou veranderinge vir die huidige taal?</string>
+    <string name="local_translation_sequential">Vertaal een vir een</string>
+    <string name="local_translation_progress">%1$d van %2$d</string>
+    <string name="local_translation_next">Stoor en volgende</string>
+    <string name="local_translation_previous">Vorige</string>
+    <string name="local_translation_skip">Slaan oor</string>
+    <string name="local_translation_complete">U het die einde van die katalogus bereik.</string>
+    <string name="local_translation_done">Klaar</string>
+    <string name="local_translation_export">Uitvoer my vertalings</string>
+    <string name="local_translation_exported">Vertalings gestoor</string>
+    <string name="local_translation_export_error">Kon nie die lêer stoor nie</string>
+    <string name="local_translation_github">Dra by op GitHub</string>
+    <string name="local_translation_github_info">Voer u XML lêer uit en maak die projek oop op GitHub as u toegang het. Skep jou eie vurk en trek versoek. Net jy besluit wat om in te dien.</string>
+    <string name="local_translation_browser_error">Kon nie oopmaak nie GitHub</string>
+    <string name="local_translation_missing_only">Slegs ontbrekende gebundelde vertalings</string>
+    <string name="local_translation_missing_entry">Ontbrekende vertaling in die app</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">Stelsel</string>
+    <string name="theme_light">Lig</string>
+    <string name="theme_dark">Donker</string>
+    <string name="plugin_event_support">Die gekose gebeurtenis begin jou taak. Die beskikbare gebeurtenisse hang af van die toepassing wat die eiland wys.</string>
+    <string name="plugin_optional_filters">Laat \'n veld leeg om by enige waarde te pas.</string>
+    <string name="plugin_kind">Element tipe</string>
+    <string name="plugin_all">Almal</string>
+    <string name="plugin_key">Element-ID</string>
+    <string name="plugin_identifier">Knoppie of skakel-ID</string>
+    <string name="plugin_open_builder">Maak die redigeerder oop</string>
+    <string name="plugin_task_variables">Taak veranderlikes</string>
+    <string name="plugin_save">Bespaar in Tasker</string>
+    <string name="plugin_event_type">Gebeurtenis tipe</string>
+    <string name="plugin_event_open_description">Essentials gevra om die element oop te maak. Die siening daarvan kan nog verborge wees.</string>
+    <string name="plugin_event_view_description">Die heropening van die uitsig kan die gebeurtenis weer veroorsaak. Sluiting dit hou die element gered.</string>
+    <string name="plugin_event_dismiss_description">Die uitsig was met \'n gebaar gesluit. Die element kan nog gered word.</string>
+    <string name="plugin_event_timeout_description">Die timer het geëindig vir hierdie siening. Die element kan nog gered word.</string>
+    <string name="plugin_event_expire_description">Die element is verwyder toe sy tyd opgeraak het.</string>
+    <string name="plugin_event_any_description">Loop die taak vir elke bypassende gebeurtenis.</string>
+    <string name="plugin_query_prompt">Wat wil jy nagaan?</string>
+    <string name="plugin_choose_query">Kies \'n navraag</string>
+    <string name="plugin_active_entry_description">\'N Element is aktief terwyl dit gered en onverval is, selfs wanneer dit weggesteek word.</string>
+    <string name="color_custom">Pasgemaakte kleur</string>
+    <string name="color_hue">Kleur</string>
+    <string name="color_saturation">Versadiging</string>
+    <string name="color_brightness">Helderheid</string>
+    <string name="color_opacity">Ondeursigtigheid</string>
+    <string name="color_fine_adjust">Fyn aanpassings</string>
+    <string name="color_hex">HEX kleur</string>
+    <string name="color_apply">Gebruik kleur</string>
+    <string name="color_use_variable">Gebruik veranderlike</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">Tik \'n veranderlike naam in soos %1$s. Voor hierdie aksie, stel dit in Tasker om een van hierdie waardes.\n%2$s</string>
+    <string name="variable_list_hint">U kan \'n veranderlike naam invoer soos %1$s. Stel dit in Tasker op \'n JSON skikking soos hierdie een.\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">Voer \'n naam in soos %status en stel dit op teks soos Ready in Tasker.</string>
+    <string name="variable_id_hint" formatted="false">Gebruik \'n veranderlike soos %element_id. In Tasker, stel dit op die presiese ID van die element.</string>
+    <string name="variable_progress_hint" formatted="false">Gebruik \'n hele getal van 0 tot 100 sonder \'n persent teken. Byvoorbeeld, %BATT gee die battery vlak.</string>
+    <string name="variable_priority_hint" formatted="false">Essentials gebruik heelgetalle van 11 tot 100. Byvoorbeeld, stel %priority tot 30.</string>
+    <string name="variable_height_hint" formatted="false">Gebruik \'n hele getal sonder die dp agtervoegsel. Byvoorbeeld, stel %height tot 120.</string>
+    <string name="variable_seconds_hint" formatted="false">Gebruik die hele sekondes. Byvoorbeeld, stel %seconds tot 60 vir een minuut.</string>
+    <string name="variable_peek_hint" formatted="false">Stel \'n veranderlike soos %duration tot 0 of \'n hele getal van 1000 tot 8000, bv. 2000 vir 2 sekondes.</string>
+    <string name="variable_decimal_hint" formatted="false">Gebruik millisekondes en \'n desimale punt. Byvoorbeeld, stel %pulse tot 500.5.</string>
+    <string name="variable_emoji_hint" formatted="false">Gaan byvoorbeeld %symbol hier in en stel dit in 🔋 in Tasker.</string>
+    <string name="variable_json_hint" formatted="false">In JSON, sit veranderlike name in aanhalingstekens. Gebruik byvoorbeeld {\\\"text\\\":\\\"%BATT\\\"} om die batteryvlak te wys.</string>
+    <string name="color_tasker_variable">Tasker veranderlike</string>
+    <string name="color_tasker_variable_hint" formatted="false">Voer \'n veranderlike in soos %card_color. Wanneer Tasker loop die taak, die veranderlike moet \'n kleur kode soos #1E88E5.</string>
+    <string name="palette_custom">Pasgemaakte</string>
+    <string name="palette_forest">Bos</string>
+    <string name="palette_ocean">Oseaan</string>
+    <string name="palette_lavender">Laventel</string>
+    <string name="palette_rose">Roos</string>
+    <string name="palette_graphite">Grafiet</string>
+    <string name="palette_system">Stelsel kleure</string>
+    <string name="choose_form_color_for">Kies kleur vir %1$s</string>
+    <string name="form_color_default">Verstek</string>
+    <string name="form_color_host">Essentials agtergrond</string>
+    <string name="form_color_transparent">Deursigtig</string>
+    <string name="builder_mode_item_description">\'N Klein element deur die kamera, soos die batteryvlak.</string>
+    <string name="builder_mode_brief_description">\'N Oorsigkaart wat \'n bladsy met knoppies kan oopmaak.</string>
+    <string name="builder_mode_attach_description">\'N Paneel onder die musiekspeler.</string>
+    <string name="builder_mode_option_description">\'N Skakelaar in Essentials wat vertel Tasker wanneer sy staat verander.</string>
+    <string name="builder_mode_action_description">Beheer die eiland, byvoorbeeld deur \'n kompakte staaf uit te brei of \'n element te verwyder.</string>
+    <string name="builder_choice_default">Verstek</string>
+    <string name="builder_choice_yes">Jawel</string>
+    <string name="builder_choice_no">Nee</string>
+    <string name="builder_choice_accent">Eiland aksent</string>
+    <string name="builder_choice_warning">Alert kleur</string>
+    <string name="builder_choice_original_colors">Oorspronklike ikoon kleur</string>
+    <string name="builder_choice_dynamic">Dinamiese</string>
+    <string name="builder_choice_pinned">Vasgespeld</string>
+    <string name="preview_audio_fallback">Wanneer geen snit titel wedstryde</string>
+    <string name="preview_audio_track">Vir die snit “%1$s”</string>
+    <string name="plugin_island_action">Eiland Aksie</string>
+    <string name="plugin_island_query">Kry inligting</string>
+    <string name="query_installed">Is Essentials geïnstalleer?</string>
+    <string name="query_connected">Verbinding met Essentials</string>
+    <string name="query_version">Essentials weergawe</string>
+    <string name="query_fork">Kyk vir ’n ouer weergawe</string>
+    <string name="query_active">Is \'n element aktief?</string>
+    <string name="query_items">Lys aktiewe elemente</string>
+    <string name="plugin_json">Pasgemaak JSON</string>
+    <string name="plugin_anyevent">Eilandgebeurtenis</string>
+    <string name="event_any">Enige gebeurtenis</string>
+    <string name="event_tap">Tik</string>
+    <string name="event_card_tap">Tik op \'n oorsigkaart</string>
+    <string name="event_long">Druk en hou</string>
+    <string name="event_background_tap">Bekyk agtergrond getik</string>
+    <string name="event_open">Ope aanvraag van Essentials</string>
+    <string name="event_button">Knoppie gedruk</string>
+    <string name="event_input">Teks ingedien</string>
+    <string name="event_page">Bladsy verander</string>
+    <string name="event_switch">Skakel verander</string>
+    <string name="event_shown">Uitsig verskyn</string>
+    <string name="event_hidden">Uitsig verdwyn</string>
+    <string name="event_dismiss">Ontslaan deur gebaar</string>
+    <string name="event_timeout">Kyk tydig uit</string>
+    <string name="event_expire">Element verval</string>
+    <string name="plugin_installedstate">Essentials geïnstalleer</string>
+    <string name="plugin_connectedstate">Essentials verbind</string>
+    <string name="plugin_forkstate">Ouer weergawe geïnstalleer</string>
+    <string name="plugin_activestate">Element aktief</string>
+    <string name="inline_flashlight_70396801" formatted="false">Flitslig</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">Verwyder die flitslig kompakte staaf</string>
+    <string name="inline_battery_c7c51a33" formatted="false">Battery</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"Battery\",\"line_end\":\"Verbind laaier\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"Pizza\",\"line_end\":\"12 min oor\",\"exp_title\":\"Pizza in die oond\",\"exp_progress\":\"40\",\"exp_buttons\":\"Meer tyd=more;Klaar=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"Regstreekse stroom\",\"exp_body\":\"Die stroom het net begin.\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"Kyk=youtube@remove;Later=later@collapse;Sluit=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">Nota</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"Nota\",\"exp_title\":\"Vinnige nota\",\"exp_input\":\"Tik hier…\",\"exp_input_button\":\"Stoor\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">Kontrolelys knoppies</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"Vandag\",\"subtitle\":\"3 take\",\"emoji\":\"📋\",\"exp_buttons\":\"Verfriss=refresh;Klaar=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">Ligbeheer</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"Lig\",\"subtitle\":\"Tik om te skakel\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">Volg besonderhede</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"Volg titel\",\"exp_title\":\"Lirieke\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">Daaglikse plan</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Daaglikse plan\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"Oggend\",\"exp_body\":\"Berei take voor\"},{\"exp_title\":\"Middag\",\"exp_body\":\"Gaan vordering na\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">Kompakte kroeg en kaart saam</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"Klaar\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Daaglikse plan\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"Stille modus\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">Stap %1$s van %2$s · %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">Korrek JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">Slaan hierdie velde oor</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">Wat wil jy graag skep?</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">Tik \'n veranderlike naam wat begin met %, soos %BATT vir die batteryvlak. Vir u eie veranderlikes, gebruik Variable Set in Tasker voor die inprop-aksie.</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">Begin met \'n sjabloon</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">Meer maniere om te begin</string>
+    <string name="inline_library_7fbb546c" formatted="false">Biblioteek</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">Invoer JSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">Duidelike vorm</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">Sluit Nes0x-funksies in</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">Meer aksies na die opening van die kaart bladsy</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">Konfigurasie besonderhede</string>
+    <string name="inline_active_fields_681a355f" formatted="false">Velde ingesluit</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">Wys JSON</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">Kopieer JSON slegs</string>
+    <string name="inline_templates_319428a4" formatted="false">Templates</string>
+    <string name="inline_close_573daf18" formatted="false">Sluit</string>
+    <string name="inline_label_39d86997" formatted="false">Etiket</string>
+    <string name="inline_value_c0a60e09" formatted="false">Waarde</string>
+    <string name="inline_text_3f7b586c" formatted="false">Teks</string>
+    <string name="inline_actions_7c98da5b" formatted="false">Aksies</string>
+    <string name="inline_remove_1eefacec" formatted="false">Verwyder</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">Voeg veld by</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">Voeg inskrywing by</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">Voeg bladsy by</string>
+    <string name="inline_add_button_b49ead73" formatted="false">Voeg knoppie by</string>
+    <string name="inline_add_row_2a03a950" formatted="false">Voeg ry by</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">Tik knoppie etikette</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">Tik ry etikette</string>
+    <string name="inline_loaded_b73f304a" formatted="false">Gelaai.</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">Oorgeslaan velde</string>
+    <string name="inline_invalid_json_1_s_af89acca">Ongeldig JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">opsie · %id = skakelaar ID, %value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">lank · Tasker ontvang geen gebeurtenis as Essentials die lang pers hanteer nie</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">tik · wanneer die kaartbladsy oopmaak</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">insette · %value = ingediende teks</string>
+    <string name="inline_empty_cbd61297" formatted="false">(leeg)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">bladsy · %value = bladsy nommer</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">Kies \'n aksie.</string>
+    <string name="inline_field_too_long">Gebruik nie meer as %1$d karakters nie.</string>
+    <string name="inline_collapse_46838b30" formatted="false">Ineenstorting</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">Brei uit</string>
+    <string name="inline_expanded_aeea3495" formatted="false">Uitgebrei</string>
+    <string name="inline_collapsed_3f545724" formatted="false">Ineengestort</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker veranderlike</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">Vee die element uit met hierdie ID en tipe.</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">Verwyder elemente wat deur hierdie byvoeging gestoor is. Alle soorte verwyder al sy elemente, nie die res van die eiland nie.</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">Herpubliseer gestoorde inskrywings en opsies.</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">Spaar en stuur alle elemente saam.</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">Vra Essentials om oop te maak Tasker Island Integration. Albei programme moet dit vanaf die eiland laat oopmaak.</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">Gebruik die eilandkleur. Met outomatiese kleure kan dit ooreenstem met die omslagkuns.</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">Gebruik die waarskuwingskleur van Essentials.</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">Oorspronklike kleure laat die ikoon onveranderd.</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">Wys bladsy</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">Stuur en wys</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">Stuur en ineenstort</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">Aksies in uitvoeringsbevel</string>
+    <string name="action_sequence_add">Voeg aksie by</string>
+    <string name="action_sequence_empty">Voeg aksies in die volgorde wat hulle moet hardloop.</string>
+    <string name="action_sequence_edit_text">Wysig as teks</string>
+    <string name="action_sequence_hide_text">Versteek teksredakteur</string>
+    <string name="action_sequence_order_hint">Aksies loop van bo na onder. Gebruik die pyle om die volgorde te verander.</string>
+    <string name="action_sequence_variable_note">U outomatiseringsprogram stel hierdie veranderlike voor die aksie loop. Beskikbare aksies · %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">Sluit aan by aksies met +. U kan ook %actions op callback in Tasker stel om \'n geleentheid te stuur.</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">Knoppies (tot 4)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker ontvang %ti_id en %ti_value op elke pers, selfs sonder \'n aksie.</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">Knoppie etiket</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">Knoppie ID</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">Waarde (opsioneel)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">Verwyder knoppie</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">Etiket en waarde rye. Die redakteur skakel oor na JSON vir etikette of waardes wat bevat ; of =.</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">Verwyder ry</string>
+    <string name="inline_add_row_8184648e" formatted="false">Voeg ry by</string>
+    <string name="inline_timer_077434ef" formatted="false">Timer</string>
+    <string name="inline_stream_1a753dd5" formatted="false">Stroom</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">Hulp vir %1$s</string>
+    <string name="more_for">Meer opsies vir %1$s</string>
+    <string name="default_pill">Standaard (kompakte staaf)</string>
+    <string name="keep_current">Hou aktueel</string>
+    <string name="command_expand">Vra Essentials om die kompakte kroeg se uitgebreide uitsig oop te maak. Wag 30 sekondes voordat jy weer probeer.</string>
+    <string name="all_types">Alle element tipes</string>
+    <string name="compatibility">Ander weergawes van Essentials</string>
+    <string name="portable_explanation">Sluit tydhouer- en veeaksies by die uitvoer in. Hulle werk net met versoenbare weergawes van Nes0x.</string>
+    <string name="filters">Filters</string>
+    <string name="filter_conflict">\'N Filter stem nie ooreen met hierdie gebeurtenis nie. Maak dit skoon of kies \'n ander gebeurtenis.</string>
+    <string name="switch_id">Skakel ID</string>
+    <string name="query_result">Gevolg %1$s</string>
+    <string name="query_default_key">Laat leeg om die ID “default” te gebruik.</string>
+    <string name="cell_id">Sel ID</string>
+    <string name="tasker_data">Tasker data</string>
+    <string name="choose_command">Wat moet gebeur?</string>
+    <string name="edit_list_text">Wysig as teks</string>
+    <string name="json_or_variable">JSON of Tasker veranderlike</string>
+    <string name="list_variable">%1$s van \'n veranderlike</string>
+    <string name="review_failed">Kon eindig nie. Gaan gestoorde elemente na voordat u weer probeer.</string>
+    <string name="warn_both_hidden">Beide kompakte staaf en lyn is weggesteek. Aktiveer ten minste een in Opsies.</string>
+    <string name="warn_expand_priority">Beide opsies is aan. Die opening van die paneel neem prioriteit bo die vertoning van die lyn.</string>
+    <string name="after_send_variable_conflict">As Tasker albei opsies aanskakel, neem die uitgebreide siening prioriteit.</string>
+    <string name="warn_slots">Die ikoon en eerste teks vul beide slots. Verwyder een om die tweede teks te wys.</string>
+    <string name="warn_cells">Pasgemaakte selle vervang die standaard kompakte staafteks en ikoon. Verwyder die selle om hulle te herstel.</string>
+    <string name="warn_expanded">Uitgebreide inhoud sal oorgeslaan word. Aktiveer die uitgebreide siening om dit te gebruik.</string>
+    <string name="warn_timer">Die timer is af. Maak die duur skoon of voer 1-86400 sekondes in om hierdie aksie te gebruik.</string>
+    <string name="warn_swipe">Skakel Close aan deur te vee om hierdie aksie te gebruik.</string>
+    <string name="warn_page">Die bladsy is af. Skakel dit aan om bladsykontroles en aksies te gebruik.</string>
+    <string name="warn_expire">Stel \'n verwydering timer. Daarsonder sal hierdie aksie nie loop nie.</string>
+    <string name="warn_pages">Voeg ten minste twee bladsye by om die bladsyveranderingsaksie te gebruik.</string>
+    <string name="warn_input">Voer \'n prompt in om \'n teksveld by die paneel te voeg.</string>
+    <string name="builder_shape_wide">Wyd</string>
+    <string name="builder_shape_square">Vierkante</string>
+    <string name="brief_shape_preview">Voorskou van die geselekteerde vorm</string>
+    <string name="template_group_phone">Eiland</string>
+    <string name="template_group_brief">Oorsig kaarte</string>
+    <string name="template_group_other">Ander</string>
+    <string name="template_intro">Kies \'n voorbeeld om die vorm in te vul. Niks word nog gestuur nie.</string>
+    <string name="template_live_battery">Telefoon battery</string>
+    <string name="template_live_battery_desc">Wys die batteryvlak wanneer die taak loop.</string>
+    <string name="template_charging_desc">Wys \'n laai kompakte balk. Die Tasker profiel voeg dit by wanneer jy die laaier inprop en dit verwyder wanneer jy ontkoppel.</string>
+    <string name="template_brief_battery">Vierkantige battery kaart</string>
+    <string name="template_brief_battery_desc">Wys die telefoonbattery in Oorsig. Voeg nog \'n vierkantige kaart by om hulle langs mekaar te wys.</string>
+    <string name="template_room_climate">Kamertemperatuur</string>
+    <string name="template_room_climate_desc">Wys \'n temperatuur uit jou eie sensor.</string>
+    <string name="template_next_bus">Volgende vertrek</string>
+    <string name="template_next_bus_desc">Wys \'n lynnommer en wag tyd vanaf jou rooster.</string>
+    <string name="template_laundry">Wasgoed is gedaan</string>
+    <string name="template_laundry_desc">Wys wanneer die wasgoed gedoen word. Tik Gedoen om die kaart te verwyder.</string>
+    <string name="template_flashlight_desc">Hanteer \'n kraan in Tasker om die fakkel te wissel.</string>
+    <string name="template_timer_desc">Voorbeeld aftelling. Verfris dit van \'n Tasker timer om werklike vordering te toon.</string>
+    <string name="template_low_battery_desc">Gebruik hierdie monster met \'n lae-battery profiel.</string>
+    <string name="template_buttons_desc">Stuur knoppie gebeure aan take soos verfrissende of die skoonmaak van \'n lys.</string>
+    <string name="template_pages_desc">Wys aparte oggend- en middagbladsye.</string>
+    <string name="template_light_desc">Hanteer die oorsig bladsy tik in Tasker om \'n lig te skakel.</string>
+    <string name="template_note_desc">Hou \'n kort nota beskikbaar op die eiland.</string>
+    <string name="template_stream_desc">Wys knoppies wanneer \'n stroom begin. Koppel hulle aan \'n Tasker profiel.</string>
+    <string name="template_music_desc">Wys ekstra inhoud vir \'n bypassende snit in die speler.</string>
+    <string name="template_switch_desc">Hanteer \'n skakelaargebeurtenis in Tasker om \'n instelling te verander.</string>
+    <string name="template_batch_desc">Stuur \'n kompakte balk en \'n oorsigkaart in een Tasker aksie.</string>
+    <string name="template_remove_desc">Verwyder die flitslig kompakte balk, nie die Android fakkel nie.</string>
+    <string name="symbol_material">Materiaal ikone</string>
+    <string name="symbol_custom_value">Emoji of Tasker veranderlike</string>
+    <string name="symbol_apply">Gebruik</string>
+    <string name="symbol_clear">Verwyder ikoon</string>
+    <string name="symbol_selected_icon">Geselekteerde ikoon</string>
+    <string name="symbol_custom_tab">Pasgemaakte</string>
+    <string name="symbol_search">Soek ikone</string>
+    <string name="symbol_search_hint">Byvoorbeeld, battery of klok</string>
+    <string name="symbol_no_matches">Geen ikone pas by daardie soektog nie.</string>
+    <string name="builder_content_section">Besonderhede</string>
+    <string name="builder_visibility_section">Wat om te wys</string>
+    <string name="builder_haptic_default">Verstek</string>
+    <string name="builder_haptic_off">Af</string>
+    <string name="builder_haptic_custom">Pasgemaakte</string>
+    <string name="builder_haptic_intensity">Intensiteit: %1$d%%</string>
+    <string name="builder_haptic_type_subtle">Subtiel</string>
+    <string name="builder_haptic_type_tick">Merk</string>
+    <string name="builder_haptic_type_click">Klik</string>
+    <string name="builder_haptic_type_double">Dubbel</string>
+    <string name="builder_haptic_type_strong">Sterk</string>
+    <string name="builder_haptic_type_rumble">Gerommel</string>
+    <plurals name="symbol_result_count">
+        <item quantity="one">%1$d ikoon</item>
+        <item quantity="other">%1$d ikone</item>
+    </plurals>
+    <string name="template_profiles">Tasker profiele</string>
+    <string name="profile_charging">Laai aanwyser</string>
+    <string name="image_size_field_warning">Hierdie beeld is te groot en sal oorgeslaan word. Gebruik \'n kleiner beeld om dit te hou.</string>
+    <string name="image_size_variable_help" formatted="false">Vir beelde, gebruik \'n veranderlike soos %image wat Base64 data bevat. Hervergroot of komprimeer die beeld voordat u dit in Tasker enkodeer.</string>
+    <string name="line_hint_disabled">Die lyn is af. Aktiveer dit voordat jy vra om dit te wys nadat jy gestuur het.</string>
+    <string name="builder_hint_tasker_value">Tasker vul dit in wanneer die taak loop. Die voorskou gebruik nie lewendige waardes nie.</string>
+    <string name="line_hint_enable_after_send">Om \'n lyn toe te laat, maak dit nie oop nie. Om dit kortliks te wys, skakel “Wys lyn aan nadat jy gestuur het”, stuur dan die element.</string>
+    <string name="line_hint_add_content">Daar is niks om op die lyn te wys nie. Voeg lyn teks, kompakte bar teks, of \'n ikoon.</string>
+    <string name="line_hint_host_controls">Vir die lyn om te verskyn, skakel “Line peek” in aan Essentials.</string>
+    <string name="builder_pill_options">Kompakte balk</string>
+    <string name="builder_brief_options">Oorsig kaart</string>
+    <string name="builder_expanded_options">Uitgebreide aansiginstellings</string>
+    <string name="builder_brief_panel_options">Bladsy gewys wanneer die kaart oopgemaak word</string>
+    <string name="builder_brief_custom_content">Pasgemaakte kaartinhoud</string>
+    <string name="builder_pill_appearance">Kompakte kroegvoorkoms</string>
+    <string name="builder_player_lighting">Beligting effekte</string>
+    <string name="builder_feedback_count">Terugvoer (%1$d)</string>
+    <string name="builder_feedback_title">Terugvoer</string>
+    <string name="builder_feedback_none">Geen probleme gevind nie.</string>
+    <string name="builder_feedback_fix">Behoeftes regmaak</string>
+    <string name="builder_feedback_display">Vertoon perke</string>
+    <string name="builder_feedback_results">Onlangse resultate</string>
+    <string name="builder_feedback_tips">Goed om te weet</string>
+    <string name="builder_expand_preview">Brei voorskou uit</string>
+    <string name="builder_collapse_preview">Ineenstort voorskou</string>
+    <string name="builder_preview_expanded">Uitgebrei</string>
+    <string name="builder_preview_collapsed">Ineengestort</string>
+    <string name="symbol_source_emoji">Emoji</string>
+    <string name="symbol_source_image">Beeld</string>
+    <string name="image_source_file">Uit \'n lêer</string>
+    <string name="image_source_web">Van die web</string>
+    <string name="image_source_variable">Van \'n Tasker veranderlike</string>
+    <string name="image_source_choose_file">Kies beeldlêer</string>
+    <string name="image_source_link">Direkte beeld skakel</string>
+    <string name="image_source_web_help">Gebruik \'n HTTPS-skakel na die prent self. Die app stoor nie \'n aparte lêer nie.</string>
+    <string name="image_source_link_invalid">Gebruik \'n direkte HTTPS-prentskakel.</string>
+    <string name="image_source_use_link">Gebruik beeld van skakel</string>
+    <string name="image_source_search_web">Soek die web</string>
+    <string name="image_source_no_browser">Kon nie \'n blaaier oopmaak nie.</string>
+    <string name="image_source_working">Voorbereiding van beeld…</string>
+    <string name="image_source_file_failed">Kon nie hierdie beeld oopmaak nie. Probeer \'n kleiner lêer of \'n ander formaat.</string>
+    <string name="image_source_web_failed">Beeld gekies</string>
+    <string name="image_source_selected">Beeld vir die uitgebreide uitsig. Kies \'n lêer, gebruik \'n webskakel of stel \'n Tasker veranderlike in Base64 beelddata.</string>
+    <string name="symbol_image_value">Base64 beeld of veranderlike</string>
+    <string name="symbol_image_help" formatted="false">Plak \'n Base64 beeld of voer \'n veranderlike in soos %icon. In Tasker, stel dit op die Base64 data.</string>
+    <string name="symbol_image_invalid">Kon nie hierdie beeld lees nie. Gaan die Base64 na of voer \'n Tasker veranderlike in.</string>
+    <string name="builder_back_to_all_options">Terug na opsies</string>
+    <string name="builder_back_to_category">Terug na afdeling</string>
+    <string name="preview_interaction_pill">Kompakte balk</string>
+    <string name="preview_interaction_line">Reël van die teks</string>
+    <string name="page_previous">Vorige</string>
+    <string name="page_next">Volgende</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

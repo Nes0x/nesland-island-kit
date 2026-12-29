@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">Δεν μπορούσε να διαβάσει τη διαμόρφωση. Ελέγξτε το JSON.</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">Επεξεργαστής</string>
+    <string name="builder_step_content">Περιεχόμενο</string>
+    <string name="builder_step_options">Επιλογές</string>
+    <string name="builder_step_export">Εξαγωγή</string>
+    <string name="builder_next">Επόμενο</string>
+    <string name="builder_test">Δοκιμή στο Νησί</string>
+    <string name="builder_test_short">Δοκιμή</string>
+    <string name="builder_exit">Εξερεύνηση οικοδόμος</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">Αλλαγή παραγγελίας</string>
+    <string name="builder_drag_order_hint">Σύρετε τις λαβές για να αλλάξετε την παραγγελία και στη συνέχεια αποταμίευσε.</string>
+    <string name="builder_order_unnamed_item">Στοιχείο %1$d</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">Αλλάξτε το κείμενο της εφαρμογής στη γλώσσα σας. Οι αλλαγές σας παραμένουν σε αυτή τη συσκευή.</string>
+    <string name="local_translation_edit_mode">Κρατήστε έναν έλεγχο ή μια ετικέτα για να το μεταφράσετε</string>
+    <string name="local_translation_visible">Χρησιμοποιήστε τις μεταφράσεις μου</string>
+    <string name="local_translation_count">Οι αλλαγές σας: %1$d</string>
+    <string name="local_translation_english">Αγγλικό πρωτότυπο</string>
+    <string name="local_translation_value">Η μετάφρασή σας</string>
+    <string name="local_translation_invalid">Κρατήστε όλους τους δείκτες μορφοποίησης και εισαγάγετε κάποιο κείμενο.</string>
+    <string name="local_translation_reset">Επαναφορά πρωτότυπου κειμένου</string>
+    <string name="local_translation_reset_all">Επαναφορά όλου του πρωτότυπου κειμένου</string>
+    <string name="local_translation_reset_confirm">Αφαιρέστε τις αλλαγές σας για την τρέχουσα γλώσσα;</string>
+    <string name="local_translation_sequential">Μεταφράστε ένα προς ένα</string>
+    <string name="local_translation_progress">%1$d του %2$d</string>
+    <string name="local_translation_next">Αποθήκευση και επόμενο</string>
+    <string name="local_translation_previous">Προηγούμενο</string>
+    <string name="local_translation_skip">Παράλειψη</string>
+    <string name="local_translation_complete">Φτσατε στο τέλος του καταλόγου.</string>
+    <string name="local_translation_done">Τέλος</string>
+    <string name="local_translation_export">Εξαγωγή των μεταφράσεών μου</string>
+    <string name="local_translation_exported">Μεταφράσεις που σώζεται</string>
+    <string name="local_translation_export_error">Δεν μπορούσε να σώσει το αρχείο</string>
+    <string name="local_translation_github">Συμβολή στο GitHub</string>
+    <string name="local_translation_github_info">Εξαγωγή του αρχείου σας XML και ανοίξτε το έργο σχετικά με το GitHub, εάν έχετε πρόσβαση. Δημιουργήστε το δικό σας πιρούνι και τραβήξτε αίτημα. Μόνο εσείς αποφασίζετε τι θα υποβάλετε.</string>
+    <string name="local_translation_browser_error">Δεν μπορούσε να ανοίξει το ’άλωμα GitHub</string>
+    <string name="local_translation_missing_only">Μόνο οι χαμένες δεσμοποιημένες μεταφράσεις</string>
+    <string name="local_translation_missing_entry">Η χαμένη μετάφραση στην εφαρμογή</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">Σύστημα</string>
+    <string name="theme_light">Φωτεινό</string>
+    <string name="theme_dark">Σκούρο</string>
+    <string name="plugin_event_support">Το επιλεγμένο συμβάν ξεκινά την εργασία σας. Τα διαθέσιμα συμβάντα εξαρτώνται από την εφαρμογή που εμφανίζει τη νησίδα.</string>
+    <string name="plugin_optional_filters">Αφήστε ένα κενό πεδίο για να ταιριάζει με οποιαδήποτε αξία.</string>
+    <string name="plugin_kind">Τύπος στοιχείου</string>
+    <string name="plugin_all">Όλα αυτά</string>
+    <string name="plugin_key">Ταυτότητα του στοιχείου</string>
+    <string name="plugin_identifier">Κουμπί ή ενεργοποιήστε ταυτότητα</string>
+    <string name="plugin_open_builder">Άνοιγμα επεξεργαστή</string>
+    <string name="plugin_task_variables">Εφαρμογές εφαρμογής</string>
+    <string name="plugin_save">Αποθήκευση στο Tasker</string>
+    <string name="plugin_event_type">Τύπος συμβάντων</string>
+    <string name="plugin_event_open_description">Essentials ζήτησε να ανοίξει το στοιχείο. Η θέα του μπορεί να είναι ακόμα κρυφή.</string>
+    <string name="plugin_event_view_description">Η επαναλειτουργία της θέας μπορεί να προκαλέσει ξανά το γεγονός. Κλείνοντας το διατηρεί το στοιχείο αποθηκευμένο.</string>
+    <string name="plugin_event_dismiss_description">Η θέα έκλεισε με μια χειρονομία. Το στοιχείο μπορεί να σωθεί ακόμα.</string>
+    <string name="plugin_event_timeout_description">Ο χρονοδιακόπτος τελείωσε για αυτή την άποψη. Το στοιχείο μπορεί να σωθεί ακόμα.</string>
+    <string name="plugin_event_expire_description">Το στοιχείο αφαιρέθηκε όταν εξαντλήθηκε ο χρόνος του.</string>
+    <string name="plugin_event_any_description">Τρέχει το έργο για κάθε αγωνιστικό γεγονός.</string>
+    <string name="plugin_query_prompt">Τι θέλετε να ελέγξετε;</string>
+    <string name="plugin_choose_query">Επιλέξτε ένα ερώτημα</string>
+    <string name="plugin_active_entry_description">Ένα στοιχείο είναι ενεργό ενώ σώζεται και δεν φθείρεται, ακόμη και όταν είναι κρυμμένο.</string>
+    <string name="color_custom">Προσαρμοσμένο χρώμα</string>
+    <string name="color_hue">Χου</string>
+    <string name="color_saturation">Κονσερβισμός</string>
+    <string name="color_brightness">Φωτεινότητα</string>
+    <string name="color_opacity">Ουσιαστικός χαρακτήρας</string>
+    <string name="color_fine_adjust">Λεπτές προσαρμογές</string>
+    <string name="color_hex">Χρώμα HEX</string>
+    <string name="color_apply">Χρήση χρώματος χρήσης</string>
+    <string name="color_use_variable">Χρήση μεταβλητή χρήσης</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">Εισάγετε ένα μεταβλητό όνομα όπως %1$s. Πριν από αυτή την ενέργεια, το έθεσε στο Tasker σε μία από αυτές τις αξίες.\n%2$s</string>
+    <string name="variable_list_hint">Μπορείτε να εισαγάγετε ένα μεταβλητό όνομα όπως %1$s. Τοποθετήστε το στο Tasker σε μια σειρά JSON όπως αυτή.\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">Εισάγετε ένα όνομα όπως %status και βάλτε το σε κείμενο όπως το Ready στο Tasker.</string>
+    <string name="variable_id_hint" formatted="false">Χρησιμοποιήστε μια μεταβλητή όπως %element_id. Στο Tasker, το ρυθμίστε στην ακριβή ταυτότητα του στοιχείου.</string>
+    <string name="variable_progress_hint" formatted="false">Χρησιμοποιήστε έναν ολόκληρο αριθμό από 0 έως 100 χωρίς ένα πόντο. Για παράδειγμα, %BATT δίνει το επίπεδο της μπαταρίας.</string>
+    <string name="variable_priority_hint" formatted="false">Essentials χρησιμοποιεί ολόκληρους αριθμούς από 11 έως 100. Για παράδειγμα, το σύνολο %priority έως 30.</string>
+    <string name="variable_height_hint" formatted="false">Χρησιμοποιήστε έναν ολόκληρο αριθμό χωρίς την κατάψυξη dp. Για παράδειγμα, το σύνολο %height έως 120.</string>
+    <string name="variable_seconds_hint" formatted="false">Χρησιμοποιήστε ολόκληρα δευτερόλεπτα. Για παράδειγμα, ρυθμίστε %seconds έως 60 για ένα λεπτό.</string>
+    <string name="variable_peek_hint" formatted="false">Καθορισμός μεταβλητής όπως %duration έως 0 ή ολόκληρος αριθμός από 1000 έως 8000, π.χ. 2000 για 2 δευτερόλεπτα.</string>
+    <string name="variable_decimal_hint" formatted="false">Χρησιμοποιήστε χιλιοστά του δευτερολέπτου και ένα δεκαδικό σημείο. Για παράδειγμα, το σύνολο %pulse στο 50,5.</string>
+    <string name="variable_emoji_hint" formatted="false">Για παράδειγμα, εισαγάγετε %symbol εδώ και βάλτε το να 🔋 το κάνετε στο Tasker.</string>
+    <string name="variable_json_hint" formatted="false">Στο JSON, βάλτε μεταβλητές ονομασίες σε εισαγωγικά. Για παράδειγμα, χρησιμοποιήστε {\\\"text\\\":\\\"%BATT\\\"} για να δείξετε το επίπεδο της μπαταρίας.</string>
+    <string name="color_tasker_variable">Tasker μεταβλητή</string>
+    <string name="color_tasker_variable_hint" formatted="false">Εισάγετε μια μεταβλητή όπως %card_color. Όταν Tasker εκτελεί την εργασία, η μεταβλητή χρειάζεται έναν κώδικα χρώματος, όπως #1E88E5.</string>
+    <string name="palette_custom">Συνηθισμένο</string>
+    <string name="palette_forest">Δάσος</string>
+    <string name="palette_ocean">Ωκεανός</string>
+    <string name="palette_lavender">Λεβάντα</string>
+    <string name="palette_rose">Ρόουζ</string>
+    <string name="palette_graphite">Γράφημα</string>
+    <string name="palette_system">Χρώματα του συστήματος</string>
+    <string name="choose_form_color_for">Επιλέξτε χρώμα για %1$s</string>
+    <string name="form_color_default">Προεπιλογή</string>
+    <string name="form_color_host">Essentials υπόβαθρο</string>
+    <string name="form_color_transparent">Διαφανής</string>
+    <string name="builder_mode_item_description">Ένα μικρό στοιχείο από την κάμερα, όπως το επίπεδο της μπαταρίας.</string>
+    <string name="builder_mode_brief_description">Μια κάρτα επισκόπησης που μπορεί να ανοίξει μια σελίδα με κουμπιά.</string>
+    <string name="builder_mode_attach_description">Ένα πάνελ κάτω από το πρόγραμμα αναπαραγωγής μουσικής.</string>
+    <string name="builder_mode_option_description">Μια αλλαγή στο Essentials που λέει Tasker πότε αλλάζει η κατάστασή του.</string>
+    <string name="builder_mode_action_description">Ελέγξτε το νησί, για παράδειγμα με την επέκταση μιας συμπαγούς φραγμού ή την αφαίρεση ενός στοιχείου.</string>
+    <string name="builder_choice_default">Προεπιλογή</string>
+    <string name="builder_choice_yes">Ναι</string>
+    <string name="builder_choice_no">Όχι</string>
+    <string name="builder_choice_accent">Νησιωτική προφορά</string>
+    <string name="builder_choice_warning">Χρώμα ειδοποίησης</string>
+    <string name="builder_choice_original_colors">Πρωτότυπο χρώμα εικονιδίων</string>
+    <string name="builder_choice_dynamic">Δυναμική</string>
+    <string name="builder_choice_pinned">Καρφιτσωμένος</string>
+    <string name="preview_audio_fallback">Όταν δεν υπάρχουν αγώνες τίτλου πίστας</string>
+    <string name="preview_audio_track">Για την πίστα «%1$s»</string>
+    <string name="plugin_island_action">Νησιωτική Δράση</string>
+    <string name="plugin_island_query">Πάρτε πληροφορίες</string>
+    <string name="query_installed">Είναι το Essentials εγκατεστημένο;</string>
+    <string name="query_connected">Σύνδεση με Essentials</string>
+    <string name="query_version">Essentials έκδοση</string>
+    <string name="query_fork">Έλεγχος για παλαιότερη έκδοση</string>
+    <string name="query_active">Είναι ενεργό ένα στοιχείο;</string>
+    <string name="query_items">Κατάλογος δραστικών στοιχείων</string>
+    <string name="plugin_json">Συνηθισμένο JSON</string>
+    <string name="plugin_anyevent">Συμβάν νησίδας</string>
+    <string name="event_any">Οποιοδήποτε συμβάν</string>
+    <string name="event_tap">Πάτημα</string>
+    <string name="event_card_tap">Πατήστε σε μια κάρτα επισκόπησης</string>
+    <string name="event_long">Παρατεταμένο πάτημα</string>
+    <string name="event_background_tap">Προβολή φόντου που αξιοποιείται</string>
+    <string name="event_open">Ανοιχτό αίτημα από Essentials</string>
+    <string name="event_button">Το κουμπί πιέζεται</string>
+    <string name="event_input">Υποβλήθηκαν Κείμενο</string>
+    <string name="event_page">Η σελίδα άλλαξε</string>
+    <string name="event_switch">Αλλάζει ο διακόπτης</string>
+    <string name="event_shown">Προβολή εμφανίστηκε</string>
+    <string name="event_hidden">Η θέα εξαφανίστηκε</string>
+    <string name="event_dismiss">Απορρίφθηκε από χειρονομία</string>
+    <string name="event_timeout">Η θέα που χρονομετρείται</string>
+    <string name="event_expire">Το στοιχείο έληξε</string>
+    <string name="plugin_installedstate">Essentials εγκατεστημένος</string>
+    <string name="plugin_connectedstate">Essentials συνδεδεμένος</string>
+    <string name="plugin_forkstate">Έχει εγκατασταθεί παλαιότερη έκδοση</string>
+    <string name="plugin_activestate">Στοιχείο ενεργό</string>
+    <string name="inline_flashlight_70396801" formatted="false">Φακός</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">Αφαιρέστε τη συμπαγή μπάρα φακού</string>
+    <string name="inline_battery_c7c51a33" formatted="false">Μπαταρία</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"Μπαταρία\",\"line_end\":\"Φορτιστής Σύνδεσης\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"Πίτσα\",\"line_end\":\"12 λεπτά αριστερά\",\"exp_title\":\"Πίτσα στο φούρνο\",\"exp_progress\":\"40\",\"exp_buttons\":\"Περισσότερες χρόνο=more;Τέλος=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"Ζωντανή ροή\",\"exp_body\":\"Το ρεύμα μόλις ξεκίνησε.\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"Παρακολούθηση=youtube@remove;Αργότερα=later@collapse;Κλείσιμο=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">Σημείωση</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"Σημείωση\",\"exp_title\":\"Γρήγορη σημείωση\",\"exp_input\":\"Τύπος εδώ…\",\"exp_input_button\":\"Αποθήκευση\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">Τα κουμπιά λίστας ελέγχου</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"Σήμερα\",\"subtitle\":\"3 εργασίες\",\"emoji\":\"📋\",\"exp_buttons\":\"Ανανέωση=refresh;Τέλος=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">Ελαφρύς έλεγχος</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"Φως\",\"subtitle\":\"Πατήστε για να κάνετε εναλλαγή\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">Λεπτομέρειες παρακολούθησης</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"Τίτλος πίστας\",\"exp_title\":\"Στίχοι\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">Καθημερινό σχέδιο</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Καθημερινό σχέδιο\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"Πρωί\",\"exp_body\":\"Προετοιμασία εργασιών\"},{\"exp_title\":\"Απογευματήριο\",\"exp_body\":\"Ελέγξτε την πρόοδο\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">Συμπαγής φραγμός και κάρτα μαζί</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"Τέλος\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Καθημερινό σχέδιο\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"Σιωπηλή λειτουργία\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">Βήμα %1$s του %2$s · %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">Σωστό JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">Παραλείψτε αυτά τα πεδία</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">Τι θα θέλατε να δημιουργήσετε;</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">Εισάγετε ένα μεταβλητό όνομα που ξεκινά με %, όπως %BATT για το επίπεδο της μπαταρίας. Για τις δικές σας μεταβλητές, χρησιμοποιήστε Variable Set σε Tasker πριν από την εφαρμογή plugin.</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">Ξεκινήστε με ένα πρότυπο</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">Περισσότεροι τρόποι για να ξεκινήσετε</string>
+    <string name="inline_library_7fbb546c" formatted="false">Βιβλιοθήκη</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">Εισαγωγή JSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">Σαφής μορφή</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">Συμπερίληψη λειτουργιών του Nes0x</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">Περισσότερες ενέργειες μετά το άνοιγμα της σελίδας της κάρτας</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">Λεπτομέρειες διαμόρφωσης</string>
+    <string name="inline_active_fields_681a355f" formatted="false">Περιλαμβάνονται τα πεδία</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">Προβολή JSON</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">Αντίγραφο JSON μόνο</string>
+    <string name="inline_templates_319428a4" formatted="false">Πρότυπα</string>
+    <string name="inline_close_573daf18" formatted="false">Κλείσιμο</string>
+    <string name="inline_label_39d86997" formatted="false">Ετικέτα</string>
+    <string name="inline_value_c0a60e09" formatted="false">Αξία</string>
+    <string name="inline_text_3f7b586c" formatted="false">Κείμενο</string>
+    <string name="inline_actions_7c98da5b" formatted="false">Δράσεις</string>
+    <string name="inline_remove_1eefacec" formatted="false">Αφαίρεση</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">Προσθήκη πεδίου</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">Προσθήκη εισόδου</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">Προσθήκη σελίδας Προσθήκη</string>
+    <string name="inline_add_button_b49ead73" formatted="false">Προσθήκη κουμπί</string>
+    <string name="inline_add_row_2a03a950" formatted="false">Προσθήκη γραμμής προσθήκης</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">Εισάγετε ετικέτες κουμπιών</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">Εισάγετε ετικέτες σειράς</string>
+    <string name="inline_loaded_b73f304a" formatted="false">Φορτωμένη.</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">Παρασκηνιακά πεδία</string>
+    <string name="inline_invalid_json_1_s_af89acca">Άκυρο JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">επιλογή · %id = ετικέττα διακόπτη, %value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">μακρά · Tasker δεν λαμβάνει κανένα γεγονός εάν Essentials χειρίζεται τον μακρύ Τύπο</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">Πατήστε · όταν ανοίγει η σελίδα της κάρτας</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">είσοδος · %value = υποβληθέντα κείμενο</string>
+    <string name="inline_empty_cbd61297" formatted="false">(άδειο)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">σελίδα %value = αριθμός σελίδας</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">Επιλέξτε μια ενέργεια.</string>
+    <string name="inline_field_too_long">Χρησιμοποιήστε όχι περισσότερο από %1$d χαρακτήρες.</string>
+    <string name="inline_collapse_46838b30" formatted="false">Κατάρρευση</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">Επέκταση</string>
+    <string name="inline_expanded_aeea3495" formatted="false">Επεκτεινόμενη</string>
+    <string name="inline_collapsed_3f545724" formatted="false">Κατέρρευσαν</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker μεταβλητή</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">Διαγράφεται το στοιχείο με αυτό το αναγνωριστικό και τον τύπο.</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">Αφαιρεί τα στοιχεία που σώζονται από αυτό το πρόσθετο. Όλοι οι τύποι αφαιρούν όλα τα στοιχεία του, όχι το υπόλοιπο νησί.</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">Οι αναδημοσιεύσεις αποθήκευσαν καταχωρήσεις και επιλογές.</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">Σώζει και στέλνει όλα τα στοιχεία μαζί.</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">Ζητά από το Essentials να ανοίξει Tasker Island Integration. Και οι δύο εφαρμογές πρέπει να επιτρέπουν το άνοιγμα από το νησί.</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">Χρησιμοποιεί το χρώμα του νησιού. Με τα αυτόματα χρώματα, μπορεί να ταιριάζει με την τέχνη του εξωφύλλου.</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">Χρησιμοποιεί το προειδοποιητικό χρώμα από Essentials.</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">Τα πρωτότυπα χρώματα αφήνουν το εικονίδιο αμετάβλητο.</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">Εμφάνιση σελίδας</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">Στείλτε και δείξτε</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">Στείλτε και καταρρεύσει</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">Δράσεις σε εντολή εκτέλεσης</string>
+    <string name="action_sequence_add">Προσθήκη δράσης</string>
+    <string name="action_sequence_empty">Προσθέστε ενέργειες με τη σειρά που πρέπει να τρέξουν.</string>
+    <string name="action_sequence_edit_text">Επεξεργασία ως κείμενο</string>
+    <string name="action_sequence_hide_text">Συντάκτης κειμένου απόκρυψη</string>
+    <string name="action_sequence_order_hint">Οι πράξεις τρέχουν από πάνω προς τα κάτω. Χρησιμοποιήστε τα βέλη για να αλλάξετε την παραγγελία.</string>
+    <string name="action_sequence_variable_note">Η εφαρμογή αυτοματοποίησης σας θέτει αυτή τη μεταβλητή πριν από τη λειτουργία της δράσης. Διαθέσιμες ενέργειες · %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">Συμμετάσχετε σε ενέργειες με +. Μπορείτε επίσης να ορίσετε %actions έως callback στο Tasker για να στείλετε μια εκδήλωση.</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">Κουμπί (μέχρι 4)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker λαμβάνει %ti_id και %ti_value σε κάθε τύπο, ακόμη και χωρίς δράση.</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">Ταμπέλα κουμπιού</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">Ταυτότητα Κουμπιού</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">Αξία (προαιρετική)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">Αφαίρεση κουμπί</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">Ετικέτα και σειρές αξίας. Ο συντάκτης μεταβαίνει σε JSON για ετικέτες ή τιμές που περιέχουν ; ή =.</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">Αφαιρέστε τη σειρά</string>
+    <string name="inline_add_row_8184648e" formatted="false">Προσθήκη γραμμής προσθήκης</string>
+    <string name="inline_timer_077434ef" formatted="false">Χρονοπτικό</string>
+    <string name="inline_stream_1a753dd5" formatted="false">Ροή</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">Βοήθεια για το %1$s</string>
+    <string name="more_for">Περισσότερες επιλογές για %1$s</string>
+    <string name="default_pill">Προεπιλεγμένη (συμπαγής μπάρα)</string>
+    <string name="keep_current">Κρατήστε το ρεύμα</string>
+    <string name="command_expand">Ζητά Essentials να ανοίξει τη διευρυμένη προβολή της συμπαγούς φραγμένης μπάρα. Περιμένετε 30 δευτερόλεπτα πριν προσπαθήσετε ξανά.</string>
+    <string name="all_types">Όλοι οι τύποι στοιχείων</string>
+    <string name="compatibility">Άλλες εκδοχές του Essentials</string>
+    <string name="portable_explanation">Συμπεριλάβετε στην εξαγωγή τις ενέργειες χρονομέτρου και σάρωσης. Λειτουργούν μόνο σε συμβατές εκδόσεις του Nes0x.</string>
+    <string name="filters">Φίλτρα</string>
+    <string name="filter_conflict">Ένα φίλτρο δεν ταιριάζει με αυτό το γεγονός. Καθαρίστε το ή επιλέξτε ένα άλλο γεγονός.</string>
+    <string name="switch_id">Αντίδιο Ανταπόδοση</string>
+    <string name="query_result">Αποτέλεσμα στο %1$s</string>
+    <string name="query_default_key">Αφήστε το κενό να χρησιμοποιήσετε το αναγνωριστικό «default».</string>
+    <string name="cell_id">Τεντωμένη ταυτότητα κυττάρων</string>
+    <string name="tasker_data">Tasker Τα στοιχεία</string>
+    <string name="choose_command">Τι πρέπει να συμβεί;</string>
+    <string name="edit_list_text">Επεξεργασία ως κείμενο</string>
+    <string name="json_or_variable">JSON ή Tasker μεταβλητή</string>
+    <string name="list_variable">%1$s από μια μεταβλητή</string>
+    <string name="review_failed">Δεν μπορούσα να τελειώσουμε. Ελέγξτε τα αποθηκευμένα στοιχεία πριν προσπαθήσετε ξανά.</string>
+    <string name="warn_both_hidden">Τόσο η συμπαγής φραγμός όσο και η γραμμή είναι κρυμμένα. Ενεργοποιήστε τουλάχιστον ένα στις Επιλογές.</string>
+    <string name="warn_expand_priority">Και οι δύο επιλογές είναι σε ισχύ. Το άνοιγμα του πάνελ έχει προτεραιότητα έναντι της επίδειξης της γραμμής.</string>
+    <string name="after_send_variable_conflict">Εάν Tasker στρέφει και τις δύο επιλογές, η διευρυμένη άποψη έχει προτεραιότητα.</string>
+    <string name="warn_slots">Το εικονίδιο και το πρώτο κείμενο γεμίζουν και τις δύο υποδοχές. Αφαιρέστε ένα για να δείξετε το δεύτερο κείμενο.</string>
+    <string name="warn_cells">Τα προσαρμοσμένα κελιά αντικαθιστούν το τυποποιημένο συμπαγές κείμενο και εικονίδιο μπαρ. Αφαιρέστε τα κελιά για να τα επαναφέρετε.</string>
+    <string name="warn_expanded">Το διευρυμένο περιεχόμενο θα παραλειφθεί. Ενεργοποιήστε τη διευρυμένη θέα για να το χρησιμοποιήσετε.</string>
+    <string name="warn_timer">Ο χρονοδιακόπτης είναι εκτός. Καθαρίστε τη διάρκεια ή εισαγάγετε 1-86400 δευτερόλεπτα για να χρησιμοποιήσετε αυτήν την ενέργεια.</string>
+    <string name="warn_swipe">Ενεργοποιήστε το κοντά σαρώνοντας για να χρησιμοποιήσετε αυτή την ενέργεια.</string>
+    <string name="warn_page">Η σελίδα είναι σ\'αιτείται. Ενεργοποιήστε το για να χρησιμοποιήσετε τα στοιχεία ελέγχου σελίδας και τις ενέργειες.</string>
+    <string name="warn_expire">Ορίστε ένα χρονικογράφο αφαίρεσης. Χωρίς αυτό, αυτή η ενέργεια δεν θα τρέξει.</string>
+    <string name="warn_pages">Προσθέστε τουλάχιστον δύο σελίδες για να χρησιμοποιήσετε τη δράση αλλαγής σελίδας.</string>
+    <string name="warn_input">Εισάγετε μια προτροπή για να προσθέσετε ένα πεδίο κειμένου στο πάνελ.</string>
+    <string name="builder_shape_wide">Φαρδιά</string>
+    <string name="builder_shape_square">Πλατεία</string>
+    <string name="brief_shape_preview">Προεπισκόπηση του επιλεγμένου σχήματος</string>
+    <string name="template_group_phone">Νησίδα</string>
+    <string name="template_group_brief">Επισκόπηση καρτών</string>
+    <string name="template_group_other">Άλλο</string>
+    <string name="template_intro">Επιλέξτε ένα παράδειγμα για να συμπληρώσετε τη φόρμα. Τίποτα δεν έχει σταλεί ακόμα.</string>
+    <string name="template_live_battery">Μπαταρία τηλεφώνου</string>
+    <string name="template_live_battery_desc">Εμφάνιση του επιπέδου της μπαταρίας όταν εκτελείται η εργασία.</string>
+    <string name="template_charging_desc">Εμφάνιση μιας συμπαγούς φραγής φόρτισης. Το προφίλ του Tasker το προσθέτει όταν συνδέσετε τον φορτιστή και το αφαιρεί όταν αποσυνδέσετε.</string>
+    <string name="template_brief_battery">Τετραγωνική κάρτα μπαταρίας</string>
+    <string name="template_brief_battery_desc">Δείχνει την μπαταρία του τηλεφώνου στο Overview. Προσθέστε άλλη τετράγωνη κάρτα για να τα δείξετε δίπλα-δίπλα.</string>
+    <string name="template_room_climate">Θερμοκρασία δωματίου</string>
+    <string name="template_room_climate_desc">Εμφάνιση μιας θερμοκρασίας από τον δικό σας αισθητήρα.</string>
+    <string name="template_next_bus">Επόμενη αποχώρηση</string>
+    <string name="template_next_bus_desc">Εμφάνιση αριθμού γραμμής και χρόνου αναμονής από το ωρολόγιο πρόγραμμα.</string>
+    <string name="template_laundry">Το πλυντήριο γίνεται</string>
+    <string name="template_laundry_desc">Εμφανίζεται όταν τελειώσει το πλυντήριο. Πατήστε για να αφαιρέσετε την κάρτα.</string>
+    <string name="template_flashlight_desc">Χειριστείμε μια βρύση στο Tasker για να εναλλάξετε τη δάδα.</string>
+    <string name="template_timer_desc">Παράδειγμα αντίστροφης μέτρησης. Ανανεώστε το από ένα Tasker χρονοδιακόπτη για να δείξουμε πραγματική πρόοδο.</string>
+    <string name="template_low_battery_desc">Χρησιμοποιήστε αυτό το δείγμα με ένα προφίλ χαμηλής μπαταρίας.</string>
+    <string name="template_buttons_desc">Αποστολή συμβάντων κουμπιών σε εργασίες όπως η ανανέωση ή η εκκαθάριση μιας λίστας.</string>
+    <string name="template_pages_desc">Εμφάνιση χωριστών πρωινών και απογευματινών σελίδων.</string>
+    <string name="template_light_desc">Χειριστείμε τη σελίδα επισκόπησης πατήστε Tasker για να εναλλάξετε ένα φως.</string>
+    <string name="template_note_desc">Κρατήστε μια σύντομη σημείωση διαθέσιμη στο νησί.</string>
+    <string name="template_stream_desc">Εμφάνιση κουμπιών όταν ξεκινά μια ροή. Συνδέστε τα με ένα προφίλ Tasker.</string>
+    <string name="template_music_desc">Εμφάνιση επιπλέον περιεχομένου για μια ταιριαστή πίστα στον παίκτη.</string>
+    <string name="template_switch_desc">Χειριστείτε μια εκδήλωση διακόπτη στο Tasker για να αλλάξετε ρύθμιση.</string>
+    <string name="template_batch_desc">Στείλτε μια συμπαγή μπάρα και μια κάρτα επισκόπησης σε μία ενέργεια Tasker.</string>
+    <string name="template_remove_desc">Αφαιρέστε τη συμπαγή μπάρα φακού, όχι τη δάδα Android.</string>
+    <string name="symbol_material">Υλικά εικονίδια</string>
+    <string name="symbol_custom_value">Emoji ή Tasker μεταβλητή</string>
+    <string name="symbol_apply">Χρήση</string>
+    <string name="symbol_clear">Αφαιρέστε το εικονίδιο</string>
+    <string name="symbol_selected_icon">Επιλεγμένο εικονίδιο</string>
+    <string name="symbol_custom_tab">Συνηθισμένο</string>
+    <string name="symbol_search">Αναζήτηση εικονιδίων</string>
+    <string name="symbol_search_hint">Για παράδειγμα, μπαταρία ή ρολόι</string>
+    <string name="symbol_no_matches">Κανένα εικονίδιο δεν ταιριάζει με αυτή την αναζήτηση.</string>
+    <string name="builder_content_section">Λεπτομέρειες Λεπτομέρειες</string>
+    <string name="builder_visibility_section">Τι να δείξει</string>
+    <string name="builder_haptic_default">Προεπιλογή</string>
+    <string name="builder_haptic_off">Ανενεργό</string>
+    <string name="builder_haptic_custom">Συνηθισμένο</string>
+    <string name="builder_haptic_intensity">Ένταση: %1$d%%</string>
+    <string name="builder_haptic_type_subtle">Λεπτός</string>
+    <string name="builder_haptic_type_tick">Tick</string>
+    <string name="builder_haptic_type_click">Κλικ στο Κλικ</string>
+    <string name="builder_haptic_type_double">Διπλό</string>
+    <string name="builder_haptic_type_strong">Δυνατός</string>
+    <string name="builder_haptic_type_rumble">Χτύπημα</string>
+    <plurals name="symbol_result_count">
+        <item quantity="one">%1$d εικονίδιο</item>
+        <item quantity="other">%1$d εικονίδια</item>
+    </plurals>
+    <string name="template_profiles">Tasker προφίλ</string>
+    <string name="profile_charging">Δείκτης φόρτισης</string>
+    <string name="image_size_field_warning">Αυτή η εικόνα είναι πολύ μεγάλη και θα παραλειφθεί. Χρησιμοποιήστε μια μικρότερη εικόνα για να το κρατήσετε.</string>
+    <string name="image_size_variable_help" formatted="false">Για τις εικόνες, χρησιμοποιήστε μια μεταβλητή όπως %image που περιέχει Base64 δεδομένα. Να υποτιμά ή να συμπιέσει την εικόνα πριν την κωδικοποιήσει σε Tasker.</string>
+    <string name="line_hint_disabled">Η γραμμή είναι σδεκαλυμμένη. Ενεργοποιήστε το πριν ζητήσετε να το δείξετε μετά την αποστολή.</string>
+    <string name="builder_hint_tasker_value">Tasker το συμπληρώνει αυτό όταν τρέχει η εργασία. Η προεπισκόπηση δεν χρησιμοποιεί ζωντανές αξίες.</string>
+    <string name="line_hint_enable_after_send">Το να επιτρέπουμε μια γραμμή δεν την ανοίγει. Για να το δείξετε εν συντομία, στραφείτε στη «Δείγμα γραμμής μετά την αποστολή», στη συνέχεια στείλτε το στοιχείο.</string>
+    <string name="line_hint_add_content">Δεν υπάρχει τίποτα να δείξεις στη γραμμή. Προσθήκη κειμένου γραμμής, συμπαγές κείμενο μπαρ ή εικονίδιο.</string>
+    <string name="line_hint_host_controls">Για να εμφανιστεί η γραμμή, στραφείτε στο “Δράστε όψτε” στο Essentials.</string>
+    <string name="builder_pill_options">Μικρή γραμμή</string>
+    <string name="builder_brief_options">Κάρτα επισκόπησης</string>
+    <string name="builder_expanded_options">Διευρυμένες ρυθμίσεις προβολής</string>
+    <string name="builder_brief_panel_options">Σελίδα που εμφανίζεται κατά το άνοιγμα της κάρτας</string>
+    <string name="builder_brief_custom_content">Προσαρμοσμένο περιεχόμενο καρτών</string>
+    <string name="builder_pill_appearance">Συμπαγής εμφάνιση μπαρ</string>
+    <string name="builder_player_lighting">Τρόφιμα αποτελέσματα</string>
+    <string name="builder_feedback_count">Ανατροφοδότηση (%1$d)</string>
+    <string name="builder_feedback_title">Μηνύματα</string>
+    <string name="builder_feedback_none">Δεν βρέθηκαν κανένα θέμα.</string>
+    <string name="builder_feedback_fix">Χρειασθείσες πληροφορίες για τη διόρθωση</string>
+    <string name="builder_feedback_display">Απεριράγματα επίδειξης</string>
+    <string name="builder_feedback_results">Πρόσφατα αποτελέσματα</string>
+    <string name="builder_feedback_tips">Καλό να ξέρεις</string>
+    <string name="builder_expand_preview">Επεκτεινόμενη προεπισκόπηση</string>
+    <string name="builder_collapse_preview">Προεπισκόπηση κατάρρευσης</string>
+    <string name="builder_preview_expanded">Επεκτεινόμενη</string>
+    <string name="builder_preview_collapsed">Κατέρρευσαν</string>
+    <string name="symbol_source_emoji">Εμοζί</string>
+    <string name="symbol_source_image">Εικόνα</string>
+    <string name="image_source_file">Από ένα αρχείο</string>
+    <string name="image_source_web">Από το διαδίκτυο</string>
+    <string name="image_source_variable">Από μια Tasker μεταβλητή</string>
+    <string name="image_source_choose_file">Επιλέξτε αρχείο εικόνας</string>
+    <string name="image_source_link">Άμεσος σύνδεσμος εικόνας</string>
+    <string name="image_source_web_help">Χρησιμοποιήστε έναν σύνδεσμο HTTPS στην ίδια την εικόνα. Η εφαρμογή δεν αποθηκεύει ξεχωριστό αρχείο.</string>
+    <string name="image_source_link_invalid">Χρησιμοποιήστε έναν άμεσο σύνδεσμο εικόνας HTTPS.</string>
+    <string name="image_source_use_link">Χρησιμοποιήστε την εικόνα από τον σύνδεσμο</string>
+    <string name="image_source_search_web">Αναζητήστε το διαδίκτυο</string>
+    <string name="image_source_no_browser">Δεν μπορεί να ανοίξει ένα πρόγραμμα περιήγησης.</string>
+    <string name="image_source_working">Προετοιμάζοντας την εικόνα…</string>
+    <string name="image_source_file_failed">Δεν μπορούσε να ανοίξει αυτή την εικόνα. Δοκιμάστε ένα μικρότερο αρχείο ή άλλη μορφή.</string>
+    <string name="image_source_web_failed">Εικόνα που επιλέχθηκε</string>
+    <string name="image_source_selected">Εικόνα για τη διευρυμένη προβολή. Επιλέξτε ένα αρχείο, χρησιμοποιήστε έναν σύνδεσμο ιστού ή ορίστε μια Tasker μεταβλητή στα Base64 δεδομένα εικόνας.</string>
+    <string name="symbol_image_value">Base64 εικόνα ή μεταβλητή</string>
+    <string name="symbol_image_help" formatted="false">Επικολλήστε μια εικόνα Base64 ή εισαγάγετε μια μεταβλητή όπως %icon. Στις Tasker, το θέσπισε στα δεδομένα Base64.</string>
+    <string name="symbol_image_invalid">Δεν μπορούσα να διαβάσω αυτή την εικόνα. Ελέγξτε την Base64 ή εισαγάγετε μια μεταβλητή Tasker.</string>
+    <string name="builder_back_to_all_options">Επιστροφή στις επιλογές</string>
+    <string name="builder_back_to_category">Πίσω στο τμήμα</string>
+    <string name="preview_interaction_pill">Μικρή γραμμή</string>
+    <string name="preview_interaction_line">Η γραμμή του κειμένου</string>
+    <string name="page_previous">Προηγούμενο</string>
+    <string name="page_next">Επόμενο</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

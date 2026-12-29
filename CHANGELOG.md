@@ -2,6 +2,8 @@
 
 ## 1.0.0 (unreleased)
 
+- Localize shared editor controls, validation messages and icon counts across all 41 supported languages.
+
 - Extend whole-control translation to color, symbol and vibration choices, dock navigation, plugin queries, ordering, image and confirmation dialogs. Keep runtime package names separate from editable labels.
 - Focus the held control when it opens the translation editor directly. Localize the translation menu and Save action across all 41 locales.
 - Route plugin state and event queries to Tasker, MacroDroid and Automate with isolated delivery.

@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">Hindi mabasa ang configuration. Suriin ang JSON.</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">Editor</string>
+    <string name="builder_step_content">Nilalaman</string>
+    <string name="builder_step_options">Mga opsyon</string>
+    <string name="builder_step_export">I-export</string>
+    <string name="builder_preview">Preview</string>
+    <string name="builder_next">Susunod</string>
+    <string name="builder_back">Bumalik</string>
+    <string name="builder_test">Pagsubok sa Island</string>
+    <string name="builder_test_short">Subukan</string>
+    <string name="builder_exit">Tagapagtayo ng exit</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">Baguhin ang kaayusan</string>
+    <string name="builder_drag_order_hint">I-drag ang mga hawakan upang baguhin ang order, pagkatapos ay i-save.</string>
+    <string name="builder_order_unnamed_item">Elemento %1$d</string>
+    <string name="builder_order_save">I-save</string>
+    <string name="builder_drag_reorder">I-drag upang baguhin ang order</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">Baguhin ang teksto ng app sa iyong wika. Ang iyong mga pagbabago ay mananatili sa device na ito.</string>
+    <string name="local_translation_edit_mode">Hawakan ang isang kontrol o label upang isalin ito</string>
+    <string name="local_translation_visible">Gamitin ang aking mga pagsasalin</string>
+    <string name="local_translation_count">Ang iyong mga pagbabago: %1$d</string>
+    <string name="local_translation_english">Ingles orihinal</string>
+    <string name="local_translation_value">Ang iyong pagsasalin</string>
+    <string name="local_translation_invalid">Panatilihin ang lahat ng mga marker ng pag-format at magpasok ng ilang teksto.</string>
+    <string name="local_translation_reset">Ibalik ang orihinal na teksto</string>
+    <string name="local_translation_reset_all">Ibalik ang lahat ng orihinal na teksto</string>
+    <string name="local_translation_reset_confirm">Alisin ang iyong mga pagbabago para sa kasalukuyang wika?</string>
+    <string name="local_translation_sequential">Isalin ang isa-isa</string>
+    <string name="local_translation_progress">%1$d ng %2$d</string>
+    <string name="local_translation_next">I-save at susunod</string>
+    <string name="local_translation_previous">Nakaraan</string>
+    <string name="local_translation_skip">Laktawan</string>
+    <string name="local_translation_complete">Naabot mo ang dulo ng catalog.</string>
+    <string name="local_translation_done">Tapos na</string>
+    <string name="local_translation_export">I-export ang aking mga pagsasalin</string>
+    <string name="local_translation_exported">Nai-save ang mga pagsasalin</string>
+    <string name="local_translation_export_error">Hindi mai-save ang file</string>
+    <string name="local_translation_github">Mag-ambag sa GitHub</string>
+    <string name="local_translation_github_info">I-export ang iyong XML file at buksan ang proyekto sa GitHub kung mayroon kang access. Gumawa ng iyong sariling fork at pull request. Ikaw lang ang magdedesisyon kung ano ang isusumite.</string>
+    <string name="local_translation_browser_error">Hindi mabuksan GitHub</string>
+    <string name="local_translation_missing_only">Tanging nawawalang bundled na mga pagsasalin</string>
+    <string name="local_translation_missing_entry">Nawawalang pagsasalin sa app</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Maliwanag</string>
+    <string name="theme_dark">Madilim</string>
+    <string name="plugin_event_support">Sisimulan ng napiling event ang gawain mo. Depende sa app na nagpapakita ng isla kung aling mga event ang available.</string>
+    <string name="plugin_optional_filters">Mag-iwan ng isang patlang na blangko upang tumugma sa anumang halaga.</string>
+    <string name="plugin_kind">Uri ng elemento</string>
+    <string name="plugin_all">Lahat</string>
+    <string name="plugin_key">Elemento ID</string>
+    <string name="plugin_identifier">Pindutan o switch ID</string>
+    <string name="plugin_open_builder">Buksan ang editor</string>
+    <string name="plugin_task_variables">Mga variable ng gawain</string>
+    <string name="plugin_save">I-save sa Tasker</string>
+    <string name="plugin_event_type">Uri ng kaganapan</string>
+    <string name="plugin_event_open_description">Essentials hiniling na buksan ang elemento. Ang pananaw nito ay maaari pa ring maitago.</string>
+    <string name="plugin_event_view_description">Ang muling pagbubukas ng view ay maaaring mag-trigger muli ng kaganapan. Ang pagsasara nito ay nagpapanatili sa elemento na naka-save.</string>
+    <string name="plugin_event_dismiss_description">Ang view ay sarado na may isang kilos. Ang elemento ay maaari pa ring mai-save.</string>
+    <string name="plugin_event_timeout_description">Natapos ang timer para sa pananaw na ito. Ang elemento ay maaari pa ring mai-save.</string>
+    <string name="plugin_event_expire_description">Ang elemento ay tinanggal nang maubos ang oras nito.</string>
+    <string name="plugin_event_any_description">Nagpapatakbo ng gawain para sa bawat kaganapan sa pagtutugma.</string>
+    <string name="plugin_query_prompt">Ano ang gusto mong suriin?</string>
+    <string name="plugin_choose_query">Pumili ng isang query</string>
+    <string name="plugin_active_entry_description">Ang isang elemento ay aktibo habang nai-save at hindi nag-expire, kahit na nakatago.</string>
+    <string name="color_custom">Custom na kulay</string>
+    <string name="color_hue">Hue</string>
+    <string name="color_saturation">Saturasyon</string>
+    <string name="color_brightness">Liwanag</string>
+    <string name="color_opacity">Opasidad</string>
+    <string name="color_fine_adjust">Mga pinong pagsasaayos</string>
+    <string name="color_hex">Kulay ng HEX</string>
+    <string name="color_apply">Gumamit ng kulay</string>
+    <string name="color_use_variable">Gumamit ng variable</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">Magpasok ng isang variable na pangalan tulad ng %1$s. Bago ang pagkilos na ito, itakda ito sa Tasker sa isa sa mga halagang ito.\n%2$s</string>
+    <string name="variable_list_hint">Maaari kang magpasok ng isang variable na pangalan tulad ng %1$s. Itakda ito sa Tasker sa isang JSON array tulad ng isang ito.\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">Maglagay ng isang pangalan tulad ng %status at itakda ito upang mag-text tulad ng Handa sa Tasker.</string>
+    <string name="variable_id_hint" formatted="false">Gumamit ng isang variable tulad ng %element_id. Sa Tasker, itakda ito sa eksaktong ID ng elemento.</string>
+    <string name="variable_progress_hint" formatted="false">Gumamit ng isang buong numero mula 0 hanggang 100 nang walang isang porsyento na pag-sign. Halimbawa, %BATT ay nagbibigay ng antas ng baterya.</string>
+    <string name="variable_priority_hint" formatted="false">Essentials ay gumagamit ng buong numero mula 11 hanggang 100. Halimbawa, itakda %priority hanggang 30.</string>
+    <string name="variable_height_hint" formatted="false">Gumamit ng isang buong numero nang walang dp suffix. Halimbawa, itakda %height hanggang 120.</string>
+    <string name="variable_seconds_hint" formatted="false">Gumamit ng buong segundo. Halimbawa, itakda ang %seconds hanggang 60 para sa isang minuto.</string>
+    <string name="variable_peek_hint" formatted="false">Magtakda ng isang variable tulad ng %duration hanggang 0 o isang buong numero mula 1000 hanggang 8000, hal. 2000 para sa 2 segundo.</string>
+    <string name="variable_decimal_hint" formatted="false">Gumamit ng millisecond at decimal point. Halimbawa, itakda %pulse hanggang 500.5.</string>
+    <string name="variable_emoji_hint" formatted="false">Halimbawa, ipasok %symbol dito at itakda ito sa 🔋 sa Tasker.</string>
+    <string name="variable_json_hint" formatted="false">Sa JSON, ilagay ang mga variable na pangalan sa mga quote. Halimbawa, gamitin ang {\\\"text\\\":\\\"%BATT\\\"} upang ipakita ang antas ng baterya.</string>
+    <string name="color_tasker_variable">Tasker variable</string>
+    <string name="color_tasker_variable_hint" formatted="false">Magpasok ng isang variable tulad ng %card_color. Kapag Tasker nagpapatakbo ng gawain, ang variable ay nangangailangan ng isang code ng kulay tulad ng #1E88E5.</string>
+    <string name="palette_custom">Pasadya</string>
+    <string name="palette_forest">Kagubatan</string>
+    <string name="palette_ocean">Karagatan</string>
+    <string name="palette_lavender">Lavender</string>
+    <string name="palette_rose">Rosa</string>
+    <string name="palette_graphite">Graphite</string>
+    <string name="palette_system">Mga kulay ng system</string>
+    <string name="choose_form_color_for">Pumili ng kulay para sa %1$s</string>
+    <string name="form_color_default">Default</string>
+    <string name="form_color_host">Essentials Background</string>
+    <string name="form_color_transparent">Transparent</string>
+    <string name="main_cancel">Kanselahin</string>
+    <string name="builder_mode_item_description">Isang maliit na elemento ng camera, tulad ng antas ng baterya.</string>
+    <string name="builder_mode_brief_description">Isang pangkalahatang-ideya card na maaaring magbukas ng isang pahina na may mga pindutan.</string>
+    <string name="builder_mode_attach_description">Isang panel sa ibaba ng music player.</string>
+    <string name="builder_mode_option_description">Isang switch sa Essentials na nagsasabi sa Tasker kapag nagbago ang estado nito.</string>
+    <string name="builder_mode_action_description">Kontrolin ang Isla, halimbawa sa pamamagitan ng pagpapalawak ng isang compact bar o pag-alis ng isang elemento.</string>
+    <string name="builder_choice_default">Default</string>
+    <string name="builder_choice_yes">Oo</string>
+    <string name="builder_choice_no">Hindi</string>
+    <string name="builder_choice_accent">Distulto ng isla</string>
+    <string name="builder_choice_warning">Kulay ng alerto</string>
+    <string name="builder_choice_original_colors">Orihinal na kulay ng icon</string>
+    <string name="builder_choice_dynamic">Dynamic na</string>
+    <string name="builder_choice_pinned">Naka-pin</string>
+    <string name="preview_audio_fallback">Kapag walang track title matches</string>
+    <string name="preview_audio_track">Para sa track na “%1$s”</string>
+    <string name="plugin_island_action">Pagkilos ng Isla</string>
+    <string name="plugin_island_query">Kumuha ng impormasyon</string>
+    <string name="query_installed">Naka-install ba ang Essentials?</string>
+    <string name="query_connected">Koneksyon sa Essentials</string>
+    <string name="query_version">Essentials bersyon</string>
+    <string name="query_fork">Tingnan kung may lumang bersyon</string>
+    <string name="query_active">Aktibo ba ang isang elemento?</string>
+    <string name="query_items">Maglista ng mga aktibong elemento</string>
+    <string name="plugin_json">Pasadya JSON</string>
+    <string name="plugin_anyevent">Event sa isla</string>
+    <string name="event_any">Anumang kaganapan</string>
+    <string name="event_tap">I-tap</string>
+    <string name="event_card_tap">Mag-tap sa isang pangkalahatang-ideya card</string>
+    <string name="event_long">Pindutin nang matagal</string>
+    <string name="event_background_tap">Tingnan ang background na na-tap</string>
+    <string name="event_open">Bukas na kahilingan mula sa Essentials</string>
+    <string name="event_button">Pinindot ang pindutan</string>
+    <string name="event_input">Tekstong isinumite</string>
+    <string name="event_page">Binago ang pahina</string>
+    <string name="event_switch">Nagbago ang switch</string>
+    <string name="event_shown">Lumitaw ang view</string>
+    <string name="event_hidden">Nawala ang view</string>
+    <string name="event_dismiss">Dismissed sa pamamagitan ng gesture</string>
+    <string name="event_timeout">Tingnan ang naka-time out</string>
+    <string name="event_expire">Nag-expire ang elemento</string>
+    <string name="plugin_installedstate">Essentials naka-install</string>
+    <string name="plugin_connectedstate">Essentials konektado</string>
+    <string name="plugin_forkstate">Naka-install ang lumang bersyon</string>
+    <string name="plugin_activestate">Aktibo ang elemento</string>
+    <string name="inline_flashlight_70396801" formatted="false">Flashlight</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">Alisin ang flashlight compact bar</string>
+    <string name="inline_battery_c7c51a33" formatted="false">Baterya</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"Baterya\",\"line_end\":\"Ikonekta ang charger\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"Pizza\",\"line_end\":\"12 minuto ang natitira\",\"exp_title\":\"Pizza sa oven\",\"exp_progress\":\"40\",\"exp_buttons\":\"Mas maraming oras=more;Tapos na=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"Live na stream\",\"exp_body\":\"Nagsimula lang ang stream.\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"Panoorin=youtube@remove;Later=later@collapse;Isara=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">Tandaan</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"Tandaan\",\"exp_title\":\"Mabilis na tala\",\"exp_input\":\"I-type dito…\",\"exp_input_button\":\"I-save\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">Mga pindutan ng checklist</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"Ngayon\",\"subtitle\":\"3 mga gawain\",\"emoji\":\"📋\",\"exp_buttons\":\"I-refresh=refresh;Tapos na=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">Banayad na kontrol</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"Ilaw\",\"subtitle\":\"I-tap upang magpalipat-lipat\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">Subaybayan ang mga detalye</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"Subaybayan ang pamagat\",\"exp_title\":\"Lyrics\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">Pang-araw-araw na plano</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Pang-araw-araw na plano\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"Umaga\",\"exp_body\":\"Maghanda ng mga gawain\"},{\"exp_title\":\"Noon\",\"exp_body\":\"Suriin ang pag-unlad\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">Compact bar at card magkasama</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"Tapos na\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Pang-araw-araw na plano\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"Tahimik na mode\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">Hakbang %1$s ng %2$s · %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">Tama JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">Laktawan ang mga bukid na ito</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">Ano ang gusto mong likhain?</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">Magpasok ng isang variable na pangalan na nagsisimula sa %, tulad ng %BATT para sa antas ng baterya. Para sa iyong sariling mga variable, gamitin Variable Set sa Tasker bago ang pagkilos ng plugin.</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">Magsimula sa isang template</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">Higit pang mga paraan upang magsimula</string>
+    <string name="inline_library_7fbb546c" formatted="false">Library</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">Mag-Import JSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">Malinaw na form</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">Isama ang mga feature ng Nes0x</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">Higit pang mga pagkilos pagkatapos buksan ang pahina ng card</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">Mga detalye ng configuration</string>
+    <string name="inline_active_fields_681a355f" formatted="false">Kasama ang mga patlang</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">Ipakita JSON</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">Kopyahin JSON lamang</string>
+    <string name="inline_templates_319428a4" formatted="false">Mga template</string>
+    <string name="inline_close_573daf18" formatted="false">Isara</string>
+    <string name="inline_label_39d86997" formatted="false">Label</string>
+    <string name="inline_value_c0a60e09" formatted="false">Halaga</string>
+    <string name="inline_text_3f7b586c" formatted="false">Teksto</string>
+    <string name="inline_actions_7c98da5b" formatted="false">Mga Pagkilos</string>
+    <string name="inline_remove_1eefacec" formatted="false">Alisin</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">Magdagdag ng field</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">Magdagdag ng entry</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">Magdagdag ng pahina</string>
+    <string name="inline_add_button_b49ead73" formatted="false">Magdagdag ng pindutan</string>
+    <string name="inline_add_row_2a03a950" formatted="false">Magdagdag ng hilera</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">Ipasok ang mga label ng pindutan</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">Ipasok ang mga label ng hilera</string>
+    <string name="inline_loaded_b73f304a" formatted="false">Na-load.</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">Mga nilaktawan na patlang</string>
+    <string name="inline_invalid_json_1_s_af89acca">Hindi wastong JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">pagpipilian · %id = switch ID, %value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">long · Tasker ay hindi tumatanggap ng kaganapan kung Essentials humahawak sa mahabang pindutin ang</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">Tapikin · Kapag nagbukas ang pahina ng card</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">input · %value = isinumiteng teksto</string>
+    <string name="inline_empty_cbd61297" formatted="false">(walang laman)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">pahina · %value = numero ng pahina</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">Pumili ng isang aksyon.</string>
+    <string name="inline_field_too_long">Gumamit ng hindi hihigit sa %1$d mga character.</string>
+    <string name="inline_collapse_46838b30" formatted="false">Pagbagsak</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">Palawakin</string>
+    <string name="inline_expanded_aeea3495" formatted="false">Pinalawak</string>
+    <string name="inline_collapsed_3f545724" formatted="false">Bumagsak</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker variable</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">Tinatanggal ang elemento gamit ang ID at uri na ito.</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">Tinatanggal ang mga elemento na nai-save ng add-on na ito. Tinatanggal ng lahat ng uri ang lahat ng mga elemento nito, hindi ang natitirang bahagi ng Isla.</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">Muling nag-publish ng mga naka-save na entry at pagpipilian.</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">I-save at ipadala ang lahat ng mga elemento nang magkasama.</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">Hinihiling Essentials na buksan Tasker Island Integration. Dapat payagan ng parehong app na buksan ito mula sa Isla.</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">Ginagamit ang kulay ng isla. Sa mga awtomatikong kulay, maaari itong tumugma sa cover art.</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">Ginagamit ang kulay ng babala mula sa Essentials.</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">Ang mga orihinal na kulay ay nag-iiwan ng icon na hindi nagbabago.</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">Ipakita ang pahina</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">Ipadala at ipakita</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">Ipadala at ibagsak</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">Mga aksyon sa pagkakasunud-sunod ng pagpapatupad</string>
+    <string name="action_sequence_add">Magdagdag ng pagkilos</string>
+    <string name="action_sequence_empty">Magdagdag ng mga aksyon sa pagkakasunud-sunod na dapat nilang patakbuhin.</string>
+    <string name="action_sequence_edit_text">I-edit bilang teksto</string>
+    <string name="action_sequence_hide_text">Itago ang text editor</string>
+    <string name="action_sequence_order_hint">Ang mga aksyon ay tumatakbo mula sa itaas hanggang sa ibaba. Gamitin ang mga arrow upang baguhin ang order.</string>
+    <string name="action_sequence_variable_note">Itinatakda ng iyong automation app ang variable na ito bago tumakbo ang aksyon. Magagamit na mga aksyon · %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">Sumali sa mga aksyon na may +. Maaari mo ring itakda %actions sa callback sa Tasker upang magpadala ng isang kaganapan.</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">Mga Pindutan (hanggang sa 4)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker tumatanggap %ti_id at %ti_value sa bawat pindutin, kahit na walang pagkilos.</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">Label ng pindutan</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">ID ng Pindutan</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">Halaga (opsyonal)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">Alisin ang pindutan</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">Label at mga hilera ng halaga. Ang editor ay lumipat sa JSON para sa mga label o halaga na naglalaman ng ; o =.</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">Alisin ang hilera</string>
+    <string name="inline_add_row_8184648e" formatted="false">Magdagdag ng hilera</string>
+    <string name="inline_timer_077434ef" formatted="false">Timer</string>
+    <string name="inline_stream_1a753dd5" formatted="false">Stream</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">Tulong para sa %1$s</string>
+    <string name="more_for">Higit pang mga pagpipilian para sa %1$s</string>
+    <string name="default_pill">Default (maliit na bar)</string>
+    <string name="keep_current">Panatilihin ang kasalukuyang</string>
+    <string name="command_expand">Hinihiling Essentials na buksan ang pinalawak na tanawin ng compact bar. Maghintay ng 30 segundo bago subukang muli.</string>
+    <string name="all_types">Lahat ng mga uri ng elemento</string>
+    <string name="compatibility">Iba pang mga bersyon ng Essentials</string>
+    <string name="portable_explanation">Isama sa pag-export ang mga aksyon sa timer at pag-swipe. Gumagana lang ang mga ito sa mga katugmang bersyon ng Nes0x.</string>
+    <string name="filters">Mga Filter</string>
+    <string name="filter_conflict">Ang isang filter ay hindi tumutugma sa kaganapang ito. I-clear ito o pumili ng isa pang kaganapan.</string>
+    <string name="switch_id">Lumipat ng ID</string>
+    <string name="query_result">Resulta sa %1$s</string>
+    <string name="query_default_key">Mag-iwan ng blangko upang gamitin ang ID “default”.</string>
+    <string name="cell_id">IDOL</string>
+    <string name="tasker_data">Tasker data</string>
+    <string name="choose_command">Ano ang dapat mangyari?</string>
+    <string name="edit_list_text">I-edit bilang teksto</string>
+    <string name="json_or_variable">JSON o Tasker variable</string>
+    <string name="list_variable">%1$s mula sa isang variable</string>
+    <string name="review_failed">Hindi na makatapos. Suriin ang mga naka-save na elemento bago subukang muli.</string>
+    <string name="warn_both_hidden">Ang parehong compact bar at linya ay nakatago. Paganahin ang hindi bababa sa isa sa Mga Pagpipilian.</string>
+    <string name="warn_expand_priority">Ang parehong mga pagpipilian ay nasa. Ang pagbubukas ng panel ay tumatagal ng priyoridad kaysa sa pagpapakita ng linya.</string>
+    <string name="after_send_variable_conflict">Kung Tasker lumiliko ang parehong mga pagpipilian sa, ang pinalawak na view ay tumatagal ng priority.</string>
+    <string name="warn_slots">Ang icon at unang teksto ay pumupuno sa parehong mga puwang. Alisin ang isa upang ipakita ang pangalawang teksto.</string>
+    <string name="warn_cells">Pinapalitan ng mga custom na cell ang karaniwang compact bar text at icon. Alisin ang mga cell upang maibalik ang mga ito.</string>
+    <string name="warn_expanded">Ang pinalawak na nilalaman ay lalaktawan. Paganahin ang pinalawak na view upang magamit ito.</string>
+    <string name="warn_timer">Naka-off ang timer. I-clear ang tagal o pumasok ng 1-86400 segundo upang magamit ang pagkilos na ito.</string>
+    <string name="warn_swipe">I-on ang Malapit sa pamamagitan ng pag-swipe upang magamit ang pagkilos na ito.</string>
+    <string name="warn_page">Naka-off ang pahina. I-on ito upang gamitin ang mga kontrol at pagkilos ng pahina.</string>
+    <string name="warn_expire">Magtakda ng isang timer ng pag-alis. Kung wala ito, ang pagkilos na ito ay hindi tatakbo.</string>
+    <string name="warn_pages">Magdagdag ng hindi bababa sa dalawang pahina upang magamit ang pagkilos ng pagbabago ng pahina.</string>
+    <string name="warn_input">Magpasok ng isang prompt upang magdagdag ng isang patlang ng teksto sa panel.</string>
+    <string name="builder_shape_wide">Malawak</string>
+    <string name="builder_shape_square">Parisukat</string>
+    <string name="brief_shape_preview">Preview ng napiling hugis</string>
+    <string name="template_group_phone">Isla</string>
+    <string name="template_group_brief">Mga Pangkalahatang card</string>
+    <string name="template_group_other">Iba pa</string>
+    <string name="template_intro">Pumili ng isang halimbawa upang punan ang form. Wala pang ipinapadala.</string>
+    <string name="template_live_battery">Baterya ng telepono</string>
+    <string name="template_live_battery_desc">Ipakita ang antas ng baterya kapag tumatakbo ang gawain.</string>
+    <string name="template_charging_desc">Magpakita ng charging compact bar. Ang Tasker profile nito ay nagdaragdag nito kapag na-plug mo ang charger at tinanggal ito kapag nag-unplug ka.</string>
+    <string name="template_brief_battery">Kurd ng baterya ng parisukat</string>
+    <string name="template_brief_battery_desc">Ipinapakita ang baterya ng telepono sa Pangkalahatang-ideya. Magdagdag ng isa pang square card upang ipakita ang mga ito nang magkatabi.</string>
+    <string name="template_room_climate">Temperatura ng kuwarto</string>
+    <string name="template_room_climate_desc">Ipakita ang isang temperatura mula sa iyong sariling sensor.</string>
+    <string name="template_next_bus">Susunod na pag-alis</string>
+    <string name="template_next_bus_desc">Magpakita ng isang numero ng linya at oras ng paghihintay mula sa iyong timetable.</string>
+    <string name="template_laundry">Tapos na ang paglalaba</string>
+    <string name="template_laundry_desc">Ipinapakita kung kailan tapos na ang paglalaba. I-tap ang Tapos na upang alisin ang card.</string>
+    <string name="template_flashlight_desc">Hawakan ang isang tap sa Tasker upang i-toggle ang sulo.</string>
+    <string name="template_timer_desc">Halimbawa countdown. I-refresh ito mula sa isang Tasker timer upang ipakita ang tunay na pag-unlad.</string>
+    <string name="template_low_battery_desc">Gamitin ang sample na ito na may profile na mababa ang baterya.</string>
+    <string name="template_buttons_desc">Magpadala ng mga kaganapan sa pindutan sa mga gawain tulad ng pag-refresh o pag-clear ng isang listahan.</string>
+    <string name="template_pages_desc">Ipakita ang hiwalay na mga pahina ng umaga at hapon.</string>
+    <string name="template_light_desc">Hawakan ang pahina ng pangkalahatang-ideya na mag-tap sa Tasker upang mag-toggle ng isang ilaw.</string>
+    <string name="template_note_desc">Panatilihin ang isang maikling tala na magagamit sa isla.</string>
+    <string name="template_stream_desc">Ipakita ang mga pindutan kapag nagsimula ang isang stream. Ikonekta ang mga ito sa isang Tasker profile.</string>
+    <string name="template_music_desc">Magpakita ng dagdag na nilalaman para sa isang pagtutugma ng track sa player.</string>
+    <string name="template_switch_desc">Hawakan ang isang switch kaganapan sa Tasker upang baguhin ang isang setting.</string>
+    <string name="template_batch_desc">Magpadala ng isang compact bar at isang pangkalahatang-ideya card sa isang Tasker pagkilos.</string>
+    <string name="template_remove_desc">Alisin ang flashlight compact bar, hindi ang Android sulo.</string>
+    <string name="symbol_material">Mga icon ng materyal</string>
+    <string name="symbol_custom_value">Emoji o Tasker variable</string>
+    <string name="symbol_apply">Gamitin</string>
+    <string name="symbol_clear">Alisin ang icon</string>
+    <string name="symbol_selected_icon">Napiling icon</string>
+    <string name="symbol_custom_tab">Pasadya</string>
+    <string name="symbol_search">Maghanap ng mga icon</string>
+    <string name="symbol_search_hint">Halimbawa, baterya o orasan</string>
+    <string name="symbol_no_matches">Walang mga icon na tumutugma sa paghahanap na iyon.</string>
+    <string name="builder_content_section">Mga Detalye</string>
+    <string name="builder_visibility_section">Ano ang ipapakita</string>
+    <string name="builder_haptic_default">Default</string>
+    <string name="builder_haptic_off">Naka-off</string>
+    <string name="builder_haptic_custom">Pasadya</string>
+    <string name="builder_haptic_intensity">Intensity: %1$d%%</string>
+    <string name="builder_haptic_type_subtle">Subtle</string>
+    <string name="builder_haptic_type_tick">I-tick</string>
+    <string name="builder_haptic_type_click">Mag-Click</string>
+    <string name="builder_haptic_type_double">Doble</string>
+    <string name="builder_haptic_type_strong">Malakas</string>
+    <string name="builder_haptic_type_rumble">Rumble</string>
+    <plurals name="symbol_result_count">
+        <item quantity="one">%1$d Icon</item>
+        <item quantity="other">%1$d mga icon</item>
+    </plurals>
+    <string name="template_profiles">Tasker mga profile</string>
+    <string name="profile_charging">Tagapagpahiwatig ng pag-charge</string>
+    <string name="image_size_field_warning">Masyadong malaki ang larawang ito at lalaktawan. Gumamit ng mas maliit na larawan upang mapanatili ito.</string>
+    <string name="image_size_variable_help" formatted="false">Para sa mga larawan, gumamit ng isang variable tulad ng %image naglalaman ng Base64 data. Baguhin ang laki o i-compress ang imahe bago i-encode ito sa Tasker.</string>
+    <string name="line_hint_disabled">Naka-off ang linya. Paganahin ito bago hilingin na ipakita ito pagkatapos magpadala.</string>
+    <string name="builder_hint_tasker_value">Tasker pinupuno ito kapag tumatakbo ang gawain. Ang preview ay hindi gumagamit ng mga live na halaga.</string>
+    <string name="line_hint_enable_after_send">Ang pagpapahintulot sa isang linya ay hindi buksan ito. Upang ipakita ito nang maikli, i-on ang \"Ipakita ang linya pagkatapos ipadala\", pagkatapos ay ipadala ang elemento.</string>
+    <string name="line_hint_add_content">Walang dapat ipakita sa linya. Magdagdag ng teksto ng linya, compact bar text, o isang icon.</string>
+    <string name="line_hint_host_controls">Para lumitaw ang linya, i-on ang \"Line peek\" sa Essentials.</string>
+    <string name="builder_pill_options">Maliit na bar</string>
+    <string name="builder_brief_options">Pangkalahatang-ideya ng card</string>
+    <string name="builder_expanded_options">Pinalawak na mga setting ng view</string>
+    <string name="builder_brief_panel_options">Ipinapakita ang pahina kapag binubuksan ang card</string>
+    <string name="builder_brief_custom_content">Custom na nilalaman ng card</string>
+    <string name="builder_pill_appearance">Compact na hitsura ng bar</string>
+    <string name="builder_player_lighting">Mga epekto ng pag-iilaw</string>
+    <string name="builder_feedback_count">Feedback (%1$d)</string>
+    <string name="builder_feedback_title">Feedback</string>
+    <string name="builder_feedback_none">Walang nakitang mga isyu.</string>
+    <string name="builder_feedback_fix">Mga pangangailangan sa pag-aayos</string>
+    <string name="builder_feedback_display">Mga limitasyon ng display</string>
+    <string name="builder_feedback_results">Mga kamakailang resulta</string>
+    <string name="builder_feedback_tips">Magandang malaman</string>
+    <string name="builder_expand_preview">Palawakin ang preview</string>
+    <string name="builder_collapse_preview">I-collapse ang preview</string>
+    <string name="builder_preview_expanded">Pinalawak</string>
+    <string name="builder_preview_collapsed">Bumagsak</string>
+    <string name="symbol_source_emoji">Emoji</string>
+    <string name="symbol_source_image">Larawan</string>
+    <string name="image_source_file">Mula sa isang file</string>
+    <string name="image_source_web">Mula sa web</string>
+    <string name="image_source_variable">Mula sa isang Tasker variable</string>
+    <string name="image_source_choose_file">Pumili ng file ng larawan</string>
+    <string name="image_source_link">Direktang link ng imahe</string>
+    <string name="image_source_web_help">Gumamit ng isang link ng HTTPS sa imahe mismo. Ang app ay hindi i-save ang isang hiwalay na file.</string>
+    <string name="image_source_link_invalid">Gumamit ng isang direktang link ng imahe ng HTTPS.</string>
+    <string name="image_source_use_link">Gumamit ng larawan mula sa link</string>
+    <string name="image_source_search_web">Maghanap sa web</string>
+    <string name="image_source_no_browser">Hindi mabuksan ang isang browser.</string>
+    <string name="image_source_working">Paghahanda ng larawan…</string>
+    <string name="image_source_file_failed">Hindi mabuksan ang larawang ito. Subukan ang isang mas maliit na file o ibang format.</string>
+    <string name="image_source_web_failed">Larawan na napili</string>
+    <string name="image_source_selected">Larawan para sa pinalawak na view. Pumili ng isang file, gumamit ng isang web link o magtakda ng isang Tasker variable sa Base64 data ng imahe.</string>
+    <string name="symbol_image_value">Base64 imahe o variable</string>
+    <string name="symbol_image_help" formatted="false">I-paste ang isang Base64 imahe o magpasok ng isang variable tulad ng %icon. Sa Tasker, itakda ito sa Base64 data.</string>
+    <string name="symbol_image_invalid">Hindi ko mabasa ang larawang ito. Suriin ang Base64 o magpasok ng isang Tasker variable.</string>
+    <string name="builder_back_to_all_options">Magbalik sa Mga Pagpipilian</string>
+    <string name="builder_back_to_category">Bumalik sa seksyon</string>
+    <string name="preview_interaction_pill">Maliit na bar</string>
+    <string name="preview_interaction_line">Linya ng teksto</string>
+    <string name="page_previous">Nakaraan</string>
+    <string name="page_next">Susunod</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

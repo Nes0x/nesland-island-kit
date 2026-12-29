@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- builder_errors.xml -->
+    <string name="builder_invalid_document">Kunde inte läsa konfigurationen. Kontrollera den JSON.</string>
+
+    <!-- builder_navigation.xml -->
+    <string name="builder_title">Redigerare</string>
+    <string name="builder_step_content">Innehåll</string>
+    <string name="builder_step_options">Alternativ</string>
+    <string name="builder_step_export">Exportera</string>
+    <string name="builder_next">Nästa</string>
+    <string name="builder_test">Test på ön</string>
+    <string name="builder_test_short">Testa</string>
+    <string name="builder_exit">Utgångsbyggare</string>
+
+    <!-- builder_order.xml -->
+    <string name="builder_change_order">Ändra order</string>
+    <string name="builder_drag_order_hint">Dra handtagen för att ändra ordningen, spara sedan.</string>
+    <string name="builder_order_unnamed_item">Element %1$d</string>
+
+    <!-- local_translation.xml -->
+    <string name="local_translation_summary">Ändra apptexten på ditt språk. Dina ändringar stannar på den här enheten.</string>
+    <string name="local_translation_edit_mode">Håll en kontroll eller etikett för att översätta den</string>
+    <string name="local_translation_visible">Använd mina översättningar</string>
+    <string name="local_translation_count">Dina ändringar: %1$d</string>
+    <string name="local_translation_english">Engelska originalet</string>
+    <string name="local_translation_value">Din översättning</string>
+    <string name="local_translation_invalid">Behåll alla formateringsmarkörer och skriv in lite text.</string>
+    <string name="local_translation_reset">Återställ originaltext</string>
+    <string name="local_translation_reset_all">Återställ all originaltext</string>
+    <string name="local_translation_reset_confirm">Ta bort dina ändringar för det aktuella språket?</string>
+    <string name="local_translation_sequential">Översätt en efter en</string>
+    <string name="local_translation_progress">%1$d av %2$d</string>
+    <string name="local_translation_next">Spara och nästa</string>
+    <string name="local_translation_previous">Förr</string>
+    <string name="local_translation_skip">Hoppa över</string>
+    <string name="local_translation_complete">Du nådde slutet av katalogen.</string>
+    <string name="local_translation_done">Klar</string>
+    <string name="local_translation_export">Exportera mina översättningar</string>
+    <string name="local_translation_exported">Översättningar sparade</string>
+    <string name="local_translation_export_error">Kunde inte spara filen</string>
+    <string name="local_translation_github">Bidra till GitHub</string>
+    <string name="local_translation_github_info">Exportera din XML-fil och öppna projektet på GitHub om du har tillgång. Skapa din egen gaffel och dra begäran. Endast du bestämmer vad du ska skicka in.</string>
+    <string name="local_translation_browser_error">Kunde inte öppna GitHub</string>
+    <string name="local_translation_missing_only">Endast saknade buntade översättningar</string>
+    <string name="local_translation_missing_entry">Saknas översättning i appen</string>
+
+    <!-- strings.xml -->
+    <string name="builder_json_dialog_title">JSON</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Ljust</string>
+    <string name="theme_dark">Mörkt</string>
+    <string name="plugin_event_support">Den valda händelsen startar din uppgift. Vilka händelser som är tillgängliga beror på appen som visar ön.</string>
+    <string name="plugin_optional_filters">Lämna ett fält tomt för att matcha vilket värde som helst.</string>
+    <string name="plugin_kind">Typ av element</string>
+    <string name="plugin_all">Allt</string>
+    <string name="plugin_key">Element-ID</string>
+    <string name="plugin_identifier">Knapp eller byta ID</string>
+    <string name="plugin_open_builder">Öppna redigeraren</string>
+    <string name="plugin_task_variables">Variabler för uppgift</string>
+    <string name="plugin_save">Spara i Tasker</string>
+    <string name="plugin_event_type">Typ av händelse typ</string>
+    <string name="plugin_event_open_description">Essentials bad om att öppna elementet. Dess uppfattning kan fortfarande vara dold.</string>
+    <string name="plugin_event_view_description">Att öppna vyn igen kan utlösa händelsen igen. Att stänga det håller elementet räddat.</string>
+    <string name="plugin_event_dismiss_description">Utsikten var stängd med en gest. Elementet kan fortfarande sparas.</string>
+    <string name="plugin_event_timeout_description">Timern slutade för denna uppfattning. Elementet kan fortfarande sparas.</string>
+    <string name="plugin_event_expire_description">Elementet togs bort när dess tid tog slut.</string>
+    <string name="plugin_event_any_description">Kör uppgiften för varje matchande händelse.</string>
+    <string name="plugin_query_prompt">Vad vill du kolla?</string>
+    <string name="plugin_choose_query">Välj en fråga</string>
+    <string name="plugin_active_entry_description">Ett element är aktivt medan det är räddat och oupphörligt, även när det är dolt.</string>
+    <string name="color_custom">Anpassad färg</string>
+    <string name="color_hue">Hue (olika betydelser)</string>
+    <string name="color_saturation">Mättnad</string>
+    <string name="color_brightness">Ljusstyrka</string>
+    <string name="color_opacity">Opacitet</string>
+    <string name="color_fine_adjust">Fina justeringar</string>
+    <string name="color_hex">HEX färg</string>
+    <string name="color_apply">Använd färg</string>
+    <string name="color_use_variable">Använd variabeln</string>
+    <string name="variable_shape_name" formatted="false">%shape</string>
+    <string name="variable_choices">Ange ett variabelt namn som %1$s. Före denna åtgärd, sätta den in Tasker i ett av dessa värden.\n%2$s</string>
+    <string name="variable_list_hint">Du kan ange ett variabelt namn som %1$s. Ställ in den i Tasker till en JSON-uppsättning som den här.\n%2$s</string>
+    <string name="variable_text_hint" formatted="false">Ange ett namn som %status och ange det i text som Ready in Tasker.</string>
+    <string name="variable_id_hint" formatted="false">Använd en variabel som %element_id. I Tasker, ange det på det exakta ID av elementet.</string>
+    <string name="variable_progress_hint" formatted="false">Använd ett helt tal från 0 till 100 utan ett procent tecken. Till exempel, %BATT ger batterinivån.</string>
+    <string name="variable_priority_hint" formatted="false">Essentials använder hela nummer från 11 till 100. Till exempel, set %priority till 30.</string>
+    <string name="variable_height_hint" formatted="false">Använd ett helt nummer utan dp suffix. Till exempel, set %height till 120.</string>
+    <string name="variable_seconds_hint" formatted="false">Använd hela sekunder. Till exempel, set %seconds till 60 för en minut.</string>
+    <string name="variable_peek_hint" formatted="false">Ange en variabel som %duration-0 eller ett helt tal från 1000 till 8000, t.ex. 2000 i 2 sekunder.</string>
+    <string name="variable_decimal_hint" formatted="false">Använd millisekunder och en decimalpunkt. Till exempel, set %pulse till 500,5.</string>
+    <string name="variable_emoji_hint" formatted="false">Till exempel, ange %symbol här och sätt det till 🔋 i Tasker.</string>
+    <string name="variable_json_hint" formatted="false">I JSON, sätt variabla namn i citat. Använd till exempel {\\\"text\\\":\\\"%BATT\\\"} för att visa batterinivån.</string>
+    <string name="color_tasker_variable">Tasker variabel</string>
+    <string name="color_tasker_variable_hint" formatted="false">Ange en variabel som %card_color. När det gäller uppgiften Tasker behöver variabeln en färgkod som #1E88E5.</string>
+    <string name="palette_custom">Skräddarsydd</string>
+    <string name="palette_forest">Skogen</string>
+    <string name="palette_ocean">Ocean (olika betydelser)</string>
+    <string name="palette_lavender">Lavender (olika betydelser)</string>
+    <string name="palette_rose">Rose (olika betydelser)</string>
+    <string name="palette_graphite">Grafit</string>
+    <string name="palette_system">Systemfärger</string>
+    <string name="choose_form_color_for">Välj färg för %1$s</string>
+    <string name="form_color_default">Standard</string>
+    <string name="form_color_host">Essentials Bakgrund</string>
+    <string name="form_color_transparent">Transparent</string>
+    <string name="builder_mode_item_description">Ett litet element vid kameran, till exempel batterinivån.</string>
+    <string name="builder_mode_brief_description">Ett översiktskort som kan öppna en sida med knappar.</string>
+    <string name="builder_mode_attach_description">En panel under musikspelaren.</string>
+    <string name="builder_mode_option_description">En omkopplare Essentials som berättar Tasker när dess tillstånd ändras.</string>
+    <string name="builder_mode_action_description">Kontrollera ön, till exempel genom att utöka en kompakt stapel eller ta bort ett element.</string>
+    <string name="builder_choice_default">Standard</string>
+    <string name="builder_choice_yes">Ja, Ja,</string>
+    <string name="builder_choice_no">Nej Nej</string>
+    <string name="builder_choice_accent">Ö accent</string>
+    <string name="builder_choice_warning">Varning färg</string>
+    <string name="builder_choice_original_colors">Original ikon färg</string>
+    <string name="builder_choice_dynamic">Dynamisk</string>
+    <string name="builder_choice_pinned">Pinned</string>
+    <string name="preview_audio_fallback">När ingen bantitel matchar</string>
+    <string name="preview_audio_track">För spåret ”%1$s”</string>
+    <string name="plugin_island_action">Hotell nära Island Action</string>
+    <string name="plugin_island_query">Hämta information</string>
+    <string name="query_installed">Är det Essentials installerat?</string>
+    <string name="query_connected">Anslutning till Essentials</string>
+    <string name="query_version">Essentials version</string>
+    <string name="query_fork">Sök efter en äldre version</string>
+    <string name="query_active">Är ett element aktivt?</string>
+    <string name="query_items">Lista aktiva element</string>
+    <string name="plugin_json">Skräddarsydd JSON</string>
+    <string name="plugin_anyevent">Händelse på ön</string>
+    <string name="event_any">Alla evenemang</string>
+    <string name="event_tap">Tryck</string>
+    <string name="event_card_tap">Tryck på ett översiktskort</string>
+    <string name="event_long">Långt tryck</string>
+    <string name="event_background_tap">Visa bakgrund avlyssnad</string>
+    <string name="event_open">Öppen begäran från Essentials</string>
+    <string name="event_button">Knappen pressad</string>
+    <string name="event_input">Text inlämnad</string>
+    <string name="event_page">Sidan har ändrats</string>
+    <string name="event_switch">Byte ändrad</string>
+    <string name="event_shown">Vynlan har dykt upp</string>
+    <string name="event_hidden">Utsikten försvann</string>
+    <string name="event_dismiss">Avfärdad av gest</string>
+    <string name="event_timeout">Visa timed out</string>
+    <string name="event_expire">Elementet har löpt ut</string>
+    <string name="plugin_installedstate">Essentials Installerat</string>
+    <string name="plugin_connectedstate">Essentials anslutet</string>
+    <string name="plugin_forkstate">Äldre version installerad</string>
+    <string name="plugin_activestate">Element aktivt</string>
+    <string name="inline_flashlight_70396801" formatted="false">Flashlight (olika betydelser)</string>
+    <string name="inline_remove_flashlight_6aa7b454" formatted="false">Ta bort kompaktstången i ficklampan</string>
+    <string name="inline_battery_c7c51a33" formatted="false">Batteri</string>
+    <string name="inline_key_bateria_emoji_text_15_to_ca465857" formatted="false">{\"key\":\"bateria\",\"emoji\":\"🔋\",\"text\":\"15%\",\"tone\":\"alert\",\"line_start\":\"Batteri\",\"line_end\":\"Anslut laddare\",\"peek\":\"true\",\"expire_s\":\"600\"}</string>
+    <string name="inline_key_pizza_emoji_text_12_00_l_9277fa38" formatted="false">{\"key\":\"pizza\",\"emoji\":\"🍕\",\"text\":\"12:00\",\"line_start\":\"Pizza\",\"line_end\":\"12 min kvar\",\"exp_title\":\"Pizza i ugnen\",\"exp_progress\":\"40\",\"exp_buttons\":\"Mer tid=more;Klar=done@collapse@remove\",\"data\":\"pizza-timer\",\"peek\":\"true\"}</string>
+    <string name="inline_key_stream_emoji_exp_emoji_e_2d7cd996" formatted="false">{\"key\":\"stream\",\"emoji\":\"🎥\",\"exp_title\":\"Direktsändning\",\"exp_body\":\"Strömmen har precis börjat.\",\"exp_height\":\"140\",\"priority_override\":\"15\",\"expand\":\"true\",\"dismissible\":\"true\",\"expire_s\":\"3600\",\"exp_buttons\":\"Titta=youtube@remove;Senare senare=later@collapse;Stäng=@remove\"}</string>
+    <string name="inline_note_04cdd747" formatted="false">Anmärkning</string>
+    <string name="inline_key_notatka_emoji_text_note_df08918e" formatted="false">{\"key\":\"notatka\",\"emoji\":\"📝\",\"text\":\"Anmärkning\",\"exp_title\":\"Snabb anteckning\",\"exp_input\":\"Skriv här…\",\"exp_input_button\":\"Spara\"}</string>
+    <string name="inline_brief_buttons_ecea4a88">Knappar för Checklista</string>
+    <string name="inline_kind_brief_key_dzis_title_to_3306e037" formatted="false">{\"kind\":\"brief\",\"key\":\"dzis\",\"title\":\"I dag\",\"subtitle\":\"3 uppgifter\",\"emoji\":\"📋\",\"exp_buttons\":\"Förfriskningar=refresh;Klar=done@collapse\",\"data\":\"lista-zadan\"}</string>
+    <string name="inline_brief_tap_and_collapse_4714b95d">Ljusstyrning</string>
+    <string name="inline_kind_brief_key_swiatlo_title_b1060427" formatted="false">{\"kind\":\"brief\",\"key\":\"swiatlo\",\"title\":\"Lampa\",\"subtitle\":\"Tryck för att växla\",\"emoji\":\"💡\",\"brief_tap\":\"callback+collapse\",\"data\":\"toggle-light\"}</string>
+    <string name="inline_attachment_62ed0464">Spåra detaljer</string>
+    <string name="inline_kind_attach_key_tekst_match_0c572898" formatted="false">{\"kind\":\"attach\",\"key\":\"tekst\",\"match_title\":\"Spår titel\",\"exp_title\":\"Texter\",\"exp_height\":\"96\"}</string>
+    <string name="inline_brief_pages_1142ee3d">Daglig plan</string>
+    <string name="inline_kind_brief_key_plan_title_da_a6600a73" formatted="false">{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Daglig plan\",\"emoji\":\"📋\",\"exp_pages\":[{\"exp_title\":\"Förmiddagen\",\"exp_body\":\"Förbereda uppgifter\"},{\"exp_title\":\"Eftermiddag\",\"exp_body\":\"Kontrollera framsteg\"}],\"on_page\":\"callback\"}</string>
+    <string name="inline_batch_pill_and_brief_d2d72390">Kompakt bar och kort tillsammans</string>
+    <string name="inline_action_batch_entries_key_sta_c182c240" formatted="false">{\"action\":\"batch\",\"entries\":[{\"key\":\"status\",\"text\":\"Klar\"},{\"kind\":\"brief\",\"key\":\"plan\",\"title\":\"Daglig plan\"}]}</string>
+    <string name="inline_kind_option_key_ciche_title_06bca2c9" formatted="false">{\"kind\":\"option\",\"key\":\"ciche\",\"title\":\"Tyst läge\",\"checked\":\"false\"}</string>
+    <string name="inline_step_1_s_of_2_s_3_s_fcf6c614">Steg %1$s av %2$s · %3$s</string>
+    <string name="inline_correct_json_03f12043" formatted="false">Rätt JSON</string>
+    <string name="inline_skip_these_fields_46bfbaba" formatted="false">Hoppa över dessa fält</string>
+    <string name="inline_what_would_you_like_to_creat_0fafd524" formatted="false">Vad vill du skapa?</string>
+    <string name="inline_fields_accept_tasker_variabl_9c6e5bab" formatted="false">Ange ett variabelt namn som börjar med %, till exempel %BATT för batterinivån. För dina egna variabler, använd Variable Set i Tasker före plugin-åtgärden.</string>
+    <string name="inline_start_with_a_template_db97a523" formatted="false">Börja med en mall</string>
+    <string name="inline_more_ways_to_start_025aa8ea" formatted="false">Fler sätt att börja</string>
+    <string name="inline_library_7fbb546c" formatted="false">Bibliotek</string>
+    <string name="inline_import_json_8fd15d8a" formatted="false">Import JSON</string>
+    <string name="inline_clear_form_54b7be48" formatted="false">Tydlig form</string>
+    <string name="inline_target_nes0x_fork_0b0ef689" formatted="false">Ta med funktioner från Nes0x</string>
+    <string name="inline_advanced_card_tap_actions_3978858d" formatted="false">Fler åtgärder efter att ha öppnat kortsidan</string>
+    <string name="inline_configuration_details_6695a488" formatted="false">Detaljer för konfiguration</string>
+    <string name="inline_active_fields_681a355f" formatted="false">Fält som ingår</string>
+    <string name="inline_show_json_ab3dcc66" formatted="false">Visa JSON</string>
+    <string name="inline_copy_json_only_a917d7f1" formatted="false">Kopiera JSON Endast</string>
+    <string name="inline_templates_319428a4" formatted="false">Mallar</string>
+    <string name="inline_close_573daf18" formatted="false">Stäng</string>
+    <string name="inline_label_39d86997" formatted="false">Etikett</string>
+    <string name="inline_value_c0a60e09" formatted="false">Värde</string>
+    <string name="inline_text_3f7b586c" formatted="false">Text</string>
+    <string name="inline_actions_7c98da5b" formatted="false">Åtgärder</string>
+    <string name="inline_remove_1eefacec" formatted="false">Ta bort</string>
+    <string name="inline_add_cell_b5128f5f" formatted="false">Lägg till fält</string>
+    <string name="inline_add_entry_34ffd82b" formatted="false">Lägg till inträde</string>
+    <string name="inline_add_page_7e5fe9d0" formatted="false">Lägg till sida</string>
+    <string name="inline_add_button_b49ead73" formatted="false">Lägg till knapp</string>
+    <string name="inline_add_row_2a03a950" formatted="false">Lägg till rad</string>
+    <string name="inline_enter_button_labels_94db1118" formatted="false">Ange knappetiketter</string>
+    <string name="inline_enter_row_labels_f4c628a6" formatted="false">Ange radetiketter</string>
+    <string name="inline_loaded_b73f304a" formatted="false">Laddad.</string>
+    <string name="inline_skipped_fields_5f56df1f" formatted="false">Hoppade över fält</string>
+    <string name="inline_invalid_json_1_s_af89acca">Ogiltigt JSON: %1$s</string>
+    <string name="inline_option_id_option_key_value_t_2d0d3de5" formatted="false">alternativ · %id = switch ID, %value = true/false</string>
+    <string name="inline_long_unavailable_if_essentia_003c8b1c" formatted="false">lång · Tasker får ingen händelse om Essentials hanterar den långa pressen</string>
+    <string name="inline_tap_when_the_card_page_opens_cb44317a" formatted="false">tryck på · när kortsidan öppnas</string>
+    <string name="inline_input_value_entered_text_653cec3f" formatted="false">inmatning · %value = inlämnad text</string>
+    <string name="inline_empty_cbd61297" formatted="false">(tomt)</string>
+    <string name="inline_page_value_page_number_5ecf6eb0" formatted="false">sida · %value = sidnummer</string>
+    <string name="inline_choose_an_action_02302009" formatted="false">Välj en åtgärd.</string>
+    <string name="inline_field_too_long">Använd inte mer än %1$d tecken.</string>
+    <string name="inline_collapse_46838b30" formatted="false">Kollaps</string>
+    <string name="inline_expand_a5bc43ba" formatted="false">Expandera</string>
+    <string name="inline_expanded_aeea3495" formatted="false">Utökat</string>
+    <string name="inline_collapsed_3f545724" formatted="false">Kollapsade</string>
+    <string name="inline_tasker_variable_69a258e5" formatted="false">Tasker variabel</string>
+    <string name="inline_removes_the_specified_key_fr_ecf1a0b6" formatted="false">Raderar elementet med detta ID och skriver.</string>
+    <string name="inline_clears_the_selected_type_lea_16e29374" formatted="false">Tar bort element som sparats av detta tillägg. Alla typer tar bort alla dess element, inte resten av ön.</string>
+    <string name="inline_republishes_saved_entries_an_bc97789e" formatted="false">Publicerar sparade poster och optioner.</string>
+    <string name="inline_saves_and_publishes_the_conf_739999be" formatted="false">Sparar och skickar alla element tillsammans.</string>
+    <string name="inline_opens_tasker_island_integrat_75b91046" formatted="false">Begär Essentials att öppna Tasker Island Integration. Båda apparna måste tillåta att öppna den från ön.</string>
+    <string name="inline_uses_the_island_accent_color_55bde464" formatted="false">Använder öns färg. Med automatiska färger kan den matcha omslaget.</string>
+    <string name="inline_uses_the_essentials_warning_bf001eab" formatted="false">Använder varningsfärgen från Essentials.</string>
+    <string name="inline_keeps_the_original_icon_colo_50030151" formatted="false">Ursprungliga färger gör ikonen oförändrad.</string>
+    <string name="inline_show_page_e4d3a604" formatted="false">Visa sida</string>
+    <string name="inline_send_and_show_7e8613c6" formatted="false">Skicka och visa</string>
+    <string name="inline_send_and_collapse_b69d0e0d" formatted="false">Skicka och kollapsa</string>
+    <string name="inline_actions_in_execution_order_ebbdeaae" formatted="false">Åtgärder i exekveringsbeslut</string>
+    <string name="action_sequence_add">Lägg till åtgärder</string>
+    <string name="action_sequence_empty">Lägg till åtgärder i den ordning de ska köra.</string>
+    <string name="action_sequence_edit_text">Redigera som text</string>
+    <string name="action_sequence_hide_text">Dölj textredigerare</string>
+    <string name="action_sequence_order_hint">Åtgärderna går från topp till botten. Använd pilarna för att ändra ordningen.</string>
+    <string name="action_sequence_variable_note">Din automatiseringsapp anger denna variabel innan åtgärden körs. Tillgängliga åtgärder · %1$s</string>
+    <string name="inline_join_actions_with_example_ca_00da97d2" formatted="false">Gå med i åtgärder med +. Du kan också ställa in %actions till callback i Tasker för att skicka ett evenemang.</string>
+    <string name="inline_buttons_up_to_4_05d1d25c" formatted="false">Knappar (upp till 4)</string>
+    <string name="inline_add_buttons_to_the_view_each_15ca830d" formatted="false">Tasker får %ti_id och %ti_value på varje press, även utan åtgärd.</string>
+    <string name="inline_button_label_e19d60a5" formatted="false">Knapp etikett</string>
+    <string name="inline_identifier_id_6787905b" formatted="false">Knapp ID</string>
+    <string name="inline_value_value_optional_eb60c812" formatted="false">Värde (valfritt)</string>
+    <string name="inline_remove_button_c6cfa41e" formatted="false">Ta bort knappen</string>
+    <string name="inline_label_and_value_rows_the_bui_0b06aaea" formatted="false">Etikett och värde rader. Redaktören byter till JSON för etiketter eller värden som innehåller ; eller =.</string>
+    <string name="inline_remove_row_9ed817e8" formatted="false">Ta bort raden</string>
+    <string name="inline_add_row_8184648e" formatted="false">Lägg till rad</string>
+    <string name="inline_timer_077434ef" formatted="false">Timer (olikhet)</string>
+    <string name="inline_stream_1a753dd5" formatted="false">Stream</string>
+    <string name="preset_flashlight" formatted="false">{\"key\":\"latarka\",\"emoji\":\"🔦\",\"tap\":\"callback\",\"long_press\":\"ignore\",\"data\":\"latarka\",\"expire_s\":\"3600\"}</string>
+    <string name="preset_remove_flashlight" formatted="false">{\"action\":\"remove\",\"key\":\"latarka\"}</string>
+    <string name="help_for">Hjälp till %1$s</string>
+    <string name="more_for">Fler alternativ för %1$s</string>
+    <string name="default_pill">Standard (kompakt bar)</string>
+    <string name="keep_current">Håll nuvarande</string>
+    <string name="command_expand">Be Essentials att öppna den kompakta stångens utökade vy. Vänta 30 sekunder innan du försöker igen.</string>
+    <string name="all_types">Alla typer av element</string>
+    <string name="compatibility">Andra versioner av Essentials</string>
+    <string name="portable_explanation">Ta med åtgärder för timer och svep i exporten. De fungerar bara med kompatibla versioner av Nes0x.</string>
+    <string name="filters">Filter</string>
+    <string name="filter_conflict">Ett filter matchar inte denna händelse. Rensa det eller välj en annan händelse.</string>
+    <string name="switch_id">Byt ID</string>
+    <string name="query_result">Resultat i %1$s</string>
+    <string name="query_default_key">Lämna tomt för att använda ID \"default\".</string>
+    <string name="cell_id">ID för cell</string>
+    <string name="tasker_data">Tasker uppgifter</string>
+    <string name="choose_command">Vad borde hända?</string>
+    <string name="edit_list_text">Redigera som text</string>
+    <string name="json_or_variable">JSON eller Tasker variabel</string>
+    <string name="list_variable">%1$s från en variabel</string>
+    <string name="review_failed">Kunde inte avsluta. Kontrollera sparade element innan du försöker igen.</string>
+    <string name="warn_both_hidden">Både kompakt bar och linje är dolda. Aktivera minst en i alternativ.</string>
+    <string name="warn_expand_priority">Båda alternativen är på. Att öppna panelen prioriteras framför att visa linjen.</string>
+    <string name="after_send_variable_conflict">Om Tasker omvandlar båda alternativen, prioriteras den utökade uppfattningen.</string>
+    <string name="warn_slots">Ikonen och första texten fyller båda platserna. Ta bort en för att visa den andra texten.</string>
+    <string name="warn_cells">Anpassade celler ersätter standardtexten och ikonen för kompaktstreck. Ta bort cellerna för att återställa dem.</string>
+    <string name="warn_expanded">Utökat innehåll kommer att skopas. Gör det möjligt för den utökade vyn att använda den.</string>
+    <string name="warn_timer">Timern är avstängd. Rensa varaktigheten eller ange 1-86400 sekunder för att använda denna åtgärd.</string>
+    <string name="warn_swipe">Slå på Stäng genom att svepa för att använda denna åtgärd.</string>
+    <string name="warn_page">Sidan är avstängd. Aktivera den för att använda sidkontroller och åtgärder.</string>
+    <string name="warn_expire">Ställ in en borttagning timer. Utan den kommer denna åtgärd inte att löpa.</string>
+    <string name="warn_pages">Lägg till minst två sidor för att använda sidans ändringsåtgärd.</string>
+    <string name="warn_input">Ange en uppmaning att lägga till ett textfält i panelen.</string>
+    <string name="builder_shape_wide">Brev</string>
+    <string name="builder_shape_square">Fyrkantiga</string>
+    <string name="brief_shape_preview">Förhandsgranskad av den valda formen</string>
+    <string name="template_group_phone">Ö</string>
+    <string name="template_group_brief">Översikt kort</string>
+    <string name="template_group_other">Det andra</string>
+    <string name="template_intro">Välj ett exempel för att fylla i formuläret. Ingenting är skickat ännu.</string>
+    <string name="template_live_battery">Batteri för telefonen</string>
+    <string name="template_live_battery_desc">Visa batterinivån när uppgiften körs.</string>
+    <string name="template_charging_desc">Visa en laddningspaktstång. Dess Tasker-profil lägger till den när du kopplar in laddaren och tar bort den när du kopplar ur.</string>
+    <string name="template_brief_battery">Kvadrat batteri kort</string>
+    <string name="template_brief_battery_desc">Visar telefonens batteri i Översikt. Lägg till ett annat fyrkantigt kort för att visa dem sida vid sida.</string>
+    <string name="template_room_climate">Rumstemperatur</string>
+    <string name="template_room_climate_desc">Visa en temperatur från din egen sensor.</string>
+    <string name="template_next_bus">Nästa avgång</string>
+    <string name="template_next_bus_desc">Visa ett radnummer och väntetid från din tidtabell.</string>
+    <string name="template_laundry">Tvätt är klar</string>
+    <string name="template_laundry_desc">Visar när tvätten är klar. Tryck på Done för att ta bort kortet.</string>
+    <string name="template_flashlight_desc">Hantera en kran i Tasker för att växla facklan.</string>
+    <string name="template_timer_desc">Exempel nedräkning. Uppdatera det från en Tasker timer för att visa verkliga framsteg.</string>
+    <string name="template_low_battery_desc">Använd detta prov med en lågbatteriprofil.</string>
+    <string name="template_buttons_desc">Skicka knapphändelser till uppgifter som att uppdatera eller rensa en lista.</string>
+    <string name="template_pages_desc">Visa separata morgon- och eftermiddagssidor.</string>
+    <string name="template_light_desc">Hantera översiktssidan i tryck in Tasker för att växla ett ljus.</string>
+    <string name="template_note_desc">Håll en kort anteckning tillgänglig på ön.</string>
+    <string name="template_stream_desc">Visa knappar när en ström startar. Anslut dem till en Tasker-profil.</string>
+    <string name="template_music_desc">Visa extra innehåll för en matchande låt i spelaren.</string>
+    <string name="template_switch_desc">Hantera en switch händelse i Tasker för att ändra en inställning.</string>
+    <string name="template_batch_desc">Skicka en kompakt stapel och ett översiktskort i en Tasker-åtgärd.</string>
+    <string name="template_remove_desc">Ta bort kompaktfältet i ficklampan, inte Android-facklan.</string>
+    <string name="symbol_material">Kategorier för material</string>
+    <string name="symbol_custom_value">Emoji eller Tasker variabel</string>
+    <string name="symbol_apply">Användning</string>
+    <string name="symbol_clear">Ta bort ikonen</string>
+    <string name="symbol_selected_icon">Markerad ikon</string>
+    <string name="symbol_custom_tab">Skräddarsydd</string>
+    <string name="symbol_search">Sök ikoner</string>
+    <string name="symbol_search_hint">Till exempel batteri eller klocka</string>
+    <string name="symbol_no_matches">Inga ikoner matchar den sökningen.</string>
+    <string name="builder_content_section">Detaljer</string>
+    <string name="builder_visibility_section">Vad ska man visa</string>
+    <string name="builder_haptic_default">Standard</string>
+    <string name="builder_haptic_off">Av</string>
+    <string name="builder_haptic_custom">Skräddarsydd</string>
+    <string name="builder_haptic_intensity">Intensitet: %1$d%%</string>
+    <string name="builder_haptic_type_subtle">Subtil</string>
+    <string name="builder_haptic_type_tick">Fästing på nätet</string>
+    <string name="builder_haptic_type_click">Klicka på</string>
+    <string name="builder_haptic_type_double">Dubbelt in</string>
+    <string name="builder_haptic_type_strong">Starkt</string>
+    <string name="builder_haptic_type_rumble">Rumble (olika Betyd</string>
+    <plurals name="symbol_result_count">
+        <item quantity="one">%1$d ikon</item>
+        <item quantity="other">%1$d ikoner</item>
+    </plurals>
+    <string name="template_profiles">Tasker profiler</string>
+    <string name="profile_charging">Indikator för laddning</string>
+    <string name="image_size_field_warning">Den här bilden är för stor och kommer att sippras. Använd en mindre bild för att behålla den.</string>
+    <string name="image_size_variable_help" formatted="false">För bilder, använd en variabel som %image som innehåller Base64 data. Ändra eller komprimera bilden innan du kodar den i Tasker.</string>
+    <string name="line_hint_disabled">Linjen är avstängd. Aktivera det innan du ber om att visa det efter att ha skickat.</string>
+    <string name="builder_hint_tasker_value">Tasker fyller detta när uppgiften går. Förhandsvisningen använder inte levande värden.</string>
+    <string name="line_hint_enable_after_send">Att tillåta en linje öppnar den inte. För att visa det kort, slå på \"Visa linje efter att ha skickat\", sedan skicka elementet.</string>
+    <string name="line_hint_add_content">Det finns inget att visa på linjen. Lägg till linjetext, kompakt strecktext eller en ikon.</string>
+    <string name="line_hint_host_controls">För att linjen ska visas, slå på \"Linjetitt\" i Essentials.</string>
+    <string name="builder_pill_options">Kompakt fält</string>
+    <string name="builder_brief_options">Översikt kort</string>
+    <string name="builder_expanded_options">Utökade inställningar för visningar</string>
+    <string name="builder_brief_panel_options">Sidan visas när du öppnar kortet</string>
+    <string name="builder_brief_custom_content">Anpassat kort innehåll</string>
+    <string name="builder_pill_appearance">Kompakt stapel utseende</string>
+    <string name="builder_player_lighting">Ljuseffekter</string>
+    <string name="builder_feedback_count">Feedback ( %1$d)</string>
+    <string name="builder_feedback_title">Återkoppling</string>
+    <string name="builder_feedback_none">Inga problem hittades.</string>
+    <string name="builder_feedback_fix">Behöver fixas</string>
+    <string name="builder_feedback_display">Skärmgränser</string>
+    <string name="builder_feedback_results">De senaste resultaten</string>
+    <string name="builder_feedback_tips">Bra att veta</string>
+    <string name="builder_expand_preview">Expandera förhandsvisning</string>
+    <string name="builder_collapse_preview">Kollaps förhandsvisning</string>
+    <string name="builder_preview_expanded">Utökat</string>
+    <string name="builder_preview_collapsed">Kollapsade</string>
+    <string name="symbol_source_emoji">Emoji (olika betydelser)</string>
+    <string name="symbol_source_image">Bild</string>
+    <string name="image_source_file">Från en fil</string>
+    <string name="image_source_web">Från webben</string>
+    <string name="image_source_variable">Från en Tasker variabel</string>
+    <string name="image_source_choose_file">Välj bildfil</string>
+    <string name="image_source_link">Direkt bildlänk</string>
+    <string name="image_source_web_help">Använd en HTTPS-länk till själva bilden. Appen sparar inte en separat fil.</string>
+    <string name="image_source_link_invalid">Använd en direkt HTTPS-bildlänk.</string>
+    <string name="image_source_use_link">Använd bild från länk</string>
+    <string name="image_source_search_web">Sök på webben</string>
+    <string name="image_source_no_browser">Kunde inte öppna en webbläsare.</string>
+    <string name="image_source_working">Förberedande bild…</string>
+    <string name="image_source_file_failed">Kunde inte öppna den här bilden. Prova en mindre fil eller ett annat format.</string>
+    <string name="image_source_web_failed">Bild markerad</string>
+    <string name="image_source_selected">Bild för den utökade vyn. Välj en fil, använd en webblänk eller ange en Tasker-variabel till Base64 bilddata.</string>
+    <string name="symbol_image_value">Base64 bild eller variabel</string>
+    <string name="symbol_image_help" formatted="false">Klistra in en Base64-bild eller ange en variabel som %icon. I Tasker, ange den för uppgifterna Base64.</string>
+    <string name="symbol_image_invalid">Kunde inte läsa den här bilden. Kontrollera Base64 eller ange en variabel Tasker.</string>
+    <string name="builder_back_to_all_options">Tillbaka till alternativ</string>
+    <string name="builder_back_to_category">Tillbaka till sektionen</string>
+    <string name="preview_interaction_pill">Kompakt fält</string>
+    <string name="preview_interaction_line">Linje av text</string>
+    <string name="page_previous">Förr</string>
+    <string name="page_next">Nästa</string>
+    <string name="page_position">%1$d / %2$d</string>
+</resources>

@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- language_community.xml -->
+    <string name="language_community_translation_notice">Gonyo leb pa lwak. Coc ma orweny ki nyutu i leb Munu.</string>
+
+    <!-- list_errors.xml -->
+    <string name="document_duplicate">Gin JSON tye ki dul acel tyen aryo. Gwok wel acel pi dul acel acel.</string>
+    <string name="document_invalid">Nen JSON kit ma ki yubu kwede ki kit ma ki keto kwede.</string>
+    <string name="stored_list_unreadable">Gin ma ki gwoko ni pe ki twero kwano ne. Ki weko ma pe ki loko.</string>
+    <string name="invalid_action_target">Nen tic, dul jami ki ID inge loko gin ma ki loko.</string>
+    <string name="list_limit">%1$s · Tii ki %2$d jami ma ki keto.</string>
+    <string name="list_invalid_entry">%1$s · Nen gin ma ki coyo %2$d.</string>
+    <string name="list_token">%1$s · Kwanyo gin ma ki keto me donyo ki i donyo %2$d.</string>
+    <string name="list_missing_label">%1$s · Medo nying i kom %2$d.</string>
+    <string name="list_nested_command">Kwany cik onyo dul ma ki keto ki i %1$d.</string>
+    <string name="document_too_large">Karatac ni dit tutwal. Kelo jami manok i kare acel.</string>
+    <string name="document_missing">Ket onyo i ket JSON mukwongo.</string>
+
+    <!-- native_presentation.xml -->
+    <string name="native_element_capsule">Nyut i gin ma ki lwongo ni capsule</string>
+    <string name="native_element_bubble">Nyut i bubble</string>
+    <string name="native_element_presentation_help">Tii ki kit ma ki keto kwede, yabo gin ni onyo juku, onyo ket gin ma ki loko (inherit, on, off, true, false, 1 or 0). Kabedo me cula nam madit omyera obed tye.</string>
+
+    <!-- strings.xml -->
+    <string name="builder_action_callback">Cwal yub</string>
+    <string name="builder_action_ignore">Pe iket cwinyi iye</string>
+    <string name="builder_action_default">Essentials kit</string>
+    <string name="builder_action_remove">Kwany gin ni</string>
+    <string name="builder_action_peek">Nyut lain</string>
+    <string name="builder_action_keep_alive">Gwok panel ni oyabe pi kare malac</string>
+    <string name="builder_action_clear">Kwany weng</string>
+    <string name="builder_action_open_app">Yab app</string>
+    <string name="builder_action_republish">Cwalo jami ma ki gwoko ni</string>
+    <string name="builder_action_batch">Cwal jami kacel</string>
+    <string name="invalid_button_action">Nen tic ma tye i bute %1$d.</string>
+    <string name="inline_send_the_gesture_name_item_t_9d03939c" formatted="false">Cwal Tasker gin ma otimme, dul jami, ID ki ngec mukene.</string>
+    <string name="inline_collapse_the_island_for_an_i_d6cfb1d8" formatted="false">Ceng neno ma ki medo onyo pot karatac ma ki poko labongo kwanyo gin ni.</string>
+    <string name="inline_skip_this_action_used_alone_058a1980" formatted="false">Pe ibed ka timo gin mo. I kome kene, Skip pe tiyo ki gin ma ki lwongo ni Essentials.</string>
+    <string name="inline_use_essentials_defaults_expa_6a138d1f" formatted="false">Tii ki Essentials ma ki keto. Med gin ma ki lwongo ni pill ki neno onyo yabo kad ma ki lwongo ni Brief card.</string>
+    <string name="inline_expand_this_item_use_expand_0a2f0b45" formatted="false">Medo gin ni. Tii ki expand:key pi gin ma pat. Cake i gintic matidi, expand:brief keken aye oyabo lok ma ki coyo ma cok.</string>
+    <string name="inline_close_the_current_item_or_br_828f0d7e" formatted="false">Ceng gin ma itye ka neno ni onyo pot karatac ma tidi. Gin ma ki gwoko ni twero nen odoco.</string>
+    <string name="inline_remove_this_item_and_update_e865d2d1" formatted="false">Kwany gin ni ki ilok Essentials.</string>
+    <string name="inline_show_the_current_line_essent_50486bbd" formatted="false">Nyut lain ni manok. Kur pi ceken 10 ma pwod pi itemo doki.</string>
+    <string name="inline_delay_automatic_collapse_6f664029" formatted="false">Gwok panel ma itye kwede ni oyabe pi kare manok.</string>
+    <string name="inline_remove_all_saved_items_cards_88e2a0cf" formatted="false">Kwany jami weny ma ki gwoko, kad, jami ma ki keto kacel ki jami ma ki twero yero.</string>
+    <string name="inline_open_tasker_island_integrati_345243e6" formatted="false">Yab Tasker Island Integration ka ki yer. Ka kumeno ku, cwal yub bot Tasker.</string>
+    <string name="inline_pill_4b10a36b" formatted="false">Gintic matidi</string>
+    <string name="inline_brief_card_ad60bbee" formatted="false">Karatac me nino</string>
+    <string name="inline_audio_attachment_49344fe4" formatted="false">Gin ma ki keto i dwan</string>
+    <string name="inline_switch_b512e941" formatted="false">Lok</string>
+    <string name="inline_command_58bbd39f" formatted="false">Cik</string>
+    <string name="inline_action_e2921b20" formatted="false">Tic</string>
+    <string name="inline_choose_what_to_do_with_islan_fecaac00" formatted="false">Yer ngo ma myero itim ki jami ma tye i cula nam, ma calo medo gintic matidi onyo kwanyo kad.</string>
+    <string name="inline_item_type_e03a0a34" formatted="false">Kit gin ni</string>
+    <string name="inline_choose_the_type_of_item_to_c_a379e1b8" formatted="false">Yer kodi gin ma imito tic kwede. Me kwanyo weng, wek nono me medo jami weng.</string>
+    <string name="inline_identifier_94d2ff5f" formatted="false">ID pa gin</string>
+    <string name="inline_enter_the_identifier_of_the_e9be7e54" formatted="false">Ket ID pa gin ma imito doro ne.</string>
+    <string name="inline_items_to_send_8aa196fd" formatted="false">Jami ma ki cwalo</string>
+    <string name="inline_add_1_23_items_to_save_and_p_e0c18166" formatted="false">Med jami 1 onyo 23 me gwoko ki cwalo kacel.</string>
+    <string name="inline_line_duration_ms_ab1c9a18" formatted="false">Kare me lok (ms)</string>
+    <string name="inline_1000_8000_ms_1_8_seconds_ent_2b831722" formatted="false">Ket 1000 onyo 8000 ms (1 onyo 8 ceken). Wek obed nono pi ceken 5 onyo coc 0 me tic ki Essentials.</string>
+    <string name="inline_access_token_8c39b13c" formatted="false">Lanyut me donyo</string>
+    <string name="inline_required_for_api_intents_unl_48225a87" formatted="false">Send Intent mito lanyut kono ka i yer cik labongo acel.</string>
+    <string name="inline_general_4847f71b" formatted="false">I kom lok</string>
+    <string name="inline_give_the_item_an_id_such_as_c006808f" formatted="false">Mii bot gin ni ID ma calo batri. Dok cen ki ID ni me loko ne.</string>
+    <string name="inline_extra_data_for_tasker_123b51b4" formatted="false">Ngec mukene pi Tasker</string>
+    <string name="inline_enter_a_task_name_or_other_t_92cd4718" formatted="false">Tasker onongo coc man i %ti_data ki gin ma otimme.</string>
+    <string name="inline_updates_and_expiry_4c74f8c2" formatted="false">Kwanyo ne kene</string>
+    <string name="builder_update_item">Medo gin moni manyen</string>
+    <string name="builder_pill_position_priority">Kabedo ki kit ma ki keto kwede</string>
+    <string name="builder_brief_page">Pot karatac ma ki coyo iye lok</string>
+    <string name="builder_view_pages">Nen pot karatac</string>
+    <string name="builder_view_input">Coc ma ki keto</string>
+    <string name="builder_view_events">Nen jami ma otimme</string>
+    <string name="inline_remove_after_s_529b2163" formatted="false">Kwany inge (s)</string>
+    <string name="inline_remove_the_saved_item_after_d016516d" formatted="false">Ket 0 me juku kwanyo ne kene. Kabedo ma odong nono gwoko cawa ni i kom jami manyen manok ki kwanyo ne ka ki loko ne.</string>
+    <string name="inline_update_supplied_fields_only_a1da7613" formatted="false">Med jami manyen i kom kabedo ma i pongo iye keken</string>
+    <string name="inline_enable_to_change_only_the_su_bf9e0dce" formatted="false">Gwok kabedo ma pe iloko. Turo man me loko gin ni weny.</string>
+    <string name="inline_emoji_icon_85c7ffb2">Cal</string>
+    <string name="inline_emoji_displayed_on_the_pill_0d54ba4f" formatted="false">Yer lanyut pi gintic matidi ni. Dot nyutu gin ma ki lwongo ni pill ma odong i kom gin ma ki nyutu ni.</string>
+    <string name="inline_custom_icon_base64_9c5da66f" formatted="false">Cal ma ki yubu piri keni</string>
+    <string name="inline_paste_a_base64_encoded_png_t_82e09814" formatted="false">Ket Base64-ma ki coyo PNG me loko emoji me gintic matidi.</string>
+    <string name="inline_pill_text_90f6dd87" formatted="false">Coc me gintic matidi</string>
+    <string name="inline_short_information_next_to_th_e7c1793d" formatted="false">Coc ma ki coyo ki camera, ma calo 85% onyo Tasker ma ki loko %BATT. Gin ma ki nyutu ni kwanyo acel i kin kabedo aryo ma tye i gintic matidi ni.</string>
+    <string name="inline_second_text_d894398a" formatted="false">Coc me aryo</string>
+    <string name="inline_additional_pill_text_up_to_3_a2f9b007" formatted="false">Coc ma ki medo i kom yadi. Tye ka nen ka cal ki coc mukwongo pe opong i cell aryo ni weng.</string>
+    <string name="inline_default_icon_tint_ae20abe1" formatted="false">Kala me lanyut ma kiketo pi lain ki kit ma ki yubu kwede</string>
+    <string name="inline_set_the_default_icon_tint_ov_0569cecf" formatted="false">Ki tiiyo kwede pi lain ki kit ma ki yubu kwede ma pe ki rangi ne. Lanyut me gintic matidi ni tye ki kama ki keto iye ma pat.</string>
+    <string name="inline_first_text_tint_3709e10c" formatted="false">Coc mukwongo ma ki coyo ni</string>
+    <string name="inline_for_compatible_essentials_ve_9fd58503" formatted="false">Dul mogo me Essentials kare weny gi tiyo ki rangi me coc.</string>
+    <string name="inline_second_text_tint_a463a002" formatted="false">Coc me aryo</string>
+    <string name="inline_pill_icon_tint_30bdc967" formatted="false">Rangi cal me gintic matidi</string>
+    <string name="inline_set_the_pill_icon_tint_indep_ecbb8961" formatted="false">Jami ma ki nyutu ni tiyo ki leb me cula nam ma ki keto. Emoji ki cal ma ki keto gi gwoko kala gi macon.</string>
+    <string name="inline_first_text_only_when_alone_1b92ca7b" formatted="false">Coc mukwongo keken ka itye keni</string>
+    <string name="inline_show_the_first_text_only_whe_27c2d82b" formatted="false">Nyut coc mukwongo keken ka gin ni ki nyutu kene i cula nam.</string>
+    <string name="inline_second_text_only_when_alone_7e7a4923" formatted="false">Coc me aryo keken ka itye keni</string>
+    <string name="inline_show_the_second_text_only_wh_c2d8656b" formatted="false">Nyut coc me aryo keken ka gin ni ki nyutu kene i cula nam.</string>
+    <string name="inline_icon_only_when_alone_e2c02312" formatted="false">Cal keken ka itye keni</string>
+    <string name="inline_show_the_icon_only_when_this_20c56881" formatted="false">Nyut cal ni keken ka gin ni ki nyutu kene i cula nam.</string>
+    <string name="inline_show_pill_809940d5" formatted="false">Nyut gintic matidi</string>
+    <string name="inline_turn_off_to_keep_this_item_o_5e45c902" formatted="false">Kano gintic matidi ni i nget camera. Itwero penyo Essentials me nyutu dul ne onyo yabo dul ne.</string>
+    <string name="inline_placement_33536f11" formatted="false">Keto</string>
+    <string name="inline_pinned_positioned_closer_to_e3302980" formatted="false">Gintic matidi ma ki keto ni bedo cok ki camera. Gintic matidi ma ki lwongo ni Dynamic pills tiyo ki kamu kene ma tye.</string>
+    <string name="inline_priority_b6bcf758" formatted="false">Gin ma pire tek</string>
+    <string name="inline_determines_which_items_take_85049037" formatted="false">Ket 11 onyo 100 (ma ki keto 30). Namba ma piny bino mukwongo kono ka iketo rwom i Essentials.</string>
+    <string name="inline_override_priority_87440d88" formatted="false">Kwanyo gin ma pire tek</string>
+    <string name="inline_use_e_g_15_to_temporarily_ov_c0f48ddd" formatted="false">Ket gin ma pire tek ki i 11 nio wa i 100 me loko gin ma imito i Essentials. Namba ma piny bino mukwongo.</string>
+    <string name="inline_allow_swipe_dismissal_777a228b" formatted="false">Ceng ki diyo</string>
+    <string name="inline_allow_swiping_away_the_expan_b3eab170" formatted="false">Wii me umu gin ni. Gin ni bedo ma ki gwoko nio ka i keto gin ma ki lwongo ni Remove element action.</string>
+    <string name="inline_custom_pill_layout_417b4a21" formatted="false">Kit ma ki yubu kwede yadi</string>
+    <string name="inline_custom_pill_cells_fb2ed2ab" formatted="false">Jami ma tye i gintic matidi</string>
+    <string name="inline_create_one_or_two_cells_each_1c541ee6" formatted="false">Med kabedo acel onyo aryo ki coc, cal, onyo gin aryo ni weng. Man loko coc ki cal ma ki coyo i kom yadi.</string>
+    <string name="inline_line_and_actions_after_sendi_9e9c5b1f" formatted="false">Kit me keto lain</string>
+    <string name="inline_show_line_475147c5" formatted="false">Yee ni line</string>
+    <string name="inline_the_line_is_a_short_wider_in_577abd02" formatted="false">Lain ni tye ma tidi, ma lac ma ki nyutu i nget camera. Yee ni pe oyabe kene.</string>
+    <string name="inline_line_icon_tint_f7744260" formatted="false">Lain ma ki lwongo ni line icon tint</string>
+    <string name="inline_change_the_icon_tint_in_the_fa6812a9" formatted="false">Lok rangi pa cal i bar ma lac. Labongo loko ne, rangi pa cal ma ki keto ni ki tiyo kwede.</string>
+    <string name="inline_line_emoji_abc35213">Lanyut me lain</string>
+    <string name="inline_separate_emoji_on_the_line_l_a67b1df6" formatted="false">Wek nono me tic ki lanyut me gintic matidi.</string>
+    <string name="inline_base64_line_icon_186da059" formatted="false">Cal me lain ma ki yubu piri keni</string>
+    <string name="inline_a_custom_base64_png_replaces_18e0b20c" formatted="false">Gin ma ki yubu Base64 PNG loko rwom me emoji. Labongo ne, emoji me lain onyo lanyut me gintic matidi ki tiyo kwede.</string>
+    <string name="inline_line_start_34fe97da" formatted="false">Coc ma tye tung lacuc</string>
+    <string name="inline_text_on_the_left_of_the_line_11b98c47" formatted="false">Coc ma tye tung lacuc me lain ni. Wek nono me tic ki coc me gintic matidi.</string>
+    <string name="inline_line_end_1df16211" formatted="false">Coc ma tye tung acuc</string>
+    <string name="inline_extra_information_on_the_rig_77f09187" formatted="false">Ngec mukene tye tung acuc me lain ni.</string>
+    <string name="inline_peek_after_sending_e2133952" formatted="false">Nyut lain ingee cwalo</string>
+    <string name="inline_request_a_brief_line_display_b5f31c09" formatted="false">Peny Essentials me nyutu lain ingee cwalo. Kur pi ceken 10 i kin jami ma ipenyo. Medo tye gin ma pire tek.</string>
+    <string name="inline_expand_after_sending_d5e1ef95" formatted="false">Medo i nge cwalo</string>
+    <string name="inline_request_the_expanded_view_im_502fbc82" formatted="false">Peny Essentials me yabo karatac ni ingee cwalo. Yab neno ma ki medo mukwongo, ki kuru pi ceken 30 i kin temo.</string>
+    <string name="inline_card_title_a29b34d2" formatted="false">Nying kad</string>
+    <string name="inline_up_to_32_characters_in_the_c_e6ff7677" formatted="false">Nying ma ki nyutu i dul kad.</string>
+    <string name="inline_subtitle_34dc44cc" formatted="false">Coc ma ki coyo piny</string>
+    <string name="inline_up_to_120_characters_in_the_ca0917e4" formatted="false">Coc mukene i kom kad ni. Kabedo ne cung i kom kit ma kad ni nen kwede.</string>
+    <string name="inline_card_shape_sdk">Kit ma kad nen kwede</string>
+    <string name="inline_card_shape_help_sdk">Mii bot kad acel acel ID ma pat pat. Kit ma ki keto kwede i Essentials → Island → Brief → Sections → Edit tiyo i kom karatac weny ma ki medo ni.</string>
+    <string name="inline_draw_card_content">Jami ma ki yubu i kad ni</string>
+    <string name="inline_draw_card_content_help">Med wi lok, lok, cal onyo gin ma tye ka mede anyim kadi bed ni pe ki pot karatac. Mito kony pi kit ma ki yubu kwede kad.</string>
+    <string name="inline_card_tap_action_sdk">Ma ka yabo pot karatac me kad ni</string>
+    <string name="inline_card_tap_action_help_sdk">I kom dul pa Essentials ma miiyo kony i kom cal pa kad, man loko yabo pot karatac. \"Cwalo gin ma otimme\" miyo ngec Tasker ki cego lok ma ki coyo.</string>
+    <string name="inline_brief_row_appearance_97c7870d" formatted="false">Kit ma kad nen kwede</string>
+    <string name="inline_emoji_on_the_left_of_the_car_1ad4f821" formatted="false">Emoji ma tye tung lacuc me kad ni, ma calo 📅.</string>
+    <string name="inline_paste_a_base64_encoded_png_t_6ae16077" formatted="false">Ket Base64-ma ki coyo PNG me loko emoji ma tye tung lacuc me kad ni.</string>
+    <string name="inline_right_side_text_f1472daa" formatted="false">Coc ma tye tung acuc</string>
+    <string name="inline_right_text_up_to_16_characte_3c36940f" formatted="false">Coc ma ki nyutu tung acuc me kad ni.</string>
+    <string name="inline_right_side_emoji_icon_5a0b52f8">Cal me tung acuc</string>
+    <string name="inline_right_icon_9b3054f4" formatted="false">Lanyut me tung acuc.</string>
+    <string name="inline_custom_right_icon_base64_e9569114" formatted="false">Cal ma ki nyutu tung acuc</string>
+    <string name="inline_base64_right_icon_fcae7c82" formatted="false">Base64 lanyut me tung acuc.</string>
+    <string name="inline_left_icon_tint_bc70d84d" formatted="false">Lanyut me tung lacuc</string>
+    <string name="inline_change_the_tint_of_the_card_34e30201" formatted="false">Lok rangi pa cal ma tye tung lacuc pa kad ni. Coc pud lubo Essentials wi lok.</string>
+    <string name="inline_right_icon_tint_2d0540cc" formatted="false">Rangi ma ki nyutu tung acuc</string>
+    <string name="inline_right_icon_tint_text_uses_es_b2fd29b7" formatted="false">Lanyut ma tye tung acuc. Coc tiyo ki Essentials kala.</string>
+    <string name="inline_fallback_title_a5040ebe" formatted="false">Nying mukene</string>
+    <string name="inline_shown_when_the_card_title_is_e46047f0" formatted="false">Ki tiiyo kwede ka nying kad ni tye nono.</string>
+    <string name="inline_brief_tap_and_page_e1639034" formatted="false">Yabo karatac ma ki lwongo ni Brief card</string>
+    <string name="inline_enable_card_page_f5236807" formatted="false">Yab pot karatac ka ki dii</string>
+    <string name="inline_enable_to_open_the_brief_car_ab32ca6e" formatted="false">Med pot karatac ma tye ki kabedo pi bute, gin ma ki keto iye ki jami mukene. Ka i juku pot karatac ni weko kad ni nen.</string>
+    <string name="inline_on_card_tap_20bf2d80" formatted="false">Ka karatac me kad ni oyabe</string>
+    <string name="inline_choose_what_happens_after_th_fd3d32e2" formatted="false">Yer ka imito miyo ngec bot Tasker ka pot karatac ni oyabe. Me tic ki bute onyo coyo coc, gwok pot karatac ni oyabe.</string>
+    <string name="inline_use_card_header_6f6bc2ae" formatted="false">Tii ki wi kad</string>
+    <string name="inline_fill_a_missing_page_title_or_12930668" formatted="false">Tii ki wi lok me kad ni onyo lok ma ki coyo piny ka pot karatac ni pe ki wi lok onyo lok mo.</string>
+    <string name="inline_initial_page_height_6063e6cf" formatted="false">Bor pa karatac me cako</string>
+    <string name="inline_80_640_dp_essentials_adjusts_5f63a9e2" formatted="false">Ket 80 onyo 640 dp. Pot karatac ni oyabe ki 240 dp ki jami ma ki yubu piri keni onyo 96 dp labongo ne. Essentials twero loko dit ne.</string>
+    <string name="inline_attachment_below_player_aa9133c0" formatted="false">Gin ma ki keto piny kany</string>
+    <string name="inline_track_title_710fdcc4" formatted="false">Nying wer</string>
+    <string name="inline_enter_the_track_title_this_p_d37e1ca3" formatted="false">Co wi lok ni weny. Kabedo ki kabedo ma tye i agiki ne pe pire tek. Wek nono me tic ki panel man ka ngat mukene pe rwate.</string>
+    <string name="inline_glow_period_ms_961be7f2" formatted="false">Cawa ma tye i kin yamo (ms)</string>
+    <string name="inline_glow_cycle_duration_250_2000_7bb0c50e" formatted="false">Ket 250-2000 ms. Kare ma nok miyo ler ma lyel oyoto.</string>
+    <string name="inline_glow_beat_offset_ms_5158d448" formatted="false">Kare ma dwan cak ki iye (ms)</string>
+    <string name="inline_shift_the_timing_of_the_puls_4043ddc9" formatted="false">Ket kare me ngwec mukwongo. Me loko rwom me yamo, Essentials mito kabedo me tuko.</string>
+    <string name="inline_moving_lights_4ef8d08f" formatted="false">Mac ma tye ka wot</string>
+    <string name="inline_turn_off_to_keep_the_glow_st_6a1b5c50" formatted="false">Nek kama mac tye ka wot iye ni. Lero ni pud twero mol ki dwan malongo.</string>
+    <string name="inline_option_16dc3084">Lok kit me ling mot</string>
+    <string name="inline_switch_label_9130c3fb" formatted="false">Lok nying</string>
+    <string name="inline_switch_label_up_to_48_charac_b2559b2e" formatted="false">Coc ma ki nyutu i nget gin ma ki lwongo ni switch.</string>
+    <string name="inline_fallback_title_6b7d6ad9" formatted="false">Nying mukene</string>
+    <string name="inline_shown_when_the_switch_label_816bd54d" formatted="false">Ki nyutu ka gin ma ki lwongo ni switch label ni pe. Ka kabedo aryo ni weng nono, gin ma nyutu ni ki tiyo kwede.</string>
+    <string name="inline_initial_state_bcc18ca8" formatted="false">Kit ma en tye kwede i acaki</string>
+    <string name="inline_choose_whether_the_switch_st_6bcf316e" formatted="false">Yer kit ma ibi cako kwede. Aloka loka acel acel cwalo gin ma otimme bot Tasker.</string>
+    <string name="inline_item_view_b3582fa1" formatted="false">Neno jami</string>
+    <string name="inline_expanded_view_ef24362a" formatted="false">Neno ma ki medo</string>
+    <string name="inline_enable_a_larger_panel_that_c_707d4205" formatted="false">Yab gin ma dit ma twero yabo i kom gin ma ki lwongo ni pill tap onyo command. Med coc, cal, yub ki bute.</string>
+    <string name="inline_expansion_timer_23431f0c" formatted="false">Kare ma rom mene ma dul ni bedo oyabe</string>
+    <string name="inline_expanded_duration_s_ad7ba371" formatted="false">Cawa me neno ma ki medo (s)</string>
+    <string name="inline_after_this_many_seconds_from_f4433e81" formatted="false">Ket 1 onyo 86400 ceken, wek nono pi Essentials timer onyo coc 0 me turo ne. Gin ma ki lwongo ni panel ni cego ka kare okato nio ka i keto gin mukene me atima.</string>
+    <string name="inline_on_timeout_3ffa7150" formatted="false">Ka kare ni otum</string>
+    <string name="inline_choose_what_happens_when_the_e363762b" formatted="false">Yer ngo ma time ka kare okato. Ka pi iyero gin mo, gin ma ki keto ni obi poto piny.</string>
+    <string name="inline_view_content_13abc8d5" formatted="false">Nen gin ma tye iye</string>
+    <string name="inline_large_emoji_icon_7f0e846f">Lanyut me wi lok</string>
+    <string name="inline_large_emoji_at_the_top_e4bcfc94" formatted="false">Cal ma tye malo i kom gin ma ki keto iye.</string>
+    <string name="inline_view_title_d7efa07f" formatted="false">Nen wi lok</string>
+    <string name="inline_bold_heading_in_the_larger_p_4b9d2e8b" formatted="false">Coc ma tye i wi karatac ni.</string>
+    <string name="inline_view_description_91892d02" formatted="false">Nen lok ma ki waco</string>
+    <string name="inline_main_panel_content_enter_a_l_f82f7981" formatted="false">Co lok ma ki waco onyo tii ki Tasker ma twero loko, ma calo rwom me lyeto ma tye ka time.</string>
+    <string name="inline_view_image_base64_abfd3d55" formatted="false">Cal me panel</string>
+    <string name="inline_base64_image_up_to_180_dp_hi_32e1fdce" formatted="false">Cal pi neno ma ki medo. Yer karatac, tii ki web link onyo ket Tasker ma twero loko me bedo Base64 cal ma ki nongo.</string>
+    <string name="inline_progress_118079a6" formatted="false">Medo anyim (%)</string>
+    <string name="inline_progress_bar_value_from_0_to_7621c58a" formatted="false">Wel ma ki medo ki 0 nio wa i 100, e.g. rwom me batri onyo tic ma tye ka wot anyim.</string>
+    <string name="inline_progress_label_a36c45bf" formatted="false">Labol me dongo</string>
+    <string name="inline_label_above_the_bar_requires_4c476414" formatted="false">Nying man nen malo i pot karatac ma nyutu dongo.</string>
+    <string name="inline_information_rows_4ab5aef4" formatted="false">Labol me ngec</string>
+    <string name="inline_add_label_value_pairs_e_g_te_cb3c65b2" formatted="false">Med lanyut ki wel, ma calo labol lyeto: 21°C.</string>
+    <string name="inline_content_pages_53b5dc3e" formatted="false">Pot karatac ma tye iye</string>
+    <string name="inline_add_up_to_eight_pages_naviga_21b619ee" formatted="false">Med pot karatac aboro ma ki tiyo kwede ki bute. Gin acel acel twero bedo ki wi lok, coc, cal, kit ma tye ka mede kwede, emoji ki rwom.</string>
+    <string name="inline_on_page_change_7379ea04" formatted="false">Loko pot karatac</string>
+    <string name="inline_choose_an_action_after_navig_43ecda10" formatted="false">Tasker nongo namba me pot karatac i %ti_value, cake ki 1. \"Cwalo gin ma otimme\" bene cwalo i %value kun wok ki i TAPPED.</string>
+    <string name="inline_text_input_hint_a53d35df" formatted="false">Lagam me keto coc</string>
+    <string name="inline_enter_e_g_add_a_note_to_add_efe524e6" formatted="false">Ket gin mo, ma calo medo gin mo, me nyutu kabedo me coc. Gin ma ki lwongo ni Tasker plugin ni gamo coc ma ki cwalo i %ti_value.</string>
+    <string name="inline_text_input_button_label_84b9995c" formatted="false">Labol me bute me keto coc</string>
+    <string name="inline_input_button_label_defaults_9395f8b7" formatted="false">Wek nono me tic ki \"OK\". Bute ki Done key gin weng gi cwalo coc ni.</string>
+    <string name="inline_clear_after_sending_8c515041" formatted="false">Kwanyo ingee cwalo</string>
+    <string name="inline_the_input_is_cleared_after_s_072ed98b" formatted="false">Yer ka ibi kwanyo coc ni inge cwalo ne.</string>
+    <string name="inline_buttons_b1d42693" formatted="false">Bute</string>
+    <string name="inline_view_buttons_1f4ed7db" formatted="false">Nen bute</string>
+    <string name="inline_buttons_per_row_ac89fb42" formatted="false">Bute pi dul acel acel</string>
+    <string name="inline_defaults_to_2_on_brief_pages_2e7d66f2" formatted="false">Yer wel bute ma malo pi dul acel acel. Gin ma ki keto tye aryo i kom pot karatac ma ki coyo ki angwen i kom pot karatac mukene.</string>
+    <string name="inline_appearance_and_size_aecf0745" formatted="false">Kit ma nen kwede ki dit ne</string>
+    <string name="inline_height_dp_84464c55" formatted="false">Bor (dp)</string>
+    <string name="inline_initial_view_height_80_640_d_b38c6afc" formatted="false">Ket bor ne i 80-640 dp, onyo 40-240 dp pi gin ma ki medo i dwan. Bor pa pot karatac ma ki poko ma pat pat aye bedo mukwongo.</string>
+    <string name="inline_view_background_color_ede0b3f6" formatted="false">Nen kala me angec</string>
+    <string name="inline_enter_a_color_such_as_101820_f4aa76c7" formatted="false">Yer kala onyo coc namba ma calo #101820. Essentials dul ma i ngeye tiyo ki kala me cula nam.</string>
+    <string name="inline_view_text_color_13568e9e" formatted="false">Nen kala coc</string>
+    <string name="inline_enter_a_text_color_e_g_fffff_7c2d3001" formatted="false">Wek obed nono pi apoka poka onyo iyero kala, ma calo #FFFFFF.</string>
+    <string name="inline_accent_color_6860f97f" formatted="false">Kala ma ki keto iye</string>
+    <string name="inline_item_progress_and_button_col_deee680d" formatted="false">Gin, dongo ki rangi pa bute, e.g. #FF5722.</string>
+    <string name="inline_gestures_fb680a14" formatted="false">Nyutu cula nam</string>
+    <string name="inline_tap_1b5e4516" formatted="false">Dii gintic matidi ni</string>
+    <string name="inline_choose_what_happens_on_tap_b_220c63d0" formatted="false">Yer ngo ma time ka i diyo gintic matidi ni. Man pe loko ngo ma diyo lain ni tiimo.</string>
+    <string name="inline_long_press_ce20c8c4" formatted="false">Dii ka imoko</string>
+    <string name="inline_action_when_holding_the_item_7aa0610b" formatted="false">Yer ngo ma time ka imako gin ni. I kom gintic matidi, gin ma ki keto i Essentials tero kare malac.</string>
+    <string name="inline_background_tap_00675d1c" formatted="false">Dii i nge</string>
+    <string name="inline_action_on_tapping_the_expand_0ab620cc" formatted="false">Yer ngo ma time ka ki diyo dul ma ki medo ni.</string>
+    <string name="inline_on_open_f551468d" formatted="false">Tye ka yabo</string>
+    <string name="inline_action_when_essentials_deleg_5265c3e8" formatted="false">Yer ngo ma time ka Essentials openyo ni gin ni oyabe. Man pat ki neno ma tye ka nen.</string>
+    <string name="inline_on_swipe_dismissal_6808316f" formatted="false">Iyonge turo me cego</string>
+    <string name="inline_choose_what_happens_after_th_024927e0" formatted="false">Ka itye ka ngwec, ciko neno. Gin ni bedo ma ki gwoko nio ka in bene iyero \"kwany gin ni\".</string>
+    <string name="inline_on_shown_f06d50ae" formatted="false">Ka panel ni oyabe</string>
+    <string name="inline_run_an_action_when_the_expan_9cde9b7d" formatted="false">Tim gin mo ka gin ma ki medo ni onen, e.g. mi ngec Tasker me dwoko ngec manyen.</string>
+    <string name="inline_on_hidden_f8a79b7e" formatted="false">Ka panel ni ki cego</string>
+    <string name="inline_run_an_action_when_the_expan_0c7310b3" formatted="false">Tim gin mo ka gin ma ki medo ni orweny woko. Man dong nyutu ni gin ma ki gwoko ni ki kwanyo woko.</string>
+    <string name="inline_on_expiry_60b5362b" formatted="false">Iyonge kwanyo ne kene</string>
+    <string name="inline_choose_an_action_when_the_it_e1f477a3" formatted="false">Yer ngo ma myero itim ka cawa ni kwanyo gin ni, ma calo miyo ngec Tasker.</string>
+    <string name="inline_on_text_submission_6d936e18" formatted="false">I kom cwalo coc</string>
+    <string name="inline_choose_what_happens_when_inp_438d5513" formatted="false">Tasker nongo coc ma tye i %ti_value. \"Cwalo gin ma otimme\" bene cwalo ne i %value ki TAPPED.</string>
+    <string name="inline_action_on_tapping_the_panel_811fb927" formatted="false">Yer ngo ma time ka ki mako gin ma tye i nge panel ni.</string>
+    <string name="inline_run_an_action_when_the_panel_9e2026cf" formatted="false">Tim gin mo ka panel ni oyabe. Twero tic odoco ka Essentials odwoko neno ni.</string>
+    <string name="inline_run_an_action_when_the_panel_a6dfb0b0" formatted="false">Tim gin mo ka panel ni orweny woko. Man dong nyutu ni gin ma ki gwoko ni ki kwanyo woko.</string>
+    <string name="inline_choose_an_action_when_the_sw_86b8114e" formatted="false">Yer gin ma ibi timo ka ki kwanyo gin ma ki loko ni pien kare me kwo ne otum.</string>
+    <string name="inline_unsupported_fields_8f387403" formatted="false">Kabedo ma pe ki cwako</string>
+    <string name="inline_check_field_1_s_7c59a4e9">Nen \"%1$s\".</string>
+    <string name="inline_check_lists_1d93df50" formatted="false">Nen jami ma ki keto i karatac ni.</string>
+    <string name="inline_payload_too_large_for_ipc_561879e4" formatted="false">Ngec madwong tutwal. Tii ki cal ma tiino onyo poko dul ni.</string>
+    <string name="inline_too_many_input_fields_3ec04918" formatted="false">Kabedo mapol tutwal me cwalo.</string>
+    <string name="inline_payload_too_large_for_ipc_19cbeff0" formatted="false">@string/inline_payload_too_large_for_ipc_561879e4</string>
+    <string name="inline_invalid_token_adc51146" formatted="false">Gin ma pe tiyo.</string>
+    <string name="inline_unsupported_fields_1_s_83004d87">Kabedo ma pe ki cwako: %1$s</string>
+    <string name="inline_unknown_type_1_s_3e255b07">Kit ma pe ki ngeyo: %1$s</string>
+    <string name="inline_pill_keys_cannot_start_with_73925d19" formatted="false">ID pa gintic matidi pe twero cak ki brief. onyo attach.</string>
+    <string name="inline_switch_keys_cannot_contain_53832a4b" formatted="false">ID me loko pe twero bedo ki =.</string>
+    <string name="builder_shared_colors">Kala ma ki poko</string>
+    <string name="builder_panel_gestures">Nen jami ma ki nyutu</string>
+    <string name="builder_haptics_item">Yengo pa jami</string>
+    <string name="builder_haptics_brief">Yeng pa kad</string>
+    <string name="builder_haptics_attach">Yengo pa panel</string>
+    <string name="builder_haptics_option">Lok yeng yeng</string>
+    <string name="builder_haptic_pill">Dii gintic matidi</string>
+    <string name="builder_haptic_line">Goyo lain</string>
+    <string name="builder_haptic_card">Dii kad</string>
+    <string name="builder_haptic_long">Dii ka imoko</string>
+    <string name="builder_haptic_background">Dii i nge</string>
+    <string name="builder_haptic_button">Myel pa bute</string>
+    <string name="builder_haptic_switch">Lok gin ma ki lwongo ni toggle</string>
+    <string name="builder_haptic_pill_help">Tii ki jami ma ki lwongo ni Island vibration settings, juku vibration onyo iyero kit ma imito.</string>
+    <string name="builder_haptic_line_help">Yengo ka ki diyo line peek.</string>
+    <string name="builder_haptic_card_help">Yengo ka ki diyo kad ma ki lwongo ni Brief card ni.</string>
+    <string name="builder_haptic_long_help">Yengo ka gin ni ki mako.</string>
+    <string name="builder_haptic_background_help">Yengo ka ki diyo gin ma ki medo ni.</string>
+    <string name="builder_haptic_button_help">Ket yenge pa bute weny. Itwero loko ne pi bute acel acel ma pat pat.</string>
+    <string name="builder_haptic_switch_help">Yengo ka gin ma ki lwongo ni switch oloko kit ma en tye kwede.</string>
+</resources>
