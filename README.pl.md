@@ -19,3 +19,5 @@ Aplikacja odpowiada za uprawnienia, zapis i wysyłanie danych. Natywny kreator N
 Do kompilacji użyj JDK 21, Android SDK 37.1 i polecenia `.\gradlew.bat testDebugUnitTest assembleDebug`.
 
 Oba moduły SDK są na licencji MIT. Pozostałe moduły są na licencji GPL-3.0-only. Zobacz [licencje](LICENSING.md) i [autorów](THIRD_PARTY_NOTICES.md).
+
+[Zgodność hostów dodatków](PROVIDER_HOSTS.md): twórcy dodatków mogą jawnie dodać obsługę podpisanego Nesland, zachowując obecną obsługę Essentials.

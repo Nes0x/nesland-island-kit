@@ -22,6 +22,8 @@ The SDK keeps the `com.sameerasw.island` packages and the `com.sameerasw.island.
 
 The plugin module lists Tasker, MacroDroid and Automate. An explicit query targets each package separately. Only the activity name and optional event lookup metadata travel with a request. Validate the returned bundle in the consuming app before resolving the event. Keep raw callbacks and Tasker profile files in the client.
 
+[Provider host compatibility](PROVIDER_HOSTS.md): providers can explicitly opt into signed production Nesland without changing their existing Essentials support.
+
 ## Architecture
 
 `CardKind` holds the four stable wire IDs and rolling limits. The string APIs remain available. `EntryLifetime` uses wall-clock deadlines and a bounded recheck interval. Each host supplies its own preferences to `CardEntryStore`. A malformed list blocks updates to that list and to a batch containing it until explicitly cleared.

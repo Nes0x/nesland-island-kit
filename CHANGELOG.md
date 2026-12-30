@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add explicit provider opt-in for the production Nesland package and signing certificate without altering the default Essentials-only policy.
+
 ## 1.0.0 (unreleased)
 
 - Add opt-in native image size choices for expanded views and brief cards, retained in native export, batch editing and Tasker substitution. Keep the companion editor and Essentials payloads unchanged.
