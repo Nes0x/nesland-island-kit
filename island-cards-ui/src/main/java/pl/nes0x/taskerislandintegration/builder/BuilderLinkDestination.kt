@@ -67,7 +67,7 @@ class BuilderLink private constructor(
         val entries = buildList {
             BuilderLinkDestination.entries.forEach { add(BuilderLink(it.key, it.label, section = it)) }
             MODES.forEach { (mode, _) ->
-                modeSchema(mode).fields.values.forEach { field ->
+                modeSchema(mode, nativePresentationEnabled = true).fields.values.forEach { field ->
                     if (field.key != "token" && isFormField(mode, field.key)) {
                         add(BuilderLink("creator-field-" + field.key, field.label, field = field.key))
                     }

@@ -195,6 +195,20 @@ internal fun ChipsField(
 }
 
 
+/** Explicit standard value resets an existing size in a merge; omission leaves it unchanged. */
+@Composable
+internal fun NativeImageSizeField(
+    field: BuilderField,
+    value: String,
+    rules: BuilderRules,
+    showFieldIcon: Boolean = false,
+    onPick: (String) -> Unit,
+) {
+    val options = if (rules.partialUpdate) listOf("") + field.options else field.options
+    val selected = if (value.isBlank() && !rules.partialUpdate) pl.nes0x.islandkit.cards.configuration.NativeImageSize.STANDARD.wire else value
+    ChipsField(field, selected, options, { choiceLabelResource(field, it) }, showFieldIcon, onPick)
+}
+
 /** Host-provided source defaults for the native placement switch, before global visibility gates. */
 val LocalNativePlacementDefaults = compositionLocalOf<Map<String, Boolean>> { emptyMap() }
 

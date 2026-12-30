@@ -14,7 +14,7 @@ Przytrzymanie elementu w trybie tłumaczenia wyróżnia go i otwiera menu lub ed
 | island-cards-ui | Kreator, podgląd, języki i edycja tłumaczeń |
 | island-tasker-plugin | Pola i zapytania wtyczki dla Taskera, MacroDroid i Automate |
 
-Aplikacja odpowiada za uprawnienia, zapis i wysyłanie danych. Własne tłumaczenia pozostają w tej aplikacji, w której je zapisano.
+Aplikacja odpowiada za uprawnienia, zapis i wysyłanie danych. Natywny kreator Nesland obsługuje osobny rozmiar obrazów w widoku rozwiniętym i kartach podsumowania, bez zmiany formatu dodatków Essentials. Własne tłumaczenia pozostają w tej aplikacji, w której je zapisano.
 
 Do kompilacji użyj JDK 21, Android SDK 37.1 i polecenia `.\gradlew.bat testDebugUnitTest assembleDebug`.
 

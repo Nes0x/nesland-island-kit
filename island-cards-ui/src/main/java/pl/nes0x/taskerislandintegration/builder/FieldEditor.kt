@@ -88,6 +88,10 @@ private fun FieldContent(
         BlockedBuilderDependencyRow(label, block, modifier = Modifier.testTag("builder_dependency_${field.key}"), labelRes = field.label, fieldKey = field.key)
         return
     }
+    if (field.key in pl.nes0x.islandkit.cards.configuration.NativeImageSize.keys) {
+        NativeImageSizeField(field, fieldValue, rules, showFieldIcon) { builderState.setField(field.key, it) }
+        return
+    }
     if (field.key in pl.nes0x.islandkit.cards.configuration.NativePlacementChoices.keys) {
         NativePlacementField(field, fieldValue, rules, showFieldIcon) { builderState.setField(field.key, it) }
         return

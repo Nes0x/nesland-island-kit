@@ -2,6 +2,8 @@
 
 ## 1.0.0 (unreleased)
 
+- Add opt-in native image size choices for expanded views and brief cards, retained in native export, batch editing and Tasker substitution. Keep the companion editor and Essentials payloads unchanged.
+
 - Localize shared editor controls, validation messages and icon counts across all 41 supported languages.
 
 - Extend whole-control translation to color, symbol and vibration choices, dock navigation, plugin queries, ordering, image and confirmation dialogs. Keep runtime package names separate from editable labels.

@@ -44,6 +44,13 @@ internal fun actionLabel(value: String): String =
     actionLabelResource(value)?.let { stringResource(it) } ?: value
 
 internal fun choiceLabelResource(field: BuilderField, value: String): Int? = when {
+    field.key in pl.nes0x.islandkit.cards.configuration.NativeImageSize.keys -> when (value) {
+        "" -> CoreR.string.native_image_size_unchanged
+        "standard" -> R.string.builder_choice_default
+        "large" -> CoreR.string.native_image_size_large
+        "extra_large" -> CoreR.string.native_image_size_extra_large
+        else -> null
+    }
     value.isEmpty() -> R.string.builder_choice_default
     field.key in setOf("nesland_capsule", "nesland_bubble") -> when (value) {
         "inherit" -> R.string.builder_choice_default
