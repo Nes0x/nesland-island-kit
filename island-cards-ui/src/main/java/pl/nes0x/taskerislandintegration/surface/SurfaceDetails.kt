@@ -1,6 +1,9 @@
 package pl.nes0x.taskerislandintegration.surface
 
+import android.graphics.Bitmap
 import androidx.compose.foundation.Image
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -46,10 +49,21 @@ fun contrastingButtonText(fill: Color, backdrop: Color): Color {
 
 @Composable
 fun SurfaceDetails(content: SurfaceContent, foregroundColor: Color, accent: Color) =
-    SurfaceDetails(content, foregroundColor, accent, NativeImageSize.STANDARD)
+    RenderDetails(content, foregroundColor, accent, NativeImageSize.STANDARD, native = false)
 
 @Composable
-fun SurfaceDetails(content: SurfaceContent, foregroundColor: Color, accent: Color, imageSize: NativeImageSize) {
+fun SurfaceDetails(content: SurfaceContent, foregroundColor: Color, accent: Color, imageSize: NativeImageSize) =
+    RenderDetails(content, foregroundColor, accent, imageSize, native = true)
+
+// The standalone provider needs synchronous rendering for its surface snapshot.
+@Composable
+private fun RenderDetails(
+    content: SurfaceContent,
+    foregroundColor: Color,
+    accent: Color,
+    imageSize: NativeImageSize,
+    native: Boolean,
+) {
     val title = content.title
     val body = content.body
     val headerIcon = content.icon.image
@@ -64,7 +78,12 @@ fun SurfaceDetails(content: SurfaceContent, foregroundColor: Color, accent: Colo
 
     val image = content.image
     if (image.isNotBlank()) {
-        val bitmap = remember(image) { decodeEmbeddedImage(image, 1024) }
+        // A body image can occupy 4 MiB. Keep it local to this composition and drop stale pages immediately.
+        val bitmap = if (native) key(image) {
+            produceState<Bitmap?>(null) {
+                value = withContext(Dispatchers.Default) { decodeEmbeddedImage(image, 1024) }
+            }.value
+        } else remember(image) { decodeEmbeddedImage(image, 1024) }
         bitmap?.let {
             Image(it.asImageBitmap(), null, Modifier.fillMaxWidth().heightIn(max = imageSize.scaled(180).dp).clip(RoundedCornerShape(12.dp)))
         }

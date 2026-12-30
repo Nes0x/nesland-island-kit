@@ -16,8 +16,9 @@ enum class NativeImageSize(val wire: String, private val multiplier: Float, val 
         val keys = setOf(EXPANDED_FIELD, BRIEF_FIELD)
         val options = entries.map { it.wire }
 
-        fun fromWire(value: String?): NativeImageSize = entries.firstOrNull {
-            it.wire == value?.trim()?.lowercase()
-        } ?: STANDARD
+        fun fromWire(value: String?): NativeImageSize {
+            val key = value?.trim() ?: return STANDARD
+            return entries.firstOrNull { it.wire.equals(key, ignoreCase = true) } ?: STANDARD
+        }
     }
 }

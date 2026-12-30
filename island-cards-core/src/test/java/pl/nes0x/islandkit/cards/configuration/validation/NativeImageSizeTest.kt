@@ -2,6 +2,9 @@ package pl.nes0x.islandkit.cards.configuration.validation
 
 import org.junit.Assert.*
 import org.junit.Test
+import pl.nes0x.islandkit.cards.configuration.BriefTapPolicy
+import pl.nes0x.islandkit.cards.configuration.EntryRules
+import pl.nes0x.islandkit.cards.configuration.EntryUpdate
 import pl.nes0x.islandkit.cards.configuration.CardKind
 import pl.nes0x.islandkit.cards.configuration.NativeImageSize
 
@@ -34,6 +37,16 @@ class NativeImageSizeTest {
         assertEquals(240, NativeImageSize.LARGE.scaled(180))
         assertEquals(320, NativeImageSize.EXTRA_LARGE.scaled(180))
         assertEquals(64, NativeImageSize.STANDARD.customBriefHeightDp)
+    }
+
+    @Test fun removingAPageRetainsTheCustomCardAndOnlyItsOwnSize() {
+        val original = mapOf("key" to "a", "draws_content" to "true", "exp_image_b64" to "image",
+            NativeImageSize.BRIEF_FIELD to "extra_large", NativeImageSize.EXPANDED_FIELD to "large")
+        val patch = EntryUpdate("brief", "a", mapOf("page" to "false", "merge" to "true"))
+        val result = EntryRules(BriefTapPolicy.KEEP_WITHOUT_PAGE).upsert(listOf(original), patch, 0).single()
+        assertFalse(NativeImageSize.EXPANDED_FIELD in result)
+        assertEquals("extra_large", result[NativeImageSize.BRIEF_FIELD])
+        assertEquals("image", result["exp_image_b64"])
     }
 
     @Test fun partialUpdateCanExplicitlyResetSizesWithoutImplicitChanges() {

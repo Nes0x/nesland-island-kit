@@ -3,6 +3,7 @@
 ## 1.0.0 (unreleased)
 
 - Add opt-in native image size choices for expanded views and brief cards, retained in native export, batch editing and Tasker substitution. Keep the companion editor and Essentials payloads unchanged.
+- Decode native body images off the UI thread, release private scaling intermediates and reject invalid size requests. Preserve synchronous standalone snapshots and the default icon size.
 
 - Localize shared editor controls, validation messages and icon counts across all 41 supported languages.
 

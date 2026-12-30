@@ -12,11 +12,28 @@ import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 import pl.nes0x.islandkit.cards.configuration.exceedsEmbeddedImageLimit
 import pl.nes0x.islandkit.cards.ui.decodeEmbeddedImage
+import pl.nes0x.islandkit.cards.ui.renderEntryIcon
 
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [34])
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 class BuilderImageSourcesTest {
+    @Test fun nativeIconDecodeIsBoundedAndTheOriginalOverloadKeepsItsSize() {
+        val bitmap = Bitmap.createBitmap(512, 256, Bitmap.Config.ARGB_8888)
+        val encoded = ByteArrayOutputStream().use {
+            bitmap.compress(Bitmap.CompressFormat.PNG, 100, it)
+            android.util.Base64.encodeToString(it.toByteArray(), android.util.Base64.NO_WRAP)
+        }
+        bitmap.recycle()
+        assertNull(decodeEmbeddedImage(encoded, 0))
+        assertNull(decodeEmbeddedImage(encoded, -1))
+        assertEquals(64, renderEntryIcon("", encoded)?.width)
+        val large = requireNotNull(renderEntryIcon("", encoded, 114))
+        assertEquals(114, large.width)
+        assertEquals(57, large.height)
+        assertEquals(256, renderEntryIcon("", encoded, Int.MAX_VALUE)?.width)
+    }
+
     @Test fun remoteImageRequiresDirectHttpsWithoutCredentialsOrCustomPort() {
         val url = "https://example.com/image.jpg?size=800"
         assertEquals(url, imageHttpsUrl("  $url  ")?.toExternalForm())
