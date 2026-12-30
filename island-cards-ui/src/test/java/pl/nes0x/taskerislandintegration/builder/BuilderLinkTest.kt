@@ -35,6 +35,17 @@ class BuilderLinkTest {
         assertEquals(original, state.draft())
     }
 
+    @Test fun expandedSizeLinkRequiresAnActiveNativeSurface() {
+        val state = BuilderState()
+        val link = requireNotNull(BuilderLink.forControl("nesland_expanded_image_size"))
+        state.setField("expanded", "true")
+        assertNull(link.resolve(state, state.rules()))
+        state.nativePresentationEnabled = true
+        assertNotNull(link.resolve(state, state.rules()))
+        state.setField("expanded", "false")
+        assertNull(link.resolve(state, state.rules()))
+    }
+
     @Test fun everySectionUsesStableUniqueKeysAndTabs() {
         val sections = BuilderLinkDestination.entries
         assertEquals(sections.size, sections.map { it.key }.distinct().size)

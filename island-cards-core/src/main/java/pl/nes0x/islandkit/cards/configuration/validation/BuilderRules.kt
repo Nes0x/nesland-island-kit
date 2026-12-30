@@ -38,8 +38,8 @@ class BuilderRules(
     internal val nativePresentationEnabled: Boolean = false,
 ) {
     val kind = CardKind.fromWire(mode)
-    val schema = modeSchema(mode)
-    // Native host extensions are opt-in and deliberately not exposed by shared UI groups.
+    val schema = modeSchema(mode, nativePresentationEnabled)
+    // Native host extensions are opt-in; placement switches and image size groups share the same host gate.
     internal val briefTapPolicy = if (nativePresentationEnabled) BriefTapPolicy.KEEP_WITHOUT_PAGE else BriefTapPolicy.PAGE_ONLY
     val fields = if (nativePresentationEnabled && (kind == CardKind.ITEM || kind == CardKind.OPTION)) {
         schema.fields + nativePresentationFields

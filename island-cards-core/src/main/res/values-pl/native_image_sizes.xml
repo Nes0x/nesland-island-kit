@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="native_expanded_image_size">Rozmiar obrazów w widoku rozwiniętym</string>
+    <string name="native_expanded_image_size_help">Wybierz rozmiar ikon i obrazów w widoku rozwiniętym. Dopasują się do dostępnego miejsca.</string>
+    <string name="native_brief_image_size">Rozmiar obrazów w karcie podsumowania</string>
+    <string name="native_brief_image_size_help">Powiększ obrazy na karcie. Szerokie karty mogą stać się wyższe. Kwadratowe karty wykorzystują dostępne miejsce.</string>
+    <string name="native_image_size_unchanged">Zachowaj obecny rozmiar</string>
+    <string name="native_image_size_large">Duży</string>
+    <string name="native_image_size_extra_large">Bardzo duży</string>
+</resources>

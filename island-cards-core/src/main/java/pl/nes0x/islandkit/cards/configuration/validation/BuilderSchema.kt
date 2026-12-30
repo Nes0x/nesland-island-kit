@@ -6,6 +6,7 @@ import pl.nes0x.islandkit.cards.core.R
 import pl.nes0x.islandkit.cards.configuration.CardCommand
 import pl.nes0x.islandkit.cards.configuration.CardHaptics
 import pl.nes0x.islandkit.cards.configuration.entryLimits
+import pl.nes0x.islandkit.cards.configuration.NativeImageSize
 
 /**
  * Kreator JSON-a dla Taskera. Wszystko, co kreator wie o polach, jest w tablicy GROUPS poniżej
@@ -248,9 +249,25 @@ private val BASIC_FIELDS = mapOf(
     CardCommand.MODE to setOf(CardCommand.FIELD, "kind", "key", "peek_ms", "entries", "token"),
 )
 
+private fun BuilderGroup.withImageSize(mode: String): BuilderGroup {
+    if (mode != CardKind.ITEM.wire && mode != CardKind.BRIEF.wire) return this
+    val field = when (title) {
+        R.string.inline_brief_row_appearance_97c7870d ->
+            BuilderField(NativeImageSize.BRIEF_FIELD, R.string.native_brief_image_size, BuilderFieldType.CHOICE,
+                R.string.native_brief_image_size_help, NativeImageSize.options)
+        R.string.inline_appearance_and_size_aecf0745 ->
+            BuilderField(NativeImageSize.EXPANDED_FIELD, R.string.native_expanded_image_size, BuilderFieldType.CHOICE,
+                R.string.native_expanded_image_size_help, NativeImageSize.options)
+        else -> return this
+    }
+    return BuilderGroup(title, kinds, startOpen, fields + field)
+}
+
 // Index only static metadata. Draft values and visibility belong to each BuilderRules instance.
-class ModeSchema(mode: String) {
-    val groups = GROUPS.filter { mode in it.kinds }
+class ModeSchema @JvmOverloads constructor(mode: String, nativePresentationEnabled: Boolean = false) {
+    val groups = GROUPS.filter { mode in it.kinds }.map { group ->
+        if (nativePresentationEnabled) group.withImageSize(mode) else group
+    }
     private val ordered = groups.flatMap { it.fields }
     val fields = ordered.associateBy { it.key }
     private val basicKeys = BASIC_FIELDS[mode].orEmpty()
@@ -260,7 +277,14 @@ class ModeSchema(mode: String) {
 
 private val schemas = MODES.associate { (mode, _) -> mode to ModeSchema(mode) }
 
+private val nativeSchemas = listOf(CardKind.ITEM, CardKind.BRIEF).associate {
+    it.wire to ModeSchema(it.wire, nativePresentationEnabled = true)
+}
+
 fun modeSchema(mode: String): ModeSchema = schemas[mode] ?: ModeSchema(mode)
+
+fun modeSchema(mode: String, nativePresentationEnabled: Boolean): ModeSchema =
+    if (nativePresentationEnabled) nativeSchemas[mode] ?: modeSchema(mode) else modeSchema(mode)
 
 fun actionLabelResource(value: String): Int? = when (value) {
     "callback" -> R.string.builder_action_callback

@@ -172,6 +172,8 @@ internal fun ObjectListEditor(
                         ActionEditor(value, (parent ?: rules).actions(key), ::updateField)
                     }
                     definition?.type == BuilderFieldType.BOOL -> BooleanField(definition, value, rules, onPick = ::updateField)
+                    definition != null && key in pl.nes0x.islandkit.cards.configuration.NativeImageSize.keys ->
+                        NativeImageSizeField(definition, value, rules, onPick = ::updateField)
                     definition != null && key in pl.nes0x.islandkit.cards.configuration.NativePlacementChoices.keys ->
                         NativePlacementField(definition, value, rules, onPick = ::updateField)
                     definition?.type == BuilderFieldType.CHOICE ->

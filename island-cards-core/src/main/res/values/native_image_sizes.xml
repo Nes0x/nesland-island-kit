@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="native_expanded_image_size">Expanded view image size</string>
+    <string name="native_expanded_image_size_help">Choose the size of icons and images in the expanded view. Images stay within the available space.</string>
+    <string name="native_brief_image_size">Brief card image size</string>
+    <string name="native_brief_image_size_help">Make images larger on the card. Wide cards can grow to fit. Square cards use the available space.</string>
+    <string name="native_image_size_unchanged">Keep current size</string>
+    <string name="native_image_size_large">Large</string>
+    <string name="native_image_size_extra_large">Extra large</string>
+</resources>

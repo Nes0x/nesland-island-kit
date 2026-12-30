@@ -1,6 +1,9 @@
 package pl.nes0x.taskerislandintegration.surface
 
+import android.graphics.Bitmap
 import androidx.compose.foundation.Image
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -18,6 +21,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.sameerasw.island.sdk.HostInfo
 import pl.nes0x.islandkit.cards.configuration.IslandConfiguration
+import pl.nes0x.islandkit.cards.configuration.NativeImageSize
 import pl.nes0x.islandkit.cards.configuration.isMaterialIcon
 import pl.nes0x.islandkit.cards.configuration.parseColorValue
 import pl.nes0x.islandkit.cards.ui.decodeEmbeddedImage
@@ -44,24 +48,44 @@ fun contrastingButtonText(fill: Color, backdrop: Color): Color {
 }
 
 @Composable
-fun SurfaceDetails(content: SurfaceContent, foregroundColor: Color, accent: Color) {
+fun SurfaceDetails(content: SurfaceContent, foregroundColor: Color, accent: Color) =
+    RenderDetails(content, foregroundColor, accent, NativeImageSize.STANDARD, native = false)
+
+@Composable
+fun SurfaceDetails(content: SurfaceContent, foregroundColor: Color, accent: Color, imageSize: NativeImageSize) =
+    RenderDetails(content, foregroundColor, accent, imageSize, native = true)
+
+// The standalone provider needs synchronous rendering for its surface snapshot.
+@Composable
+private fun RenderDetails(
+    content: SurfaceContent,
+    foregroundColor: Color,
+    accent: Color,
+    imageSize: NativeImageSize,
+    native: Boolean,
+) {
     val title = content.title
     val body = content.body
     val headerIcon = content.icon.image
-    val headerBitmap = remember(headerIcon) { decodeEmbeddedImage(headerIcon, 64) }
+    val headerBitmap = remember(headerIcon, imageSize) { decodeEmbeddedImage(headerIcon, imageSize.scaled(64)) }
     if (headerBitmap != null) Image(
-        headerBitmap.asImageBitmap(), null, Modifier.size(40.dp),
+        headerBitmap.asImageBitmap(), null, Modifier.size(imageSize.scaled(40).dp),
         colorFilter = if (headerIcon.isMaterialIcon()) ColorFilter.tint(accent) else null,
     )
-    else content.icon.emoji.takeIf { it.isNotBlank() }?.let { Text(it, fontSize = 40.sp) }
+    else content.icon.emoji.takeIf { it.isNotBlank() }?.let { Text(it, fontSize = imageSize.scaled(40).sp) }
     if (title.isNotBlank()) Text(title, color = foregroundColor, fontSize = 20.sp, fontWeight = FontWeight.Bold)
     if (body.isNotBlank()) Text(body, color = foregroundColor.copy(alpha = 0.8f), fontSize = 15.sp)
 
     val image = content.image
     if (image.isNotBlank()) {
-        val bitmap = remember(image) { decodeEmbeddedImage(image, 1024) }
+        // A body image can occupy 4 MiB. Keep it local to this composition and drop stale pages immediately.
+        val bitmap = if (native) key(image) {
+            produceState<Bitmap?>(null) {
+                value = withContext(Dispatchers.Default) { decodeEmbeddedImage(image, 1024) }
+            }.value
+        } else remember(image) { decodeEmbeddedImage(image, 1024) }
         bitmap?.let {
-            Image(it.asImageBitmap(), null, Modifier.fillMaxWidth().heightIn(max = 180.dp).clip(RoundedCornerShape(12.dp)))
+            Image(it.asImageBitmap(), null, Modifier.fillMaxWidth().heightIn(max = imageSize.scaled(180).dp).clip(RoundedCornerShape(12.dp)))
         }
     }
 

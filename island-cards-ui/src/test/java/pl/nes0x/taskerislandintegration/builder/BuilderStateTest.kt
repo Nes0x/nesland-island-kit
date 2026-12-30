@@ -37,6 +37,21 @@ class BuilderStateTest {
         assertTrue(runCatching { invalid.validate(context, true) }.isFailure)
     }
 
+    @Test fun nativeImageSizesSurviveBatchImportExportAndRemainInvalidForCompanion() {
+        val context = RuntimeEnvironment.getApplication()
+        val source = """{"action":"batch","entries":[{"key":"a","expanded":true,"nesland_expanded_image_size":"extra_large"},{"kind":"brief","key":"b","page":true,"nesland_brief_image_size":"large","nesland_expanded_image_size":"%size"}]}"""
+        val native = BuilderState().apply { nativePresentationEnabled = true }
+        native.importJson(context, source)
+        assertTrue(native.errors(context).isEmpty())
+        val entries = native.json().getJSONArray("entries")
+        assertEquals("extra_large", entries.getJSONObject(0).getString("nesland_expanded_image_size"))
+        assertEquals("large", entries.getJSONObject(1).getString("nesland_brief_image_size"))
+        assertEquals("%size", entries.getJSONObject(1).getString("nesland_expanded_image_size"))
+        assertTrue(runCatching { DraftImport.parse(context, source) }.exceptionOrNull() is UnknownDraftFields)
+        val invalid = DraftImport.parse(context, source.replace("extra_large", "unbounded"), nativePresentationEnabled = true)
+        assertTrue(runCatching { invalid.validate(context, true) }.isFailure)
+    }
+
     @Test fun badShorthandAndNullLabelsLeaveAnExistingDraftUntouched() {
         val context = RuntimeEnvironment.getApplication()
         val state = BuilderState().apply { setField("key", "keep") }

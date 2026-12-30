@@ -74,6 +74,20 @@ class TaskerFieldsTest {
         assertEquals("Overview", JSONArray(restored.getValue("exp_pages")).getJSONObject(0).getString("title"))
     }
 
+    @Test fun nativeCardImageSizeVariablesSurviveBatchBundleSubstitution() {
+        val context = org.robolectric.RuntimeEnvironment.getApplication()
+        val bundle = Bundle()
+        val replacements = TaskerFields.write(bundle, mapOf("action" to "batch", "entries" to
+            """[{"kind":"brief","key":"card","page":true,"nesland_brief_image_size":"%brief","nesland_expanded_image_size":"%expanded"}]"""))
+        bundle.putString(replacements.single { bundle.getString(it) == "%brief" }, "large")
+        bundle.putString(replacements.single { bundle.getString(it) == "%expanded" }, "extra_large")
+        val resolved = TaskerFields.resolvedAction(context, TaskerFields.read(bundle), nativePresentationEnabled = true)
+        val entry = JSONArray(resolved.getValue("entries")).getJSONObject(0)
+        assertEquals("large", entry.getString("nesland_brief_image_size"))
+        assertEquals("extra_large", entry.getString("nesland_expanded_image_size"))
+        assertTrue(pl.nes0x.islandkit.cards.configuration.validation.BuilderRules("action", resolved, true).errors(context, runtime = true).isEmpty())
+    }
+
     @Test fun unversionedProfilesRetainRawJsonSubstitutionBehavior() {
         val bundle = Bundle().apply {
             putString("ti_field_json", """{"kind":"item","text":"%BATT"}""")
