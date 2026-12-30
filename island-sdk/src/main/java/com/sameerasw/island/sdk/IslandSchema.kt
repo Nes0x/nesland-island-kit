@@ -14,6 +14,16 @@ object IslandSchema {
 
     const val DEFAULT_HOST_PACKAGE = "com.sameerasw.essentials"
     val ALLOWED_HOSTS = setOf(DEFAULT_HOST_PACKAGE)
+
+    /** Separate opt-in identity. Existing Essentials-only providers retain their policy. */
+    const val NESLAND_HOST_PACKAGE = "pl.nes0x.nesland"
+    const val NESLAND_HOST_SHA256 = "5631f98eed098be73c4cca5cdf2bcdd022ec07a38888ea74f050832f6cf6399f"
+
+    fun isNeslandHost(packageName: String, fingerprint: String?): Boolean =
+        packageName == NESLAND_HOST_PACKAGE && fingerprint == NESLAND_HOST_SHA256
+
+    fun acceptsHost(packageName: String, fingerprint: String?, neslandOptIn: Boolean): Boolean =
+        packageName in ALLOWED_HOSTS || (neslandOptIn && isNeslandHost(packageName, fingerprint))
 }
 
 object IslandAnchor {

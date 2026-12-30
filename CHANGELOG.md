@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add explicit provider opt-in for the production Nesland package and signing certificate without altering the default Essentials-only policy.
+
 ## 1.0.0 (unreleased)
 
 - Localize shared editor controls, validation messages and icon counts across all 41 supported languages.

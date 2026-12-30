@@ -17,6 +17,13 @@ abstract class IslandProviderService : Service() {
     protected var host: IslandHostHandle? = null
         private set
 
+    /** Provider authors must explicitly opt in; debug or independently signed hosts are not admitted. */
+    protected open val supportsNeslandHost: Boolean = false
+
+    // This SDK exposes one attached host handle. Other granted hosts cannot control its session.
+    @Volatile
+    private var attachedHostPackage: String? = null
+
     protected open fun onHostGrantRequested(hostPackage: String): Boolean = true
     protected open fun onHostAttached(host: IslandHostHandle, info: HostInfo) {}
     protected open fun onHostDetached() {}
@@ -37,6 +44,7 @@ abstract class IslandProviderService : Service() {
             val hostPackage = callerHost() ?: return false
             if (!onHostGrantRequested(hostPackage)) return false
             val fingerprint = IslandIdentity.fingerprint(this@IslandProviderService, hostPackage) ?: return false
+            if (hostPackage == IslandSchema.NESLAND_HOST_PACKAGE && !IslandSchema.isNeslandHost(hostPackage, fingerprint)) return false
             HostGrantStore(this@IslandProviderService).grant(hostPackage, fingerprint)
             return true
         }
@@ -44,36 +52,28 @@ abstract class IslandProviderService : Service() {
         override fun revokeHost() {
             val hostPackage = callerHost() ?: return
             HostGrantStore(this@IslandProviderService).revoke(hostPackage)
-            host = null
-            hostInfo = null
-            onHostDetached()
+            releaseHost(hostPackage)
         }
 
         override fun attach(host: IIslandHost, hostInfo: Bundle) {
-            if (!isCallerAllowed()) return
-            val info = HostInfo.fromBundle(hostInfo)
-            val handle = IslandHostHandle(host)
-            this@IslandProviderService.host = handle
-            this@IslandProviderService.hostInfo = info
-            onHostAttached(handle, info)
+            val hostPackage = authorizedHost() ?: return
+            attachHost(hostPackage, IslandHostHandle(host), HostInfo.fromBundle(hostInfo))
         }
 
         override fun detach() {
-            if (!isCallerAllowed()) return
-            host = null
-            hostInfo = null
-            onHostDetached()
+            val hostPackage = authorizedHost() ?: return
+            releaseHost(hostPackage)
         }
 
         override fun onHostInfoChanged(hostInfo: Bundle) {
-            if (!isCallerAllowed()) return
+            if (!isAttachedCaller()) return
             val info = HostInfo.fromBundle(hostInfo)
             this@IslandProviderService.hostInfo = info
             this@IslandProviderService.onHostInfoChanged(info)
         }
 
         override fun onAction(itemKey: String, actionId: String) {
-            if (!isCallerAllowed()) return
+            if (!isAttachedCaller()) return
             if (itemKey == IslandSchema.OPTION_ITEM) {
                 val key = actionId.substringBefore('=', "")
                 val value = actionId.substringAfter('=', "")
@@ -86,7 +86,7 @@ abstract class IslandProviderService : Service() {
         }
 
         override fun requestSurface(itemKey: String, request: Bundle, callback: ISurfaceCallback) {
-            if (!isCallerAllowed()) return
+            if (!isAttachedCaller()) return
             val parsed = SurfaceRequest.fromBundle(request)
             if (parsed == null) {
                 callback.onSurface(Bundle())
@@ -98,17 +98,17 @@ abstract class IslandProviderService : Service() {
         }
 
         override fun resizeSurface(itemKey: String, widthPx: Int, heightPx: Int) {
-            if (!isCallerAllowed()) return
+            if (!isAttachedCaller()) return
             onResizeSurface(itemKey, widthPx, heightPx)
         }
 
         override fun releaseSurface(itemKey: String) {
-            if (!isCallerAllowed()) return
+            if (!isAttachedCaller()) return
             onReleaseSurface(itemKey)
         }
 
         override fun onSurfaceTouch(itemKey: String, event: MotionEvent) {
-            if (!isCallerAllowed()) {
+            if (!isAttachedCaller()) {
                 event.recycle()
                 return
             }
@@ -119,18 +119,52 @@ abstract class IslandProviderService : Service() {
     override fun onBind(intent: Intent?): IBinder = binder
 
     override fun onUnbind(intent: Intent?): Boolean {
-        host = null
-        hostInfo = null
-        onHostDetached()
+        clearHost()
         return false
     }
 
-    private fun callerHost(): String? =
-        packageManager.getPackagesForUid(Binder.getCallingUid())?.firstOrNull { it in IslandSchema.ALLOWED_HOSTS }
+    private fun acceptsHost(packageName: String): Boolean =
+        IslandSchema.acceptsHost(
+            packageName,
+            if (supportsNeslandHost && packageName == IslandSchema.NESLAND_HOST_PACKAGE)
+                IslandIdentity.fingerprint(this, packageName) else null,
+            supportsNeslandHost,
+        )
 
-    private fun isCallerAllowed(): Boolean {
-        val packages = packageManager.getPackagesForUid(Binder.getCallingUid()) ?: return false
+    private fun callerHost(): String? =
+        packageManager.getPackagesForUid(Binder.getCallingUid())?.firstOrNull(::acceptsHost)
+
+    private fun authorizedHost(): String? {
+        val packages = packageManager.getPackagesForUid(Binder.getCallingUid()) ?: return null
         val grants = HostGrantStore(this)
-        return packages.any { it in IslandSchema.ALLOWED_HOSTS && grants.isAuthorized(it) }
+        return packages.firstOrNull { acceptsHost(it) && grants.isAuthorized(it) }
+    }
+
+    private fun isCallerAllowed(): Boolean = authorizedHost() != null
+
+    private fun isAttachedCaller(): Boolean =
+        authorizedHost()?.let { !supportsNeslandHost || it == attachedHostPackage } == true
+
+    @Synchronized
+    private fun attachHost(packageName: String, handle: IslandHostHandle, info: HostInfo) {
+        if (attachedHostPackage != null && attachedHostPackage != packageName) clearHost()
+        attachedHostPackage = packageName
+        host = handle
+        hostInfo = info
+        onHostAttached(handle, info)
+    }
+
+    @Synchronized
+    private fun releaseHost(packageName: String) {
+        if (attachedHostPackage == packageName) clearHost()
+    }
+
+    @Synchronized
+    private fun clearHost() {
+        val hadHost = attachedHostPackage != null
+        attachedHostPackage = null
+        host = null
+        hostInfo = null
+        if (hadHost || !supportsNeslandHost) onHostDetached()
     }
 }
